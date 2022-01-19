@@ -1,5 +1,5 @@
 #
-#  JShelter is a browser extension which increases level
+#  JavaScript Restrictor is a browser extension which increases level
 #  of security, anonymity and privacy of the user while browsing the
 #  internet.
 #
@@ -26,7 +26,7 @@ from values_tested import TestedValues
 from web_browser_type import BrowserType
 
 
-## Module contains definitions for expected values of default levels od JShelter.
+## Module contains definitions for expected values of default levels od JSR.
 #
 #  Expected values are comparing during testing with current values of variables.
 #  'REAL VALUE' means that current value should not be spoofed.
@@ -35,13 +35,11 @@ from web_browser_type import BrowserType
 #  This module can be edited when definition of default levels will be changed.
 
 
-#  Ignore Plugins and mimeTypes tests - explanation:
+## Expected values for default level 0 of JSR.
+#  Ignore Plugins and mimeTypes test - explanation:
 #  The apparent modification of the plugins is caused by the Selenium environment in which the testing takes place.
 #  This difference only appears in a browser controlled by Selenium.
 #  This issue is not caused by JShield, but by Selenium.
-
-
-## Expected values for default level 0 of JShelter.
 level0 = TestedValues(
     user_agent={BrowserType.FIREFOX: 'REAL VALUE',
                 BrowserType.CHROME: 'REAL VALUE'},
@@ -77,11 +75,11 @@ level0 = TestedValues(
     referrer='REAL VALUE',
     time={'value': 'REAL VALUE',
           'accuracy': 'EXACTLY'},
-    plugins={'count': {BrowserType.FIREFOX: 'REAL VALUE',
+    plugins={'count': {BrowserType.FIREFOX: 'IGNORE',
                        BrowserType.CHROME: 'IGNORE'},
-             'value': {BrowserType.FIREFOX: 'REAL VALUE',
+             'value': {BrowserType.FIREFOX: 'IGNORE',
                        BrowserType.CHROME: 'IGNORE'}},
-    mimeTypes='REAL VALUE',
+    mimeTypes='IGNORE',
     get_channel= 'REAL VALUE',
     copy_channel= 'REAL VALUE',
     byte_time_domain= 'REAL VALUE',
@@ -103,7 +101,7 @@ level0 = TestedValues(
     methods_toString='REAL VALUE'
 )
 
-## Expected values for default level 1 of JShelter.
+## Expected values for default level 1 of JSR.
 level1 = TestedValues(
     user_agent={BrowserType.FIREFOX: 'REAL VALUE',
                 BrowserType.CHROME: 'REAL VALUE'},
@@ -143,11 +141,11 @@ level1 = TestedValues(
     referrer='REAL VALUE',
     time={'value': 'REAL VALUE',
           'accuracy': 0.01},
-    plugins={'count': {BrowserType.FIREFOX: 0,
-                       BrowserType.CHROME: 'IGNORE'},
-             'value': {BrowserType.FIREFOX: 'EMPTY',
-                       BrowserType.CHROME: 'IGNORE'}},
-    mimeTypes='SPOOF VALUE',
+    plugins={'count': {BrowserType.FIREFOX: 'REAL VALUE',
+                       BrowserType.CHROME: 'REAL VALUE'},
+             'value': {BrowserType.FIREFOX: 'REAL VALUE',
+                       BrowserType.CHROME: 'REAL VALUE'}},
+    mimeTypes='REAL VALUE',
     get_channel= 'REAL VALUE',
     copy_channel= 'REAL VALUE',
     byte_time_domain= 'REAL VALUE',
@@ -169,7 +167,7 @@ level1 = TestedValues(
     methods_toString='REAL VALUE'
 )
 
-## Expected values for default level 2 of JShelter.
+## Expected values for default level 2 of JSR.
 level2 = TestedValues(
     user_agent={BrowserType.FIREFOX: 'REAL VALUE',
                 BrowserType.CHROME: 'REAL VALUE'},
@@ -209,11 +207,11 @@ level2 = TestedValues(
     referrer='REAL VALUE',
     time={'value': 'REAL VALUE',
           'accuracy': 0.1},
-    plugins={'count': {BrowserType.FIREFOX: 0,
-                       BrowserType.CHROME: 'IGNORE'},
+    plugins={'count': {BrowserType.FIREFOX: 'REAL VALUE',
+                       BrowserType.CHROME: 'PLUS_2'},
              'value': {BrowserType.FIREFOX: 'EMPTY',
-                       BrowserType.CHROME: 'IGNORE'}},
-    mimeTypes='EMPTY',
+                       BrowserType.CHROME: 'SPOOF VALUE'}},
+    mimeTypes='SPOOF VALUE',
     get_channel= 'SPOOF VALUE',
     copy_channel= 'SPOOF VALUE',
     byte_time_domain= 'SPOOF VALUE',
@@ -235,7 +233,7 @@ level2 = TestedValues(
     methods_toString='REAL VALUE'
 )
 
-## Expected values for default level 3 of JShelter.
+## Expected values for default level 3 of JSR.
 level3 = TestedValues(
     user_agent={BrowserType.FIREFOX: 'REAL VALUE',
                 BrowserType.CHROME: 'REAL VALUE'},
@@ -291,7 +289,7 @@ level3 = TestedValues(
     methods_toString='REAL VALUE'
 )
 
-## Expected values for custom level 4 of JShelter.
+## Expected values for custom level 4 of JSR.
 ## The hard-coded configuration of the level 4 is defined in the file web_browser.py in function define_test_level.
 level4 = TestedValues(
     user_agent={BrowserType.FIREFOX: 'REAL VALUE',
