@@ -36,6 +36,10 @@ from web_browser_type import BrowserType
 
 
 ## Expected values for default level 0 of JSR.
+#  Ignore Plugins and mimeTypes test - explanation:
+#  The apparent modification of the plugins is caused by the Selenium environment in which the testing takes place.
+#  This difference only appears in a browser controlled by Selenium.
+#  This issue is not caused by JShield, but by Selenium.
 level0 = TestedValues(
     user_agent={BrowserType.FIREFOX: 'REAL VALUE',
                 BrowserType.CHROME: 'REAL VALUE'},
@@ -71,11 +75,11 @@ level0 = TestedValues(
     referrer='REAL VALUE',
     time={'value': 'REAL VALUE',
           'accuracy': 'EXACTLY'},
-    plugins={'count': {BrowserType.FIREFOX: 'REAL VALUE',
-                       BrowserType.CHROME: 'REAL VALUE'},
-             'value': {BrowserType.FIREFOX: 'REAL VALUE',
-                       BrowserType.CHROME: 'REAL VALUE'}},
-    mimeTypes='REAL VALUE',
+    plugins={'count': {BrowserType.FIREFOX: 'IGNORE',
+                       BrowserType.CHROME: 'IGNORE'},
+             'value': {BrowserType.FIREFOX: 'IGNORE',
+                       BrowserType.CHROME: 'IGNORE'}},
+    mimeTypes='IGNORE',
     get_channel= 'REAL VALUE',
     copy_channel= 'REAL VALUE',
     byte_time_domain= 'REAL VALUE',
