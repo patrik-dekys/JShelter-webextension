@@ -85,8 +85,8 @@
     "notifications",
     "browsingData"
   ],
-  "short_name": "JSR",
-  "version": "0.6.2",
+  "short_name": "JShelter",
+  "version": "0.6.3",
   "browser_specific_settings": {
     "gecko": {
         "id": "jsr@javascriptrestrictor",

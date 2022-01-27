@@ -1,10 +1,10 @@
 #
-#  JavaScript Restrictor is a browser extension which increases level
+#  JShelter is a browser extension which increases level
 #  of security, anonymity and privacy of the user while browsing the
 #  internet.
 #
-#  Copyright (C) 2021  Martin Bednar
 #  Copyright (C) 2021  Matus Svancar
+#  Copyright (C) 2022  Martin Bednar
 #
 # SPDX-License-Identifier: GPL-3.0-or-later
 #
@@ -26,7 +26,7 @@ from values_tested import TestedValues
 from web_browser_type import BrowserType
 
 
-## Module contains definitions for expected values of default levels od JSR.
+## Module contains definitions for expected values of default levels od JShelter.
 #
 #  Expected values are comparing during testing with current values of variables.
 #  'REAL VALUE' means that current value should not be spoofed.
@@ -101,7 +101,7 @@ level0 = TestedValues(
     methods_toString='REAL VALUE'
 )
 
-## Expected values for default level 1 of JSR.
+## Expected values for default level 1 of JShelter.
 level1 = TestedValues(
     user_agent={BrowserType.FIREFOX: 'REAL VALUE',
                 BrowserType.CHROME: 'REAL VALUE'},
@@ -167,7 +167,7 @@ level1 = TestedValues(
     methods_toString='REAL VALUE'
 )
 
-## Expected values for default level 2 of JSR.
+## Expected values for default level 2 of JShelter.
 level2 = TestedValues(
     user_agent={BrowserType.FIREFOX: 'REAL VALUE',
                 BrowserType.CHROME: 'REAL VALUE'},
@@ -233,7 +233,7 @@ level2 = TestedValues(
     methods_toString='REAL VALUE'
 )
 
-## Expected values for default level 3 of JSR.
+## Expected values for default level 3 of JShelter.
 level3 = TestedValues(
     user_agent={BrowserType.FIREFOX: 'REAL VALUE',
                 BrowserType.CHROME: 'REAL VALUE'},
@@ -289,7 +289,7 @@ level3 = TestedValues(
     methods_toString='REAL VALUE'
 )
 
-## Expected values for custom level 4 of JSR.
+## Expected values for custom level 4 of JShelter.
 ## The hard-coded configuration of the level 4 is defined in the file web_browser.py in function define_test_level.
 level4 = TestedValues(
     user_agent={BrowserType.FIREFOX: 'REAL VALUE',
