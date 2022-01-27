@@ -48,4 +48,4 @@ def test_hours_minutes_seconds(browser):
     p_time = p_now.hour * 60 * 60 + p_now.minute * 60 + p_now.second
     # Values do not have to be strictly equal.
     # A deviation of less than 4 is tolerated.
-    assert abs(js_time - p_time) < 4
+    assert abs(js_time - p_time) < 2
