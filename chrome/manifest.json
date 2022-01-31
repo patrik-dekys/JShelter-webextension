@@ -78,11 +78,10 @@
     "tabs",
     "webRequest",
     "webRequestBlocking",
-    "webNavigation",
     "<all_urls>",
     "notifications",
     "browsingData"
   ],
   "short_name": "JSR",
-  "version": "0.6"
+  "version": "0.6.3"
 }
