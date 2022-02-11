@@ -5,6 +5,7 @@
  *  \author Copyright (C) 2019  Martin Timko
  *  \author Copyright (C) 2021  Matus Svancar
  *	\author Copyright (C) 2022  Marek Salon
+ *  \author Copyright (C) 2022  Martin Bednar
  *
  *  \license SPDX-License-Identifier: GPL-3.0-or-later
  */
@@ -682,6 +683,8 @@ var level_1 = {
 	"hardware": true,
 	"hardware_method": 0,
 	"battery": true,
+	"plugins": true,
+	"plugins_method": 0,
 	"geolocation": true,
 	"geolocation_locationObfuscationType": 2,
 	"analytics": true,
@@ -708,7 +711,7 @@ var level_2 = {
 	"webgl": true,
 	"webgl_method": 0,
 	"plugins": true,
-	"plugins_method": 0,
+	"plugins_method": 1,
 	"enumerateDevices": true,
 	"enumerateDevices_method": 1,
 	"geolocation": true,
