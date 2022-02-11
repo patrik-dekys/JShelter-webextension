@@ -31,9 +31,10 @@
 //  \copyright Copyright (c) 2020 The Brave Authors.
 
 /** \file
- * This file contains wrappers for NavigatorPlugins. See the MDN docs on the [plugins](https://developer.mozilla.org/en-US/docs/Web/API/NavigatorPlugins/plugins)
- * and [MIME types](https://developer.mozilla.org/en-US/docs/Web/API/NavigatorPlugins/mimeTypes).
+ * This file contains wrappers for NavigatorPlugins
  *
+ *   * https://developer.mozilla.org/en-US/docs/Web/API/NavigatorPlugins/plugins
+ *   * https://developer.mozilla.org/en-US/docs/Web/API/NavigatorPlugins/mimeTypes
  * \ingroup wrappers
  *
  * The goal is to prevent fingerprinting by modifying value returned by getters navigator.plugins and navigator.mimeTypes
@@ -44,8 +45,8 @@
  *	 * (1) - replace by shuffled PluginArray with two fake plugins, empty MimeTypeArray
  *	 * (2) - replace by empty PluginArray and MimeTypeArray
  *
- * These approaches are inspired by the algorithms created by [Brave Software](https://brave.com)
- * available [here](https://github.com/brave/brave-core/blob/master/chromium_src/third_party/blink/renderer/modules/plugins/dom_plugin_array.cc).
+ * These approaches are inspired by the algorithms created by Brave Software <https://brave.com>
+ * available at https://github.com/brave/brave-core/blob/master/chromium_src/third_party/blink/renderer/modules/plugins/dom_plugin_array.cc
  *
  */
 
@@ -174,9 +175,8 @@
 		var counter = 0;
 		for(var i = 0;i<plugins.length;i++){
 			for(var j = 0;j>=0;j++){
-				// (plugins[i][j].type != "") <- Exclude fake plugins. Fake plugin has type == "".
 				if((typeof plugins[i][j] != 'undefined') && (ret.namedItem(plugins[i][j].name)==null) && (plugins[i][j].type != "")){
-					ret[counter] = farbleMime(plugins[i][j], plugins[i]);
+					ret[counter] = plugins[i][j];
 					ret[plugins[i][j].type] = plugins[i][j];
 					counter++;
 				}
@@ -280,12 +280,6 @@
 						buffer.push(farblePlugin(plugins[i]));
 					}
 				}
-				if(args[0]==1){
-					for(var i = 0;i<plugins.length;i++){
-						buffer.push(plugins[i]);
-					}
-					shuffleArray(buffer);
-				}
 				if(args[0]==0 || args[0]==1){
 					var fakePlugin1 = fakePlugin(32, 16, 8);
 					var fakePlugin2 = fakePlugin(31, 15, 7);
@@ -293,12 +287,7 @@
 					shuffleArray(buffer);
 				}
 				var fakePluginArray = fakePluginArrayF(buffer);
-				if(args[0]==1 || args[0]==2){
-					var fakeMimeTypeArray = fakeMimeTypeArrayF([]);
-				}
-				else {
-					var fakeMimeTypeArray = fakeMimeTypeArrayF(fakePluginArray);
-				}
+				var fakeMimeTypeArray = fakeMimeTypeArrayF(fakePluginArray);
 			`,
 			post_wrapping_code: [
 				{
