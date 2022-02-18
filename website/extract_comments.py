@@ -59,6 +59,8 @@ def comment_to_md(text):
             line = line.replace("\\note", "**Note**: ")
         if line.startswith("\\see"):
             line = line.replace("\\note", "**See also**: ")
+        if line.startswith("\\bug"):
+            line = line.replace("\\bug", "**Known bug:**: ")
         newtext += line + "\n"
     return newtext
 
