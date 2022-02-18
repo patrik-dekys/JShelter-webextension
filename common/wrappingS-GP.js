@@ -29,12 +29,9 @@
  * connected to the computer if the feature is not blocked by the
  * Feature-Policy.
  *
- * U. Iqbal, S. Englehardt and Z. Shafiq, "Fingerprinting the
- * Fingerprinters: Learning to Detect Browser Fingerprinting Behaviors,"
- * in 2021 2021 IEEE Symposium on Security and Privacy (SP), San Francisco,
- * CA, US, 2021 pp. 283-301 [observed](https://github.com/uiowa-irl/FP-Inspector/blob/master/Data/potential_fingerprinting_APIs.md)
- * that the interface is used in the wild to fingerprint users. As it is
- * likely that only a minority of users have a gamepad connected and the API
+ * The "Fingerprinting the Fingerprinters" paper (see reference below) observed
+ * that the interface is used in the wild to fingerprint users. As it is likely
+ * that only a minority of users have a gamepad connected and the API
  * provides additional information on the HW, it is likely that users with
  * a gamepad connected are easily fingerprintable.
  *
@@ -51,6 +48,12 @@
  * The gamepad representing object carries a timestamp of the last change of
  * the gamepad. As we allow wrapping of several ways to obtain timestamps,
  * we need to provide the same precision for the Gamepad object.
+ *
+ * \see U. Iqbal, S. Englehardt and Z. Shafiq, [Fingerprinting the
+ * Fingerprinters: Learning to Detect Browser Fingerprinting
+ * Behaviors](https://github.com/uiowa-irl/FP-Inspector/blob/master/Data/potential_fingerprinting_APIs.md)
+ * in 2021 2021 IEEE Symposium on Security and Privacy (SP), San Francisco,
+ * CA, US, 2021 pp. 283-301
  */
 
 (function() {
