@@ -31,3 +31,5 @@ website/content/pages/levels.md
 website/content/pages/license.md
 website/content/pages/permissions.md
 website/content/pages/versions.md
+
+website/content/wrappers/*
