@@ -122,7 +122,7 @@ for k in $(jq '.scripts | keys | .[]' ./config/global.json); do
 	remove_custom_namespace=$(jq -r '.remove_custom_namespace' <<< "$script")
 	if [ $remove_custom_namespace == "true" ]
 	then
-		sed -i -e "s/(function() {//" -e "s/})();//" -e "s/successCallback(/return(/" ./tmp/$source_script_name
+		sed -i -e "s/(function() {//" -e "s/(function () {//" -e "s/})();//" -e "s/successCallback(/return(/" ./tmp/$source_script_name
 	fi
 	
 	# Modify source script - convert "let" variables to "var" variables if necessary.
@@ -244,6 +244,6 @@ echo Testing FINISHED.
 echo Cleanup STARTED.
 
 # Remove ./tmp directory (temporary working directory) after tests finished.
-rm -rf ./tmp
+# rm -rf ./tmp
 
 echo Cleanup FINISHED.
