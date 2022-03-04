@@ -38,6 +38,7 @@ def load_test_page(browser):
 #  Random values should be generated. No error in Javascript runtime should appear.
 # \bug Known bug: JShelter, Firefox, level 3: Uncaught TypeError: Crypto.getRandomValues: Argument 1 does not implement interface ArrayBufferView.
 # Bug is caused by passing a proxy object to the function, but the actual object is expected (not the proxy).
+@pytest.mark.xfail
 def test_crypto_getRandomValues(browser):
     ul = browser.driver.find_element(By.ID,"getRandomValues")
     if len(ul.text) > 0:
