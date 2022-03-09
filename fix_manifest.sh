@@ -4,8 +4,7 @@
 #  of security, anonymity and privacy of the user while browsing the
 #  internet.
 #
-#  Copyright (C) 2019  Libor Polcak
-#  Copyright (C) 2021  Marek Salon
+#  Copyright (C) 2019-2022  Libor Polcak
 #
 # SPDX-License-Identifier: GPL-3.0-or-later
 #
@@ -23,21 +22,8 @@
 #  along with this program.  If not, see <https://www.gnu.org/licenses/>.
 #
 
-rm -rf common/wrappingX*
-
-for f in ./common/fp_config/*.json
-do
-  CONFNAME=`basename $f .json`
-  cat $f > common/wrappingX-$CONFNAME.js
-
-  pushd common/
-   sed -i '1i (function() { var conf = `' wrappingX-$CONFNAME.js
-   echo '`;add_fp_config(conf, "'"$CONFNAME"'");})();' >> wrappingX-$CONFNAME.js
-  popd
-done
-
-pushd common/
+pushd $1
 	WRAPPING=`ls wrapping*.js | sort | awk '{ print "\"" $0 "\"" }' | tr '\n' ',' |  sed 's/,$//'`
+	sed -i -e "s/WRAPPING/${WRAPPING}/" manifest.json
 popd
 
-sed -i -e "s/WRAPPING/${WRAPPING}/" $1
