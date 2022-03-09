@@ -564,6 +564,8 @@ var wrapping_groups = {
 		},
 	],
 }
+var modify_wrapping_groups = modify_wrapping_groups || (() => null); // Give other scripts the possibility to modify the wrapping_groups objects
+modify_wrapping_groups();
 
 /**
  * Check if the given API is supported by the browser
