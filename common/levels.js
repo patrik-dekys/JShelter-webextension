@@ -699,6 +699,9 @@ var level_experimental = {
 	"windowname": 1,
 };
 
+var modify_builtin_levels = modify_builtin_levels || (() => null); // Give other scripts the possibility to modify builtin levels
+modify_builtin_levels();
+
 var levels = {};
 var default_level = {};
 var domains = {};
