@@ -23,7 +23,7 @@
 #
 
 pushd $1
-	WRAPPING=`ls wrapping*.js | sort | awk '{ print "\"" $0 "\"" }' | tr '\n' ',' |  sed 's/,$//'`
+	WRAPPING=`ls wrapping*.js | LC_ALL=C sort | awk '{ print "\"" $0 "\"" }' | tr '\n' ',' |  sed 's/,$//'`
 	sed -i -e "s/WRAPPING/${WRAPPING}/" manifest.json
 popd
 
