@@ -19,12 +19,20 @@
 //  along with this program.  If not, see <https://www.gnu.org/licenses/>.
 //
 
+var modify_wrapping_groups = (() => null);
 var modify_builtin_levels = (() => null);
 try {
 	var array = new Proxy(new Uint32Array(1), {});
 	window.crypto.getRandomValues(array);
 }
 catch (e) {
+	modify_wrapping_groups = function() {
+		wrapping_groups.groups.forEach(function (group) {
+			if (group.name === "arrays") {
+				group.wrappers.push("Crypto.prototype.getRandomValues");
+			}
+		});
+	}
 	var modify_builtin_levels = function() {
 		delete level_2.arrays;
 		delete level_2.shared_array;

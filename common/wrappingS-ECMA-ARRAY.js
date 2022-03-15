@@ -258,6 +258,7 @@ function redefineNewArrayConstructors(target) {
 /// Default proxy handler for Typed Arrays
 var proxyHandler = `{
 	get(target, key, receiver) {
+		console.log("ABCD proxyHandler", target, key, receiver);
 		var random_idx = Math.floor(Math.random() * target['length']);
 		// Load random index from array
 		var rand_val = target[random_idx];
@@ -657,6 +658,7 @@ function redefineDataViewFunctions(target, offsetF, doMapping) {
 		}
 		return x;
 		}
+		WrapHelper.shared['_PROPERTY_'] = window._PROPERTY_;
 
 		const is_proxy = Symbol('is_proxy');
 		const originalProxy = Proxy;
@@ -684,6 +686,7 @@ function redefineDataViewFunctions(target, offsetF, doMapping) {
 	for (let p of typedTypes) {
 		let wrapper = {...DEFAULT_TYPED_ARRAY_WRAPPER};
 		wrapper.parent_object_property = wrapper.parent_object_property.replace('_PROPERTY_', p);
+		wrapper.helping_code = wrapper.helping_code.replaceAll('_PROPERTY_', p);
 		wrapper.original_function = wrapper.original_function.replace('_PROPERTY_', p);
 		wrapper.post_replacement_code = wrapper.post_replacement_code.split('_PROPERTY_').join(p);
 		wrapper.wrapping_function_body += `// ${p};`;
