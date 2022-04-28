@@ -788,7 +788,6 @@ var level_2 = {
 	"vr": 1,
 	"analytics": 1,
 	"battery": 1,
-	"windowname": 1,
 	"nfc": 1,
 };
 
