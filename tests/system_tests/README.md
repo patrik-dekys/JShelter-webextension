@@ -19,7 +19,9 @@ These programs and tools are required to be installed:
 * [Python package `sklearn`](https://pypi.org/project/sklearn/)
 * [Python package `nltk`](https://pypi.org/project/nltk/)
 * Nltk stopwords - install them by running the command `python -m nltk.downloader stopwords`
+* [Python package `opencv-python`](https://pypi.org/project/opencv-python/)
 * [Google Chrome](https://www.google.com/chrome/) - Install really Google Chrome, Chromium is not supported.
+* [Java Runtime Environment](https://ubuntu.com/tutorials/install-jre#2-installing-openjdk-jre)
 
 ## Download Selenium server
 

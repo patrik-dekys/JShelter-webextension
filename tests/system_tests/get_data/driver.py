@@ -45,11 +45,10 @@ def find_options_jsr_page_url(driver, browser_type):
     if browser_type == BrowserType.CHROME:
         driver.get('chrome://system/')
         WebDriverWait(driver, 60).until(
-            ec.presence_of_element_located((By.ID, 'extensions-value-btn'))
+            ec.presence_of_element_located((By.ID, 'extensions-value'))
         )
-        driver.find_element_by_id('extensions-value-btn').click()
         for elem in driver.find_element_by_id('extensions-value').text.splitlines():
-            if 'JavaScript Restrictor' in elem:
+            if 'JShelter' in elem:
                 return "chrome-extension://" + elem.split(':')[0][:-1] + "/options.html"
 
 

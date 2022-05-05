@@ -94,5 +94,5 @@ class Config(metaclass=MetaConfig):
 
     # Paths to files neccessary for testing.
     _selenium_server_jar_path = './selenium/selenium-server-standalone.jar'
-    _chrome_driver_path = '../../common_files/webbrowser_drivers/chromedriver.exe'
+    _chrome_driver_path = '../../common_files/webbrowser_drivers/chromedriver'
     _jsr_extension_for_chrome_path = '../../common_files/JShelter/chrome.crx'
