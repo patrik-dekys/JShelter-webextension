@@ -3,7 +3,7 @@
   "background": {
       "scripts": [
         "nscl/lib/browser-polyfill.js",
-        "nscl/lib/sha256.js",
+        "nscl/common/sha256.js",
         "nscl/common/log.js",
         "nscl/common/uuid.js",
         "nscl/common/SyncMessage.js",
@@ -50,7 +50,7 @@
         "nscl/common/uuid.js",
         "nscl/common/SyncMessage.js",
         "nscl/content/patchWindow.js",
-        "nscl/lib/sha256.js",
+        "nscl/common/sha256.js",
         "alea.js",
         "crc16.js",
         "helpers.js",
