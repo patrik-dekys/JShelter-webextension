@@ -1,1 +1,960 @@
-{}
+{
+    "extensionName": {
+        "message": "JShelter",
+        "description": "Name of the extension. Please, do not translate unless properly justified."
+    },
+    "extensionDescription": {
+        "message": "Расширение для повышения безопасности и приватности пользователя.",
+        "description": "Description of the extension."
+    },
+    "javascriptShield": {
+        "message": "Щит JavaScript",
+        "description": "The name of the JavaScript Shield displayed at multiple places"
+    },
+    "networkBoundaryShield": {
+        "message": "Щит границ сети",
+        "description": "The name of the Network Boundary Shield displayed at multiple places"
+    },
+    "fingerprintDetector": {
+        "message": "Детектор фингерпринтинга",
+        "description": "The name of the Fingerprint Detector displayed at multiple places"
+    },
+    "jssgroupTimePoorDescription": {
+        "message": "Округлять время до сотых секунды (1.230)",
+        "description": "Explains the protection to the user"
+    },
+    "jssgroupArraysRandomize": {
+        "message": "Делать случайным"
+    },
+    "jssgroupGeolocationVillage": {
+        "message": "Деревня",
+        "description": "Displayed during level tweaks"
+    },
+    "threatModel": {
+        "message": "Модель угроз",
+        "description": "Displayed in options in the navigation bar"
+    },
+    "globalSettings": {
+        "message": "Глобальные настройки",
+        "description": "The button in the popup that opens options page"
+    },
+    "settingsForDomain": {
+        "message": "Настройки для домена",
+        "description": "The text in the popup that introduces the context of the information in the popup"
+    },
+    "refreshPage": {
+        "message": "Обновить страницу",
+        "description": "The button in the popup that refreshes the currently displayed page"
+    },
+    "modifyJSSPopup": {
+        "message": "Изменить",
+        "description": "The button in the popup that tweaks JSS"
+    },
+    "descriptionMore": {
+        "message": "(больше...)",
+        "description": "Used for example in the popup in the description text of the currently applied level when JShelter gives user the option to get more information about the level."
+    },
+    "descriptionLess": {
+        "message": "(меньше...)",
+        "description": "Used for example in the popup in the description text of the currently applied level when JShelter gives user the option to get less information about the level."
+    },
+    "detailTweaksOfJSShieldForThisSite": {
+        "message": "Подробные настройки щита JS для этого сайта",
+        "description": "Button in the popup that allows to tweak JSS."
+    },
+    "wrappers": {
+        "message": "Обертки",
+        "description": "Column headding in the popup detailed JSS shield"
+    },
+    "numberOfCalls": {
+        "message": "Число вызовов",
+        "description": "Column headding in the popup detailed JSS shield"
+    },
+    "FingerprintQualityLabel": {
+        "message": "⤷ Вероятность снятия фингерпринта: ",
+        "description": "This text is displayed in the popup as additional information from FPD"
+    },
+    "popupDefaultLevelHelpText": {
+        "message": "Вы можете задать уровень по умолчанию. Использовать данный уровень для этой страницы.",
+        "description": "This text is displayed in the popup as a tooltip for the Default level button"
+    },
+    "defaultLevelSelection": {
+        "message": "Уровень по умолчанию ($levelName$)",
+        "description": "This text is displayed as the default level in the popup",
+        "placeholders": {
+            "levelName": {
+                "content": "$1",
+                "description": "Translated name of the default level used by the user",
+                "example": "Recommended, see the keys JSSL*Name like JSSL2Name"
+            }
+        }
+    },
+    "jssgroupUnprotected": {
+        "message": "Не защищено",
+        "description": "Displayed during JSS level tweaking in case the API group is completely disabled"
+    },
+    "jssgroupPoor": {
+        "message": "Плохой",
+        "description": "Displayed during JSS level tweaking for several API groups"
+    },
+    "jssgroupLow": {
+        "message": "Низкий",
+        "description": "Displayed during JSS level tweaking for several API groups"
+    },
+    "jssgroupMedium": {
+        "message": "Средний",
+        "description": "Displayed during JSS level tweaking for several API groups"
+    },
+    "jssgroupHigh": {
+        "message": "Высокий",
+        "description": "Displayed during JSS level tweaking for several API groups"
+    },
+    "jssgroupLittleLies": {
+        "message": "Малая ложь",
+        "description": "Displayed during JSS level tweaking for several API groups"
+    },
+    "jssgroupStrict": {
+        "message": "Строгий",
+        "description": "Displayed during JSS level tweaking for several API groups"
+    },
+    "jssgroupConfuse": {
+        "message": "Запутать",
+        "description": "Displayed during JSS level tweaking for several API groups"
+    },
+    "jssgroupFake": {
+        "message": "Ложь",
+        "description": "Displayed during JSS level tweaking for InstalledBrowserPlugins and possibly more (in the future)"
+    },
+    "jssgroupAddFake": {
+        "message": "Добавлять ложные",
+        "description": "Displayed during JSS level tweaking for Connected cameras and microphones and possibly more (in the future)"
+    },
+    "jssgroupAsk": {
+        "message": "Спрашивать",
+        "description": "Displayed during JSS level tweaking for XHR and possibly more (in the future)"
+    },
+    "jssgroupBlock": {
+        "message": "Блокировать",
+        "description": "Displayed during JSS level tweaking for several API groups"
+    },
+    "jssgroupRemove": {
+        "message": "Удалить",
+        "description": "Displayed during JSS level tweaking for several API groups"
+    },
+    "jssgroupTimePrecision": {
+        "message": "Точность времени"
+    },
+    "jssgroupTimePrecisionDescription": {
+        "message": "Противодействовать атакам и техникам фингерпринтинга, полагающимся на измерение точного времени (или усложнять их).",
+        "description": "Displayed at various places"
+    },
+    "jssgroupTimePrecisionDescription2": {
+        "message": "Ограничивать точность временных меток высокого разрешения (Date, Performance, events, Gamepad API, Web VR API). Для временных меток, выдаваемых Geolocation API, используются обертки, если они включены для данного API",
+        "description": "Displayed at various places",
+        "placeholders": {
+            "apis": {
+                "content": "(Date, Performance, events, Gamepad API, and Web VR API)",
+                "description": "Keep the names of the APIs but translate the punctuation and conjunctions"
+            },
+            "jssgroupPhysicalLocationGeolocation": {
+                "content": "$1",
+                "description": "Translated version of the jssgroupPhysicalLocationGeolocation string"
+            }
+        }
+    },
+    "jssgroupTimeLowDescription": {
+        "message": "Округлять время до десятых секунды (1.200)",
+        "description": "Explains the protection to the user"
+    },
+    "jssgroupTimeHighDescription": {
+        "message": "Выдавать случайные десятичные числа с шумом (1.451)",
+        "description": "Explains the protection to the user"
+    },
+    "jssgroupLocallyRenderedImages": {
+        "message": "Локально отрендеренные изображения",
+        "description": "htmlcanvaselement group"
+    },
+    "jssgroupLocallyRenderedImagesDescription": {
+        "message": "Защита от фингерпринтинга с помощью Canvas.",
+        "description": "Displayed at various places, try to keep canvas in English or make sure that the user can understand that the protection is about the Canvas API"
+    },
+    "jssgroupLocallyRenderedImagesLittleLiesDescription": {
+        "message": "Изменять данные изображения, основанного на хэше домена",
+        "description": "Consider keeping reference to Canvas fingerprinting in English"
+    },
+    "jssgroupLocallyRenderedImagesStrictDescription": {
+        "message": "Заменить на белое изображение (WebGL Canvas возвращает пустой массив)",
+        "description": "Consider keeping reference to Canvas fingerprinting in English"
+    },
+    "jssgroupLocallyGeneratedAudio": {
+        "message": "Локально сгенерированное аудио",
+        "description": "audiobuffer group"
+    },
+    "jssgroupLocallyGeneratedAudioDescription": {
+        "message": "Защищать от фингерпринтинга по аудио.",
+        "description": "Try to keep reference to audio fingerprinting"
+    },
+    "jssgroupLocallyGeneratedAudioDescription2": {
+        "message": "Функции AudioBuffer.getChannelData(), AudioBuffer.copyFromChannel(), AnalyserNode.getByteTimeDomainData(), AnalyserNode.getFloatTimeDomainData(), AnalyserNode.getByteFrequencyData() и AnalyserNode.getFloatFrequencyData() модифицированы, чтобы изменять данные аудио, основанные на ключе домена",
+        "placeholders": {
+            "apis": {
+                "content": "AudioBuffer.getChannelData(), AudioBuffer.copyFromChannel(), AnalyserNode.getByteTimeDomainData(), AnalyserNode.getFloatTimeDomainData(), AnalyserNode.getByteFrequencyData(), and AnalyserNode.getFloatFrequencyData()",
+                "description": "Keep the names of the APIs but translate the punctuation and conjunctions"
+            }
+        }
+    },
+    "jssgroupLocallyGeneratedAudioLittleLiesDescription": {
+        "message": "Добавить шум амплитуды, основанный на хэше домена",
+        "description": "Consider keeping reference to Audio fingerprinting in English"
+    },
+    "jssgroupLocallyGeneratedAudioStrictDescription": {
+        "message": "Заменить белым шумом, основанным на хэше домена",
+        "description": "Consider keeping reference to Audio fingerprinting in English"
+    },
+    "jssgroupGraphicCardInformation": {
+        "message": "Информация о графической карте",
+        "description": "webgl group"
+    },
+    "jssgroupGraphicCardInformationDescription": {
+        "message": "Подменять подробности о вашей графической карте."
+    },
+    "jssgroupGraphicCardInformationDescription2": {
+        "message": "Функция WebGLRenderingContext.getParameter() возвращает измененные/нижние значения определенных параметров",
+        "placeholders": {
+            "api": {
+                "content": "WebGLRenderingContext.getParameter()",
+                "description": "Keep the names of the API"
+            }
+        }
+    },
+    "jssgroupGraphicCardInformationDescription3": {
+        "message": "Функции WebGLRenderingContext .getFramebufferAttachmentParameter(), .getActiveAttrib(), .getActiveUniform(), .getAttribLocation(), .getBufferParameter(), .getProgramParameter(), .getRenderbufferParameter(), .getShaderParameter(), .getShaderPrecisionFormat(), .getTexParameter(), .getUniformLocation(), .getVertexAttribOffset(), .getSupportedExtensions() и .getExtension() возвращают измененные значения",
+        "placeholders": {
+            "apis": {
+                "content": "WebGLRenderingContext functions .getFramebufferAttachmentParameter(), .getActiveAttrib(), .getActiveUniform(), .getAttribLocation(), .getBufferParameter(), .getProgramParameter(), .getRenderbufferParameter(), .getShaderParameter(), .getShaderPrecisionFormat(), .getTexParameter(), .getUniformLocation(), .getVertexAttribOffset(), .getSupportedExtensions(), and .getExtension()",
+                "description": "Keep the names of the API but translate the punctuation and conjunctions"
+            }
+        }
+    },
+    "jssgroupGraphicCardInformationLittleLiesDescription": {
+        "message": "Генерировать случайные числа/строки с помощью хэша домена"
+    },
+    "jssgroupGraphicCardInformationStrictDescription": {
+        "message": "Возвращать нижние значения (нулевое, пустую строку)"
+    },
+    "jssgroupInstalledBrowserPlugins": {
+        "message": "Установленные браузерные расширения",
+        "description": "plugins group"
+    },
+    "jssgroupInstalledBrowserPluginsDescription": {
+        "message": "Защищать от фингерпринтинга по расширениям"
+    },
+    "jssgroupInstalledBrowserPluginsFakeDescription": {
+        "message": "Возвращать два ложных расширения"
+    },
+    "jssgroupInstalledBrowserPluginsStrictDescription": {
+        "message": "Возвращать пустоту"
+    },
+    "jssgroupConnectedCamerasAndMicrophones": {
+        "message": "Подключенные камеры и микрофоны"
+    },
+    "jssgroupConnectedCamerasAndMicrophonesDescription": {
+        "message": "Предотвращать фингерпринтинг по мультимедийным устройствам, подключенным к компьютеру"
+    },
+    "jssgroupConnectedCamerasAndMicrophonesDescription2": {
+        "message": "Функция MediaDevices.enumerateDevices() изменена и выдает пустой или измененный результат",
+        "placeholders": {
+            "api": {
+                "content": "MediaDevices.enumerateDevices()",
+                "description": "Keep the names of the API"
+            }
+        }
+    },
+    "jssgroupConnectedCamerasAndMicrophonesLittleLiesDescription": {
+        "message": "Делать порядок случайным"
+    },
+    "jssgroupConnectedCamerasAndMicrophonesAddFakeDescription": {
+        "message": "Добавлять 0-4 ложных устройства и делать порядок случайным"
+    },
+    "jssgroupHardware": {
+        "message": "Память устройства и процессор",
+        "description": "hardware group"
+    },
+    "jssgroupHardwareDescription": {
+        "message": "Подменять аппаратную информацию об объеме ОЗУ и тактовой частоте процессора."
+    },
+    "jssgroupHardwareDescription2": {
+        "message": "Геттеры navigator.deviceMemory и navigator.hardwareConcurrency выдают измененные значения",
+        "placeholders": {
+            "apis": {
+                "content": "navigator.deviceMemory and navigator.hardwareConcurrency",
+                "description": "Keep the names of the APIs but translate the punctuation and conjunctions"
+            }
+        }
+    },
+    "jssgroupHardwareLowDescription": {
+        "message": "Выдавать случайное действительное значение между минимумом и реальным значением"
+    },
+    "jssgroupHardwareMediumDescription": {
+        "message": "Выдавать случайное действительное значение между минимумом и 8"
+    },
+    "jssgroupHardwareHighDescription": {
+        "message": "Выдавать 4 для navigator.deviceMemory и 2 для navigator.hardwareConcurrency",
+        "description": "Keep the names of the APIs in English"
+    },
+    "jssgroupNetworkConditions": {
+        "message": "Сетевые условия",
+        "description": "net group"
+    },
+    "jssgroupNetworkConditionsDescription": {
+        "message": "Отключить доступ к информации о сети, чтобы ограничить фингерпринтинг и убрать возможность вычленения паттернов в доступных сетях для понимания, дома ли пользователь, на работе или в путешествии."
+    },
+    "jssgroupNetworkConditionsRemoveDescription": {
+        "message": "Отключить NetworkInformation API",
+        "description": "Keep the name of the API in English"
+    },
+    "jssgroupXMLHttpRequestRequests": {
+        "message": "Запросы XMLHttpRequest (XHR)",
+        "description": "Keep the name of the API in English"
+    },
+    "jssgroupXMLHttpRequestRequestsDescription": {
+        "message": "Фильтровать достоверные запросы XHR к серверу."
+    },
+    "jssgroupXMLHttpRequestRequestsDescription2": {
+        "message": "Имейте в виду, что данные запросы часто выполняются в добросовестных целях, а Fetch, SSE, WebRTC и WebSockets API не блокируются. Все они имеют схожие цели в коммуникации с сервером. Для практического использования мы рекомендуем включить детектор фингерпринтинга вместо оберток XHR. JShelter предоставляет обертку, поскольку она полезна некоторым пользователям, в основном в экспериментальных целях.",
+        "placeholders": {
+            "apis": {
+                "content": "Fetch, SSE, WebRTC, and WebSockets APIs",
+                "description": "Keep the names of the APIs but translate the punctuation and conjunctions"
+            }
+        }
+    },
+    "jssgroupXMLHttpRequestRequestsAskDescription": {
+        "message": "Спрашивать перед выполнением запроса XHR",
+        "description": "Keep the name of the API in English"
+    },
+    "jssgroupXMLHttpRequestRequestsBlockDescription": {
+        "message": "Блокировать все запросы XHR",
+        "description": "Keep the name of the API in English"
+    },
+    "jssgroupArraysDescription": {
+        "message": "Защищать от эксплуатации ArrayBuffer, например, для предотвращения атак по сторонним каналам на участки памяти (или их усложнения)."
+    },
+    "jssgroupArraysShift": {
+        "message": "Сдвигать"
+    },
+    "jssgroupArraysShiftDescription": {
+        "message": "Сдвигать индексы, чтобы усложнять обнаружение границ страницы памяти"
+    },
+    "jssgroupArraysRandomizeDescription": {
+        "message": "Использовать случайное размещение индексации массивов в памяти"
+    },
+    "jssgroupPhysicalLocationGeolocation": {
+        "message": "Физическое местоположение (геолокация)"
+    },
+    "jssgroupPhysicalLocationGeolocationDescription": {
+        "message": "Ограничивать информацию о местоположении в реальном мире, предоставляемую Geolocation API.",
+        "description": "Displayed at various places, keep the name of the API in the English"
+    },
+    "jssgroupPhysicalLocationGeolocationDescription2": {
+        "message": "Использовать хэш домена для подмены местоположения, чтобы оно не изменялось для одного домена в течение всей сессии.",
+        "description": "Displayed at various places"
+    },
+    "jssgroupGeolocationTimestampOnly": {
+        "message": "Только по временным меткам",
+        "description": "Displayed during level tweaks"
+    },
+    "jssgroupGeolocationTimestampOnlyDescription": {
+        "message": "Предоставлять точные данные (используйте в тех случаях, когда вам по-настоящему нужно предоставить точное местоположение и вы хотите защитить временные метки геолокации)",
+        "description": "Explains the protection to the user",
+        "placeholders": {
+            "jssgroupTimePrecision": {
+                "content": "$1",
+                "example": "Translated string of the jssgroupTimePrecision"
+            }
+        }
+    },
+    "jssgroupGeolocationVillageDescription": {
+        "message": "Использовать точность до сотен метров",
+        "description": "Explains the protection to the user"
+    },
+    "jssgroupGeolocationTown": {
+        "message": "Город",
+        "description": "Displayed during level tweaks"
+    },
+    "jssgroupGeolocationTownDescription": {
+        "message": "Использовать точность до километров",
+        "description": "Explains the protection to the user"
+    },
+    "jssgroupGeolocationRegion": {
+        "message": "Регион",
+        "description": "Displayed during level tweaks"
+    },
+    "jssgroupGeolocationRegionDescription": {
+        "message": "Использовать точность до десятков километров",
+        "description": "Explains the protection to the user"
+    },
+    "jssgroupGeolocationLongDistance": {
+        "message": "Большое расстояние",
+        "description": "Displayed during level tweaks"
+    },
+    "jssgroupGeolocationLongDistanceDescription": {
+        "message": "Использовать точность до сотен километров",
+        "description": "Explains the protection to the user"
+    },
+    "jssgroupGeolocationRemoveDescription": {
+        "message": "Выключить сервисы местоположения",
+        "description": "Explains the protection to the user"
+    },
+    "jssgroupPhysicalEnvironmentSensors": {
+        "message": "Физические датчики окружения",
+        "description": "physical_environment group"
+    },
+    "jssgroupPhysicalEnvironmentSensorsDescription": {
+        "message": "Ограничивать информацию, предоставляемую физическими датчиками окружения, такими как магнитометр и акселерометр.",
+        "description": "Consider replacing Magnetometer and Accelerometer with localized version of the sensor"
+    },
+    "jssgroupUserIdleDetection": {
+        "message": "Обнаружение бездействия пользователя",
+        "description": "useridle group"
+    },
+    "jssgroupUserIdleDetectionDescription": {
+        "message": "API Idle Detection может обнаружить неактивность пользователя и заблокированный экран.",
+        "description": "Try to keep the name of the API in English"
+    },
+    "jssgroupUserIdleDetectionDescription2": {
+        "message": "Данный API может быть применен при слежке за пользователем и для улучшения фингерпринтинга."
+    },
+    "jssgroupCoopschedule": {
+        "message": "Планирование задач периода бездействия",
+        "description": "coopschedule group"
+    },
+    "jssgroupCoopscheduleDescription": {
+        "message": "API Cooperative Scheduling of Background Tasks может планировать фоновые задачи таким образом, чтобы при выполнении других высокоприоритетных задач, разделяющих тот же событийный цикл, не возникали задержки.",
+        "description": "Try to keep the names of the APIs in English"
+    },
+    "jssgroupCoopscheduleDescription2": {
+        "message": "Данный API вызывает утечки информации о других задачах, выполняемых браузером, как и о текущих запланированных задачах, окончании вертикальной синхронизации, взаимодействии пользователя и других."
+    },
+    "jssgroupCoopscheduleConfuseDescription": {
+        "message": "Изменять доступную информацию, чтобы запутывать противников"
+    },
+    "jssgroupGamepads": {
+        "message": "Геймпады",
+        "description": "gamepads group"
+    },
+    "jssgroupGamepadsDescription": {
+        "message": "Не давать веб-сайтам получать и изучать информацию о локальных геймпадах."
+    },
+    "jssgroupGamepadsStrictDescription": {
+        "message": "Скрыть все геймпады"
+    },
+    "jssgroupVirtualAndAugmentedRealityDevices": {
+        "message": "Устройства виртуальной и дополненной реальности",
+        "description": "vr group (also includes XR API)"
+    },
+    "jssgroupVirtualAndAugmentedRealityDevicesDescription": {
+        "message": "Не давать веб-сайтам получать и изучать информацию о локальных устройствах виртуальной и дополненной реальности."
+    },
+    "jssgroupVirtualAndAugmentedRealityDevicesStrictDescription": {
+        "message": "Скрыть все устройства"
+    },
+    "jssgroupMultimediaPlayback": {
+        "message": "Воспроизведение мультимедиа",
+        "description": "playback group"
+    },
+    "jssgroupMultimediaPlaybackDescription": {
+        "message": "Не давать веб-сайтам получать и изучать информацию о локально установленных кодеках, возможностях кодирования/декодирования и производительности."
+    },
+    "jssgroupMultimediaPlaybackDescription2": {
+        "message": "Вы можете включить защиту для сайтов, не обрабатывающих аудио или видео. Сайты, не обрабатывающие аудио или видео, могут не работать из-за защиты."
+    },
+    "jssgroupMultimediaPlaybackLittleLiesDescription": {
+        "message": "Выдавать, что кодек/механизм шифрования не поддерживается, с вероятностью 12.5%"
+    },
+    "jssgroupMultimediaPlaybackStrictDescription": {
+        "message": "Выдавать, что все кодеки/механизмы шифрования не поддерживаются"
+    },
+    "jssgroupMultimediaPlaybackBlockDescription": {
+        "message": "Не выдавать никакую информацию вообще"
+    },
+    "jssgroupUnreliableTransfersToServerBeacons": {
+        "message": "Недостоверные запросы к серверу (маяки)",
+        "description": "analytics group"
+    },
+    "jssgroupUnreliableTransfersToServerBeaconsDescription": {
+        "message": "Предотвращать недостоверные запросы к серверу (маяки)."
+    },
+    "jssgroupUnreliableTransfersToServerBeaconsDescription2": {
+        "message": "Данные запросы чаще всего применяются для аналитики, но иногда их могут использовать интернет-магазины или другие страницы."
+    },
+    "jssgroupUnreliableTransfersToServerBeaconsDescription3": {
+        "message": "Предотвращать отправку информации с помощью API Beacon.",
+        "description": "Keep the name of the API"
+    },
+    "jssgroupUnreliableTransfersToServerBeaconsBlockDescription": {
+        "message": "Обертка не выполняет никаких действий"
+    },
+    "jssgroupHardwareBattery": {
+        "message": "Аппаратная батарея",
+        "description": "battery group"
+    },
+    "jssgroupHardwareBatteryDescription": {
+        "message": "Отключить API Battery Status",
+        "description": "Try to keep the reference to the English name of the API"
+    },
+    "jssgroupHardwareBatteryRemoveDescription": {
+        "message": "Отключить API"
+    },
+    "jssgroupPersistentIdentifierOfTheBrowserTab": {
+        "message": "Постоянный идентификатор вкладки браузера",
+        "description": "windowname group"
+    },
+    "jssgroupNFC": {
+        "message": "Near Field Communication (NFC)",
+        "description": "nfc group"
+    },
+    "jssgroupNFCDescription": {
+        "message": "Near Field Communication (NFC) включает беспроводную связь между двумя устройствами на близком расстоянии, обычно до нескольких сантиметров."
+    },
+    "jssgroupNFCDescription2": {
+        "message": "NFC — это международный стандарт (ISO/IEC 18092), определяющий интерфейс и протокол для простого беспроводного взаимодействия устройств на близком расстоянии, работающего на 13.56 МГц.",
+        "description": "Keep the technical references"
+    },
+    "JShelterOptions": {
+        "message": "Настройки JShelter",
+        "description": "Title of the main options page"
+    },
+    "mainSettings": {
+        "message": "Основные настройки",
+        "description": "Displayed in options in the navigation bar"
+    },
+    "jSSShieldDetails": {
+        "message": "Детали щита JS",
+        "description": "Displayed in options in the navigation bar, try to keep JS shield abbreviated to keep the text short"
+    },
+    "advancedOptions": {
+        "message": "Дополнительные настройки",
+        "description": "Displayed in options in the navigation bar"
+    },
+    "externalLinks": {
+        "message": "Внешние ссылки",
+        "description": "Displayed in options in the navigation bar"
+    },
+    "fAQ": {
+        "message": "FAQ",
+        "description": "Displayed in options in the navigation bar"
+    },
+    "testPage": {
+        "message": "Тестовая страница",
+        "description": "Displayed in options in the navigation bar"
+    },
+    "permissions": {
+        "message": "Разрешения",
+        "description": "Displayed in options in the navigation bar"
+    },
+    "sourceCode": {
+        "message": "Исходный код",
+        "description": "Displayed in options in the navigation bar"
+    },
+    "issueTracker": {
+        "message": "Баг-трекер",
+        "description": "Displayed in options in the navigation bar"
+    },
+    "credits": {
+        "message": "Авторы",
+        "description": "Displayed in options in the navigation bar"
+    },
+    "ButtonRestore": {
+        "message": "Восстановить",
+        "description": "A button caption that can be used generically by JShelter"
+    },
+    "ButtonEdit": {
+        "message": "Изменить",
+        "description": "A button caption that can be used generically by JShelter"
+    },
+    "ButtonSaveCustomLevel": {
+        "message": "Сохранить пользовательский уровень",
+        "description": "A button caption that can be used generically by JShelter"
+    },
+    "ButtonAddNewLevel": {
+        "message": "Добавить новый уровень",
+        "description": "A button caption that can be used generically by JShelter"
+    },
+    "addToList": {
+        "message": "Добавить в список",
+        "description": "A button caption that can be used generically by JShelter, atm it is displayed in JSS advanced options page"
+    },
+    "saveAll": {
+        "message": "Сохранить все",
+        "description": "A button caption that can be used generically by JShelter, atm it is displayed in JSS advanced options page"
+    },
+    "deleteAll": {
+        "message": "Удалить все",
+        "description": "A button caption that can be used generically by JShelter, atm it is displayed in JSS advanced options page"
+    },
+    "ButtonDisableForDomain": {
+        "message": "<strong>Отключить</strong> для домена",
+        "description": "A button caption that can be used generically by JShelter, e.g. in the options; if necessary, edit the structure of the message but make sure to emhasize the disablement. Translate the placeholders.",
+        "placeholders": {
+            "disable": {
+                "content": "Disable",
+                "description": "Please translate"
+            },
+            "forTheDomain": {
+                "content": "for the domain",
+                "description": "Please translate"
+            }
+        }
+    },
+    "ButtonEnableForSelectedDomains": {
+        "message": "<strong>Включить</strong> для выбранных доменов",
+        "description": "A button caption that can be used generically by JShelter, e.g. in the options; if necessary, edit the structure of the message but make sure to emhasize the enablement. Translate the placeholders.",
+        "placeholders": {
+            "enable": {
+                "content": "Enable",
+                "description": "Please translate"
+            },
+            "forTheDomain": {
+                "content": "for the selected domains",
+                "description": "Please translate"
+            }
+        }
+    },
+    "ManageWhitelistDescription": {
+        "message": "Важно: доменные имена проверяются в соответствии с их иерархией, поэтому добавление в белый список <strong>example.com</strong> также добавляет в него <strong>news.example.com</strong>.",
+        "description": "Information text that can be used generically by JShelter, e.g. in options to explain the exception list of NBS and FPD."
+    },
+    "javascriptShieldDescription": {
+        "message": "<p>$PARAGRAPH1$</p><p>$PARAGRAPH2$</p><ul><li>$REDUCTION$</li><li>$FAKE$</li><li>$HIDE$</li></ul><p>$BLOGS$</p>",
+        "description": "This is the description of JSS shown in options. Please do not modify the template string in the message but translate the paragraphs in the placeholders section. If you find necessary, you can remove or add paragraphs.",
+        "placeholders": {
+            "paragraph1": {
+                "content": "JavaScript Shield modifies the behavior of the JavaScript environment available for the visited webpage. JShelter provides fake information to confuse fingerprinters or make webpage triggered attacks impossible or harder.",
+                "description": "Paragraph 1, please translate this text."
+            },
+            "paragraph2": {
+                "content": "JavaScript Shield internally consists of wrappers, small pieces of code that modify the original behavior of a JavaScript API (a function or a property) defined by standards. The behavior of most of the wrappers can be divided into several categories:",
+                "description": "Paragraph 2, please translate this text."
+            },
+            "reduction": {
+                "content": "Precision reduction: The original value is too precise for most use cases. JavaScript Shield modifies the values so that typical and benign use cases are not affected.",
+                "description": "UL item 1, please translate this text."
+            },
+            "fake": {
+                "content": "Provide fake information: Some wrappers provide fake information mostly to confuse fingerprinters. Some wrappers provide plausible readings that are not based on the original value. Other wrappers modify the readings with small deviations that are typically not detectable for a human but significant for a fingerprinter. JShelter applies such deviations differently in each session and for each domain so that an observer operating several domains cannot use the information to link the browser. For example, canvas wrappers modify the image so that the same instructions produce different results on different domains and in different sessions.",
+                "description": "UL item 2, please translate this text."
+            },
+            "hide": {
+                "content": "Hide information: Some APIs provide information that is not generally needed and can be hidden from most pages. Depending on the API, JavaScript Shield might return an error, an empty value, or block the API completely.",
+                "description": "UL item 3, please translate this text."
+            },
+            "blogs": {
+                "content": "See our blog posts for more information on <a href='https://jshelter.org/fingerprinting/'>browser fingerprinting counter-measures</a> and <a href='https://jshelter.org/farbling/'>little lies</a>.",
+                "description": "Last paragraph, please translate this text, keep the URLs to the English version unless a translation exists on the web."
+            }
+        }
+    },
+    "JSSL0Name": {
+        "message": "Выключить щит JavaScript",
+        "description": "The name of JSS L0 that is used at various places in the UI"
+    },
+    "JSSL0Description": {
+        "message": "Не включены обертки для API JavaScript. Используйте этот уровень, если вы (1) доверяете оператору посещаемого сайта/-ов  и хотите дать им доступ ко всем поддерживаемым браузером API или (2) если вам не нравится щит JavaScript Shield, но вы хотите применить другие механизмы защиты.",
+        "description": "The description of JSS L0 that is used at various places in the UI"
+    },
+    "JSSL1Name": {
+        "message": "Выключить защиту от фингерпринтинга",
+        "description": "The name of JSS L1 that is used at various places in the UI"
+    },
+    "JSSL1Description": {
+        "message": "Применять меры противодействия, которые редко могут привести к поломке веб-страниц, но не защищают от фингерпринтинга. Отключить малоиспользуемые API. Используйте этот уровень, если детектор фингерпринтинга сообщает о низкой вероятности фингерпринтинга, вы доверяете посещаемому сервису и/или полагаете, что защита замедляет страницу или ломает ее, и ваше желание пользоваться сервисом гораздо выше желания быть защищенным.",
+        "description": "The description of JSS L1 that is used at various places in the UI, see also FingerprintQualityLabel label for the origin of 'the page called a low number of APIs misused for fingerprinting'"
+    },
+    "JSSL2Name": {
+        "message": "Рекомендуемый",
+        "description": "The name of JSS L2 that is used at various places in the UI"
+    },
+    "JSSL2Description": {
+        "message": "Изменять представление браузера для противодействия фингерпринтингу. Применять меры противодействия, которые редко могут привести к поломке веб-страниц. Слегка изменять результаты вызовов of API по-разному для разных доменов, что делает межсайтовый фингерпринтинг нестабильным. Генерируемые значения фингерпринта при перезапуске браузера также отличаются. Если вам нужен меняющийся фингерпринт для одного и того же веб-сайта без перезапуска, используйте режим инкогнито. Имейте в виду, что даже если вы разлогинитесь с сайта, очистите файлы cookie и измените IP-адрес, модифицированные API все равно дадут способ вычислить такой же фингерпринт. Если вы хотите изменить фингерпринт, перезапускайте браузер. Если сомневаетесь, используйте этот уровень.",
+        "description": "The description of JSS L1 that is used at various places in the UI"
+    },
+    "JSSL3Name": {
+        "message": "Строгий",
+        "description": "The name of JSS L3 that is used at various places in the UI"
+    },
+    "JSSL3Description": {
+        "message": "Включить все неэкспериментальные меры защиты. API с включенными обертками выдают ложные значения. Некоторые API заблокированы полностью, другие выдают осмысленные, но редкие значения. Некоторые выдаваемые значения бессмысленны. Данный уровень может сделать вас уязвимым для фингерпринтинга, поскольку результаты вызовов API в основном изменяются одинаковым образом для всех веб-сайтов и в каждой сессии. Используйте этот уровень, если хотите ограничить объем информации, передаваемой браузером. Если вас волнует фингерпринтинг, убедитесь, что детектор фингерпринтинга включен.",
+        "description": "The description of JSS L2 that is used at various places in the UI"
+    },
+    "JSSLexperimentalName": {
+        "message": "Экспериментальный",
+        "description": "The name of JSS experimental level that is used at various places in the UI"
+    },
+    "JSSLexperimentalDescription": {
+        "message": "Строгий уровень защиты с включенными дополнительными обертками (включая те API, которые часто ломают страницы и работают неидеально). Используйте этот уровень, если хотите поэкспериментировать с JShelter. Для обычной работы используйте рекомендуемый или строгий уровни с включенным детектором фингерпринтинга.",
+        "description": "The description of JSS experimental level that is used at various places in the UI"
+    },
+    "omittedAPIsHeading": {
+        "message": "Имейте в виду, что для предотвращения фингерпринтинга JShelter не использует обертки для объектов, которые не определены. Ваш браузер не поддерживает:",
+        "description": "This message is displayed while giving the possibility to create a new level or edit existing levels in options"
+    },
+    "formlabelName": {
+        "message": "Название:",
+        "description": "Used in forms whenever a name should be enered (atm new level name)"
+    },
+    "formlabelDescription": {
+        "message": "Описание:",
+        "description": "Used in forms whenever a description should be enered (atm new level description)"
+    },
+    "customLevelAlreadyExistsItWillBeOverridden": {
+        "message": "Пользовательский уровень $CUSTOMNAME$ уже существует. Он будет перезаписан.",
+        "description": "Alert message shown during level editing, translate the message but not the placeholder",
+        "placeholders": {
+            "customName": {
+                "content": "$1",
+                "example": "User provided value, any text",
+                "description": "The level name that is about to be overwritten, do not translate"
+            }
+        }
+    },
+    "customLevelWereNotUpdated": {
+        "message": "Пользовательский уровень не был обновлен, пожалуйста, попробуйте позже.",
+        "description": "The configuration with the chaged or new level was not saved because of unknown reason."
+    },
+    "NewLevelMissingNameOrDescription": {
+        "message": "Пожалуйста, заполните все требуемые поля: ID, название и описание",
+        "description": "User did not supply all mandatory fields for a JSS level"
+    },
+    "JSSeditLevelHeading": {
+        "message": "Изменить уровень $LEVELNAME$",
+        "description": "Heading shown during JSS tweaking (edit level form)",
+        "placeholders": {
+            "levelName": {
+                "content": "$1",
+                "example": "User provided value, any text",
+                "description": "The level name that is about to be overwritten, do not translate"
+            }
+        }
+    },
+    "JSSaddLevelHeading": {
+        "message": "Добавить новый уровень",
+        "description": "Form heading during creation of a new level. You likely want to use the same or very similar value as ButtonAddNewLevel translation string."
+    },
+    "javaScriptShieldPerWebsiteConfiguration": {
+        "message": "Настройки щита JavaScript для веб-сайтов",
+        "description": "Displayed in JSS advanced options page"
+    },
+    "setJavaScriptShieldForWebsite": {
+        "message": "Установить щит JavaScript Shield для веб-сайта:",
+        "description": "Displayed in JSS advanced options page"
+    },
+    "aListOfWebsiteWithRedefinedJavaScriptShield": {
+        "message": "Список веб-сайтов с установленным щитом JavaScript:",
+        "description": "Displayed in JSS advanced options page"
+    },
+    "doNotModifyThisConfiguration": {
+        "message": "ОСТОРОЖНО! Не изменяйте эти настройки, если не знаете, что делать.",
+        "description": "Displayed in expert settings"
+    },
+    "JShelterFullConfiguration": {
+        "message": "Настройки расширения",
+        "description": "Displayed in expert settings, label for the full extension configuration in textarea"
+    },
+    "ExpertLoadCurrentlyStoredConfiguration": {
+        "message": "Загрузить текущие сохраненные настройки",
+        "description": "Displayed in expert settings, button that loads current configuration to the textarea"
+    },
+    "ExpertOverwriteConfiguration": {
+        "message": "Перезаписать настройки",
+        "description": "Displayed in expert settings, button that stores the current configuration permanently"
+    },
+    "protectionConfigurationOptionActivatedOn": {
+        "message": "Вкл",
+        "description": "Displayed during NBS and FPD configuration when the option is activated (on)"
+    },
+    "protectionConfigurationOptionActivatedOff": {
+        "message": "Выкл",
+        "description": "Displayed during NBS and FPD configuration when the option is deactivated (off)"
+    },
+    "shieldNotifications": {
+        "message": "Уведомления",
+        "description": "Displayed as a text label during NBS and FPD configuration when the user can activate or deactivate notifications"
+    },
+    "NBSDescription": {
+        "message": "<p>$PARAGRAPH1$</p><p>$PARAGRAPH2$</p><p>$PARAGRAPH3$</p>",
+        "description": "This is the description of NBS shown in options. Please do not modify the template string in the message but translate the paragraphs in the placeholders section. If you find necessary, you can remove or add paragraphs.",
+        "placeholders": {
+            "paragraph1": {
+                "content": "Network Boundary Shield prevents visited web pages from using the browser as a proxy between the public Internet and local network. See our <a href='https://jshelter.org/localportscanning/'>blog post</a> and <a href='https://www.forcepoint.com/sites/default/files/resources/files/report-attacking-internal-network-en_0.pdf'>Force Point report</a> for examples of attacks handled by the Network Boundary Shield. The protection encapsulates the WebRequest API, so it captures all outgoing requests.",
+                "description": "Paragraph 1, please translate this text, keep the URLs or replace them to a translated version of the targets."
+            },
+            "paragraph2": {
+                "content": "Generally, you want Network Boundary Shield to block all suspicious requests. However, some pages can be broken because they require interaction between the public Internet and the local network. For example, the Network Boundary Shield might break some Intranet information systems. JShelter users also reported increased false positives when using DNS-based filtering programs. If you use one, make sure that DNS returns 0.0.0.0 for the blocked domains.",
+                "description": "Paragraph 2, please translate this text."
+            },
+            "paragraph3": {
+                "content": "Network Boundary Shield default behavior can be globally adjusted by the settings below. Network Boundary Shield can also be completely disabled per domain by the exception list. Domains can be allowed to make cross-network requests via <i>Network Boundary Shield switch</i> in the popup window or manually via the <i>Manage exception list</i> option. Remember that adding a domain to the exception list also allows its subdomains to make cross-network requests. To selectively deactivate Network Boundary Shield, insert the domains to the exception list (excluding \"www,\" but including all other domains, e.g., \".com\").",
+                "description": "Paragraph 3, please translate this text, note that <i>Manage exception list</i> refers to the ManageWhitelist string."
+            }
+        }
+    },
+    "nbsBlocking": {
+        "message": "Блокировка",
+        "description": "Displayed during NBS configuration, label for a configuration option"
+    },
+    "nbsBlockingDescription": {
+        "message": "Блокировать запросы, пытающиеся достичь вашей локальной сети.",
+        "description": "Displayed during NBS configuration, basic explanation of the configuration option"
+    },
+    "nbsBlockingDescription2": {
+        "message": "ВАЖНО: В большинстве случаев мы рекомендуем включать блокировку запросов. Однако вы можете выбрать только уведомление без какой-либо защиты.",
+        "description": "Displayed during NBS configuration, further explanation of the configuration option"
+    },
+    "nbsBlockingOffDescription": {
+        "message": "Блокировка запросов выключена.",
+        "description": "Displayed during NBS configuration, further explanation of the selected configuration level"
+    },
+    "nbsBlockingOnDescription": {
+        "message": "Блокировка запросов включена.",
+        "description": "Displayed during NBS configuration, further explanation of the selected configuration level"
+    },
+    "NBSNotificationsDescription": {
+        "message": "Включать/выключать уведомления о подозрительных запросах или заблокированных серверах.",
+        "description": "Displayed in NBS options, globaly disables or enables notifications"
+    },
+    "NBSNotificationsOffDescription": {
+        "message": "Блокировка уведомлений выключена.",
+        "description": "Displayed in NBS options, notifications about blocked requests are globally disabled"
+    },
+    "NBSNotificationsOnDescription": {
+        "message": "Блокировка уведомлений включена.",
+        "description": "Displayed in NBS options, notifications about blocked requests are globally enabled"
+    },
+    "FPDDescription": {
+        "message": "<p>$PARAGRAPH1$</p><p>$PARAGRAPH2$</p><p>$PARAGRAPH3$</p>",
+        "description": "This is the description of FPD shown in options. Please do not modify the template string in the message but translate the paragraphs in the placeholders section. If you find necessary, you can remove or add paragraphs.",
+        "placeholders": {
+            "paragraph1": {
+                "content": "Fingerprint Detector provides a mechanism that informs users about fingerprinting activity on visited web pages. The detector can also prevent web pages from extracting browser fingerprints if a user chooses to do so. See <a href='https://jshelter.org/fpdetection/'>our blog post</a> or <a href='https://arxiv.org/pdf/1905.01051.pdf'>Browser Fingerprinting: A survey</a> for a closer description of browser fingerprinting.",
+                "description": "Paragraph 1, please translate this text, keep the URLs or replace them to a translated version of the targets."
+            },
+            "paragraph2": {
+                "content": "By enabling the detector, you will be notified whenever it detects that the visited page has called a high number of APIs misused for fingerprinting. The detector counts and evaluates the called APIs for each page visit according to our heuristics. The number of called APIs misused for fingerprinting is presented to you by the badge color of the JShelter icon and in the popup window. You can receive a notification if the page calls a high number of fingerprinting APIs. You can see details about the fingerprinting activity by generating a fingerprint report. You can access it via a popup window or by clicking directly on the notification.",
+                "description": "Paragraph 2, please translate this text."
+            },
+            "paragraph3": {
+                "content": "The default behavior of Fingerprint Detector can be adjusted to your liking. You can choose \"blocking\" behavior, which is a counter-measure against leaking your fingerprint. In this case, the Fingerprint Detector blocks all HTTP requests and cleans browser storages when it computes that the page calls a high number of fingerprinting APIs. Since <strong>this action generally breaks web pages</strong>, we recommend creating an exception list for trusted domains. Switching off the detector for a domain in the popup window will add the domain to the exception list. This domain will not be evaluated or blocked in the future. You can manage all the exceptions below.",
+                "description": "Paragraph 3, please translate this text."
+            }
+        }
+    },
+    "fpdBehavior": {
+        "message": "Поведение",
+        "description": "A label shown in options during configuaration of the parameters of FPD"
+    },
+    "fpdBehaviorDescription": {
+        "message": "Указать предпочитаемое поведение модуля.",
+        "description": "Text shown in options during configuaration of the parameters of FPD"
+    },
+    "fpdBehaviorPassive": {
+        "message": "Пассивное",
+        "description": "A label shown in options during configuaration of the parameters of FPD"
+    },
+    "fpdBehaviorPassiveDescription": {
+        "message": "Использовать цвет значка ярлыка расширения для отображения вероятности текущего фингерпринтинга без какого-либо взаимодействия.",
+        "description": "Text shown in options during configuaration of the parameters of FPD"
+    },
+    "fpdBehaviorLimitedBlocking": {
+        "message": "Ограниченная блокировка",
+        "description": "A label shown in options during configuaration of the parameters of FPD"
+    },
+    "fpdBehaviorBlockingDescription": {
+        "message": "Разрешать расширению реагировать при высокой вероятности фингерпринтинга.",
+        "description": "Text shown in options during configuaration of the parameters of FPD"
+    },
+    "fpdBehaviorBlockingDescription2": {
+        "message": "• Прерывать сетевой трафик для страницы для предотвращения возможной утечки фингерпринта.",
+        "description": "Additional information to fpdBehaviorBlockingDescription"
+    },
+    "fpdBehaviorLimitedBlockingDescription3": {
+        "message": "• Частично очищать хранилище браузера на странице, чтобы удалить возможно кэшированный фингерпринт. (Дополнительных разрешений не требуется.)",
+        "description": "Additional information to fpdBehaviorLimitedBlockingDescription"
+    },
+    "fpdBehaviorLimitedBlockingDescription4": {
+        "message": "• Очищает: localStorage, sessionStorage, JS cookies, IndexedDB, caches, window.name",
+        "description": "Additional information to fpdBehaviorLimitedBlockingDescription"
+    },
+    "fpdBehaviorBlockingDescriptionWarning": {
+        "message": "ВАЖНО: Блокирующее поведение может нарушить некоторую функциональность на веб-сайтах с фингерпринтингом.",
+        "description": "Additional information to fpdBehaviorLimitedBlockingDescription"
+    },
+    "fpdBehaviorFullBlocking": {
+        "message": "Полная блокировка",
+        "description": "A label shown in options during configuaration of the parameters of FPD"
+    },
+    "fpdBehaviorFullBlockingDescription3": {
+        "message": "• Очищать все доступные механизмы хранилища на странице, где фингерпринт может быть кэширован. (Требуется разрешение BrowsingData.)",
+        "description": "Additional information to fpdBehaviorBlockingDescription"
+    },
+    "fpdBehaviorFullBlockingDescription4": {
+        "message": "• Очищает: localStorage, sessionStorage, cookies, IndexedDB, caches, window.name, fileSystems, WebSQL, serviceWorkers",
+        "description": "Additional information to fpdBehaviorBlockingDescription"
+    },
+    "fpdNotificationsDescription": {
+        "message": "Включать/Выключать уведомления об обнаружении фингерпринтинга и блокировании запросов по HTTP.",
+        "description": "Text shown in options during configuaration of the parameters of FPD"
+    },
+    "fpdNotificationsDescription2": {
+        "message": "ВАЖНО: мы рекомендуем включить уведомления для блокирующего поведения.",
+        "description": "Text shown in options during configuaration of the parameters of FPD"
+    },
+    "fpdNotificationsOffDescription": {
+        "message": "Уведомления об обнаружении/блокировке выключены.",
+        "description": "Text shown in options during configuaration of the parameters of FPD"
+    },
+    "fpdNotificationsOnDescription": {
+        "message": "Уведомления об обнаружении/блокировке включены.",
+        "description": "Text shown in options during configuaration of the parameters of FPD"
+    },
+    "fpdDetection": {
+        "message": "Обнаружение",
+        "description": "A label shown in options during configuaration of the parameters of FPD"
+    },
+    "fpdDetectionDescription": {
+        "message": "Настроить эвристические пороги, определяющие вероятность фингерпринтинга.",
+        "description": "Text shown in options during configuaration of the parameters of FPD"
+    },
+    "fpdDetectionDefault": {
+        "message": "По умолчанию",
+        "description": "Option shown in options during configuaration of the parameters of FPD"
+    },
+    "fpdDetectionDefaultDescription": {
+        "message": "Рекомендованная настройка для большинства пользователей.",
+        "description": "Text shown in options during configuaration of the parameters of FPD"
+    },
+    "fpdDetectionDefaultDescription2": {
+        "message": "• Очень низкое число ложноположительных обнаружений (фокус на избыточном фингерпринтинге, очень низкое число необоснованно заблокированных сайтов)",
+        "description": "Text shown in options during configuaration of the parameters of FPD"
+    },
+    "fpdDetectionDefaultDescription3": {
+        "message": "• Приемлемый объем ложноотрицательных обнаружений (некоторые сайты с фингерпринтингом могут обойти обнаружение)",
+        "description": "Text shown in options during configuaration of the parameters of FPD"
+    },
+    "fpdStrict": {
+        "message": "Строгий",
+        "description": "Option shown in options during configuaration of the parameters of FPD"
+    },
+    "fpdStrictDescription": {
+        "message": "Настройка по выбору для более осторожных пользователей.",
+        "description": "Text shown in options during configuaration of the parameters of FPD"
+    },
+    "fpdStrictDescription2": {
+        "message": "• Низкое число ложноотрицательных обнаружений (также обнаруживает сайты с менее избыточным фингерпринтингом)",
+        "description": "Text shown in options during configuaration of the parameters of FPD"
+    },
+    "fpdStrictDescription3": {
+        "message": "• Более высокая вероятность ложноположительных обнаружений (в крайних случаях могут быть ложно заблокированы добросовестные веб-сайты)",
+        "description": "Text shown in options during configuaration of the parameters of FPD"
+    }
+}
