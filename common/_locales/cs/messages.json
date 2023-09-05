@@ -272,16 +272,13 @@
         "description": "The protection is not applied in modern browsers"
     },
     "jssgroupInstalledBrowserPluginsLittleLiesDescription": {
-        "message": "Přidej dva falešné moduly.",
-        "description": ""
+        "message": "Přidej dva falešné moduly."
     },
     "jssgroupInstalledBrowserPluginsFakeDescription": {
-        "message": "Vrať pouze dva falešné moduly.",
-        "description": ""
+        "message": "Vrať pouze dva falešné moduly."
     },
     "jssgroupInstalledBrowserPluginsStrictDescription": {
-        "message": "Nevracej žádný modul.",
-        "description": ""
+        "message": "Nevracej žádný modul."
     },
     "jssgroupConnectedCamerasAndMicrophones": {
         "message": "Připojené kamery a mikrofóny"
@@ -300,12 +297,10 @@
         "message": "Náhodně změní pořadí zařízení. Skutečná zařízení jsou označená jinými identifikátory na různých doménách a napříč sezeními."
     },
     "jssgroupConnectedCamerasAndMicrophonesAddFakeDescription": {
-        "message": "Přidá 0-4 zařízení a změní pořadí. Skutečná zařízení jsou označená jinými identifikátory na různých doménách a napříč sezeními.",
-        "description": ""
+        "message": "Přidá 0-4 zařízení a změní pořadí. Skutečná zařízení jsou označená jinými identifikátory na různých doménách a napříč sezeními."
     },
     "jssgroupConnectedCamerasAndMicrophonesStrictDescription": {
-        "message": "Nevrací žádné informace o připojených zařízeních.",
-        "description": ""
+        "message": "Nevrací žádné informace o připojených zařízeních."
     },
     "jssgroupHardware": {
         "message": "Informace o operační paměti a procesoru",
@@ -336,8 +331,7 @@
         "description": "net group"
     },
     "jssgroupNetworkConditionsDescription": {
-        "message": "Blokování přístupu k informacím o stavu sítě, např. pro omezení získávání informací pro tvorbu otisku prohlížeče a zamezení zneužití informací pro sledování vzorů chování uživatele při přístupu k sítím, např. pro zjištění, jestli je uživatel doma, v práci, nebo cestuje.",
-        "description": ""
+        "message": "Blokování přístupu k informacím o stavu sítě, např. pro omezení získávání informací pro tvorbu otisku prohlížeče a zamezení zneužití informací pro sledování vzorů chování uživatele při přístupu k sítím, např. pro zjištění, jestli je uživatel doma, v práci, nebo cestuje."
     },
     "jssgroupNetworkConditionsRemoveDescription": {
         "message": "Odeber API NetworkInformation",
@@ -370,8 +364,7 @@
         "description": "arrays group"
     },
     "jssgroupArraysDescription": {
-        "message": "Ochrana před zneužitím API ArrayBuffer, např. pro zamezení zneužití pro tvorbu postranních kanálů k útokům na operační paměť (nebo alespoň znesnadní takové útoky).",
-        "description": ""
+        "message": "Ochrana před zneužitím API ArrayBuffer, např. pro zamezení zneužití pro tvorbu postranních kanálů k útokům na operační paměť (nebo alespoň znesnadní takové útoky)."
     },
     "jssgroupArraysShift": {
         "message": "Posun"
@@ -390,16 +383,13 @@
         "description": "shared_array group"
     },
     "jssgroupSharedArraysBufferDescription": {
-        "message": "Ochrana před zneužitím API SharedArrayBuffer, např. pro zamezení zneužití pro tvorbu postranních kanálů (nebo alespoň znesnadní takové útoky).",
-        "description": ""
+        "message": "Ochrana před zneužitím API SharedArrayBuffer, např. pro zamezení zneužití pro tvorbu postranních kanálů (nebo alespoň znesnadní takové útoky)."
     },
     "jssgroupSharedArraysBufferMediumDescription": {
-        "message": "Náhodně zpomalí zprávy jako prevence tvorby vysoce přesných časovačů",
-        "description": ""
+        "message": "Náhodně zpomalí zprávy jako prevence tvorby vysoce přesných časovačů"
     },
     "jssgroupSharedArraysBufferStrictDescription": {
-        "message": "Blokování SharedArrayBuffer",
-        "description": ""
+        "message": "Blokování SharedArrayBuffer"
     },
     "jssgroupWebWorker": {
         "message": "API WebWorker",
@@ -1046,11 +1036,11 @@
         "description": "Displayed as a text label during NBS and FPD configuration when the user can activate or deactivate notifications"
     },
     "NBSDescription###placeholders###paragraph1": {
-        "message": "Štít pro ochranu hranice sítě znemožňuje navštíveným stránkám zneužít prohlížeč jako mezičlánek mezi veřejným Internetem a lokální sítí. Podívejte se na náš <a href='https://jshelter.org/localportscanning/'>příspěvek na blogu</a> a <a href='https://www.forcepoint.com/sites/default/files/resources/files/report-attacking-internal-network-en_0.pdf'>zprávu společnosti Force Point</a> pro příklady útoků, kterým  Štít pro ochranu hranice sítě brání. Štít pro ochranu hranice sítě využívá WebRequest API, takže zachycuje všechny odchozí požadavky.",
+        "message": "Štít pro ochranu hranice sítě znemožňuje navštíveným stránkám zneužít prohlížeč jako mezičlánek mezi veřejným Internetem a lokální sítí. Podívejte se na náš <a href='https://jshelter.org/localportscanning/'>příspěvek na blogu</a> a <a href='https://www.forcepoint.com/sites/default/files/resources/files/report-attacking-internal-network-en_0.pdf'>zprávu společnosti Force Point</a> pro příklady útoků, kterým Štít pro ochranu hranice sítě brání. Štít pro ochranu hranice sítě využívá WebRequest API, takže zachycuje všechny odchozí požadavky.",
         "description": "This string defines a substring of NBSDescription ### Paragraph 1, please translate this text, keep the URLs or replace them to a translated version of the targets."
     },
     "NBSDescription###placeholders###paragraph2": {
-        "message": "Obvykle byste měli nechat Štít pro ochranu hranice sítě vyhledávat podezřelé požadavky v celém provozu. Ale některé stránky vyžadují interakci mezi veřejným Internetem a lokální sítí, např.  Štít pro ochranu hranice sítě může rozbít některé Intranetové informační systémy. Uživatelé JShelteru také nahlásili zvýšené množství falešných poplachů v kombinací s filtrovacími programy modifikujícími odpovědi DNS. Pokud takový program používáte, ujistěte se, že DNS vrací 0.0.0.0 pro blokované domény.",
+        "message": "Obvykle byste měli nechat Štít pro ochranu hranice sítě vyhledávat podezřelé požadavky v celém provozu. Ale některé stránky vyžadují interakci mezi veřejným Internetem a lokální sítí, např. Štít pro ochranu hranice sítě může rozbít některé Intranetové informační systémy. Uživatelé JShelteru také nahlásili zvýšené množství falešných poplachů v kombinací s filtrovacími programy modifikujícími odpovědi DNS. Pokud takový program používáte, ujistěte se, že DNS vrací 0.0.0.0 pro blokované domény.",
         "description": "This string defines a substring of NBSDescription ### Paragraph 2, please translate this text."
     },
     "NBSDescription###placeholders###paragraph3": {
@@ -1166,11 +1156,11 @@
         "description": "The message shown when the page contacted single target in the local network. Produce short lines."
     },
     "NBSBlockedHostTitle": {
-        "message": "Štít pro ochranu hranice sítě zablokoval podezřelé požadavky!",
+        "message": "Štít pro ochranu hranice sítě zablokoval podezřelý stroj!",
         "description": "Title of the notifications that is displayed when NBS blocks future requests by a host in Chromium-based browsers"
     },
     "NBSDetectedHostTitle": {
-        "message": "Štít pro ochranu hranice sítě detekoval podezřelé požadavky!",
+        "message": "Štít pro ochranu hranice sítě detekoval podezřelý stroj!",
         "description": "Title of the notifications that is displayed when NBS detects suspicious requests by a host in Chromium-based browsers but does not block them because blocking is disabled"
     },
     "NBSBlockedHost###placeholders###host": {
@@ -1358,8 +1348,7 @@
         "description": "Constructs the full message for the notification when FPD detects suspicious activity"
     },
     "fpdNotificationTitle": {
-        "message": "Detekována aktivity umožňující vytvoření otisku prohlížeče!",
-        "description": ""
+        "message": "Detekována aktivity umožňující vytvoření otisku prohlížeče!"
     },
     "FPDReportTitle": {
         "message": "Zpráva Detektoru získávání otisku prohlížeče",
