@@ -79,16 +79,13 @@
         "message": "Set the global default level as the JavaScript Shield level for this page.",
         "description": "This text is displayed in the popup as a tooltip for the Default level button"
     },
+    "defaultLevelSelection###placeholders###levelName": {
+        "message": "$1",
+        "description": "If in doubt, keep as is ### Translated name of the default level used by the user ###EXAMPLE### Recommended, see the keys JSSL*Name like JSSL2Name"
+    },
     "defaultLevelSelection": {
         "message": "Default level ($levelName$)",
-        "description": "This text is displayed as the default level in the popup",
-        "placeholders": {
-            "levelName": {
-                "content": "$1",
-                "description": "Translated name of the default level used by the user",
-                "example": "Recommended, see the keys JSSL*Name like JSSL2Name"
-            }
-        }
+        "description": "This text is displayed as the default level in the popup"
     },
     "ShieldOffSlider": {
         "message": "OFF",
@@ -157,19 +154,17 @@
         "message": "Prevent attacks and fingerprinting techniques relying on precise time measurement (or make them harder).",
         "description": "Displayed at various places"
     },
+    "jssgroupTimePrecisionDescription2###placeholders###apis": {
+        "message": "(Date, Performance, events, Gamepad API, and Web VR API)",
+        "description": "This string defines a substring of jssgroupTimePrecisionDescription2 ### Keep the names of the APIs but translate the punctuation and conjunctions"
+    },
+    "jssgroupTimePrecisionDescription2###placeholders###jssgroupPhysicalLocationGeolocation": {
+        "message": "$1",
+        "description": "If in doubt, keep as is ### Translated version of the jssgroupPhysicalLocationGeolocation string"
+    },
     "jssgroupTimePrecisionDescription2": {
         "message": "Limit the precision of high-resolution time stamps $apis$. Timestamps provided by the Geolocation API are wrapped as well if you enable \"$jssgroupPhysicalLocationGeolocation$\" protection",
-        "description": "Displayed at various places",
-        "placeholders": {
-            "apis": {
-                "content": "(Date, Performance, events, Gamepad API, and Web VR API)",
-                "description": "Keep the names of the APIs but translate the punctuation and conjunctions"
-            },
-            "jssgroupPhysicalLocationGeolocation": {
-                "content": "$1",
-                "description": "Translated version of the jssgroupPhysicalLocationGeolocation string"
-            }
-        }
+        "description": "Displayed at various places"
     },
     "jssgroupTimePoorDescription": {
         "message": "Round time to hundredths of a second (1.230)",
@@ -191,25 +186,21 @@
         "message": "Protect against canvas fingerprinting or leaking information on the rendering capabilities of the graphic card.",
         "description": "Displayed at various places, try to keep canvas in English or make sure that the user can understand that the protection is about the Canvas API"
     },
+    "jssgroupLocallyRenderedImagesDescription2###placeholders###apis": {
+        "message": "canvas.toDataURL(), canvas.toBlob(), CanvasRenderingContext2D.getImageData(), OffscreenCanvas.convertToBlob(), and WebGLRenderingContext.readPixels",
+        "description": "This string defines a substring of jssgroupLocallyRenderedImagesDescription2 ### Keep the names of the APIs but translate the punctuation and conjunctions"
+    },
     "jssgroupLocallyRenderedImagesDescription2": {
         "message": "Functions $apis$ return modified image data.",
-        "description": "Displayed at various places",
-        "placeholders": {
-            "apis": {
-                "content": "canvas.toDataURL(), canvas.toBlob(), CanvasRenderingContext2D.getImageData(), OffscreenCanvas.convertToBlob(), and WebGLRenderingContext.readPixels",
-                "description": "Keep the names of the APIs but translate the punctuation and conjunctions"
-            }
-        }
+        "description": "Displayed at various places"
+    },
+    "jssgroupLocallyRenderedImagesDescription3###placeholders###apis": {
+        "message": "CanvasRenderingContext2D.isPointInStroke() and CanvasRenderingContext2D.isPointInPath()",
+        "description": "This string defines a substring of jssgroupLocallyRenderedImagesDescription3 ### Keep the names of the APIs but translate the punctuation and conjunctions"
     },
     "jssgroupLocallyRenderedImagesDescription3": {
         "message": "$apis$ are modified to lie with probability.",
-        "description": "Displayed after jssgroupLocallyRenderedImagesDescription2",
-        "placeholders": {
-            "apis": {
-                "content": "CanvasRenderingContext2D.isPointInStroke() and CanvasRenderingContext2D.isPointInPath()",
-                "description": "Keep the names of the APIs but translate the punctuation and conjunctions"
-            }
-        }
+        "description": "Displayed after jssgroupLocallyRenderedImagesDescription2"
     },
     "jssgroupLocallyRenderedImagesLittleLiesDescription": {
         "message": "Apply small modifications to read image data so that the images look the same, but the precise values differ based on the visited domain and across sessions. The goal is to prevent Canvas fingerprinting or at least make it harder.",
@@ -227,14 +218,12 @@
         "message": "Protect against leaking information on the rendering capabilities of the audio card that can be used, for example, in audio fingerprinting.",
         "description": "Try to keep reference to audio fingerprinting"
     },
+    "jssgroupLocallyGeneratedAudioDescription2###placeholders###apis": {
+        "message": "AudioBuffer.getChannelData(), AudioBuffer.copyFromChannel(), AnalyserNode.getByteTimeDomainData(), AnalyserNode.getFloatTimeDomainData(), AnalyserNode.getByteFrequencyData(), and AnalyserNode.getFloatFrequencyData()",
+        "description": "This string defines a substring of jssgroupLocallyGeneratedAudioDescription2 ### Keep the names of the APIs but translate the punctuation and conjunctions"
+    },
     "jssgroupLocallyGeneratedAudioDescription2": {
-        "message": "Functions $apis$ return modified data.",
-        "placeholders": {
-            "apis": {
-                "content": "AudioBuffer.getChannelData(), AudioBuffer.copyFromChannel(), AnalyserNode.getByteTimeDomainData(), AnalyserNode.getFloatTimeDomainData(), AnalyserNode.getByteFrequencyData(), and AnalyserNode.getFloatFrequencyData()",
-                "description": "Keep the names of the APIs but translate the punctuation and conjunctions"
-            }
-        }
+        "message": "Functions $apis$ return modified data."
     },
     "jssgroupLocallyGeneratedAudioLittleLiesDescription": {
         "message": "Add small amplitude noise so that the sound is similar to the original to a human. The precise values differ based on the visited domain and across sessions. The goal is to prevent Audio fingerprinting or at least make it harder.",
@@ -251,23 +240,19 @@
     "jssgroupGraphicCardInformationDescription": {
         "message": "Spoof details of your graphic card usable, for example, to make fingerprinting harder."
     },
+    "jssgroupGraphicCardInformationDescription2###placeholders###api": {
+        "message": "WebGLRenderingContext.getParameter()",
+        "description": "This string defines a substring of jssgroupGraphicCardInformationDescription2 ### Keep the names of the API"
+    },
     "jssgroupGraphicCardInformationDescription2": {
-        "message": "Function $api$ returns modified or bottom values for certain parameters.",
-        "placeholders": {
-            "api": {
-                "content": "WebGLRenderingContext.getParameter()",
-                "description": "Keep the names of the API"
-            }
-        }
+        "message": "Function $api$ returns modified or bottom values for certain parameters."
+    },
+    "jssgroupGraphicCardInformationDescription3###placeholders###apis": {
+        "message": "WebGLRenderingContext functions .getFramebufferAttachmentParameter(), .getActiveAttrib(), .getActiveUniform(), .getAttribLocation(), .getBufferParameter(), .getProgramParameter(), .getRenderbufferParameter(), .getShaderParameter(), .getShaderPrecisionFormat(), .getTexParameter(), .getUniformLocation(), .getVertexAttribOffset(), .getSupportedExtensions(), and .getExtension()",
+        "description": "This string defines a substring of jssgroupGraphicCardInformationDescription3 ### Keep the names of the API but translate the punctuation and conjunctions"
     },
     "jssgroupGraphicCardInformationDescription3": {
-        "message": "$apis$ return modified values.",
-        "placeholders": {
-            "apis": {
-                "content": "WebGLRenderingContext functions .getFramebufferAttachmentParameter(), .getActiveAttrib(), .getActiveUniform(), .getAttribLocation(), .getBufferParameter(), .getProgramParameter(), .getRenderbufferParameter(), .getShaderParameter(), .getShaderPrecisionFormat(), .getTexParameter(), .getUniformLocation(), .getVertexAttribOffset(), .getSupportedExtensions(), and .getExtension()",
-                "description": "Keep the names of the API but translate the punctuation and conjunctions"
-            }
-        }
+        "message": "$apis$ return modified values."
     },
     "jssgroupGraphicCardInformationLittleLiesDescription": {
         "message": "Generate reasonable numbers or random strings that differ on the visited domain and across sessions. The goal is to limit leaks on graphic cards and at the same time make fingerprinting harder."
@@ -287,13 +272,16 @@
         "description": "The protection is not applied in modern browsers"
     },
     "jssgroupInstalledBrowserPluginsLittleLiesDescription": {
-        "message": "Edit current plugins and add two fake plugins."
+        "message": "Edit current plugins and add two fake plugins.",
+        "description": ""
     },
     "jssgroupInstalledBrowserPluginsFakeDescription": {
-        "message": "Return two fake plugins."
+        "message": "Return two fake plugins.",
+        "description": ""
     },
     "jssgroupInstalledBrowserPluginsStrictDescription": {
-        "message": "Hide all plugins."
+        "message": "Hide all plugins.",
+        "description": ""
     },
     "jssgroupConnectedCamerasAndMicrophones": {
         "message": "Connected cameras and microphones"
@@ -301,23 +289,23 @@
     "jssgroupConnectedCamerasAndMicrophonesDescription": {
         "message": "Prevent fingerprinting based on the multimedia devices connected to the computer."
     },
+    "jssgroupConnectedCamerasAndMicrophonesDescription2###placeholders###api": {
+        "message": "MediaDevices.enumerateDevices()",
+        "description": "This string defines a substring of jssgroupConnectedCamerasAndMicrophonesDescription2 ### Keep the names of the API"
+    },
     "jssgroupConnectedCamerasAndMicrophonesDescription2": {
-        "message": "Function $api$ is modified to return empty or modified result.",
-        "placeholders": {
-            "api": {
-                "content": "MediaDevices.enumerateDevices()",
-                "description": "Keep the names of the API"
-            }
-        }
+        "message": "Function $api$ is modified to return empty or modified result."
     },
     "jssgroupConnectedCamerasAndMicrophonesLittleLiesDescription": {
         "message": "Randomize the order of the devices. The existing devices are not linkable on different domains and across sessions."
     },
     "jssgroupConnectedCamerasAndMicrophonesAddFakeDescription": {
-        "message": "Add 0-4 fake devices and randomize the order. The existing devices are not linkable on different domains and across sessions."
+        "message": "Add 0-4 fake devices and randomize the order. The existing devices are not linkable on different domains and across sessions.",
+        "description": ""
     },
     "jssgroupConnectedCamerasAndMicrophonesStrictDescription": {
-        "message": "Return an empty list of devices."
+        "message": "Return an empty list of devices.",
+        "description": ""
     },
     "jssgroupHardware": {
         "message": "Device memory and CPU",
@@ -326,14 +314,12 @@
     "jssgroupHardwareDescription": {
         "message": "Spoof hardware information on the amount of RAM and CPU count."
     },
+    "jssgroupHardwareDescription2###placeholders###apis": {
+        "message": "navigator.deviceMemory and navigator.hardwareConcurrency",
+        "description": "This string defines a substring of jssgroupHardwareDescription2 ### Keep the names of the APIs but translate the punctuation and conjunctions"
+    },
     "jssgroupHardwareDescription2": {
-        "message": "Getters $apis$ return modified values",
-        "placeholders": {
-            "apis": {
-                "content": "navigator.deviceMemory and navigator.hardwareConcurrency",
-                "description": "Keep the names of the APIs but translate the punctuation and conjunctions"
-            }
-        }
+        "message": "Getters $apis$ return modified values"
     },
     "jssgroupHardwareLowDescription": {
         "message": "Return random valid value between the minimum and the real value. The returned value differs based on the visited domains and across sessions."
@@ -350,7 +336,8 @@
         "description": "net group"
     },
     "jssgroupNetworkConditionsDescription": {
-        "message": "Disable access to network information to limit fingerprinting and remove the possibility of observing patterns in accessed networks to learn if the user is at home, work, or travel."
+        "message": "Disable access to network information to limit fingerprinting and remove the possibility of observing patterns in accessed networks to learn if the user is at home, work, or travel.",
+        "description": ""
     },
     "jssgroupNetworkConditionsRemoveDescription": {
         "message": "Disable NetworkInformation API",
@@ -363,14 +350,12 @@
     "jssgroupXMLHttpRequestRequestsDescription": {
         "message": "Filter reliable XHR requests to the server."
     },
+    "jssgroupXMLHttpRequestRequestsDescription2###placeholders###apis": {
+        "message": "Fetch, SSE, WebRTC, and WebSockets APIs",
+        "description": "This string defines a substring of jssgroupXMLHttpRequestRequestsDescription2 ### Keep the names of the APIs but translate the punctuation and conjunctions"
+    },
     "jssgroupXMLHttpRequestRequestsDescription2": {
-        "message": "Note that XHR requests are broadly employed for benign purposes and that $apis$ are not blocked. All provide similar and some even better means of communication with servers. We recommend activating the Fingerprint Detector instead of XHR wrappers for practical usage. JShelter keeps the wrapper as it is useful for some users mainly for experimental reasons.",
-        "placeholders": {
-            "apis": {
-                "content": "Fetch, SSE, WebRTC, and WebSockets APIs",
-                "description": "Keep the names of the APIs but translate the punctuation and conjunctions"
-            }
-        }
+        "message": "Note that XHR requests are broadly employed for benign purposes and that $apis$ are not blocked. All provide similar and some even better means of communication with servers. We recommend activating the Fingerprint Detector instead of XHR wrappers for practical usage. JShelter keeps the wrapper as it is useful for some users mainly for experimental reasons."
     },
     "jssgroupXMLHttpRequestRequestsAskDescription": {
         "message": "Ask before executing an XHR request",
@@ -385,7 +370,8 @@
         "description": "arrays group"
     },
     "jssgroupArraysDescription": {
-        "message": "Protect against ArrayBuffer exploitation, for example, to prevent side-channel attacks on memory layout (or make them harder)."
+        "message": "Protect against ArrayBuffer exploitation, for example, to prevent side-channel attacks on memory layout (or make them harder).",
+        "description": ""
     },
     "jssgroupArraysShift": {
         "message": "Shift"
@@ -404,13 +390,16 @@
         "description": "shared_array group"
     },
     "jssgroupSharedArraysBufferDescription": {
-        "message": "Protect against SharedArrayBuffer exploitation, for example, to prevent side-channel attacks on memory layout (or make them harder)."
+        "message": "Protect against SharedArrayBuffer exploitation, for example, to prevent side-channel attacks on memory layout (or make them harder).",
+        "description": ""
     },
     "jssgroupSharedArraysBufferMediumDescription": {
-        "message": "Randomly slow messages to prevent high-resolution timers"
+        "message": "Randomly slow messages to prevent high-resolution timers",
+        "description": ""
     },
     "jssgroupSharedArraysBufferStrictDescription": {
-        "message": "Block SharedArrayBuffer"
+        "message": "Block SharedArrayBuffer",
+        "description": ""
     },
     "jssgroupWebWorker": {
         "message": "WebWorker API",
@@ -451,15 +440,13 @@
         "message": "Timestamp-only",
         "description": "Displayed during level tweaks"
     },
+    "jssgroupGeolocationTimestampOnlyDescription###placeholders###jssgroupTimePrecision": {
+        "message": "$1",
+        "description": "If in doubt, keep as is ###  ###EXAMPLE### Translated string of the jssgroupTimePrecision"
+    },
     "jssgroupGeolocationTimestampOnlyDescription": {
         "message": "Provide accurate data (use when you really need to provide the exact location and you want to protect geolocation timestamps via \"$jssgroupTimePrecision$\" protection)",
-        "description": "Explains the protection to the user",
-        "placeholders": {
-            "jssgroupTimePrecision": {
-                "content": "$1",
-                "example": "Translated string of the jssgroupTimePrecision"
-            }
-        }
+        "description": "Explains the protection to the user"
     },
     "jssgroupGeolocationVillage": {
         "message": "Village",
@@ -633,13 +620,11 @@
         "message": "Clear window.name values when moving do a different service (eTLD+1 domain change) during page reload. This does not interfere with most benign purposes while preventing the cross-site re-identification attack.",
         "description": "Try to keep reference to window.name and eTLD+1"
     },
+    "jssgroupPersistentIdentifierOfTheBrowserTabFirefox88###placeholders###browser": {
+        "message": "Firefox 88"
+    },
     "jssgroupPersistentIdentifierOfTheBrowserTabFirefox88": {
-        "message": "$BROWSER$ and above already protects you.",
-        "placeholders": {
-            "browser": {
-                "content": "Firefox 88"
-            }
-        }
+        "message": "$BROWSER$ and above already protects you."
     },
     "jssgroupNFC": {
         "message": "Near Field Communication (NFC)",
@@ -663,22 +648,20 @@
         "message": "Speed up the little-lies modifications of locally generated images and audio by WebAssembly.",
         "description": "Keep reference to WebAssembly"
     },
+    "jssgroupWASMDescription2###placeholders###canvas": {
+        "message": "$1",
+        "description": "If in doubt, keep as is ###  ###EXAMPLE### Translation of jssgroupLocallyRenderedImages"
+    },
+    "jssgroupWASMDescription2###placeholders###audio": {
+        "message": "$2",
+        "description": "If in doubt, keep as is ###  ###EXAMPLE### Translation of jssgroupLocallyGeneratedAudio"
+    },
+    "jssgroupWASMDescription2###placeholders###littlelies": {
+        "message": "$3",
+        "description": "If in doubt, keep as is ###  ###EXAMPLE### Translation of jssgroupLittleLies"
+    },
     "jssgroupWASMDescription2": {
-        "message": "This option takes effect when the level of \"$canvas$\" or \"$audio$\" is set to \"$littlelies$\" only.",
-        "placeholders": {
-            "canvas": {
-                "content": "$1",
-                "example": "Translation of jssgroupLocallyRenderedImages"
-            },
-            "audio": {
-                "content": "$2",
-                "example": "Translation of jssgroupLocallyGeneratedAudio"
-            },
-            "littlelies": {
-                "content": "$3",
-                "example": "Translation of jssgroupLittleLies"
-            }
-        }
+        "message": "This option takes effect when the level of \"$canvas$\" or \"$audio$\" is set to \"$littlelies$\" only."
     },
     "jssgroupWASMDescription3": {
         "message": "The WebAssembly code generates the same modifications as the not accelerated version, so it is a safe option to activate when concerned about fingerprinting."
@@ -792,15 +775,13 @@
         "message": "Restore",
         "description": "A button caption that can be used generically by JShelter"
     },
+    "ButtonRestoreLevel###placeholders###levelName": {
+        "message": "$1",
+        "description": "If in doubt, keep as is ###  ###EXAMPLE### Level name of the level to be restored, for example, Default"
+    },
     "ButtonRestoreLevel": {
         "message": "Restore level $LEVELNAME$",
-        "description": "A button caption that can be used generically by JShelter",
-        "placeholders": {
-            "levelName": {
-                "content": "$1",
-                "example": "Level name of the level to be restored, for example, Default"
-            }
-        }
+        "description": "A button caption that can be used generically by JShelter"
     },
     "ButtonEdit": {
         "message": "Edit",
@@ -842,67 +823,61 @@
         "message": "Hide exception list ⤵",
         "description": "A button caption that can be used generically by JShelter, e.g. to fine-tune NBS and FPD; Please indicate that the list is located below (the arrow at the end)."
     },
+    "ButtonDisableForDomain###placeholders###disable": {
+        "message": "Disable",
+        "description": "This string defines a substring of ButtonDisableForDomain ### Please translate"
+    },
+    "ButtonDisableForDomain###placeholders###forTheDomain": {
+        "message": "for the domain",
+        "description": "This string defines a substring of ButtonDisableForDomain ### Please translate"
+    },
     "ButtonDisableForDomain": {
         "message": "<strong>$DISABLE$</strong> $FORTHEDOMAIN$",
-        "description": "A button caption that can be used generically by JShelter, e.g. in the options; if necessary, edit the structure of the message but make sure to emhasize the disablement. Translate the placeholders.",
-        "placeholders": {
-            "disable": {
-                "content": "Disable",
-                "description": "Please translate"
-            },
-            "forTheDomain": {
-                "content": "for the domain",
-                "description": "Please translate"
-            }
-        }
+        "description": "A button caption that can be used generically by JShelter, e.g. in the options; if necessary, edit the structure of the message but make sure to emhasize the disablement. Translate the placeholders."
+    },
+    "ButtonEnableForSelectedDomains###placeholders###enable": {
+        "message": "Enable",
+        "description": "This string defines a substring of ButtonEnableForSelectedDomains ### Please translate"
+    },
+    "ButtonEnableForSelectedDomains###placeholders###forTheDomain": {
+        "message": "for the selected domains",
+        "description": "This string defines a substring of ButtonEnableForSelectedDomains ### Please translate"
     },
     "ButtonEnableForSelectedDomains": {
         "message": "<strong>$ENABLE$</strong> $FORTHEDOMAIN$",
-        "description": "A button caption that can be used generically by JShelter, e.g. in the options; if necessary, edit the structure of the message but make sure to emhasize the enablement. Translate the placeholders.",
-        "placeholders": {
-            "enable": {
-                "content": "Enable",
-                "description": "Please translate"
-            },
-            "forTheDomain": {
-                "content": "for the selected domains",
-                "description": "Please translate"
-            }
-        }
+        "description": "A button caption that can be used generically by JShelter, e.g. in the options; if necessary, edit the structure of the message but make sure to emhasize the enablement. Translate the placeholders."
     },
     "ManageWhitelistDescription": {
         "message": "Please note that these domain names are checked within the domain hierarchy, so giving the exception to <strong>example.com</strong> does also allow <strong>news.example.com</strong> to bypass the shield.",
         "description": "Information text that can be used generically by JShelter, e.g. in options to explain the exception list of NBS and FPD."
     },
+    "javascriptShieldDescription###placeholders###paragraph1": {
+        "message": "JavaScript Shield modifies the behavior of the JavaScript environment available for the visited webpage. JShelter provides fake information to confuse fingerprinters or make webpage triggered attacks impossible or harder.",
+        "description": "This string defines a substring of javascriptShieldDescription ### Paragraph 1, please translate this text."
+    },
+    "javascriptShieldDescription###placeholders###paragraph2": {
+        "message": "JavaScript Shield internally consists of wrappers, small pieces of code that modify the original behavior of a JavaScript API (a function or a property) defined by standards. The behavior of most of the wrappers can be divided into several categories:",
+        "description": "This string defines a substring of javascriptShieldDescription ### Paragraph 2, please translate this text."
+    },
+    "javascriptShieldDescription###placeholders###reduction": {
+        "message": "Precision reduction: The original value is too precise for most use cases. JavaScript Shield modifies the values so that typical and benign use cases are not affected.",
+        "description": "This string defines a substring of javascriptShieldDescription ### UL item 1, please translate this text."
+    },
+    "javascriptShieldDescription###placeholders###fake": {
+        "message": "Provide fake information: Some wrappers provide fake information mostly to confuse fingerprinters. Some wrappers provide plausible readings that are not based on the original value. Other wrappers modify the readings with small deviations that are typically not detectable for a human but significant for a fingerprinter. JShelter applies such deviations differently in each session and for each domain so that an observer operating several domains cannot use the information to link the browser. For example, canvas wrappers modify the image so that the same instructions produce different results on different domains and in different sessions.",
+        "description": "This string defines a substring of javascriptShieldDescription ### UL item 2, please translate this text."
+    },
+    "javascriptShieldDescription###placeholders###hide": {
+        "message": "Hide information: Some APIs provide information that is not generally needed and can be hidden from most pages. Depending on the API, JavaScript Shield might return an error, an empty value, or block the API completely.",
+        "description": "This string defines a substring of javascriptShieldDescription ### UL item 3, please translate this text."
+    },
+    "javascriptShieldDescription###placeholders###blogs": {
+        "message": "See our blog posts for more information on <a href='https://jshelter.org/fingerprinting/'>browser fingerprinting counter-measures</a> and <a href='https://jshelter.org/farbling/'>little lies</a>.",
+        "description": "This string defines a substring of javascriptShieldDescription ### Last paragraph, please translate this text, keep the URLs to the English version unless a translation exists on the web."
+    },
     "javascriptShieldDescription": {
         "message": "<p>$PARAGRAPH1$</p><p>$PARAGRAPH2$</p><ul><li>$REDUCTION$</li><li>$FAKE$</li><li>$HIDE$</li></ul><p>$BLOGS$</p>",
-        "description": "This is the description of JSS shown in options. Please do not modify the template string in the message but translate the paragraphs in the placeholders section. If you find necessary, you can remove or add paragraphs.",
-        "placeholders": {
-            "paragraph1": {
-                "content": "JavaScript Shield modifies the behavior of the JavaScript environment available for the visited webpage. JShelter provides fake information to confuse fingerprinters or make webpage triggered attacks impossible or harder.",
-                "description": "Paragraph 1, please translate this text."
-            },
-            "paragraph2": {
-                "content": "JavaScript Shield internally consists of wrappers, small pieces of code that modify the original behavior of a JavaScript API (a function or a property) defined by standards. The behavior of most of the wrappers can be divided into several categories:",
-                "description": "Paragraph 2, please translate this text."
-            },
-            "reduction": {
-                "content": "Precision reduction: The original value is too precise for most use cases. JavaScript Shield modifies the values so that typical and benign use cases are not affected.",
-                "description": "UL item 1, please translate this text."
-            },
-            "fake": {
-                "content": "Provide fake information: Some wrappers provide fake information mostly to confuse fingerprinters. Some wrappers provide plausible readings that are not based on the original value. Other wrappers modify the readings with small deviations that are typically not detectable for a human but significant for a fingerprinter. JShelter applies such deviations differently in each session and for each domain so that an observer operating several domains cannot use the information to link the browser. For example, canvas wrappers modify the image so that the same instructions produce different results on different domains and in different sessions.",
-                "description": "UL item 2, please translate this text."
-            },
-            "hide": {
-                "content": "Hide information: Some APIs provide information that is not generally needed and can be hidden from most pages. Depending on the API, JavaScript Shield might return an error, an empty value, or block the API completely.",
-                "description": "UL item 3, please translate this text."
-            },
-            "blogs": {
-                "content": "See our blog posts for more information on <a href='https://jshelter.org/fingerprinting/'>browser fingerprinting counter-measures</a> and <a href='https://jshelter.org/farbling/'>little lies</a>.",
-                "description": "Last paragraph, please translate this text, keep the URLs to the English version unless a translation exists on the web."
-            }
-        }
+        "description": "This is the description of JSS shown in options. Please do not modify the template string in the message but translate the paragraphs in the placeholders section. If you find necessary, you can remove or add paragraphs."
     },
     "JavascriptShieldLevelsMainLevelOptionHeading": {
         "message": "Create custom levels and set the default level",
@@ -956,17 +931,15 @@
         "message": "Note that for fingerprintability prevention, JShelter does not wrap objects that are not defined. Your browser does not support:",
         "description": "This message is displayed while giving the possibility to create a new level or edit existing levels in options"
     },
+    "newLevelsNotRecommended###placeholders###faqurl": {
+        "message": "https://jshelter.org/faq/"
+    },
+    "newLevelsNotRecommended###placeholders###paperurl": {
+        "message": "https://arxiv.org/abs/2204.01392"
+    },
     "newLevelsNotRecommended": {
         "message": "We do not recommend creating your own levels and changing configuration if you are concerned about browser fingerprinting. Please read <a href=\"$FAQURL$\">FAQ</a> and our <a href=\"$PAPERURL$\">paper</a>. By diverging from the configuration of other users, you make your re-identification easier.",
-        "description": "This message is displayed while creating a new level in options. Make sure that you keep correct HTML markup",
-        "placeholders": {
-            "faqurl": {
-                "content": "https://jshelter.org/faq/"
-            },
-            "paperurl": {
-                "content": "https://arxiv.org/abs/2204.01392"
-            }
-        }
+        "description": "This message is displayed while creating a new level in options. Make sure that you keep correct HTML markup"
     },
     "formlabelName": {
         "message": "Name:",
@@ -976,16 +949,13 @@
         "message": "Description:",
         "description": "Used in forms whenever a description should be enered (atm new level description)"
     },
+    "customLevelAlreadyExistsItWillBeOverridden###placeholders###customName": {
+        "message": "$1",
+        "description": "If in doubt, keep as is ### The level name that is about to be overwritten, do not translate ###EXAMPLE### User provided value, any text"
+    },
     "customLevelAlreadyExistsItWillBeOverridden": {
         "message": "Custom level $CUSTOMNAME$ already exists. It will be overridden.",
-        "description": "Alert message shown during level editing, translate the message but not the placeholder",
-        "placeholders": {
-            "customName": {
-                "content": "$1",
-                "example": "User provided value, any text",
-                "description": "The level name that is about to be overwritten, do not translate"
-            }
-        }
+        "description": "Alert message shown during level editing, translate the message but not the placeholder"
     },
     "customLevelWereNotUpdated": {
         "message": "Custom levels were not updated. Please try again later.",
@@ -995,16 +965,13 @@
         "message": "Both Name and Description of the level are mandatory. Please provide both.",
         "description": "User did not supply all mandatory fields for a JSS level"
     },
+    "JSSeditLevelHeading###placeholders###levelName": {
+        "message": "$1",
+        "description": "If in doubt, keep as is ### The level name that is about to be overwritten, do not translate ###EXAMPLE### User provided value, any text"
+    },
     "JSSeditLevelHeading": {
         "message": "Edit level $LEVELNAME$",
-        "description": "Heading shown during JSS tweaking (edit level form)",
-        "placeholders": {
-            "levelName": {
-                "content": "$1",
-                "example": "User provided value, any text",
-                "description": "The level name that is about to be overwritten, do not translate"
-            }
-        }
+        "description": "Heading shown during JSS tweaking (edit level form)"
     },
     "JSSaddLevelHeading": {
         "message": "Add new level",
@@ -1022,29 +989,25 @@
         "message": "A list of websites with redefined JavaScript Shield:",
         "description": "Displayed in JSS advanced options page"
     },
+    "JSSAdvancedConfirmOverwrite###placeholders###domain": {
+        "message": "$1",
+        "description": "If in doubt, keep as is ###  ###EXAMPLE### The domain whose settings are about to be overwritten, like example.com"
+    },
     "JSSAdvancedConfirmOverwrite": {
         "message": "Settings for domain $DOMAIN$ already exist and will be overridden.",
-        "description": "Displayed in JSS advanced options page",
-        "placeholders": {
-            "domain": {
-                "content": "$1",
-                "example": "The domain whose settings are about to be overwritten, like example.com"
-            }
-        }
+        "description": "Displayed in JSS advanced options page"
+    },
+    "LevelAndDescription###placeholders###levelName": {
+        "message": "$1",
+        "description": "If in doubt, keep as is ###  ###EXAMPLE### Name of the level"
+    },
+    "LevelAndDescription###placeholders###levelShortDescription": {
+        "message": "$2",
+        "description": "If in doubt, keep as is ###  ###EXAMPLE### Short description of the level"
     },
     "LevelAndDescription": {
         "message": "$LEVELNAME$: $LEVELSHORTDESCRIPTION$",
-        "description": "Displayed in options pages in select elements to give the user an idea what level to apply by listing both its name and a short description",
-        "placeholders": {
-            "levelName": {
-                "content": "$1",
-                "example": "Name of the level"
-            },
-            "levelShortDescription": {
-                "content": "$2",
-                "example": "Short description of the level"
-            }
-        }
+        "description": "Displayed in options pages in select elements to give the user an idea what level to apply by listing both its name and a short description"
     },
     "doNotModifyThisConfiguration": {
         "message": "BEWARE! Do not modify this configuration unless you know what you are doing.",
@@ -1082,23 +1045,21 @@
         "message": "Notifications",
         "description": "Displayed as a text label during NBS and FPD configuration when the user can activate or deactivate notifications"
     },
+    "NBSDescription###placeholders###paragraph1": {
+        "message": "Network Boundary Shield prevents visited web pages from using the browser as a proxy between the public Internet and local network. See our <a href='https://jshelter.org/localportscanning/'>blog post</a> and <a href='https://www.forcepoint.com/sites/default/files/resources/files/report-attacking-internal-network-en_0.pdf'>Force Point report</a> for examples of attacks handled by the Network Boundary Shield. The protection encapsulates the WebRequest API, so it captures all outgoing requests.",
+        "description": "This string defines a substring of NBSDescription ### Paragraph 1, please translate this text, keep the URLs or replace them to a translated version of the targets."
+    },
+    "NBSDescription###placeholders###paragraph2": {
+        "message": "Generally, you want Network Boundary Shield to block all suspicious requests. However, some pages can be broken because they require interaction between the public Internet and the local network. For example, the Network Boundary Shield might break some Intranet information systems. JShelter users also reported increased false positives when using DNS-based filtering programs. If you use one, make sure that DNS returns 0.0.0.0 for the blocked domains.",
+        "description": "This string defines a substring of NBSDescription ### Paragraph 2, please translate this text."
+    },
+    "NBSDescription###placeholders###paragraph3": {
+        "message": "Network Boundary Shield default behavior can be globally adjusted by the settings below. Network Boundary Shield can also be completely disabled per domain by the exception list. Domains can be allowed to make cross-network requests via <i>Network Boundary Shield switch</i> in the popup window or manually via the <i>Manage exception list</i> option. Remember that adding a domain to the exception list also allows its subdomains to make cross-network requests. To selectively deactivate Network Boundary Shield, insert the domains to the exception list (excluding \"www,\" but including all other domains, e.g., \".com\").",
+        "description": "This string defines a substring of NBSDescription ### Paragraph 3, please translate this text, note that <i>Manage exception list</i> refers to the ManageWhitelist string."
+    },
     "NBSDescription": {
         "message": "<p>$PARAGRAPH1$</p><p>$PARAGRAPH2$</p><p>$PARAGRAPH3$</p>",
-        "description": "This is the description of NBS shown in options. Please do not modify the template string in the message but translate the paragraphs in the placeholders section. If you find necessary, you can remove or add paragraphs.",
-        "placeholders": {
-            "paragraph1": {
-                "content": "Network Boundary Shield prevents visited web pages from using the browser as a proxy between the public Internet and local network. See our <a href='https://jshelter.org/localportscanning/'>blog post</a> and <a href='https://www.forcepoint.com/sites/default/files/resources/files/report-attacking-internal-network-en_0.pdf'>Force Point report</a> for examples of attacks handled by the Network Boundary Shield. The protection encapsulates the WebRequest API, so it captures all outgoing requests.",
-                "description": "Paragraph 1, please translate this text, keep the URLs or replace them to a translated version of the targets."
-            },
-            "paragraph2": {
-                "content": "Generally, you want Network Boundary Shield to block all suspicious requests. However, some pages can be broken because they require interaction between the public Internet and the local network. For example, the Network Boundary Shield might break some Intranet information systems. JShelter users also reported increased false positives when using DNS-based filtering programs. If you use one, make sure that DNS returns 0.0.0.0 for the blocked domains.",
-                "description": "Paragraph 2, please translate this text."
-            },
-            "paragraph3": {
-                "content": "Network Boundary Shield default behavior can be globally adjusted by the settings below. Network Boundary Shield can also be completely disabled per domain by the exception list. Domains can be allowed to make cross-network requests via <i>Network Boundary Shield switch</i> in the popup window or manually via the <i>Manage exception list</i> option. Remember that adding a domain to the exception list also allows its subdomains to make cross-network requests. To selectively deactivate Network Boundary Shield, insert the domains to the exception list (excluding \"www,\" but including all other domains, e.g., \".com\").",
-                "description": "Paragraph 3, please translate this text, note that <i>Manage exception list</i> refers to the ManageWhitelist string."
-            }
-        }
+        "description": "This is the description of NBS shown in options. Please do not modify the template string in the message but translate the paragraphs in the placeholders section. If you find necessary, you can remove or add paragraphs."
     },
     "NBSHttpProxyDNSAPINote": {
         "message": "If you are using an HTTP proxy, NBS would protect the local network of the proxy instead of your network as the proxy performs the HTTP requests to the destinations. To prevent DNS leaks of your queries initiated from this computer, Network Boundary Shield does not resolve the DNS domains to detect possible cross-network boundary requests. However, the Network Boundary Shield protects the local network of the proxy for directly embedded IP addresses. Hence, Network Boundary Shield protects the local network of the proxy only partially.",
@@ -1148,79 +1109,61 @@
         "message": "Network Boundary Shield detected suspicious requests!",
         "description": "Title of the notifications that is displayed when NBS detects a suspicious requests but does not block them because blocking is disabled"
     },
+    "NBSBlockedMessageMultipleTargets###placeholders###origin": {
+        "message": "$1",
+        "description": "If in doubt, keep as is ### Domain name or IP address, do not translate ###EXAMPLE### domainname.example.com"
+    },
+    "NBSBlockedMessageMultipleTargets###placeholders###count": {
+        "message": "$2",
+        "description": "If in doubt, keep as is ### A positive number, do not translate ###EXAMPLE### 5"
+    },
     "NBSBlockedMessageMultipleTargets": {
         "message": "Count of blocked requests\nby $ORIGIN$\nthat attempted to access local\nnetwork: $COUNT$.",
-        "description": "The message shown when the page contacted multiple targets in the local network. Produce short lines.",
-        "placeholders": {
-            "origin": {
-                "content": "$1",
-                "description": "Domain name or IP address, do not translate",
-                "example": "domainname.example.com"
-            },
-            "count": {
-                "content": "$2",
-                "description": "A positive number, do not translate",
-                "example": "5"
-            }
-        }
+        "description": "The message shown when the page contacted multiple targets in the local network. Produce short lines."
+    },
+    "NBSDetectedMessageMultipleTargets###placeholders###origin": {
+        "message": "$1",
+        "description": "If in doubt, keep as is ### Domain name or IP address, do not translate ###EXAMPLE### domainname.example.com"
+    },
+    "NBSDetectedMessageMultipleTargets###placeholders###count": {
+        "message": "$2",
+        "description": "If in doubt, keep as is ### A positive number, do not translate ###EXAMPLE### 5"
     },
     "NBSDetectedMessageMultipleTargets": {
         "message": "Count of detected requests\nby $ORIGIN$\nthat accessed local\nnetwork: $COUNT$.",
-        "description": "The message shown when the page contacted multiple targets in the local network. Produce short lines.",
-        "placeholders": {
-            "origin": {
-                "content": "$1",
-                "description": "Domain name or IP address, do not translate",
-                "example": "domainname.example.com"
-            },
-            "count": {
-                "content": "$2",
-                "description": "A positive number, do not translate",
-                "example": "5"
-            }
-        }
+        "description": "The message shown when the page contacted multiple targets in the local network. Produce short lines."
+    },
+    "NBSBlockedMessageWithTarget###placeholders###origin": {
+        "message": "$1",
+        "description": "If in doubt, keep as is ### Domain name or IP address, do not translate ###EXAMPLE### domainname.example.com"
+    },
+    "NBSBlockedMessageWithTarget###placeholders###target": {
+        "message": "$2",
+        "description": "If in doubt, keep as is ### IP address (maybe domain), do not translate ###EXAMPLE### 10.0.0.1"
+    },
+    "NBSBlockedMessageWithTarget###placeholders###count": {
+        "message": "$3",
+        "description": "If in doubt, keep as is ### A positive number, do not translate ###EXAMPLE### 5"
     },
     "NBSBlockedMessageWithTarget": {
         "message": "Blocked requests: $COUNT$\nfrom $ORIGIN$\nto $TARGET$.",
-        "description": "The message shown when the page contacted single target in the local network. Produce short lines.",
-        "placeholders": {
-            "origin": {
-                "content": "$1",
-                "description": "Domain name or IP address, do not translate",
-                "example": "domainname.example.com"
-            },
-            "target": {
-                "content": "$2",
-                "description": "IP address (maybe domain), do not translate",
-                "example": "10.0.0.1"
-            },
-            "count": {
-                "content": "$3",
-                "description": "A positive number, do not translate",
-                "example": "5"
-            }
-        }
+        "description": "The message shown when the page contacted single target in the local network. Produce short lines."
+    },
+    "NBSDetectedMessageWithTarget###placeholders###origin": {
+        "message": "$1",
+        "description": "If in doubt, keep as is ### Domain name or IP address, do not translate ###EXAMPLE### domainname.example.com"
+    },
+    "NBSDetectedMessageWithTarget###placeholders###target": {
+        "message": "$2",
+        "description": "If in doubt, keep as is ### IP address (maybe domain), do not translate ###EXAMPLE### 10.0.0.1"
+    },
+    "NBSDetectedMessageWithTarget###placeholders###count": {
+        "message": "$3",
+        "description": "If in doubt, keep as is ### A positive number, do not translate ###EXAMPLE### 5"
     },
     "NBSDetectedMessageWithTarget": {
         "message": "Detected requests: $COUNT$\nfrom $ORIGIN$\nto $TARGET$.",
-        "description": "The message shown when the page contacted single target in the local network. Produce short lines.",
-        "placeholders": {
-            "origin": {
-                "content": "$1",
-                "description": "Domain name or IP address, do not translate",
-                "example": "domainname.example.com"
-            },
-            "target": {
-                "content": "$2",
-                "description": "IP address (maybe domain), do not translate",
-                "example": "10.0.0.1"
-            },
-            "count": {
-                "content": "$3",
-                "description": "A positive number, do not translate",
-                "example": "5"
-            }
-        }
+        "description": "The message shown when the page contacted single target in the local network. Produce short lines."
     },
     "NBSBlockedHostTitle": {
         "message": "Network Boundary Shield blocked a host!",
@@ -1230,45 +1173,37 @@
         "message": "Network Boundary Shield detected a suspicious host!",
         "description": "Title of the notifications that is displayed when NBS detects suspicious requests by a host in Chromium-based browsers but does not block them because blocking is disabled"
     },
+    "NBSBlockedHost###placeholders###host": {
+        "message": "$1",
+        "description": "If in doubt, keep as is ### Domain name or IP address, do not translate ###EXAMPLE### domainname.example.com"
+    },
     "NBSBlockedHost": {
         "message": "All future HTTP requests from $HOST$ will be blocked.",
-        "description": "The message shown in Chromium-based browsers when NBS starts blocking a host.",
-        "placeholders": {
-            "host": {
-                "content": "$1",
-                "description": "Domain name or IP address, do not translate",
-                "example": "domainname.example.com"
-            }
-        }
+        "description": "The message shown in Chromium-based browsers when NBS starts blocking a host."
+    },
+    "NBSDetectedHost###placeholders###host": {
+        "message": "$1",
+        "description": "If in doubt, keep as is ### Domain name or IP address, do not translate ###EXAMPLE### domainname.example.com"
     },
     "NBSDetectedHost": {
         "message": "To block HTTP requests from $HOST$ enable blocking.",
-        "description": "The message shown in Chromium-based browsers when NBS detects a suspicious host.",
-        "placeholders": {
-            "host": {
-                "content": "$1",
-                "description": "Domain name or IP address, do not translate",
-                "example": "domainname.example.com"
-            }
-        }
+        "description": "The message shown in Chromium-based browsers when NBS detects a suspicious host."
+    },
+    "FPDDescription###placeholders###paragraph1": {
+        "message": "Fingerprint Detector provides a mechanism that informs users about fingerprinting activity on visited web pages. The detector can also prevent web pages from extracting browser fingerprints if a user chooses to do so. See <a href='https://jshelter.org/fpdetection/'>our blog post</a> or <a href='https://arxiv.org/pdf/1905.01051.pdf'>Browser Fingerprinting: A survey</a> for a closer description of browser fingerprinting.",
+        "description": "This string defines a substring of FPDDescription ### Paragraph 1, please translate this text, keep the URLs or replace them to a translated version of the targets."
+    },
+    "FPDDescription###placeholders###paragraph2": {
+        "message": "By enabling the detector, you will be notified whenever it detects that the visited page has called a high number of APIs misused for fingerprinting. The detector counts and evaluates the called APIs for each page visit according to our heuristics. The number of called APIs misused for fingerprinting is presented to you by the badge color of the JShelter icon and in the popup window. You can receive a notification if the page calls a high number of fingerprinting APIs. You can see details about the fingerprinting activity by generating a fingerprint report. You can access it via a popup window or by clicking directly on the notification.",
+        "description": "This string defines a substring of FPDDescription ### Paragraph 2, please translate this text."
+    },
+    "FPDDescription###placeholders###paragraph3": {
+        "message": "The default behavior of Fingerprint Detector can be adjusted to your liking. You can choose \"blocking\" behavior, which is a counter-measure against leaking your fingerprint. In this case, the Fingerprint Detector blocks all HTTP requests and cleans browser storages when it computes that the page calls a high number of fingerprinting APIs. Since <strong>this action generally breaks web pages</strong>, we recommend creating an exception list for trusted domains. Switching off the detector for a domain in the popup window will add the domain to the exception list. This domain will not be evaluated or blocked in the future. You can manage all the exceptions below.",
+        "description": "This string defines a substring of FPDDescription ### Paragraph 3, please translate this text."
     },
     "FPDDescription": {
         "message": "<p>$PARAGRAPH1$</p><p>$PARAGRAPH2$</p><p>$PARAGRAPH3$</p>",
-        "description": "This is the description of FPD shown in options. Please do not modify the template string in the message but translate the paragraphs in the placeholders section. If you find necessary, you can remove or add paragraphs.",
-        "placeholders": {
-            "paragraph1": {
-                "content": "Fingerprint Detector provides a mechanism that informs users about fingerprinting activity on visited web pages. The detector can also prevent web pages from extracting browser fingerprints if a user chooses to do so. See <a href='https://jshelter.org/fpdetection/'>our blog post</a> or <a href='https://arxiv.org/pdf/1905.01051.pdf'>Browser Fingerprinting: A survey</a> for a closer description of browser fingerprinting.",
-                "description": "Paragraph 1, please translate this text, keep the URLs or replace them to a translated version of the targets."
-            },
-            "paragraph2": {
-                "content": "By enabling the detector, you will be notified whenever it detects that the visited page has called a high number of APIs misused for fingerprinting. The detector counts and evaluates the called APIs for each page visit according to our heuristics. The number of called APIs misused for fingerprinting is presented to you by the badge color of the JShelter icon and in the popup window. You can receive a notification if the page calls a high number of fingerprinting APIs. You can see details about the fingerprinting activity by generating a fingerprint report. You can access it via a popup window or by clicking directly on the notification.",
-                "description": "Paragraph 2, please translate this text."
-            },
-            "paragraph3": {
-                "content": "The default behavior of Fingerprint Detector can be adjusted to your liking. You can choose \"blocking\" behavior, which is a counter-measure against leaking your fingerprint. In this case, the Fingerprint Detector blocks all HTTP requests and cleans browser storages when it computes that the page calls a high number of fingerprinting APIs. Since <strong>this action generally breaks web pages</strong>, we recommend creating an exception list for trusted domains. Switching off the detector for a domain in the popup window will add the domain to the exception list. This domain will not be evaluated or blocked in the future. You can manage all the exceptions below.",
-                "description": "Paragraph 3, please translate this text."
-            }
-        }
+        "description": "This is the description of FPD shown in options. Please do not modify the template string in the message but translate the paragraphs in the placeholders section. If you find necessary, you can remove or add paragraphs."
     },
     "fpdBehavior": {
         "message": "Behavior",
@@ -1406,26 +1341,21 @@
         "message": "Click the notification for more details.",
         "description": "Shown in a notification when FPD detects a suspicious activity but is not configured to block"
     },
+    "fpdNotificationMessage###placeholders###message": {
+        "message": "$1",
+        "description": "If in doubt, keep as is ### Translated fpdBlockingSubsequent or fpdClickNotificationDetails ###EXAMPLE### Blocking all subsequent requests."
+    },
+    "fpdNotificationMessage###placeholders###pagetitle": {
+        "message": "$2",
+        "description": "If in doubt, keep as is ### The content of the title element of the fingerprinting page (in case it is long, only the start of the string) ###EXAMPLE### JShelter test page"
+    },
+    "fpdNotificationMessage###placeholders###domain": {
+        "message": "$3",
+        "description": "If in doubt, keep as is ### The domain of the visited page or IP address (taken from the URL bar) ###EXAMPLE### example.com"
+    },
     "fpdNotificationMessage": {
         "message": "$MESSAGE$\n\nPage: $PAGETITLE$\nHost: $DOMAIN$",
-        "description": "Constructs the full message for the notification when FPD detects suspicious activity",
-        "placeholders": {
-            "message": {
-                "content": "$1",
-                "example": "Blocking all subsequent requests.",
-                "description": "Translated fpdBlockingSubsequent or fpdClickNotificationDetails"
-            },
-            "pagetitle": {
-                "content": "$2",
-                "example": "JShelter test page",
-                "description": "The content of the title element of the fingerprinting page (in case it is long, only the start of the string)"
-            },
-            "domain": {
-                "content": "$3",
-                "example": "example.com",
-                "description": "The domain of the visited page or IP address (taken from the URL bar)"
-            }
-        }
+        "description": "Constructs the full message for the notification when FPD detects suspicious activity"
     },
     "fpdNotificationTitle": {
         "message": "Fingerprinting activity detected!",
@@ -1439,33 +1369,29 @@
         "message": "This report lists all JavaScript API endpoints accessed by the web page and considered relevant for browser fingerprinting. Fingerprint Detector (FPD) uses this data to decide whether the page may be collecting a browser fingerprint.",
         "description": "Explanation text in the report, it can be shown by clicking on the help icon"
     },
+    "FPDReportDescriptionPara2###placeholders###starttag": {
+        "message": "<span id='unhideAll'>",
+        "description": "This string defines a substring of FPDReportDescriptionPara2 ### Please keep the tag as is, do not translate"
+    },
+    "FPDReportDescriptionPara2###placeholders###endtag": {
+        "message": "</span>",
+        "description": "This string defines a substring of FPDReportDescriptionPara2 ### Please keep the tag as is, do not translate"
+    },
     "FPDReportDescriptionPara2": {
         "message": "FPD processes API calls in groups based on their semantic properties. This window shows the detected number of API calls on the visited page. The default view shows only groups accessed at least once. This way, the report can be empty if the page does not access any fingerprintable API. If you want to see all APIs monitored by FPD, click $STARTTAG$ here $ENDTAG$",
-        "description": "Explanation text in the report, it can be shown by clicking on the help icon",
-        "placeholders": {
-            "starttag": {
-                "content": "<span id='unhideAll'>",
-                "description": "Please keep the tag as is, do not translate"
-            },
-            "endtag": {
-                "content": "</span>",
-                "description": "Please keep the tag as is, do not translate"
-            }
-        }
+        "description": "Explanation text in the report, it can be shown by clicking on the help icon"
+    },
+    "FPDReportDescriptionPara3###placeholders###note1": {
+        "message": "<i>fpd_evaluation_statistics</i>",
+        "description": "This string defines a substring of FPDReportDescriptionPara3 ### Please keep as is, do not translate"
+    },
+    "FPDReportDescriptionPara3###placeholders###note2": {
+        "message": "<i>fpd_access_logs</i>",
+        "description": "This string defines a substring of FPDReportDescriptionPara3 ### Please keep as is, do not translate"
     },
     "FPDReportDescriptionPara3": {
         "message": "You can export the full FPD Report that contains all the data collected and used by FPD to evaluate the page. This comprehensive report shows the weights assigned to the groups/endpoints ($NOTE1$). It also lists all accessed API endpoints with corresponding arguments ($NOTE2$).",
-        "description": "Explanation text in the report, it can be shown by clicking on the help icon",
-        "placeholders": {
-            "note1": {
-                "content": "<i>fpd_evaluation_statistics</i>",
-                "description": "Please keep as is, do not translate"
-            },
-            "note2": {
-                "content": "<i>fpd_access_logs</i>",
-                "description": "Please keep as is, do not translate"
-            }
-        }
+        "description": "Explanation text in the report, it can be shown by clicking on the help icon"
     },
     "FPDReportShowDetails": {
         "message": "Show details",
