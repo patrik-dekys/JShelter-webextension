@@ -163,7 +163,7 @@
         "description": "If in doubt, keep as is ### Translated version of the jssgroupPhysicalLocationGeolocation string"
     },
     "jssgroupTimePrecisionDescription2": {
-        "message": "Ограничивать высокую точность временных меток $apis$. Для временных меток, выдаваемых Geolocation API, также используются обертки при включении защиты \"$jssgroupPhysicalLocationGeolocation$\"",
+        "message": "Ограничивать высокую точность временных меток $apis$. Для временных меток, выдаваемых Geolocation API, также используются обертки при включении защиты \"$jssgroupPhysicalLocationGeolocation$\".",
         "description": "Displayed at various places"
     },
     "jssgroupTimePoorDescription": {
@@ -199,7 +199,7 @@
         "description": "This string defines a substring of jssgroupLocallyRenderedImagesDescription3 ### Keep the names of the APIs but translate the punctuation and conjunctions"
     },
     "jssgroupLocallyRenderedImagesDescription3": {
-        "message": "$apis$ изменены, чтобы по возможности выдавать неверные результаты",
+        "message": "$apis$ изменены, чтобы по возможности выдавать неверные результаты.",
         "description": "Displayed after jssgroupLocallyRenderedImagesDescription2"
     },
     "jssgroupLocallyRenderedImagesLittleLiesDescription": {
@@ -314,7 +314,7 @@
         "description": "This string defines a substring of jssgroupHardwareDescription2 ### Keep the names of the APIs but translate the punctuation and conjunctions"
     },
     "jssgroupHardwareDescription2": {
-        "message": "Геттеры $apis$ выдают измененные значения"
+        "message": "Геттеры $apis$ выдают измененные значения."
     },
     "jssgroupHardwareLowDescription": {
         "message": "Выдавать случайное действительное значение между минимумом и реальным значением. Выданное значение отличается для разных посещаемых доменов и между сессиями."
