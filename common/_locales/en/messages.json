@@ -272,16 +272,13 @@
         "description": "The protection is not applied in modern browsers"
     },
     "jssgroupInstalledBrowserPluginsLittleLiesDescription": {
-        "message": "Edit current plugins and add two fake plugins.",
-        "description": ""
+        "message": "Edit current plugins and add two fake plugins."
     },
     "jssgroupInstalledBrowserPluginsFakeDescription": {
-        "message": "Return two fake plugins.",
-        "description": ""
+        "message": "Return two fake plugins."
     },
     "jssgroupInstalledBrowserPluginsStrictDescription": {
-        "message": "Hide all plugins.",
-        "description": ""
+        "message": "Hide all plugins."
     },
     "jssgroupConnectedCamerasAndMicrophones": {
         "message": "Connected cameras and microphones"
@@ -300,12 +297,10 @@
         "message": "Randomize the order of the devices. The existing devices are not linkable on different domains and across sessions."
     },
     "jssgroupConnectedCamerasAndMicrophonesAddFakeDescription": {
-        "message": "Add 0-4 fake devices and randomize the order. The existing devices are not linkable on different domains and across sessions.",
-        "description": ""
+        "message": "Add 0-4 fake devices and randomize the order. The existing devices are not linkable on different domains and across sessions."
     },
     "jssgroupConnectedCamerasAndMicrophonesStrictDescription": {
-        "message": "Return an empty list of devices.",
-        "description": ""
+        "message": "Return an empty list of devices."
     },
     "jssgroupHardware": {
         "message": "Device memory and CPU",
@@ -336,8 +331,7 @@
         "description": "net group"
     },
     "jssgroupNetworkConditionsDescription": {
-        "message": "Disable access to network information to limit fingerprinting and remove the possibility of observing patterns in accessed networks to learn if the user is at home, work, or travel.",
-        "description": ""
+        "message": "Disable access to network information to limit fingerprinting and remove the possibility of observing patterns in accessed networks to learn if the user is at home, work, or travel."
     },
     "jssgroupNetworkConditionsRemoveDescription": {
         "message": "Disable NetworkInformation API",
@@ -370,8 +364,7 @@
         "description": "arrays group"
     },
     "jssgroupArraysDescription": {
-        "message": "Protect against ArrayBuffer exploitation, for example, to prevent side-channel attacks on memory layout (or make them harder).",
-        "description": ""
+        "message": "Protect against ArrayBuffer exploitation, for example, to prevent side-channel attacks on memory layout (or make them harder)."
     },
     "jssgroupArraysShift": {
         "message": "Shift"
@@ -390,16 +383,13 @@
         "description": "shared_array group"
     },
     "jssgroupSharedArraysBufferDescription": {
-        "message": "Protect against SharedArrayBuffer exploitation, for example, to prevent side-channel attacks on memory layout (or make them harder).",
-        "description": ""
+        "message": "Protect against SharedArrayBuffer exploitation, for example, to prevent side-channel attacks on memory layout (or make them harder)."
     },
     "jssgroupSharedArraysBufferMediumDescription": {
-        "message": "Randomly slow messages to prevent high-resolution timers",
-        "description": ""
+        "message": "Randomly slow messages to prevent high-resolution timers"
     },
     "jssgroupSharedArraysBufferStrictDescription": {
-        "message": "Block SharedArrayBuffer",
-        "description": ""
+        "message": "Block SharedArrayBuffer"
     },
     "jssgroupWebWorker": {
         "message": "WebWorker API",
@@ -1046,7 +1036,7 @@
         "description": "Displayed as a text label during NBS and FPD configuration when the user can activate or deactivate notifications"
     },
     "NBSDescription###placeholders###paragraph1": {
-        "message": "Network Boundary Shield prevents visited web pages from using the browser as a proxy between the public Internet and local network. See our <a href='https://jshelter.org/localportscanning/'>blog post</a> and <a href='https://www.forcepoint.com/sites/default/files/resources/files/report-attacking-internal-network-en_0.pdf'>Force Point report</a> for examples of attacks handled by the Network Boundary Shield. The protection encapsulates the WebRequest API, so it captures all outgoing requests.",
+        "message": "Network Boundary Shield prevents visited web pages from using the browser as a proxy between the public Internet and local network. See <a href='https://jshelter.org/localportscanning/'>our blog post</a> and <a href='https://www.forcepoint.com/sites/default/files/resources/files/report-attacking-internal-network-en_0.pdf'>Force Point report</a> for examples of attacks handled by the Network Boundary Shield. The protection encapsulates the WebRequest API, so it captures all outgoing requests.",
         "description": "This string defines a substring of NBSDescription ### Paragraph 1, please translate this text, keep the URLs or replace them to a translated version of the targets."
     },
     "NBSDescription###placeholders###paragraph2": {
@@ -1054,7 +1044,7 @@
         "description": "This string defines a substring of NBSDescription ### Paragraph 2, please translate this text."
     },
     "NBSDescription###placeholders###paragraph3": {
-        "message": "Network Boundary Shield default behavior can be globally adjusted by the settings below. Network Boundary Shield can also be completely disabled per domain by the exception list. Domains can be allowed to make cross-network requests via <i>Network Boundary Shield switch</i> in the popup window or manually via the <i>Manage exception list</i> option. Remember that adding a domain to the exception list also allows its subdomains to make cross-network requests. To selectively deactivate Network Boundary Shield, insert the domains to the exception list (excluding \"www,\" but including all other domains, e.g., \".com\").",
+        "message": "Network Boundary Shield default behavior can be globally adjusted by the settings below. Network Boundary Shield can also be completely disabled per domain by the exception list. Domains can be allowed to make cross-network requests via <i>Network Boundary Shield switch</i> in the popup window or manually via the <i>Manage exception list</i> option. Remember that adding a domain to the exception list also allows its subdomains to make cross-network requests. To selectively deactivate Network Boundary Shield, insert the domains to the exception list (excluding \"www\" but including all other domains, e.g., \".com\").",
         "description": "This string defines a substring of NBSDescription ### Paragraph 3, please translate this text, note that <i>Manage exception list</i> refers to the ManageWhitelist string."
     },
     "NBSDescription": {
