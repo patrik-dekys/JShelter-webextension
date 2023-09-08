@@ -774,7 +774,7 @@
         "description": "A button caption that can be used generically by JShelter"
     },
     "ButtonEdit": {
-        "message": "Изменить",
+        "message": "Редактировать",
         "description": "A button caption that can be used generically by JShelter"
     },
     "ButtonSaveCustomLevel": {
