@@ -59,6 +59,10 @@ fi
 
 # Run script build_JSR_package.sh
 ./build_JSR_package.sh
+if [ "$?" != 0 ]; then
+		echo "ERROR!!! Please check errors above" >&2
+		exit
+fi
 
 # Go to JSR project root directory directory and save PWD.
 cd ../../../
@@ -77,6 +81,9 @@ FFProfilesItemsNumber=$(ls -dq ${FFProfiles}/*default-esr* | wc -l)
 set -euo pipefail
 if [ $FFProfilesItemsNumber == 1 ]; then
 	FFProfile=$(ls -dq ${FFProfiles}/*default-esr*)
+elif [ `grep "<<Firefox_ESR_default_profile>>" ./testing/configuration.py | wc -l` -eq 0 ]; then
+	# Profile already set
+	FFProfile="config"
 else
 	read -p 'Enter path into Firefox ESR default profile directory. It is typically /home/<username>/.mozilla/firefox/<profilename>.default-esr: ' FFProfile
 	ls -dq ${FFProfile}
