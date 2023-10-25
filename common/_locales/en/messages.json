@@ -272,13 +272,16 @@
         "description": "The protection is not applied in modern browsers"
     },
     "jssgroupInstalledBrowserPluginsLittleLiesDescription": {
-        "message": "Edit current plugins and add two fake plugins."
+        "message": "Edit current plugins and add two fake plugins.",
+        "description": ""
     },
     "jssgroupInstalledBrowserPluginsFakeDescription": {
-        "message": "Return two fake plugins."
+        "message": "Return two fake plugins.",
+        "description": ""
     },
     "jssgroupInstalledBrowserPluginsStrictDescription": {
-        "message": "Hide all plugins."
+        "message": "Hide all plugins.",
+        "description": ""
     },
     "jssgroupConnectedCamerasAndMicrophones": {
         "message": "Connected cameras and microphones"
@@ -297,10 +300,12 @@
         "message": "Randomize the order of the devices. The existing devices are not linkable on different domains and across sessions."
     },
     "jssgroupConnectedCamerasAndMicrophonesAddFakeDescription": {
-        "message": "Add 0-4 fake devices and randomize the order. The existing devices are not linkable on different domains and across sessions."
+        "message": "Add 0-4 fake devices and randomize the order. The existing devices are not linkable on different domains and across sessions.",
+        "description": ""
     },
     "jssgroupConnectedCamerasAndMicrophonesStrictDescription": {
-        "message": "Return an empty list of devices."
+        "message": "Return an empty list of devices.",
+        "description": ""
     },
     "jssgroupHardware": {
         "message": "Device memory and CPU",
@@ -331,7 +336,8 @@
         "description": "net group"
     },
     "jssgroupNetworkConditionsDescription": {
-        "message": "Disable access to network information to limit fingerprinting and remove the possibility of observing patterns in accessed networks to learn if the user is at home, work, or travel."
+        "message": "Disable access to network information to limit fingerprinting and remove the possibility of observing patterns in accessed networks to learn if the user is at home, work, or travel.",
+        "description": ""
     },
     "jssgroupNetworkConditionsRemoveDescription": {
         "message": "Disable NetworkInformation API",
@@ -364,7 +370,8 @@
         "description": "arrays group"
     },
     "jssgroupArraysDescription": {
-        "message": "Protect against ArrayBuffer exploitation, for example, to prevent side-channel attacks on memory layout (or make them harder)."
+        "message": "Protect against ArrayBuffer exploitation, for example, to prevent side-channel attacks on memory layout (or make them harder).",
+        "description": ""
     },
     "jssgroupArraysShift": {
         "message": "Shift"
@@ -383,13 +390,16 @@
         "description": "shared_array group"
     },
     "jssgroupSharedArraysBufferDescription": {
-        "message": "Protect against SharedArrayBuffer exploitation, for example, to prevent side-channel attacks on memory layout (or make them harder)."
+        "message": "Protect against SharedArrayBuffer exploitation, for example, to prevent side-channel attacks on memory layout (or make them harder).",
+        "description": ""
     },
     "jssgroupSharedArraysBufferMediumDescription": {
-        "message": "Randomly slow messages to prevent high-resolution timers"
+        "message": "Randomly slow messages to prevent high-resolution timers",
+        "description": ""
     },
     "jssgroupSharedArraysBufferStrictDescription": {
-        "message": "Block SharedArrayBuffer"
+        "message": "Block SharedArrayBuffer",
+        "description": ""
     },
     "jssgroupWebWorker": {
         "message": "WebWorker API",
