@@ -1358,7 +1358,7 @@
         "description": "Constructs the full message for the notification when FPD detects suspicious activity"
     },
     "fpdNotificationTitle": {
-        "message": "Detekována aktivity umožňující vytvoření otisku prohlížeče!",
+        "message": "Stránka se může pokoušet o vytvoření otisku prohlížeče!",
         "description": ""
     },
     "FPDReportTitle": {
