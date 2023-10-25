@@ -1,1 +1,10 @@
-{}
+{
+    "extensionName": {
+        "message": "JShelter",
+        "description": "Name of the extension. Please, do not translate unless properly justified."
+    },
+    "extensionDescription": {
+        "message": "Extension pour augmenter le niveau de sécurité et de confidentialité de l’utilisateur/",
+        "description": "Description of the extension."
+    }
+}
