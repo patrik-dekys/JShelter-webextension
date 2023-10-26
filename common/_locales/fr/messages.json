@@ -6,5 +6,152 @@
     "extensionDescription": {
         "message": "Extension pour augmenter le niveau de sécurité et de confidentialité de l’utilisateur/",
         "description": "Description of the extension."
+    },
+    "descriptionMore": {
+        "message": "(plus...)",
+        "description": "Used for example in the popup in the description text of the currently applied level when JShelter gives user the option to get more information about the level."
+    },
+    "jssgroupStrict": {
+        "message": "Strict",
+        "description": "Displayed during JSS level tweaking for several API groups"
+    },
+    "jssgroupLow": {
+        "message": "Bas",
+        "description": "Displayed during JSS level tweaking for several API groups"
+    },
+    "modifyJSSPopup": {
+        "message": "modifier",
+        "description": "The button in the popup that tweaks JSS"
+    },
+    "jssgroupTimePrecision": {
+        "message": "Précision chronologique"
+    },
+    "refreshPage": {
+        "message": "Actualiser la page",
+        "description": "The button in the popup that refreshes the currently displayed page"
+    },
+    "jssgroupPoor": {
+        "message": "Pauvre",
+        "description": "Displayed during JSS level tweaking for several API groups"
+    },
+    "networkBoundaryShield": {
+        "message": "Bouclier de limite de réseau",
+        "description": "The name of the Network Boundary Shield displayed at multiple places"
+    },
+    "jssgroupMedium": {
+        "message": "Moyen",
+        "description": "Displayed during JSS level tweaking for several API groups"
+    },
+    "fingerprintDetector": {
+        "message": "Lecteur d'Empreintes Digitales",
+        "description": "The name of the Fingerprint Detector displayed at multiple places"
+    },
+    "globalSettings": {
+        "message": "Paramètres globaux",
+        "description": "The button in the popup that opens options page"
+    },
+    "jssgroupAddFake": {
+        "message": "Ajouter un faux",
+        "description": "Displayed during JSS level tweaking for Connected cameras and microphones and possibly more (in the future)"
+    },
+    "FPDgloballyOff": {
+        "message": "Lecteur d'Empreintes Digitales est globalement désactivé",
+        "description": "Informs the user that FPD is globally disabled, displayed e.g. in popup"
+    },
+    "numberOfCalls": {
+        "message": "nombre d'appels",
+        "description": "Column headding in the popup detailed JSS shield"
+    },
+    "jssgroupFake": {
+        "message": "Faux",
+        "description": "Displayed during JSS level tweaking for InstalledBrowserPlugins and possibly more (in the future)"
+    },
+    "ShieldOnSlider": {
+        "message": "MARCHE",
+        "description": "Displayed in sliders that control activation of shields in popup and options, keep the text short to prevent overflow"
+    },
+    "jssgroupBlock": {
+        "message": "Bloquer",
+        "description": "Displayed during JSS level tweaking for several API groups"
+    },
+    "settingsForDomain": {
+        "message": "Paramètres pour le domaine",
+        "description": "The text in the popup that introduces the context of the information in the popup"
+    },
+    "jssgroupUnprotected": {
+        "message": "non protégé",
+        "description": "Displayed during JSS level tweaking in case the API group is completely disabled"
+    },
+    "nameDescriptionSeparator": {
+        "message": " — ",
+        "description": "Used for example in the popup to separate the current JSS level from its description."
+    },
+    "jssgroupRemove": {
+        "message": "Soustraire",
+        "description": "Displayed during JSS level tweaking for several API groups"
+    },
+    "defaultLevelSelection###placeholders###levelName": {
+        "message": "$1",
+        "description": "If in doubt, keep as is ### Translated name of the default level used by the user ###EXAMPLE### Recommended, see the keys JSSL*Name like JSSL2Name"
+    },
+    "popupDefaultLevelHelpText": {
+        "message": "Mettez le niveau global par défaut comme le niveau du JavaScript sur cette page.",
+        "description": "This text is displayed in the popup as a tooltip for the Default level button"
+    },
+    "jssgroupTimePrecisionDescription": {
+        "message": "Préviens les attaques et techniques de fingerprinting dépendant d'un timing précis (ou les rends difficiles).",
+        "description": "Displayed at various places"
+    },
+    "wrappers": {
+        "message": "Groupes d'APIs",
+        "description": "Column headding in the popup detailed JSS shield"
+    },
+    "NBSgloballyOff": {
+        "message": "Bouclier de limite de réseau est globalement activé",
+        "description": "Informs the user that NBS is globally disabled, displayed e.g. in popup"
+    },
+    "FingerprintQualityLabel": {
+        "message": "Le nombre d'APIs a mauvaise utilisation pour le fingerprinting appelé par la page : ",
+        "description": "This text is displayed in the popup as additional information from FPD"
+    },
+    "jssgroupHigh": {
+        "message": "Haut",
+        "description": "Displayed during JSS level tweaking for several API groups"
+    },
+    "levelOfDefense": {
+        "message": "Niveau de défense",
+        "description": "Column headding in the popup detailed JSS shield"
+    },
+    "jssgroupConfuse": {
+        "message": "Confondre",
+        "description": "Displayed during JSS level tweaking for several API groups"
+    },
+    "detailTweaksOfJSShieldForThisSite": {
+        "message": "Détail des réglages du bouclier JS pour ce site",
+        "description": "Button in the popup that allows to tweak JSS."
+    },
+    "defaultLevelSelection": {
+        "message": "Niveau par défaut ($levelName$)",
+        "description": "This text is displayed as the default level in the popup"
+    },
+    "ShieldOffSlider": {
+        "message": "ARRET",
+        "description": "Displayed in sliders that control activation of shields in popup and options, keep the text short to prevent overflow"
+    },
+    "descriptionLess": {
+        "message": "(moins...)",
+        "description": "Used for example in the popup in the description text of the currently applied level when JShelter gives user the option to get less information about the level."
+    },
+    "javascriptShield": {
+        "message": "Bouclier JavaScript",
+        "description": "The name of the JavaScript Shield displayed at multiple places"
+    },
+    "jssgroupLittleLies": {
+        "message": "Petits mensonges",
+        "description": "Displayed during JSS level tweaking for several API groups"
+    },
+    "jssgroupAsk": {
+        "message": "Demander",
+        "description": "Displayed during JSS level tweaking for XHR and possibly more (in the future)"
     }
 }
