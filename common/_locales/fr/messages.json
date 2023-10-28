@@ -4,7 +4,7 @@
         "description": "Name of the extension. Please, do not translate unless properly justified."
     },
     "extensionDescription": {
-        "message": "Extension pour augmenter le niveau de sécurité et de confidentialité de l’utilisateur/",
+        "message": "Extension pour augmenter le niveau de sécurité et de confidentialité de l’utilisateur.",
         "description": "Description of the extension."
     },
     "descriptionMore": {
@@ -43,7 +43,7 @@
         "description": "Displayed during JSS level tweaking for several API groups"
     },
     "fingerprintDetector": {
-        "message": "Lecteur d'Empreintes Digitales",
+        "message": "détecteur de fingerprinting",
         "description": "The name of the Fingerprint Detector displayed at multiple places"
     },
     "globalSettings": {
@@ -55,7 +55,7 @@
         "description": "Displayed during JSS level tweaking for Connected cameras and microphones and possibly more (in the future)"
     },
     "FPDgloballyOff": {
-        "message": "Lecteur d'Empreintes Digitales est globalement désactivé",
+        "message": "Détecteur de fingerprinting est globalement désactivé",
         "description": "Informs the user that FPD is globally disabled, displayed e.g. in popup"
     },
     "numberOfCalls": {
@@ -153,5 +153,105 @@
     "jssgroupAsk": {
         "message": "Demander",
         "description": "Displayed during JSS level tweaking for XHR and possibly more (in the future)"
+    },
+    "jssgroupGraphicCardInformationDescription2": {
+        "message": "Fonction $api$ retourne des values modifiées ou basses pour certain paramètres."
+    },
+    "jssgroupGraphicCardInformationDescription3": {
+        "message": "$apis$ retourne des valeurs modifiées."
+    },
+    "jssgroupTimePrecisionDescription2###placeholders###jssgroupPhysicalLocationGeolocation": {
+        "message": "$1",
+        "description": "If in doubt, keep as is ### Translated version of the jssgroupPhysicalLocationGeolocation string"
+    },
+    "jssgroupLocallyRenderedImages": {
+        "message": "Images rendues localement",
+        "description": "htmlcanvaselement group"
+    },
+    "jssgroupTimePrecisionDescription2": {
+        "message": "Limite la précision d'horodatage haute résolution des $apis$. Horodatage produit par API de Géolocalisation sont enveloppés aussi si vous activés la protection \"$jssgroupPhysicalLocationGeolocation$\".",
+        "description": "Displayed at various places"
+    },
+    "jssgroupGraphicCardInformationDescription3###placeholders###apis": {
+        "message": "WebGLRenderingContext functions .getFramebufferAttachmentParameter(), .getActiveAttrib(), .getActiveUniform(), .getAttribLocation(), .getBufferParameter(), .getProgramParameter(), .getRenderbufferParameter(), .getShaderParameter(), .getShaderPrecisionFormat(), .getTexParameter(), .getUniformLocation(), .getVertexAttribOffset(), .getSupportedExtensions(), et .getExtension()",
+        "description": "This string defines a substring of jssgroupGraphicCardInformationDescription3 ### Keep the names of the API but translate the punctuation and conjunctions"
+    },
+    "jssgroupTimePoorDescription": {
+        "message": "Temps arrondis a la centième seconde (1.230)",
+        "description": "Explains the protection to the user"
+    },
+    "jssgroupLocallyRenderedImagesDescription2###placeholders###apis": {
+        "message": "canvas.toDataURL(), canvas.toBlob(), CanvasRenderingContext2D.getImageData(), OffscreenCanvas.convertToBlob(), et WebGLRenderingContext.readPixels",
+        "description": "This string defines a substring of jssgroupLocallyRenderedImagesDescription2 ### Keep the names of the APIs but translate the punctuation and conjunctions"
+    },
+    "jssgroupLocallyRenderedImagesLittleLiesDescription": {
+        "message": "Appliquez de petites modifications aux données d'image lue pour que ces images apparaisses similaires, mais que la value précise diffère en fonction du domaine visité et a travers sessions. Le but est de prévenir le fingerprinting de Canvas ou au moins le rendre plus difficile.",
+        "description": "Consider keeping reference to Canvas fingerprinting in English"
+    },
+    "jssgroupTimeLowDescription": {
+        "message": "Arrondissez le temps au dixième de seconde (1.200)\n~if the user is rounding up the time\nTemps arrondit au dixième de seconde (1.200)\n~if to mean time is displayed rounded up to a tenths of a second",
+        "description": "Explains the protection to the user"
+    },
+    "jssgroupGraphicCardInformationDescription2###placeholders###api": {
+        "message": "WebGLRenderingContext.getParameter()",
+        "description": "This string defines a substring of jssgroupGraphicCardInformationDescription2 ### Keep the names of the API"
+    },
+    "jssgroupLocallyGeneratedAudioLittleLiesDescription": {
+        "message": "Ajouter un bruit de faible amplitude pour que le son soit similaire a l'original à un humain. La value précise diffère en fonction du domaine visité et a travers les sessions. Le but est de prévenir le fingerprinting audio ou au moins le rendre plus difficile.",
+        "description": "Consider keeping reference to Audio fingerprinting in English"
+    },
+    "jssgroupLocallyGeneratedAudioDescription2###placeholders###apis": {
+        "message": "AudioBuffer.getChannelData(), AudioBuffer.copyFromChannel(), AnalyserNode.getByteTimeDomainData(), AnalyserNode.getFloatTimeDomainData(), AnalyserNode.getByteFrequencyData(), et AnalyserNode.getFloatFrequencyData()",
+        "description": "This string defines a substring of jssgroupLocallyGeneratedAudioDescription2 ### Keep the names of the APIs but translate the punctuation and conjunctions"
+    },
+    "jssgroupGraphicCardInformation": {
+        "message": "Information de la carte graphique",
+        "description": "webgl group"
+    },
+    "jssgroupLocallyGeneratedAudioStrictDescription": {
+        "message": "La data audio est remplacée par du bruit blanc qui varie en fonction du domaine visité et a travers les sessions. Le but est de limiter les fuites sur le hardware audio et en même temps rendre le fingerprinting audio plus difficile.",
+        "description": "Consider keeping reference to Audio fingerprinting in English"
+    },
+    "jssgroupLocallyGeneratedAudioDescription": {
+        "message": "Protège contre la fuite d'information sur les capacités de la carte audio qui peuvent être utilisés, par exemple, en fingerprinting audio.",
+        "description": "Try to keep reference to audio fingerprinting"
+    },
+    "jssgroupLocallyRenderedImagesDescription2": {
+        "message": "Fonctions $apis$ rendent la data d'image modifié.\n~single modified image data\nFonctions $apis$ rendent la data d'images modifiées.\n~multiple modified image data\n~English does not differenciate between a single or multiple yet \"Functions $apis$\" is plural",
+        "description": "Displayed at various places"
+    },
+    "jssgroupLocallyRenderedImagesDescription": {
+        "message": "Protège contre le fingerprinting de canvas ou la fuite d'information sur les capacités d’interprétation de la carte graphique.",
+        "description": "Displayed at various places, try to keep canvas in English or make sure that the user can understand that the protection is about the Canvas API"
+    },
+    "jssgroupLocallyRenderedImagesDescription3": {
+        "message": "Les $apis$ sont modifiées pour mentir avec probabilité.",
+        "description": "Displayed after jssgroupLocallyRenderedImagesDescription2"
+    },
+    "jssgroupTimePrecisionDescription2###placeholders###apis": {
+        "message": "(Date, Performance, événements, Gamepad API, et Web VR API",
+        "description": "This string defines a substring of jssgroupTimePrecisionDescription2 ### Keep the names of the APIs but translate the punctuation and conjunctions"
+    },
+    "jssgroupLocallyGeneratedAudio": {
+        "message": "Audio généré localement",
+        "description": "audiobuffer group"
+    },
+    "jssgroupLocallyRenderedImagesDescription3###placeholders###apis": {
+        "message": "CanvasRenderingContext2D.isPointInStroke() et CanvasRenderingContext2D.isPointInPath()",
+        "description": "This string defines a substring of jssgroupLocallyRenderedImagesDescription3 ### Keep the names of the APIs but translate the punctuation and conjunctions"
+    },
+    "jssgroupGraphicCardInformationDescription": {
+        "message": "Parodier les détails utiles de votre carte graphique, par exemple, pour rendre le fingerprinting plus difficile."
+    },
+    "jssgroupLocallyRenderedImagesStrictDescription": {
+        "message": "Lire images blanches (à partir du canevas WebGL, lisez un tableau vide). Cette option ne protège pas contre le fingerprinting de canevas.",
+        "description": "Consider keeping reference to Canvas fingerprinting in English"
+    },
+    "jssgroupTimeHighDescription": {
+        "message": "Randomiser les chiffres décimaux avec du bruit (1.451)",
+        "description": "Explains the protection to the user"
+    },
+    "jssgroupLocallyGeneratedAudioDescription2": {
+        "message": "Fonctions $api$ produit la data modifiée."
     }
 }
