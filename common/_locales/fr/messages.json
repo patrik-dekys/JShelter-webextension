@@ -189,7 +189,7 @@
         "description": "Consider keeping reference to Canvas fingerprinting in English"
     },
     "jssgroupTimeLowDescription": {
-        "message": "Arrondissez le temps au dixième de seconde (1.200)\n~if the user is rounding up the time\nTemps arrondit au dixième de seconde (1.200)\n~if to mean time is displayed rounded up to a tenths of a second",
+        "message": "Arrondissez le temps au dixième de seconde (1.200)\n~if user input should be rounded off\nTemps arrondit au dixième de seconde (1.200)\n~if you mean time is displayed rounded up to a tenths of a second",
         "description": "Explains the protection to the user"
     },
     "jssgroupGraphicCardInformationDescription2###placeholders###api": {
@@ -217,7 +217,7 @@
         "description": "Try to keep reference to audio fingerprinting"
     },
     "jssgroupLocallyRenderedImagesDescription2": {
-        "message": "Fonctions $apis$ rendent la data d'image modifié.\n~single modified image data\nFonctions $apis$ rendent la data d'images modifiées.\n~multiple modified image data\n~English does not differenciate between a single or multiple yet \"Functions $apis$\" is plural",
+        "message": "Fonctions $apis$ rendent la data d'image modifié.",
         "description": "Displayed at various places"
     },
     "jssgroupLocallyRenderedImagesDescription": {
