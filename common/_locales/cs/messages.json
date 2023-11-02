@@ -1033,6 +1033,18 @@
         "message": "Zpět (zapomeň poslední přepis konfigurace)",
         "description": "Displayed in expert settings, button that restores the configuration to the previous (back button)"
     },
+    "JSSBuiltinExceptions": {
+        "message": "Vestavěné úpravy pro JavaScriptový štít",
+        "description": "Displayed in expert settings, heading for the table of built-in tweaks"
+    },
+    "JSSBuiltinExceptionsAppliedTo###placeholders###level_name": {
+        "message": "$1",
+        "description": "If in doubt, keep as is ### The name of the level to which the exception applies, do not translate ###EXAMPLE### See JSSL*Name, e.g. Recommended"
+    },
+    "JSSBuiltinExceptionsAppliedTo": {
+        "message": "Týká se jen úrovně $LEVEL_NAME$, pro více informací navštivte:",
+        "description": "Displayed in expert settings, text explaining what level is changed"
+    },
     "protectionConfigurationOptionActivatedOn": {
         "message": "Zapnuto",
         "description": "Displayed during NBS and FPD configuration when the option is activated (on)"
