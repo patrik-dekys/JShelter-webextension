@@ -43,7 +43,7 @@
         "description": "Displayed during JSS level tweaking for several API groups"
     },
     "fingerprintDetector": {
-        "message": "détecteur de fingerprinting",
+        "message": "Détecteur de fingerprinting",
         "description": "The name of the Fingerprint Detector displayed at multiple places"
     },
     "globalSettings": {
@@ -75,11 +75,11 @@
         "description": "Displayed during JSS level tweaking for several API groups"
     },
     "settingsForDomain": {
-        "message": "Paramètres pour le domaine",
+        "message": "Paramètres du domaine",
         "description": "The text in the popup that introduces the context of the information in the popup"
     },
     "jssgroupUnprotected": {
-        "message": "non protégé",
+        "message": "Non protégé",
         "description": "Displayed during JSS level tweaking in case the API group is completely disabled"
     },
     "nameDescriptionSeparator": {
@@ -95,7 +95,7 @@
         "description": "If in doubt, keep as is ### Translated name of the default level used by the user ###EXAMPLE### Recommended, see the keys JSSL*Name like JSSL2Name"
     },
     "popupDefaultLevelHelpText": {
-        "message": "Mettez le niveau global par défaut comme le niveau du JavaScript sur cette page.",
+        "message": "Définir le niveau global par défaut comme le niveau du JavaScript sur cette page.",
         "description": "This text is displayed in the popup as a tooltip for the Default level button"
     },
     "jssgroupTimePrecisionDescription": {
@@ -111,7 +111,7 @@
         "description": "Informs the user that NBS is globally disabled, displayed e.g. in popup"
     },
     "FingerprintQualityLabel": {
-        "message": "Le nombre d'APIs a mauvaise utilisation pour le fingerprinting appelé par la page : ",
+        "message": "⤷Le nombre d'APIs a mauvaise utilisation pour le fingerprinting appelé par la page : ",
         "description": "This text is displayed in the popup as additional information from FPD"
     },
     "jssgroupHigh": {
@@ -135,7 +135,7 @@
         "description": "This text is displayed as the default level in the popup"
     },
     "ShieldOffSlider": {
-        "message": "ARRET",
+        "message": "ARRÊT",
         "description": "Displayed in sliders that control activation of shields in popup and options, keep the text short to prevent overflow"
     },
     "descriptionLess": {
@@ -165,7 +165,7 @@
         "description": "If in doubt, keep as is ### Translated version of the jssgroupPhysicalLocationGeolocation string"
     },
     "jssgroupLocallyRenderedImages": {
-        "message": "Images rendues localement",
+        "message": "Images générées localement",
         "description": "htmlcanvaselement group"
     },
     "jssgroupTimePrecisionDescription2": {
@@ -189,7 +189,7 @@
         "description": "Consider keeping reference to Canvas fingerprinting in English"
     },
     "jssgroupTimeLowDescription": {
-        "message": "Arrondissez le temps au dixième de seconde (1.200)\n~if user input should be rounded off\nTemps arrondit au dixième de seconde (1.200)\n~if you mean time is displayed rounded up to a tenths of a second",
+        "message": "Temps arrondit au dixième de seconde (1.200)",
         "description": "Explains the protection to the user"
     },
     "jssgroupGraphicCardInformationDescription2###placeholders###api": {
@@ -217,7 +217,7 @@
         "description": "Try to keep reference to audio fingerprinting"
     },
     "jssgroupLocallyRenderedImagesDescription2": {
-        "message": "Fonctions $apis$ rendent la data d'image modifié.",
+        "message": "Fonctions $apis$ génères des données d'image modifié.",
         "description": "Displayed at various places"
     },
     "jssgroupLocallyRenderedImagesDescription": {
@@ -229,7 +229,7 @@
         "description": "Displayed after jssgroupLocallyRenderedImagesDescription2"
     },
     "jssgroupTimePrecisionDescription2###placeholders###apis": {
-        "message": "(Date, Performance, événements, Gamepad API, et Web VR API",
+        "message": "(Date, Performance, événements, Gamepad API, et Web VR API)",
         "description": "This string defines a substring of jssgroupTimePrecisionDescription2 ### Keep the names of the APIs but translate the punctuation and conjunctions"
     },
     "jssgroupLocallyGeneratedAudio": {
@@ -244,7 +244,7 @@
         "message": "Parodier les détails utiles de votre carte graphique, par exemple, pour rendre le fingerprinting plus difficile."
     },
     "jssgroupLocallyRenderedImagesStrictDescription": {
-        "message": "Lire images blanches (à partir du canevas WebGL, lisez un tableau vide). Cette option ne protège pas contre le fingerprinting de canevas.",
+        "message": "Lire images blanches (à partir du canevas WebGL, lisez un tableau vide). Cette option ne protège pas contre le fingerprinting de Canevas.",
         "description": "Consider keeping reference to Canvas fingerprinting in English"
     },
     "jssgroupTimeHighDescription": {
