@@ -335,7 +335,7 @@
         "description": "This string defines a substring of jssgroupXMLHttpRequestRequestsDescription2 ### Keep the names of the APIs but translate the punctuation and conjunctions"
     },
     "jssgroupXMLHttpRequestRequestsDescription2": {
-        "message": "Remarquez que les demandes XHR sont largement utilisé a des fin bénin et que les $apis$ no sont pas bloqués. Tous on des moyen similaires et certains même mieux de communique avec le server. On recommande l'activation du Détecteur de Fingerprinting a la place des wrappers XHR pour un usage pratique. JShelter garde le wrapper parce-qu'il est utile a certains usager pour des raison expérimentales."
+        "message": "Notez que les demandes XHR sont largement utilisé a des fin bénin et que les $apis$ no sont pas bloqués. Tous on des moyen similaires et certains même mieux pour communique avec le serveur. On vous recommande d'activer le Détecteur de Fingerprinting a la place des wrappers XHR pour un usage pratique. JShelter garde le wrapper parce-qu'il est utile a certains usager pour des raison expérimentales."
     },
     "jssgroupNetworkConditionsRemoveDescription": {
         "message": "Désactiver NetworkInformation API",
@@ -355,5 +355,28 @@
     },
     "jssgroupConnectedCamerasAndMicrophonesAddFakeDescription": {
         "message": "Ajouter 0-4 faux appareils et randomiser l'ordre. Les appareils existant ne peuvent plus être liés sur différent domaines et a travers sessions."
+    },
+    "jssgroupConnectedCamerasAndMicrophonesDescription2###placeholders###api": {
+        "message": "MediaDevices.enumerateDevices()",
+        "description": "This string defines a substring of jssgroupConnectedCamerasAndMicrophonesDescription2 ### Keep the names of the API"
+    },
+    "jssgroupSharedArraysBuffer": {
+        "message": "SharedArrayBuffer API",
+        "description": "shared_array group"
+    },
+    "jssgroupArraysDescription": {
+        "message": "Protège contre les exploitation de type ArrayBuffer par exemple, pour prévenir des attaques secondaires sur la disposition de la mémoire (ou le rendre plus difficile)."
+    },
+    "jssgroupArraysRandomize": {
+        "message": "Randomiser"
+    },
+    "jssgroupArraysShift": {
+        "message": "Décaler"
+    },
+    "jssgroupGraphicCardInformationStrictDescription": {
+        "message": "Retourne des valeurs minimales (chaînes nulles et vide). Noter que cette option n’empêche pas le fingerprinting."
+    },
+    "jssgroupArraysShiftDescription": {
+        "message": "Décale les index pour rendre plus difficile la détection des limites de la page mémoire."
     }
 }
