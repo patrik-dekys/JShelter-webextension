@@ -1,1 +1,446 @@
-{}
+{
+    "jssgroupGeolocationRegion": {
+        "message": "Region",
+        "description": "Displayed during level tweaks"
+    },
+    "fpdNotificationMessage###placeholders###message": {
+        "message": "$1",
+        "description": "If in doubt, keep as is ### Translated fpdBlockingSubsequent or fpdClickNotificationDetails ###EXAMPLE### Blocking all subsequent requests."
+    },
+    "descriptionMore": {
+        "message": "(więcej…)",
+        "description": "Used for example in the popup in the description text of the currently applied level when JShelter gives user the option to get more information about the level."
+    },
+    "jssgroupGeolocationTown": {
+        "message": "Miasto",
+        "description": "Displayed during level tweaks"
+    },
+    "FPDReportDescriptionPara3###placeholders###note1": {
+        "message": "<i>fpd_evaluation_statistics</i>",
+        "description": "This string defines a substring of FPDReportDescriptionPara3 ### Please keep as is, do not translate"
+    },
+    "jssgroupStrict": {
+        "message": "Ścisłe",
+        "description": "Displayed during JSS level tweaking for several API groups"
+    },
+    "jssgroupLow": {
+        "message": "Niskie",
+        "description": "Displayed during JSS level tweaking for several API groups"
+    },
+    "jssgroupConnectedCamerasAndMicrophonesDescription2###placeholders###api": {
+        "message": "MediaDevices.enumerateDevices()",
+        "description": "This string defines a substring of jssgroupConnectedCamerasAndMicrophonesDescription2 ### Keep the names of the API"
+    },
+    "modifyJSSPopup": {
+        "message": "Modyfikuj",
+        "description": "The button in the popup that tweaks JSS"
+    },
+    "ButtonDisableForDomain": {
+        "message": "<strong>$DISABLE$</strong> $FORTHEDOMAIN$",
+        "description": "A button caption that can be used generically by JShelter, e.g. in the options; if necessary, edit the structure of the message but make sure to emhasize the disablement. Translate the placeholders."
+    },
+    "refreshPage": {
+        "message": "Odśwież stronę",
+        "description": "The button in the popup that refreshes the currently displayed page"
+    },
+    "jssgroupPoor": {
+        "message": "Słaba",
+        "description": "Displayed during JSS level tweaking for several API groups"
+    },
+    "JSSBuiltinExceptionsLevelsSeparator": {
+        "message": ", ",
+        "description": "Displayed in expert settings, separator for levels displayed"
+    },
+    "jssgroupTimePrecisionDescription2###placeholders###jssgroupPhysicalLocationGeolocation": {
+        "message": "$1",
+        "description": "If in doubt, keep as is ### Translated version of the jssgroupPhysicalLocationGeolocation string"
+    },
+    "newLevelsNotRecommended###placeholders###paperurl": {
+        "message": "https://arxiv.org/abs/2204.01392"
+    },
+    "jssgroupMedium": {
+        "message": "Średnie",
+        "description": "Displayed during JSS level tweaking for several API groups"
+    },
+    "jssgroupGeolocationVillage": {
+        "message": "Wieś",
+        "description": "Displayed during level tweaks"
+    },
+    "ExternalLinksSeparator": {
+        "message": " »",
+        "description": "Displayed in options in the navigation bar, for example after external links"
+    },
+    "NBSBlockedMessageWithTarget###placeholders###origin": {
+        "message": "$1",
+        "description": "If in doubt, keep as is ### Domain name or IP address, do not translate ###EXAMPLE### domainname.example.com"
+    },
+    "fingerprintDetector": {
+        "message": "Wykrywanie fingerprintingu",
+        "description": "The name of the Fingerprint Detector displayed at multiple places"
+    },
+    "shieldNotifications": {
+        "message": "Powiadomienia",
+        "description": "Displayed as a text label during NBS and FPD configuration when the user can activate or deactivate notifications"
+    },
+    "JSSAdvancedConfirmOverwrite###placeholders###domain": {
+        "message": "$1",
+        "description": "If in doubt, keep as is ###  ###EXAMPLE### The domain whose settings are about to be overwritten, like example.com"
+    },
+    "globalSettings": {
+        "message": "Globalne ustawienia",
+        "description": "The button in the popup that opens options page"
+    },
+    "NBSDetectedMessageWithTarget###placeholders###target": {
+        "message": "$2",
+        "description": "If in doubt, keep as is ### IP address (maybe domain), do not translate ###EXAMPLE### 10.0.0.1"
+    },
+    "NBSBlockedMessageWithTarget###placeholders###target": {
+        "message": "$2",
+        "description": "If in doubt, keep as is ### IP address (maybe domain), do not translate ###EXAMPLE### 10.0.0.1"
+    },
+    "NBSDetectedMessageMultipleTargets###placeholders###count": {
+        "message": "$2",
+        "description": "If in doubt, keep as is ### A positive number, do not translate ###EXAMPLE### 5"
+    },
+    "NBSBlockedMessageWithTarget###placeholders###count": {
+        "message": "$3",
+        "description": "If in doubt, keep as is ### A positive number, do not translate ###EXAMPLE### 5"
+    },
+    "JSSBuiltinExceptionsDomain": {
+        "message": "Domena",
+        "description": "Displayed in expert settings, heading in the table of built-in tweaks"
+    },
+    "jssgroupGeolocationTimestampOnlyDescription###placeholders###jssgroupTimePrecision": {
+        "message": "$1",
+        "description": "If in doubt, keep as is ###  ###EXAMPLE### Translated string of the jssgroupTimePrecision"
+    },
+    "extensionName": {
+        "message": "JShelter",
+        "description": "Name of the extension. Please, do not translate unless properly justified."
+    },
+    "jssgroupWASMPassive": {
+        "message": "Pasywne"
+    },
+    "fAQ": {
+        "message": "FAQ",
+        "description": "Displayed in options in the navigation bar"
+    },
+    "LevelAndDescription###placeholders###levelName": {
+        "message": "$1",
+        "description": "If in doubt, keep as is ###  ###EXAMPLE### Name of the level"
+    },
+    "permissions": {
+        "message": "Pozwolenia",
+        "description": "Displayed in options in the navigation bar"
+    },
+    "FPDgloballyOff": {
+        "message": "Wykrywanie fingerprintingu jest wyłączone globalnie",
+        "description": "Informs the user that FPD is globally disabled, displayed e.g. in popup"
+    },
+    "ButtonEnableForSelectedDomains": {
+        "message": "<strong>$ENABLE$</strong> $FORTHEDOMAIN$",
+        "description": "A button caption that can be used generically by JShelter, e.g. in the options; if necessary, edit the structure of the message but make sure to emhasize the enablement. Translate the placeholders."
+    },
+    "fpdDetectionDefault": {
+        "message": "Domyślne",
+        "description": "Option shown in options during configuaration of the parameters of FPD"
+    },
+    "numberOfCalls": {
+        "message": "Liczba wywołań",
+        "description": "Column headding in the popup detailed JSS shield"
+    },
+    "JSSLexperimentalName": {
+        "message": "Eksperymentalny",
+        "description": "The name of JSS experimental level that is used at various places in the UI"
+    },
+    "newLevelsNotRecommended###placeholders###faqurl": {
+        "message": "https://jshelter.org/faq/"
+    },
+    "fpdBehaviorPassive": {
+        "message": "Pasywne",
+        "description": "A label shown in options during configuaration of the parameters of FPD"
+    },
+    "ShieldOnSlider": {
+        "message": "WŁĄCZ",
+        "description": "Displayed in sliders that control activation of shields in popup and options, keep the text short to prevent overflow"
+    },
+    "jssgroupBlock": {
+        "message": "Zablokuj",
+        "description": "Displayed during JSS level tweaking for several API groups"
+    },
+    "NBSBlockedMessageMultipleTargets###placeholders###origin": {
+        "message": "$1",
+        "description": "If in doubt, keep as is ### Domain name or IP address, do not translate ###EXAMPLE### domainname.example.com"
+    },
+    "settingsForDomain": {
+        "message": "Ustawienia dla domeny",
+        "description": "The text in the popup that introduces the context of the information in the popup"
+    },
+    "fpdNotificationMessage###placeholders###pagetitle": {
+        "message": "$2",
+        "description": "If in doubt, keep as is ### The content of the title element of the fingerprinting page (in case it is long, only the start of the string) ###EXAMPLE### JShelter test page"
+    },
+    "jssgroupGraphicCardInformationDescription2###placeholders###api": {
+        "message": "WebGLRenderingContext.getParameter()",
+        "description": "This string defines a substring of jssgroupGraphicCardInformationDescription2 ### Keep the names of the API"
+    },
+    "fpdStrict": {
+        "message": "Ścisły",
+        "description": "Option shown in options during configuaration of the parameters of FPD"
+    },
+    "FPDSeverityLow": {
+        "message": "Niski",
+        "description": "The level of the number of detected APIs misusable for fingerprinting"
+    },
+    "NBSBlockedHost###placeholders###host": {
+        "message": "$1",
+        "description": "If in doubt, keep as is ### Domain name or IP address, do not translate ###EXAMPLE### domainname.example.com"
+    },
+    "ButtonEnableForSelectedDomains###placeholders###enable": {
+        "message": "Włącz",
+        "description": "This string defines a substring of ButtonEnableForSelectedDomains ### Please translate"
+    },
+    "jssgroupUnprotected": {
+        "message": "Niechronione",
+        "description": "Displayed during JSS level tweaking in case the API group is completely disabled"
+    },
+    "nameDescriptionSeparator": {
+        "message": " — ",
+        "description": "Used for example in the popup to separate the current JSS level from its description."
+    },
+    "jssgroupRemove": {
+        "message": "Usuń",
+        "description": "Displayed during JSS level tweaking for several API groups"
+    },
+    "jssgroupWASMDescription2###placeholders###canvas": {
+        "message": "$1",
+        "description": "If in doubt, keep as is ###  ###EXAMPLE### Translation of jssgroupLocallyRenderedImages"
+    },
+    "NBSDetectedHost###placeholders###host": {
+        "message": "$1",
+        "description": "If in doubt, keep as is ### Domain name or IP address, do not translate ###EXAMPLE### domainname.example.com"
+    },
+    "defaultLevelSelection###placeholders###levelName": {
+        "message": "$1",
+        "description": "If in doubt, keep as is ### Translated name of the default level used by the user ###EXAMPLE### Recommended, see the keys JSSL*Name like JSSL2Name"
+    },
+    "extensionDescription": {
+        "message": "Wtyczka poprawiająca poziom bezpieczeństwa i prywatności użytkownika.",
+        "description": "Description of the extension."
+    },
+    "FPDDescription": {
+        "message": "<p>$PARAGRAPH1$</p><p>$PARAGRAPH2$</p><p>$PARAGRAPH3$</p>",
+        "description": "This is the description of FPD shown in options. Please do not modify the template string in the message but translate the paragraphs in the placeholders section. If you find necessary, you can remove or add paragraphs."
+    },
+    "JSSBuiltinExceptionsLevels": {
+        "message": "Poziomy",
+        "description": "Displayed in expert settings, heading in the table of built-in tweaks"
+    },
+    "wrappers": {
+        "message": "Grupy API",
+        "description": "Column headding in the popup detailed JSS shield"
+    },
+    "ButtonDisableForDomain###placeholders###disable": {
+        "message": "Wyłącz",
+        "description": "This string defines a substring of ButtonDisableForDomain ### Please translate"
+    },
+    "jssgroupArraysRandomize": {
+        "message": "Losuj"
+    },
+    "NBSDetectedMessageWithTarget###placeholders###count": {
+        "message": "$3",
+        "description": "If in doubt, keep as is ### A positive number, do not translate ###EXAMPLE### 5"
+    },
+    "LevelAndDescription###placeholders###levelShortDescription": {
+        "message": "$2",
+        "description": "If in doubt, keep as is ###  ###EXAMPLE### Short description of the level"
+    },
+    "ButtonRestore": {
+        "message": "Przywróć",
+        "description": "A button caption that can be used generically by JShelter"
+    },
+    "FPDReportTrackCallersFailed###placeholders###errorFromBrowser": {
+        "message": "$1",
+        "description": "If in doubt, keep as is ### An error message generated by the browser. Do not translate. ###EXAMPLE### Error: Invalid tab ID: 16"
+    },
+    "JSSL3Name": {
+        "message": "Ścisły",
+        "description": "The name of JSS L3 that is used at various places in the UI"
+    },
+    "protectionConfigurationOptionActivatedOff": {
+        "message": "Wyłączone",
+        "description": "Displayed during NBS and FPD configuration when the option is deactivated (off)"
+    },
+    "ButtonCancel": {
+        "message": "Anuluj",
+        "description": "A button caption that can be used generically by JShelter"
+    },
+    "jssgroupHigh": {
+        "message": "Wysokie",
+        "description": "Displayed during JSS level tweaking for several API groups"
+    },
+    "jssgroupWASMActive": {
+        "message": "Aktywne"
+    },
+    "levelOfDefense": {
+        "message": "Poziom ochrony",
+        "description": "Column headding in the popup detailed JSS shield"
+    },
+    "jssgroupWASMDescription2###placeholders###audio": {
+        "message": "$2",
+        "description": "If in doubt, keep as is ###  ###EXAMPLE### Translation of jssgroupLocallyGeneratedAudio"
+    },
+    "jssgroupArraysShift": {
+        "message": "Zmiana"
+    },
+    "JSSL2Name": {
+        "message": "Zalecane",
+        "description": "The name of JSS L2 that is used at various places in the UI"
+    },
+    "detailTweaksOfJSShieldForThisSite": {
+        "message": "Szczegółowe ustawienia ochrony JS dla tej strony",
+        "description": "Button in the popup that allows to tweak JSS."
+    },
+    "protectionConfigurationOptionActivatedOn": {
+        "message": "Włączone",
+        "description": "Displayed during NBS and FPD configuration when the option is activated (on)"
+    },
+    "ButtonEdit": {
+        "message": "Edytuj",
+        "description": "A button caption that can be used generically by JShelter"
+    },
+    "ButtonRestoreLevel###placeholders###levelName": {
+        "message": "$1",
+        "description": "If in doubt, keep as is ###  ###EXAMPLE### Level name of the level to be restored, for example, Default"
+    },
+    "ShieldOffSlider": {
+        "message": "WYŁĄCZ",
+        "description": "Displayed in sliders that control activation of shields in popup and options, keep the text short to prevent overflow"
+    },
+    "ButtonSave": {
+        "message": "Zapisz",
+        "description": "A button caption that can be used generically by JShelter"
+    },
+    "NBSDetectedMessageWithTarget###placeholders###origin": {
+        "message": "$1",
+        "description": "If in doubt, keep as is ### Domain name or IP address, do not translate ###EXAMPLE### domainname.example.com"
+    },
+    "customLevelAlreadyExistsItWillBeOverridden###placeholders###customName": {
+        "message": "$1",
+        "description": "If in doubt, keep as is ### The level name that is about to be overwritten, do not translate ###EXAMPLE### User provided value, any text"
+    },
+    "jssgroupWASMDescription2###placeholders###littlelies": {
+        "message": "$3",
+        "description": "If in doubt, keep as is ###  ###EXAMPLE### Translation of jssgroupLittleLies"
+    },
+    "fpdBehavior": {
+        "message": "Zachowanie",
+        "description": "A label shown in options during configuaration of the parameters of FPD"
+    },
+    "javascriptShieldDescription": {
+        "message": "<p>$PARAGRAPH1$</p><p>$PARAGRAPH2$</p><ul><li>$REDUCTION$</li><li>$FAKE$</li><li>$HIDE$</li></ul><p>$BLOGS$</p>",
+        "description": "This is the description of JSS shown in options. Please do not modify the template string in the message but translate the paragraphs in the placeholders section. If you find necessary, you can remove or add paragraphs."
+    },
+    "jssgroupGamepads": {
+        "message": "Kontrolery do gier",
+        "description": "gamepads group"
+    },
+    "ButtonSignExpandOneCharacterDown": {
+        "message": "⤵",
+        "description": "A button caption that can be used generically by JShelter, it should contain a single character that intuitively tells the user that by clicking the button, more information will be shown"
+    },
+    "jssgroupWASMDisabled": {
+        "message": "Wyłączono"
+    },
+    "FPDSeverityModerate": {
+        "message": "Umiarkowany",
+        "description": "The level of the number of detected APIs misusable for fingerprinting"
+    },
+    "descriptionLess": {
+        "message": "(mniej…)",
+        "description": "Used for example in the popup in the description text of the currently applied level when JShelter gives user the option to get less information about the level."
+    },
+    "nbsBlocking": {
+        "message": "Blokowanie",
+        "description": "Displayed during NBS configuration, label for a configuration option"
+    },
+    "JSSBuiltinExceptionsChanges": {
+        "message": "Zmiany",
+        "description": "Displayed in expert settings, heading in the table of built-in tweaks"
+    },
+    "FPDSeverityNone": {
+        "message": "Brak",
+        "description": "The level of the number of detected APIs misusable for fingerprinting"
+    },
+    "javascriptShield": {
+        "message": "Ochrona JavaScript",
+        "description": "The name of the JavaScript Shield displayed at multiple places"
+    },
+    "FPDReportDescriptionPara3###placeholders###note2": {
+        "message": "<i>fpd_access_logs</i>",
+        "description": "This string defines a substring of FPDReportDescriptionPara3 ### Please keep as is, do not translate"
+    },
+    "NBSDetectedMessageMultipleTargets###placeholders###origin": {
+        "message": "$1",
+        "description": "If in doubt, keep as is ### Domain name or IP address, do not translate ###EXAMPLE### domainname.example.com"
+    },
+    "ButtonRemove": {
+        "message": "Usuń",
+        "description": "A button caption that can be used generically by JShelter"
+    },
+    "FPDReportDescriptionPara2###placeholders###endtag": {
+        "message": "</span>",
+        "description": "This string defines a substring of FPDReportDescriptionPara2 ### Please keep the tag as is, do not translate"
+    },
+    "FPDSeverityHigh": {
+        "message": "Wysoki",
+        "description": "The level of the number of detected APIs misusable for fingerprinting"
+    },
+    "fpdNotificationMessage###placeholders###domain": {
+        "message": "$3",
+        "description": "If in doubt, keep as is ### The domain of the visited page or IP address (taken from the URL bar) ###EXAMPLE### example.com"
+    },
+    "JSSeditLevelHeading###placeholders###levelName": {
+        "message": "$1",
+        "description": "If in doubt, keep as is ### The level name that is about to be overwritten, do not translate ###EXAMPLE### User provided value, any text"
+    },
+    "jssgroupWASMEnabled": {
+        "message": "Włączono"
+    },
+    "fpdDetection": {
+        "message": "Wykrywanie",
+        "description": "A label shown in options during configuaration of the parameters of FPD"
+    },
+    "jssgroupAsk": {
+        "message": "Pytaj",
+        "description": "Displayed during JSS level tweaking for XHR and possibly more (in the future)"
+    },
+    "NBSDescription": {
+        "message": "<p>$PARAGRAPH1$</p><p>$PARAGRAPH2$</p><p>$PARAGRAPH3$</p>",
+        "description": "This is the description of NBS shown in options. Please do not modify the template string in the message but translate the paragraphs in the placeholders section. If you find necessary, you can remove or add paragraphs."
+    },
+    "formlabelDescription": {
+        "message": "Opis:",
+        "description": "Used in forms whenever a description should be enered (atm new level description)"
+    },
+    "NBSBlockedMessageMultipleTargets###placeholders###count": {
+        "message": "$2",
+        "description": "If in doubt, keep as is ### A positive number, do not translate ###EXAMPLE### 5"
+    },
+    "LevelAndDescription": {
+        "message": "$LEVELNAME$: $LEVELSHORTDESCRIPTION$",
+        "description": "Displayed in options pages in select elements to give the user an idea what level to apply by listing both its name and a short description"
+    },
+    "formlabelName": {
+        "message": "Nazwa:",
+        "description": "Used in forms whenever a name should be enered (atm new level name)"
+    },
+    "JSSBuiltinExceptionsReason": {
+        "message": "Powód",
+        "description": "Displayed in expert settings, heading in the table of built-in tweaks"
+    },
+    "credits": {
+        "message": "Twórcy",
+        "description": "Displayed in options in the navigation bar"
+    }
+}
