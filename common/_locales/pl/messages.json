@@ -442,5 +442,196 @@
     "credits": {
         "message": "Twórcy",
         "description": "Displayed in options in the navigation bar"
+    },
+    "ButtonAddNewLevel": {
+        "message": "Dodaj nowy poziom",
+        "description": "A button caption that can be used generically by JShelter"
+    },
+    "jssgroupHardwareBatteryRemoveDescription": {
+        "message": "Usuń API"
+    },
+    "jssgroupInstalledBrowserPlugins": {
+        "message": "Zainstalowane wtyczki do przeglądarki",
+        "description": "plugins group"
+    },
+    "ButtonRestoreLevel": {
+        "message": "Przywróć poziom $LEVELNAME$",
+        "description": "A button caption that can be used generically by JShelter"
+    },
+    "ButtonDisableForDomain###placeholders###forTheDomain": {
+        "message": "dla domeny",
+        "description": "This string defines a substring of ButtonDisableForDomain ### Please translate"
+    },
+    "jssgroupLocallyRenderedImages": {
+        "message": "Lokalnie renderowane obrazy",
+        "description": "htmlcanvaselement group"
+    },
+    "JShelterOptionsAdvanced": {
+        "message": "Zaawansowane ustawienia JShelter",
+        "description": "Title of the expert options page"
+    },
+    "jssgroupVirtualAndAugmentedRealityDevicesStrictDescription": {
+        "message": "Ukryj wszystkie urządzenia."
+    },
+    "jssgroupPersistentIdentifierOfTheBrowserTabFirefox88###placeholders###browser": {
+        "message": "Firefox 88"
+    },
+    "jssgroupPhysicalLocationGeolocation": {
+        "message": "Fizyczna lokalizacja (geolokalizacja)"
+    },
+    "jssgroupHardwareDescription2###placeholders###apis": {
+        "message": "navigator.deviceMemory i navigator.hardwareConcurrency",
+        "description": "This string defines a substring of jssgroupHardwareDescription2 ### Keep the names of the APIs but translate the punctuation and conjunctions"
+    },
+    "jssgroupSharedArraysBufferStrictDescription": {
+        "message": "Blokuj SharedArrayBuffer"
+    },
+    "jssgroupGamepadsStrictDescription": {
+        "message": "Ukryj wszystkie kontrolery do gier."
+    },
+    "jssgroupInstalledBrowserPluginsStrictDescription": {
+        "message": "Ukryj wszystkie wtyczki."
+    },
+    "jssgroupUserIdleRemoveDescription": {
+        "message": "Usuń API."
+    },
+    "fpdBehaviorFullBlocking": {
+        "message": "Pełne blokowanie",
+        "description": "A label shown in options during configuaration of the parameters of FPD"
+    },
+    "saveAll": {
+        "message": "Zapisz wszystko",
+        "description": "A button caption that can be used generically by JShelter, atm it is displayed in JSS advanced options page"
+    },
+    "jssgroupGraphicCardInformation": {
+        "message": "Informacje o karcie graficznej",
+        "description": "webgl group"
+    },
+    "JShelterOptions": {
+        "message": "Główne ustawienia JShelter",
+        "description": "Title of the main options page"
+    },
+    "issueTracker": {
+        "message": "Śledzenie zgłoszeń",
+        "description": "Displayed in options in the navigation bar"
+    },
+    "externalLinks": {
+        "message": "Linki zewnętrzne",
+        "description": "Displayed in options in the navigation bar"
+    },
+    "jssgroupLocallyRenderedImagesDescription2": {
+        "message": "Funkcje $apis$ zwracają zmodyfikowane dane obrazów.",
+        "description": "Displayed at various places"
+    },
+    "FPDReportDescriptionPara2###placeholders###starttag": {
+        "message": "<span id='unhideAll'>",
+        "description": "This string defines a substring of FPDReportDescriptionPara2 ### Please keep the tag as is, do not translate"
+    },
+    "jssgroupGeolocationLongDistance": {
+        "message": "Duży dystans",
+        "description": "Displayed during level tweaks"
+    },
+    "deleteAll": {
+        "message": "Usuń wszystko",
+        "description": "A button caption that can be used generically by JShelter, atm it is displayed in JSS advanced options page"
+    },
+    "jssgroupLocallyGeneratedAudio": {
+        "message": "Lokalnie generowane audio",
+        "description": "audiobuffer group"
+    },
+    "jssgroupLocallyRenderedImagesDescription3###placeholders###apis": {
+        "message": "CanvasRenderingContext2D.isPointInStroke() i CanvasRenderingContext2D.isPointInPath()",
+        "description": "This string defines a substring of jssgroupLocallyRenderedImagesDescription3 ### Keep the names of the APIs but translate the punctuation and conjunctions"
+    },
+    "defaultLevelSelection": {
+        "message": "Domyślny poziom ($levelName$)",
+        "description": "This text is displayed as the default level in the popup"
+    },
+    "jssgroupUserIdleDetection": {
+        "message": "Wykrywanie bezczynności",
+        "description": "useridle group"
+    },
+    "jSSShieldDetails": {
+        "message": "Szczegóły ochrony JS",
+        "description": "Displayed in options in the navigation bar, try to keep JS shield abbreviated to keep the text short"
+    },
+    "jssgroupWebWorker": {
+        "message": "API WebWorker",
+        "description": "webworker group, keep the name of the API in English"
+    },
+    "JSSaddLevelHeading": {
+        "message": "Dodaj nowy poziom",
+        "description": "Form heading during creation of a new level. You likely want to use the same or very similar value as ButtonAddNewLevel translation string."
+    },
+    "testPage": {
+        "message": "Strona testowa",
+        "description": "Displayed in options in the navigation bar"
+    },
+    "FPDReportShowDetails": {
+        "message": "Pokaż szczegóły",
+        "description": "Button caption"
+    },
+    "FPDReportHideDetails": {
+        "message": "Ukryj szczegóły",
+        "description": "Button caption"
+    },
+    "JSSeditLevelHeading": {
+        "message": "Edytuj poziom $LEVELNAME$",
+        "description": "Heading shown during JSS tweaking (edit level form)"
+    },
+    "advancedOptions": {
+        "message": "Ustawienia zaawansowane",
+        "description": "Displayed in options in the navigation bar"
+    },
+    "sourceCode": {
+        "message": "Kod źródłowy",
+        "description": "Displayed in options in the navigation bar"
+    },
+    "jssgroupNetworkConditionsRemoveDescription": {
+        "message": "Wyłącz API NetworkInformation",
+        "description": "Keep the name of the API in English"
+    },
+    "addToList": {
+        "message": "Dodaj do listy",
+        "description": "A button caption that can be used generically by JShelter, atm it is displayed in JSS advanced options page"
+    },
+    "jssgroupMultimediaPlayback": {
+        "message": "Odtwarzanie multimediów",
+        "description": "playback group"
+    },
+    "ButtonSaveCustomLevel": {
+        "message": "Zapisz własny poziom",
+        "description": "A button caption that can be used generically by JShelter"
+    },
+    "ExampleDomainsText": {
+        "message": "example.com lub en.example.com",
+        "description": "Displayed in text inputs that expect a domain"
+    },
+    "FPDSeverityVeryHigh": {
+        "message": "Bardzo wysoki",
+        "description": "The level of the number of detected APIs misusable for fingerprinting"
+    },
+    "jssgroupHardwareBattery": {
+        "message": "API stanu baterii",
+        "description": "battery group"
+    },
+    "jssgroupNFCRemoveDescription": {
+        "message": "Usuń API"
+    },
+    "FPDReportRefresh": {
+        "message": "Odśwież zgłoszenie",
+        "description": "Button caption"
+    },
+    "mainSettings": {
+        "message": "Główne ustawienia",
+        "description": "Displayed in options in the navigation bar"
+    },
+    "addCustomLevel": {
+        "message": "Dodaj własny poziom",
+        "description": "A button caption, the button creates a custom JSS level."
+    },
+    "fpdBehaviorLimitedBlocking": {
+        "message": "Ograniczone blokowanie",
+        "description": "A label shown in options during configuaration of the parameters of FPD"
     }
 }
