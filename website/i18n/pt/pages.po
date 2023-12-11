@@ -1,6 +1,15 @@
 #
 msgid ""
-msgstr "Content-Type: text/plain; charset=utf-8\n"
+msgstr ""
+"PO-Revision-Date: 2023-12-11 11:44+0000\n"
+"Last-Translator: Ricardo Lafuente <r@manufacturaindependente.org>\n"
+"Language-Team: Portuguese <https://hosted.weblate.org/projects/jshelter/"
+"website/pt/>\n"
+"Language: pt\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 5.3-dev\n"
+"Content-Transfer-Encoding: 8bit\n"
 
 #: ../content/pages/build.md:block 1 (paragraph)
 msgid "Title: Building from scratch"
@@ -14,6 +23,7 @@ msgstr ""
 msgid ""
 "Go to the project repository: <https://pagure.io/JShelter/webextension>."
 msgstr ""
+"Ver o repositório do projeto: <https://pagure.io/JShelter/webextension>."
 
 #: ../content/pages/build.md:block 3 (ordered list)
 msgid "Download the desired branch, e.g. as zip archive."
