@@ -633,5 +633,141 @@
     "fpdBehaviorLimitedBlocking": {
         "message": "Ograniczone blokowanie",
         "description": "A label shown in options during configuaration of the parameters of FPD"
+    },
+    "JSSL1Name": {
+        "message": "Wyłącz ochronę przed fingerprintingiem",
+        "description": "The name of JSS L1 that is used at various places in the UI"
+    },
+    "ManageWhitelist": {
+        "message": "Zarządzaj listą wyjątków ⤵",
+        "description": "A button caption that can be used generically by JShelter, e.g. to fine-tune NBS and FPD; Please indicate that the list would appear below (the arrow at the end)."
+    },
+    "jssgroupXMLHttpRequestRequests": {
+        "message": "Przesyłanie danych XMLHttpRequest (XHR)",
+        "description": "Keep the name of the API in English"
+    },
+    "jssgroupMultimediaPlaybackStrictDescription": {
+        "message": "Zgłaszaj wszystkie kodeki i mechanizmy szyfrowania jako niewspierane."
+    },
+    "jssgroupXMLHttpRequestRequestsBlockDescription": {
+        "message": "Blokuj wszystkie zapytania XHR",
+        "description": "Keep the name of the API in English"
+    },
+    "NBSBlockedHost": {
+        "message": "Wszystkie przyszłe zapytania HTTP z $HOST$ zostaną zablokowane.",
+        "description": "The message shown in Chromium-based browsers when NBS starts blocking a host."
+    },
+    "jssgroupSharedArraysBuffer": {
+        "message": "API SharedArrayBuffer",
+        "description": "shared_array group"
+    },
+    "jssgroupLocallyRenderedImagesDescription2###placeholders###apis": {
+        "message": "canvas.toDataURL(), canvas.toBlob(), CanvasRenderingContext2D.getImageData(), OffscreenCanvas.convertToBlob() i WebGLRenderingContext.readPixels",
+        "description": "This string defines a substring of jssgroupLocallyRenderedImagesDescription2 ### Keep the names of the APIs but translate the punctuation and conjunctions"
+    },
+    "jssgroupWASMEnabledDescription": {
+        "message": "Twórz małe zakłócenia w WebAssembly."
+    },
+    "nbsBlockingOnDescription": {
+        "message": "Włączono blokowanie zapytań.",
+        "description": "Displayed during NBS configuration, further explanation of the selected configuration level"
+    },
+    "NBSNotificationsOffDescription": {
+        "message": "Wyłączono blokowanie powiadomień.",
+        "description": "Displayed in NBS options, notifications about blocked requests are globally disabled"
+    },
+    "javaScriptShieldPerWebsiteConfiguration": {
+        "message": "Ustawienia ochrony JavaScript dla poszczególnych stron",
+        "description": "Displayed in JSS advanced options page"
+    },
+    "jssgroupConnectedCamerasAndMicrophonesStrictDescription": {
+        "message": "Zwraca pustą listę urządzeń."
+    },
+    "fpdNotificationsOffDescription": {
+        "message": "Wyłączono wykrywanie/blokowanie powiadomień.",
+        "description": "Text shown in options during configuaration of the parameters of FPD"
+    },
+    "NBSDetectedHost": {
+        "message": "Aby zablokować żądania HTTP z $HOST$ włącz blokowanie.",
+        "description": "The message shown in Chromium-based browsers when NBS detects a suspicious host."
+    },
+    "jssgroupArrays": {
+        "message": "API ArrayBuffer",
+        "description": "arrays group"
+    },
+    "jssgroupXMLHttpRequestRequestsAskDescription": {
+        "message": "Zapytaj przed wykonaniem zapytania XHR",
+        "description": "Keep the name of the API in English"
+    },
+    "ExpertUndoConfiguration": {
+        "message": "Cofnij (przywraca poprzednie ustawienia)",
+        "description": "Displayed in expert settings, button that restores the configuration to the previous (back button)"
+    },
+    "jssgroupUnreliableTransfersToServerBeaconsDescription3": {
+        "message": "Zapobiegaj wysyłaniu danych przez API Beacon.",
+        "description": "Keep the name of the API"
+    },
+    "setJavaScriptShieldForWebsite": {
+        "message": "Ustaw ochronę JavaScript dla strony:",
+        "description": "Displayed in JSS advanced options page"
+    },
+    "NBSNotificationsOnDescription": {
+        "message": "Włączono blokowanie powiadomień.",
+        "description": "Displayed in NBS options, notifications about blocked requests are globally enabled"
+    },
+    "HideWhitelist": {
+        "message": "Ukryj listę wyjątków ⤵",
+        "description": "A button caption that can be used generically by JShelter, e.g. to fine-tune NBS and FPD; Please indicate that the list is located below (the arrow at the end)."
+    },
+    "fpdDetectionDefaultDescription": {
+        "message": "Zalecane ustawienia dla większości użytkowników.",
+        "description": "Text shown in options during configuaration of the parameters of FPD"
+    },
+    "JSSL0Name": {
+        "message": "Wyłącz ochronę JavaScript",
+        "description": "The name of JSS L0 that is used at various places in the UI"
+    },
+    "jssgroupXMLHttpRequestRequestsDescription2###placeholders###apis": {
+        "message": "API Fetch, SSE, WebRTC i WebSockets",
+        "description": "This string defines a substring of jssgroupXMLHttpRequestRequestsDescription2 ### Keep the names of the APIs but translate the punctuation and conjunctions"
+    },
+    "jssgroupVirtualAndAugmentedRealityDevices": {
+        "message": "Urządzenia wirtualnej i rozszerzonej rzeczywistości",
+        "description": "vr group (also includes XR API)"
+    },
+    "ButtonEnableForSelectedDomains###placeholders###forTheDomain": {
+        "message": "dla wybranych domen",
+        "description": "This string defines a substring of ButtonEnableForSelectedDomains ### Please translate"
+    },
+    "jssgroupTimeHighDescription": {
+        "message": "Losuj cyfry dziesiętne z szumem (1.451)",
+        "description": "Explains the protection to the user"
+    },
+    "JSSBuiltinExceptions": {
+        "message": "Wbudowane ustawienia ochrony JavaScript",
+        "description": "Displayed in expert settings, heading for the table of built-in tweaks"
+    },
+    "ExpertLoadCurrentlyStoredConfiguration": {
+        "message": "Załaduj obecnie przechowywaną konfigurację",
+        "description": "Displayed in expert settings, button that loads current configuration to the textarea"
+    },
+    "jssgroupLocallyGeneratedAudioDescription2": {
+        "message": "Funkcje $apis$ zwracają zmienione dane."
+    },
+    "fpdNotificationsOnDescription": {
+        "message": "Włączono wykrywanie/blokowanie powiadomień.",
+        "description": "Text shown in options during configuaration of the parameters of FPD"
+    },
+    "jssgroupWebWorkerDescription": {
+        "message": "Ochrona przed wykorzystywaniem WebWorker",
+        "description": "Keep the name of the API in English"
+    },
+    "fpdNotificationMessage": {
+        "message": "$MESSAGE$\n\nStrona: $PAGETITLE$\nHost: $DOMAIN$",
+        "description": "Constructs the full message for the notification when FPD detects suspicious activity"
+    },
+    "nbsBlockingOffDescription": {
+        "message": "Wyłączono blokowanie zapytań.",
+        "description": "Displayed during NBS configuration, further explanation of the selected configuration level"
     }
 }
