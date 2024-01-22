@@ -6,10 +6,10 @@ msgstr ""
 "Language-Team: Portuguese <https://hosted.weblate.org/projects/jshelter/"
 "website/pt/>\n"
 "Language: pt\n"
-"Content-Type: text/plain; charset=utf-8\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
 "X-Generator: Weblate 5.3-dev\n"
-"Content-Transfer-Encoding: 8bit\n"
 
 #: ../content/pages/build.md:block 1 (paragraph)
 msgid "Title: Building from scratch"
@@ -54,8 +54,8 @@ msgstr ""
 
 #: ../content/pages/build.md:block 3 (ordered list)
 msgid ""
-"[Firefox](https://developer.mozilla.org/en-US/docs/Mozilla/Add-"
-"ons/WebExtensions/Your_first_WebExtension#installing)"
+"[Firefox](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/"
+"WebExtensions/Your_first_WebExtension#installing)"
 msgstr ""
 
 #: ../content/pages/build.md:block 3 (ordered list)
@@ -100,8 +100,8 @@ msgstr ""
 
 #: ../content/pages/build.md:block 5 (ordered list)
 msgid ""
-"Install Windows Subsystem for Linux (WSL): <https://docs.microsoft.com/en-"
-"us/windows/wsl/install-win10>."
+"Install Windows Subsystem for Linux (WSL): <https://docs.microsoft.com/en-us/"
+"windows/wsl/install-win10>."
 msgstr ""
 
 #: ../content/pages/build.md:block 5 (ordered list)
@@ -114,8 +114,8 @@ msgstr ""
 
 #: ../content/pages/build.md:block 5 (ordered list)
 msgid ""
-"Note that EOL in `fix_manifest.sh` must be set to `LF` (you can use the tool"
-" `dos2unix` in WSL to convert `CR LF` to `LF`)."
+"Note that EOL in `fix_manifest.sh` must be set to `LF` (you can use the tool "
+"`dos2unix` in WSL to convert `CR LF` to `LF`)."
 msgstr ""
 
 #: ../content/pages/build.md:block 5 (ordered list)
@@ -192,8 +192,8 @@ msgstr ""
 
 #: ../content/pages/coding-style.md:block 10 (unordered list)
 msgid ""
-"Atomic commits are useful, see [this "
-"page](https://www.freshconsulting.com/atomic-commits/) for help."
+"Atomic commits are useful, see [this page](https://www.freshconsulting.com/"
+"atomic-commits/) for help."
 msgstr ""
 
 #: ../content/pages/coding-style.md:block 10 (unordered list)
@@ -206,8 +206,8 @@ msgstr ""
 
 #: ../content/pages/coding-style.md:block 10 (unordered list)
 msgid ""
-"Provide meaningful commit messages. For help, see points 1, 2 and 7 of [this"
-" guide](https://chris.beams.io/posts/git-commit/)"
+"Provide meaningful commit messages. For help, see points 1, 2 and 7 of [this "
+"guide](https://chris.beams.io/posts/git-commit/)"
 msgstr ""
 
 #: ../content/pages/coding-style.md:block 10 (unordered list)
@@ -247,14 +247,14 @@ msgstr ""
 #: ../content/pages/credits.md:block 4 (paragraph)
 msgid ""
 "**[Libor Polčák](https://www.fit.vutbr.cz/~polcak)** was behind an idea to "
-"implement a webextension that works as a firewall for JavaScript APIs. He is"
-" the current main maintainer. He received support for this project through "
+"implement a webextension that works as a firewall for JavaScript APIs. He is "
+"the current main maintainer. He received support for this project through "
 "the <a href=\"https://nlnet.nl/project/JSRestrictor/\">JavaScript "
 "Restrictor</a> project of NGI0 PET Fund, a fund established by NLnet with "
 "financial support from the European Commission's Next Generation Internet "
 "programme, under the aegis of DG Communications Networks, Content and "
-"Technology under grant agreement No 825310. He supervised/supervises diploma"
-" theses that improve the web extension."
+"Technology under grant agreement No 825310. He supervised/supervises diploma "
+"theses that improve the web extension."
 msgstr ""
 
 #: ../content/pages/credits.md:block 5 (paragraph)
@@ -267,19 +267,17 @@ msgstr ""
 
 #: ../content/pages/credits.md:block 6 (paragraph)
 msgid ""
-"**Zbyněk Červinka** developed a [proof-of-concept "
-"version](https://github.com/cervinka-zbynek/masters-thesis) of this "
-"extension as a part of his [master's "
-"thesis](https://www.fit.vut.cz/study/thesis/21274/) (in Czech)."
+"**Zbyněk Červinka** developed a [proof-of-concept version](https://github."
+"com/cervinka-zbynek/masters-thesis) of this extension as a part of his "
+"[master's thesis](https://www.fit.vut.cz/study/thesis/21274/) (in Czech)."
 msgstr ""
 
 #: ../content/pages/credits.md:block 7 (paragraph)
 msgid ""
-"**Martin Timko** developed first public versions upto "
-"[0.2.1](https://pagure.io/JShelter/webextension/archive/0.2.1/webextension-0.2.1.zip)"
-" as a part of his [master's "
-"thesis](https://www.fit.vut.cz/study/thesis/21824/). He also ported the "
-"extension to Chrome and Opera."
+"**Martin Timko** developed first public versions upto [0.2.1](https://pagure."
+"io/JShelter/webextension/archive/0.2.1/webextension-0.2.1.zip) as a part of "
+"his [master's thesis](https://www.fit.vut.cz/study/thesis/21824/). He also "
+"ported the extension to Chrome and Opera."
 msgstr ""
 
 #: ../content/pages/credits.md:block 8 (paragraph)
@@ -298,17 +296,16 @@ msgstr ""
 
 #: ../content/pages/credits.md:block 10 (paragraph)
 msgid ""
-"**Pater Horňák** ported functionality from [Chrome "
-"Zero](https://github.com/IAIK/ChromeZero) as a part of his [bachelor "
-"thesis](https://www.fit.vut.cz/study/thesis/22374/). He also provided "
-"several small fixes to the code base."
+"**Pater Horňák** ported functionality from [Chrome Zero](https://github.com/"
+"IAIK/ChromeZero) as a part of his [bachelor thesis](https://www.fit.vut.cz/"
+"study/thesis/22374/). He also provided several small fixes to the code base."
 msgstr ""
 
 #: ../content/pages/credits.md:block 11 (paragraph)
 msgid ""
 "**Matúš Švancár** ported Farbling anti-fingerprinting measures from the "
-"Brave browser as a part of his [master's "
-"thesis](https://www.fit.vut.cz/study/thesis/23310/)."
+"Brave browser as a part of his [master's thesis](https://www.fit.vut.cz/"
+"study/thesis/23310/)."
 msgstr ""
 
 #: ../content/pages/credits.md:block 12 (paragraph)
@@ -341,25 +338,24 @@ msgstr ""
 #: ../content/pages/credits.md:block 17 (paragraph)
 msgid ""
 "The development of this extension is influenced by the paper [JavaScript "
-"Zero: Real JavaScript and Zero Side-Channel "
-"Attacks](https://graz.pure.elsevier.com/de/publications/javascript-zero-"
-"real-javascript-and-zero-side-channel-attacks). It appeared during the work "
-"of Zbyněk Červinka and provided basically the same approach to restrict APIs"
-" as was at the time developed by Zbyněk Červinka."
+"Zero: Real JavaScript and Zero Side-Channel Attacks](https://graz.pure."
+"elsevier.com/de/publications/javascript-zero-real-javascript-and-zero-side-"
+"channel-attacks). It appeared during the work of Zbyněk Červinka and "
+"provided basically the same approach to restrict APIs as was at the time "
+"developed by Zbyněk Červinka."
 msgstr ""
 
 #: ../content/pages/credits.md:block 18 (paragraph)
 msgid ""
-"The [Force Point "
-"report](https://www.forcepoint.com/sites/default/files/resources/files/report-"
-"attacking-internal-network-en_0.pdf) was a key inspiration for the "
-"development of the Network Boundary Shield."
+"The [Force Point report](https://www.forcepoint.com/sites/default/files/"
+"resources/files/report-attacking-internal-network-en_0.pdf) was a key "
+"inspiration for the development of the Network Boundary Shield."
 msgstr ""
 
 #: ../content/pages/credits.md:block 19 (paragraph)
 msgid ""
-"Some of the fingerprinting counter-measures are inspired by [Farbling of the"
-" Brave browser](blogarticles/farbling.md)."
+"Some of the fingerprinting counter-measures are inspired by [Farbling of the "
+"Brave browser](blogarticles/farbling.md)."
 msgstr ""
 
 #: ../content/pages/credits.md:block 20 (header)
@@ -384,15 +380,15 @@ msgstr ""
 
 #: ../content/pages/credits.md:block 22 (unordered list)
 msgid ""
-"[Typed array "
-"polyfill](https://github.com/inexorabletash/polyfill/blob/master/typedarray.js),"
-" Copyright (c) 2010, Linden Research, Inc., Copyright (c) 2014, Joshua Bell"
+"[Typed array polyfill](https://github.com/inexorabletash/polyfill/blob/"
+"master/typedarray.js), Copyright (c) 2010, Linden Research, Inc., Copyright "
+"(c) 2014, Joshua Bell"
 msgstr ""
 
 #: ../content/pages/credits.md:block 22 (unordered list)
 msgid ""
-"[PRNG Alea](https://github.com/nquinlan/better-random-numbers-for-"
-"javascript-mirror) by (C) 2010 Johannes Baagøe"
+"[PRNG Alea](https://github.com/nquinlan/better-random-numbers-for-javascript-"
+"mirror) by (C) 2010 Johannes Baagøe"
 msgstr ""
 
 #: ../content/pages/credits.md:block 22 (unordered list)
@@ -400,122 +396,120 @@ msgid "[JS-sha256](https://github.com/emn178/js-sha256) by (C) Chen, Yi-Cyuan"
 msgstr ""
 
 #: ../content/pages/faq.md:block 1 (paragraph)
-msgid "Title: Frequently Asked Questions Slug: faq [TOC]"
-msgstr ""
-
-#: ../content/pages/faq.md:block 2 (header)
-msgid "Project information"
+msgid "Title: Frequently Asked Questions"
 msgstr ""
 
 #: ../content/pages/faq.md:block 3 (header)
+msgid "Project information"
+msgstr ""
+
+#: ../content/pages/faq.md:block 4 (header)
 msgid "How can I get active and participate?"
 msgstr ""
 
-#: ../content/pages/faq.md:block 4 (paragraph)
+#: ../content/pages/faq.md:block 5 (paragraph)
 msgid ""
 "Start using JShelter and tell your friends. You can fill an issue on our "
-"[bug tracker](https://pagure.io/JShelter/webextension/issues) "
-"([alternative](https://github.com/polcak/jsrestrictor/issues)) or pick up an"
-" issue and start working on JShelter. You can track the development in our "
-"[repository](https://pagure.io/JShelter/webextension) "
-"([alternative](https://github.com/polcak/jsrestrictor)). Please let us know "
-"before you start implementing, preferably directly in the issue. You can "
-"contact us by [e-mail](mailto:jshelter@gnu.org) to privately report issues "
-"or if you do not have a forge account. Join our [mailing "
-"list](https://lists.nongnu.org/archive/html/js-shield/) to follow updates "
-"and join in our discussions."
+"[bug tracker](https://pagure.io/JShelter/webextension/issues) ([alternative]"
+"(https://github.com/polcak/jsrestrictor/issues)) or pick up an issue and "
+"start working on JShelter. You can track the development in our [repository]"
+"(https://pagure.io/JShelter/webextension) ([alternative](https://github.com/"
+"polcak/jsrestrictor)). Please let us know before you start implementing, "
+"preferably directly in the issue. You can contact us by [e-mail](mailto:"
+"jshelter@gnu.org) to privately report issues or if you do not have a forge "
+"account. Join our [mailing list](https://lists.nongnu.org/archive/html/js-"
+"shield/) to follow updates and join in our discussions."
 msgstr ""
 
-#: ../content/pages/faq.md:block 5 (header)
+#: ../content/pages/faq.md:block 6 (header)
 msgid "Can I translate the extension to a new language?"
 msgstr ""
 
-#: ../content/pages/faq.md:block 6 (paragraph)
+#: ../content/pages/faq.md:block 7 (paragraph)
 msgid ""
-"Yes. Please see [instructions](/i18n/), go to "
-"[Weblate](https://hosted.weblate.org/projects/jshelter/), or translate the "
-"extension in the JSON files. If you want to start translating a new "
-"language, let us know. For example, you can open an issue in the [issue "
-"tracker](https://pagure.io/JShelter/webextension/issues) or send us "
-"[e-mail](mailto:jshelter@gnu.org). If you are in doubt about how to "
-"translate a string or do not understand its meaning, let us know in an "
-"[issue](https://pagure.io/JShelter/webextension/issues) or send us "
-"[e-mail](mailto:jshelter@gnu.org)."
+"Yes. Please see [instructions](/i18n/), go to [Weblate](https://hosted."
+"weblate.org/projects/jshelter/), or translate the extension in the JSON "
+"files. If you want to start translating a new language, let us know. For "
+"example, you can open an issue in the [issue tracker](https://pagure.io/"
+"JShelter/webextension/issues) or send us [e-mail](mailto:jshelter@gnu.org). "
+"If you are in doubt about how to translate a string or do not understand its "
+"meaning, let us know in an [issue](https://pagure.io/JShelter/webextension/"
+"issues) or send us [e-mail](mailto:jshelter@gnu.org)."
 msgstr ""
 
-#: ../content/pages/faq.md:block 7 (header)
+#: ../content/pages/faq.md:block 8 (header)
 msgid ""
 "What is the current JShelter status? Is it ready, or is it still a work in "
 "progress?"
 msgstr ""
 
-#: ../content/pages/faq.md:block 8 (paragraph)
+#: ../content/pages/faq.md:block 9 (paragraph)
 msgid ""
-"We think that JShelter is ready to be used for everyday browsing. We believe"
-" that JShelter in the current state fulfills the goal of giving you control "
+"We think that JShelter is ready to be used for everyday browsing. We believe "
+"that JShelter in the current state fulfills the goal of giving you control "
 "over your browser and the APIs available for the web page."
 msgstr ""
 
-#: ../content/pages/faq.md:block 9 (paragraph)
+#: ../content/pages/faq.md:block 10 (paragraph)
 msgid ""
-"We believe that the `Recommended` level changes your fingerprint, so typical"
-" fingerprinting scripts will fail to correlate your cross-origin activities "
-"and activities on the same origin during different browser sessions. See the"
-" [threat model](/threatmodel/), the questions in the [browser fingerprinting"
-" section](#browser-fingerprinting), and [the section on interaction with "
+"We believe that the `Recommended` level changes your fingerprint, so typical "
+"fingerprinting scripts will fail to correlate your cross-origin activities "
+"and activities on the same origin during different browser sessions. See the "
+"[threat model](/threatmodel/), the questions in the [browser fingerprinting "
+"section](#browser-fingerprinting), and [the section on interaction with "
 "other tools](#interactions-between-jshelter-and-other-similar-tools) for "
 "possible caveats."
 msgstr ""
 
-#: ../content/pages/faq.md:block 10 (paragraph)
+#: ../content/pages/faq.md:block 11 (paragraph)
 msgid ""
 "Test your browser on common fingerprinting testers. Then, use the `Strict` "
 "level and test again to see that it considerably lowers the information "
 "about your computer:"
 msgstr ""
 
-#: ../content/pages/faq.md:block 11 (unordered list)
+#: ../content/pages/faq.md:block 12 (unordered list)
 msgid "[EFF Cover your tracks](https://coveryourtracks.eff.org/)"
 msgstr ""
 
-#: ../content/pages/faq.md:block 11 (unordered list)
+#: ../content/pages/faq.md:block 12 (unordered list)
 msgid "[Am I unique?](https://amiunique.org/)"
 msgstr ""
 
-#: ../content/pages/faq.md:block 11 (unordered list)
+#: ../content/pages/faq.md:block 12 (unordered list)
 msgid "[Audio and font fingerprinting](https://audiofingerprint.openwpm.com/)"
 msgstr ""
 
-#: ../content/pages/faq.md:block 11 (unordered list)
+#: ../content/pages/faq.md:block 12 (unordered list)
 msgid "[Device info](https://www.deviceinfo.me/)"
 msgstr ""
 
-#: ../content/pages/faq.md:block 11 (unordered list)
+#: ../content/pages/faq.md:block 12 (unordered list)
 msgid "[Bromite](https://www.bromite.org/detect)"
 msgstr ""
 
-#: ../content/pages/faq.md:block 11 (unordered list)
+#: ../content/pages/faq.md:block 12 (unordered list)
 msgid "[Browser leaks](https://browserleaks.com/)"
 msgstr ""
 
-#: ../content/pages/faq.md:block 11 (unordered list)
+#: ../content/pages/faq.md:block 12 (unordered list)
 msgid ""
 "[JShelter test page](https://polcak.github.io/jsrestrictor/test/test.html)"
 msgstr ""
 
-#: ../content/pages/faq.md:block 12 (paragraph)
+#: ../content/pages/faq.md:block 13 (paragraph)
 msgid ""
-"At the same time, we are aware of several JShelter [bugs and "
-"issues](https://pagure.io/JShelter/webextension/issues/). We are working on "
-"making JShelter bug-free. We do not want to break benign pages. Fixing some "
-"issues takes time. Other issues need balancing between several options. "
-"JShelter is meant to be used with (ad)blockers like [uBlock "
-"Origin](https://github.com/gorhill/uBlock#ublock-origin). Using a blocker "
-"will make your online activities considerably safer. At the same time, it "
-"will make JShelter break fewer sites."
+"At the same time, we are aware of several JShelter [bugs and issues](https://"
+"pagure.io/JShelter/webextension/issues/). We are working on making JShelter "
+"bug-free. We do not want to break benign pages. Fixing some issues takes "
+"time. Other issues need balancing between several options. JShelter is meant "
+"to be used with (ad)blockers like [uBlock Origin](https://github.com/gorhill/"
+"uBlock#ublock-origin). Using a blocker will make your online activities "
+"considerably safer. At the same time, it will make JShelter break fewer "
+"sites."
 msgstr ""
 
-#: ../content/pages/faq.md:block 13 (paragraph)
+#: ../content/pages/faq.md:block 14 (paragraph)
 msgid ""
 "Right now, JShelter will need more interaction from you than we would "
 "prefer. Some protection needs improvements. Some functionality needs to be "
@@ -525,120 +519,119 @@ msgid ""
 "Otherwise, try [other options](/fingerprinting/)."
 msgstr ""
 
-#: ../content/pages/faq.md:block 14 (header)
+#: ../content/pages/faq.md:block 15 (header)
 msgid "What is the best source of information about JShelter?"
 msgstr ""
 
-#: ../content/pages/faq.md:block 15 (paragraph)
+#: ../content/pages/faq.md:block 16 (paragraph)
 msgid ""
-"The best sources for JShelter information can be found on [our "
-"website](https://jshelter.org/) and our "
-"[paper](https://arxiv.org/abs/2204.01392)."
+"The best sources for JShelter information can be found on [our website]"
+"(https://jshelter.org/) and our [paper](https://arxiv.org/abs/2204.01392)."
 msgstr ""
 
-#: ../content/pages/faq.md:block 16 (header)
+#: ../content/pages/faq.md:block 17 (header)
 msgid "What is the threat model?"
 msgstr ""
 
-#: ../content/pages/faq.md:block 17 (paragraph)
+#: ../content/pages/faq.md:block 18 (paragraph)
 msgid ""
 "We created a [dedicated page describing the threat model](/threatmodel/) of "
 "JShelter. You should read the page before you install the extension. Make "
 "sure that JShelter aligns with the threats you see on the web."
 msgstr ""
 
-#: ../content/pages/faq.md:block 18 (header)
+#: ../content/pages/faq.md:block 19 (header)
 msgid "JShelter broke a page, what should I do?"
-msgstr ""
-
-#: ../content/pages/faq.md:block 19 (paragraph)
-msgid ""
-"This happens from time to time. We want to eliminate such pages, but "
-"[JShelter is not there yet](#what-is-the-current-jshelter-status-is-it-"
-"ready-or-is-it-still-a-work-in-progress)."
 msgstr ""
 
 #: ../content/pages/faq.md:block 20 (paragraph)
 msgid ""
-"Your page might be broken because [Network Boundary Shield](/nbs/) (NBS) or "
-"[fingerprint Detector](/fpd/) (FPD) detected a problem. You should have seen"
-" a notification in such cases unless you turned notifications off. We do not"
-" recommend turning notifications off (see [the questions on "
-"notifications](#why-do-i-see-so-many-notifications-from-jshelter)). Whenever"
-" NBS or FPD detect a possible problem on the site, it is up to you to decide"
-" if you believe the owner of the visited page or are tempted to view the "
-"content so much that you turn the protection off."
+"This happens from time to time. We want to eliminate such pages, but "
+"[JShelter is not there yet](#what-is-the-current-jshelter-status-is-it-ready-"
+"or-is-it-still-a-work-in-progress)."
 msgstr ""
 
-#: ../content/pages/faq.md:block 21 (header)
+#: ../content/pages/faq.md:block 21 (paragraph)
+msgid ""
+"Your page might be broken because [Network Boundary Shield](/nbs/) (NBS) or "
+"[fingerprint Detector](/fpd/) (FPD) detected a problem. You should have seen "
+"a notification in such cases unless you turned notifications off. We do not "
+"recommend turning notifications off (see [the questions on notifications]"
+"(#why-do-i-see-so-many-notifications-from-jshelter)). Whenever NBS or FPD "
+"detect a possible problem on the site, it is up to you to decide if you "
+"believe the owner of the visited page or are tempted to view the content so "
+"much that you turn the protection off."
+msgstr ""
+
+#: ../content/pages/faq.md:block 22 (header)
 msgid "Fingerprint Detector (FPD)"
 msgstr ""
 
-#: ../content/pages/faq.md:block 22 (paragraph)
-msgid "If you see a notification like:"
-msgstr ""
-
 #: ../content/pages/faq.md:block 23 (paragraph)
-msgid ""
-"![Fingerprint Detector "
-"notification]({attach}/images/fpdetection/notifications.png)"
+msgid "If you see a notification like:"
 msgstr ""
 
 #: ../content/pages/faq.md:block 24 (paragraph)
 msgid ""
+"![Fingerprint Detector notification]({attach}/images/fpdetection/"
+"notifications.png)"
+msgstr ""
+
+#: ../content/pages/faq.md:block 25 (paragraph)
+msgid ""
 "In this case, FPD evaluated that the page tries to fingerprint you. FPD can "
-"be optionally configured to prevent uploading the fingerprint to the server."
-" In that case, FPD blocks all further requests of the visited page and "
+"be optionally configured to prevent uploading the fingerprint to the server. "
+"In that case, FPD blocks all further requests of the visited page and "
 "removes the storages available to the page. Some web pages employ browser "
 "fingerprinting for security purposes. You might want to allow the page to "
 "fingerprint you in such a case. Open the popup by clicking on the JShelter "
 "logo badge icon and turn off the FPD for the visited site."
 msgstr ""
 
-#: ../content/pages/faq.md:block 25 (paragraph)
+#: ../content/pages/faq.md:block 26 (paragraph)
 msgid "![Turn FPD off](/images/faq/fpd_off.png)"
 msgstr ""
 
-#: ../content/pages/faq.md:block 26 (paragraph)
+#: ../content/pages/faq.md:block 27 (paragraph)
 msgid ""
 "The depicted setting will turn FPD off for all pages of the visited origin. "
 "If you want to disable FPD for all pages, change the `Global settings`."
 msgstr ""
 
-#: ../content/pages/faq.md:block 27 (header)
+#: ../content/pages/faq.md:block 28 (header)
 msgid "Network Boundary Shield (NBS)"
-msgstr ""
-
-#: ../content/pages/faq.md:block 29 (paragraph)
-msgid ""
-"![JShelter blocks the scan]({attach}/images/portscan-2_request_blocked.png)"
 msgstr ""
 
 #: ../content/pages/faq.md:block 30 (paragraph)
 msgid ""
-"Then, it was NBS that blocked some requests. Rarely can some pages be broken"
-" because they require interaction between the public Internet and the local "
+"![JShelter blocks the scan]({attach}/images/portscan-2_request_blocked.png)"
+msgstr ""
+
+#: ../content/pages/faq.md:block 31 (paragraph)
+msgid ""
+"Then, it was NBS that blocked some requests. Rarely can some pages be broken "
+"because they require interaction between the public Internet and the local "
 "network. For example, the Network Boundary Shield might break some intranet "
 "information systems. JShelter users also reported an increased number of "
 "false positives when using DNS-based filtering programs. If you use one, "
 "make sure that DNS returns 0.0.0.0 for the blocked domains."
 msgstr ""
 
-#: ../content/pages/faq.md:block 31 (paragraph)
+#: ../content/pages/faq.md:block 32 (paragraph)
 msgid "![Turn NBS off](/images/faq/nbs_off.png)"
 msgstr ""
 
-#: ../content/pages/faq.md:block 32 (paragraph)
+#: ../content/pages/faq.md:block 33 (paragraph)
 msgid ""
 "The depicted setting will turn NBS off for all pages of the visited origin. "
 "If you want to disable NBS for all pages, change the `Global settings`."
 msgstr ""
 
-#: ../content/pages/faq.md:block 33 (header)
+#: ../content/pages/faq.md:block 34 (header)
 msgid "JavaScript Shield (JSS)"
 msgstr ""
 
-#: ../content/pages/faq.md:block 34 (paragraph)
+#: ../content/pages/faq.md:block 35 (paragraph)
 msgid ""
 "If you have not seen any notifications (and didn't disable notifications "
 "manually), it is JavaScript Shield (JSS) that might have broken the page. "
@@ -648,59 +641,59 @@ msgid ""
 "tweaks that might solve your problem."
 msgstr ""
 
-#: ../content/pages/faq.md:block 35 (paragraph)
+#: ../content/pages/faq.md:block 36 (paragraph)
 msgid "In other cases, depending on your courage, try:"
 msgstr ""
 
-#: ../content/pages/faq.md:block 36 (header)
+#: ../content/pages/faq.md:block 37 (header)
 msgid "Disable JSS for this domain"
 msgstr ""
 
-#: ../content/pages/faq.md:block 37 (paragraph)
+#: ../content/pages/faq.md:block 38 (paragraph)
 msgid ""
 "You can disable JSS for all pages on the visited domain by turning JSS off:"
 msgstr ""
 
-#: ../content/pages/faq.md:block 38 (paragraph)
+#: ../content/pages/faq.md:block 39 (paragraph)
 msgid "![Turn JSS off](/images/faq/jss_off.png)"
 msgstr ""
 
-#: ../content/pages/faq.md:block 40 (paragraph)
+#: ../content/pages/faq.md:block 41 (paragraph)
 msgid "Advanced users can change JSS level:"
 msgstr ""
 
-#: ../content/pages/faq.md:block 41 (ordered list)
+#: ../content/pages/faq.md:block 42 (ordered list)
 msgid ""
 "Spoofing API call results takes some resources. If you see that the page "
 "does not try to fingerprint you, you might want to disable all "
 "fingerprinting protection."
 msgstr ""
 
-#: ../content/pages/faq.md:block 41 (ordered list)
+#: ../content/pages/faq.md:block 42 (ordered list)
 msgid "Click the `Modify` button next to the JavaScript Shield label."
 msgstr ""
 
-#: ../content/pages/faq.md:block 41 (ordered list)
+#: ../content/pages/faq.md:block 42 (ordered list)
 msgid ""
 "Select `Turn fingerprinting protection off level`. This will keep security-"
 "related [wrappers](#what-is-a-wrapper), but all fingerprinting protection "
 "will be disabled."
 msgstr ""
 
-#: ../content/pages/faq.md:block 42 (paragraph)
+#: ../content/pages/faq.md:block 43 (paragraph)
 msgid "![Turn JSS fingerprinting protection off](/images/faq/jss_low.png)"
 msgstr ""
 
-#: ../content/pages/faq.md:block 43 (paragraph)
+#: ../content/pages/faq.md:block 44 (paragraph)
 msgid ""
 "You can create your own JSS protection levels on the `Global settings` page."
 msgstr ""
 
-#: ../content/pages/faq.md:block 44 (header)
+#: ../content/pages/faq.md:block 45 (header)
 msgid "Tweak JSS for this domain"
 msgstr ""
 
-#: ../content/pages/faq.md:block 45 (paragraph)
+#: ../content/pages/faq.md:block 46 (paragraph)
 msgid ""
 "Sometimes you will want to tweak JSS a little bit. For example, you "
 "generally do not need audio. Still, you might want to make a call on some "
@@ -710,93 +703,93 @@ msgid ""
 "protection level."
 msgstr ""
 
-#: ../content/pages/faq.md:block 46 (ordered list)
+#: ../content/pages/faq.md:block 47 (ordered list)
 msgid "Click the `Detail tweaks of JS Shield for this site` button."
 msgstr ""
 
-#: ../content/pages/faq.md:block 47 (paragraph)
+#: ../content/pages/faq.md:block 48 (paragraph)
 msgid "![Go to tweaking JSS mode](/images/faq/jss_tweak_start.png)"
 msgstr ""
 
-#: ../content/pages/faq.md:block 48 (paragraph)
+#: ../content/pages/faq.md:block 49 (paragraph)
 msgid ""
 "The JSS section will expand. The applied protection groups are sorted "
-"depending on the number of calls of each API group. Typically, you will want"
-" to tweak the settings of one of the groups with the most calls. See the "
+"depending on the number of calls of each API group. Typically, you will want "
+"to tweak the settings of one of the groups with the most calls. See the "
 "highlighted column:"
 msgstr ""
 
-#: ../content/pages/faq.md:block 49 (paragraph)
+#: ../content/pages/faq.md:block 50 (paragraph)
 msgid "![Tweaking JSS mode](/images/faq/jss_tweak_sorting.png)"
 msgstr ""
 
-#: ../content/pages/faq.md:block 50 (ordered list)
+#: ../content/pages/faq.md:block 51 (ordered list)
 msgid "Before you tweak any wrapping group, see the description."
 msgstr ""
 
-#: ../content/pages/faq.md:block 50 (ordered list)
+#: ../content/pages/faq.md:block 51 (ordered list)
 msgid "Tweak the protection according to your needs."
 msgstr ""
 
-#: ../content/pages/faq.md:block 51 (paragraph)
+#: ../content/pages/faq.md:block 52 (paragraph)
 msgid "![Tweaking JSS mode](/images/faq/jss_tweaking.png)"
 msgstr ""
 
-#: ../content/pages/faq.md:block 52 (header)
+#: ../content/pages/faq.md:block 53 (header)
 msgid "How can I fix videos if they fail to play or retrieve data in time?"
-msgstr ""
-
-#: ../content/pages/faq.md:block 53 (paragraph)
-msgid ""
-"JShelter reimplements more than 100 JavaScript APIs. However, pages can use "
-"several ways to access the same API. Unfortunately, browsers do not allow "
-"patching every possibility consistently through a simple call. Web Workers "
-"are one of the possibilities to access the APIs (see further "
-"[threats](#what-are-web-workers-and-what-are-the-threats-that-i-face)). Our "
-"ultimate goal is to patch APIs consistently. However, patching Web Worker is"
-" tricky, and we have yet to find a way to patch Workers seamlessly. Our "
-"ultimate goal was to replace Workers with synchronous code. However, so far,"
-" we offer only policies that either disable Workers or make them inoperable."
 msgstr ""
 
 #: ../content/pages/faq.md:block 54 (paragraph)
 msgid ""
+"JShelter reimplements more than 100 JavaScript APIs. However, pages can use "
+"several ways to access the same API. Unfortunately, browsers do not allow "
+"patching every possibility consistently through a simple call. Web Workers "
+"are one of the possibilities to access the APIs (see further [threats](#what-"
+"are-web-workers-and-what-are-the-threats-that-i-face)). Our ultimate goal is "
+"to patch APIs consistently. However, patching Web Worker is tricky, and we "
+"have yet to find a way to patch Workers seamlessly. Our ultimate goal was to "
+"replace Workers with synchronous code. However, so far, we offer only "
+"policies that either disable Workers or make them inoperable."
+msgstr ""
+
+#: ../content/pages/faq.md:block 55 (paragraph)
+msgid ""
 "We are [working](https://pagure.io/JShelter/webextension/issue/43) on "
-"[improvements](https://pagure.io/JShelter/webextension/issue/80). Currently,"
-" we patch Web Workers in the `Recommended` level (`Remove` policy). "
+"[improvements](https://pagure.io/JShelter/webextension/issue/80). Currently, "
+"we patch Web Workers in the `Recommended` level (`Remove` policy). "
 "Nevertheless, the method breaks Web Workers, and they cannot be used for "
 "benign purposes. The page also cannot detect breakage to limit the "
 "fingerprintability of the browsers."
 msgstr ""
 
-#: ../content/pages/faq.md:block 55 (paragraph)
+#: ../content/pages/faq.md:block 56 (paragraph)
 msgid ""
 "JShelter users reported that video streaming servers are often affected. We "
-"encountered pages that detect the presence of Web Worker support in browsers"
-" and provide polyfills if they do not detect Web Worker support. The "
-"`Remove` WebWorker policy is ideal for such servers. The page can easily "
-"detect missing Web Worker support. Suppose a page provides its own "
-"alternatives like polyfills. The alternatives do not have the powers of Web "
-"Workers, so you can make the page work at the cost of increased "
-"fingerprintability. Use FPD to evaluate that threat."
+"encountered pages that detect the presence of Web Worker support in browsers "
+"and provide polyfills if they do not detect Web Worker support. The `Remove` "
+"WebWorker policy is ideal for such servers. The page can easily detect "
+"missing Web Worker support. Suppose a page provides its own alternatives "
+"like polyfills. The alternatives do not have the powers of Web Workers, so "
+"you can make the page work at the cost of increased fingerprintability. Use "
+"FPD to evaluate that threat."
 msgstr ""
 
-#: ../content/pages/faq.md:block 56 (paragraph)
+#: ../content/pages/faq.md:block 57 (paragraph)
 msgid ""
 "If you believe the server operator and their partners not to misuse Web "
 "Workers to access original APIs and [other ways](#what-are-web-workers-and-"
 "what-are-the-threats-that-i-face), or if you do not mind, change the "
 "`WebWorker` policy from `Remove` to `Low` (in Chrome) or deactivate it "
-"completely ([in Firefox](https://pagure.io/JShelter/webextension/issue/80))."
-" Videos and other functionality requiring Web Workers should work. To change"
-" the policy, follow these steps:"
+"completely ([in Firefox](https://pagure.io/JShelter/webextension/issue/80)). "
+"Videos and other functionality requiring Web Workers should work. To change "
+"the policy, follow these steps:"
 msgstr ""
 
-#: ../content/pages/faq.md:block 57 (ordered list)
+#: ../content/pages/faq.md:block 58 (ordered list)
 msgid "Navigate to a page with a video you want to watch."
 msgstr ""
 
-#: ../content/pages/faq.md:block 57 (ordered list)
+#: ../content/pages/faq.md:block 58 (ordered list)
 msgid ""
 "Click on the JShelter badge icon (typically in the toolbar next to your "
 "navigation bar; if you cannot locate the icon, see [this question](#can-i-"
@@ -804,149 +797,149 @@ msgid ""
 "the-extension-easily-and-avoid-going-through-settings))."
 msgstr ""
 
-#: ../content/pages/faq.md:block 57 (ordered list)
+#: ../content/pages/faq.md:block 58 (ordered list)
 msgid "Click on the `Modify` button."
 msgstr ""
 
-#: ../content/pages/faq.md:block 57 (ordered list)
+#: ../content/pages/faq.md:block 58 (ordered list)
 msgid "Click on the `Detail tweaks of JS shield for this site` button."
 msgstr ""
 
-#: ../content/pages/faq.md:block 57 (ordered list)
+#: ../content/pages/faq.md:block 58 (ordered list)
 msgid ""
-"Click and drag the `WebWorker` slider to the left until `Remove` is replaced"
-" by the `Low` value (Chromium-based browser) or `Unprotected` (Firefox)."
+"Click and drag the `WebWorker` slider to the left until `Remove` is replaced "
+"by the `Low` value (Chromium-based browser) or `Unprotected` (Firefox)."
 msgstr ""
 
-#: ../content/pages/faq.md:block 57 (ordered list)
+#: ../content/pages/faq.md:block 58 (ordered list)
 msgid "Click on the `Refresh page` button at the top."
 msgstr ""
 
-#: ../content/pages/faq.md:block 57 (ordered list)
+#: ../content/pages/faq.md:block 58 (ordered list)
 msgid "Watch the video."
 msgstr ""
 
-#: ../content/pages/faq.md:block 58 (header)
+#: ../content/pages/faq.md:block 59 (header)
 msgid ""
 "I want to use a website that uses Web Workers, but it is broken. How can I "
 "fix the site?"
 msgstr ""
 
-#: ../content/pages/faq.md:block 59 (paragraph)
+#: ../content/pages/faq.md:block 60 (paragraph)
 msgid ""
 "First, see the explanation of [Web Workers](#what-are-web-workers-and-what-"
 "are-the-threats-that-i-face)."
 msgstr ""
 
-#: ../content/pages/faq.md:block 60 (paragraph)
+#: ../content/pages/faq.md:block 61 (paragraph)
 msgid ""
-"See the [answer to the video question](#how-can-i-fix-videos-if-they-fail-"
-"to-play-or-retrieve-data-in-time)."
+"See the [answer to the video question](#how-can-i-fix-videos-if-they-fail-to-"
+"play-or-retrieve-data-in-time)."
 msgstr ""
 
-#: ../content/pages/faq.md:block 61 (paragraph)
+#: ../content/pages/faq.md:block 62 (paragraph)
 msgid ""
 "If you find a website that needs WebWorker protection set to `Strict` and "
 "does not work with `Remove` or vice-versa, please let us know in the [issue "
-"tracker](https://pagure.io/JShelter/webextension/issues) or send us "
-"[e-mail](mailto:jshelter@gnu.org)."
-msgstr ""
-
-#: ../content/pages/faq.md:block 62 (header)
-msgid "User interface issues"
+"tracker](https://pagure.io/JShelter/webextension/issues) or send us [e-mail]"
+"(mailto:jshelter@gnu.org)."
 msgstr ""
 
 #: ../content/pages/faq.md:block 63 (header)
+msgid "User interface issues"
+msgstr ""
+
+#: ../content/pages/faq.md:block 64 (header)
 msgid ""
 "Can I see a JShelter (badge) icon next to my navigation bar? I want to "
 "interact with the extension easily and avoid going through settings."
 msgstr ""
 
-#: ../content/pages/faq.md:block 64 (paragraph)
+#: ../content/pages/faq.md:block 65 (paragraph)
 msgid ""
 "JShelter has a badge icon in the toolbar that allows you to open the popup. "
 "However, browsers tend to hide the icon. If you cannot see a JShelter icon "
 "to the right of the bar where you enter URLs. Try to:"
 msgstr ""
 
-#: ../content/pages/faq.md:block 65 (ordered list)
+#: ../content/pages/faq.md:block 66 (ordered list)
 msgid "Click on the extension icon (typically looks like a puzzle tile)."
 msgstr ""
 
-#: ../content/pages/faq.md:block 65 (ordered list)
+#: ../content/pages/faq.md:block 66 (ordered list)
 msgid "Pin JShelter to the toolbar."
 msgstr ""
 
-#: ../content/pages/faq.md:block 66 (paragraph)
+#: ../content/pages/faq.md:block 67 (paragraph)
 msgid ""
 "The figure below shows how to accomplish these two steps in Firefox and a "
 "Chromium-based browser."
 msgstr ""
 
-#: ../content/pages/faq.md:block 67 (paragraph)
+#: ../content/pages/faq.md:block 68 (paragraph)
 msgid ""
-"![Pin JShelter to Firefox "
-"toolbar]({attach}/images/faq/firefox_pintoolbar.png) ![Pin JShelter to a "
-"Chromium-based browser toolbar]({attach}/images/faq/chromium_pintoolbar.png)"
+"![Pin JShelter to Firefox toolbar]({attach}/images/faq/firefox_pintoolbar."
+"png) ![Pin JShelter to a Chromium-based browser toolbar]({attach}/images/faq/"
+"chromium_pintoolbar.png)"
 msgstr ""
 
-#: ../content/pages/faq.md:block 68 (header)
+#: ../content/pages/faq.md:block 69 (header)
 msgid ""
 "A site opened a popup window, I want to tweak settings for that window, but "
 "I do not see a badge JShelter icon there. How can I tweak JShelter settings?"
 msgstr ""
 
-#: ../content/pages/faq.md:block 69 (paragraph)
+#: ../content/pages/faq.md:block 70 (paragraph)
 msgid "If you are using Firefox:"
 msgstr ""
 
-#: ../content/pages/faq.md:block 70 (ordered list)
+#: ../content/pages/faq.md:block 71 (ordered list)
 msgid "Open `about:config`, click to `Accept the Risk and Continue`,"
 msgstr ""
 
-#: ../content/pages/faq.md:block 70 (ordered list)
+#: ../content/pages/faq.md:block 71 (ordered list)
 msgid "set `browser.link.open_newwindow` to `3`,"
 msgstr ""
 
-#: ../content/pages/faq.md:block 70 (ordered list)
+#: ../content/pages/faq.md:block 71 (ordered list)
 msgid "set `browser.link.open_newwindow.restriction` to `0`."
 msgstr ""
 
-#: ../content/pages/faq.md:block 71 (paragraph)
+#: ../content/pages/faq.md:block 72 (paragraph)
 msgid ""
-"This will force all popup windows to open in a new tab, meaning the JShelter"
-" settings could be adjusted easily everywhere."
+"This will force all popup windows to open in a new tab, meaning the JShelter "
+"settings could be adjusted easily everywhere."
 msgstr ""
 
-#: ../content/pages/faq.md:block 72 (header)
+#: ../content/pages/faq.md:block 73 (header)
 msgid "Why do I see so many notifications from JShelter?"
-msgstr ""
-
-#: ../content/pages/faq.md:block 73 (paragraph)
-msgid ""
-"Generally speaking, you should see only a few notifications by JShelter. The"
-" default settings are tailored to give the user critical information about "
-"JShelter behavior and its possible changes to the page's ability to make "
-"network requests that often break the page's behavior."
 msgstr ""
 
 #: ../content/pages/faq.md:block 74 (paragraph)
 msgid ""
-"We suggest installing a tracker blocker like uBlock Origin. The blocker will"
-" eliminate the most common security and privacy threats."
+"Generally speaking, you should see only a few notifications by JShelter. The "
+"default settings are tailored to give the user critical information about "
+"JShelter behavior and its possible changes to the page's ability to make "
+"network requests that often break the page's behavior."
 msgstr ""
 
 #: ../content/pages/faq.md:block 75 (paragraph)
+msgid ""
+"We suggest installing a tracker blocker like uBlock Origin. The blocker will "
+"eliminate the most common security and privacy threats."
+msgstr ""
+
+#: ../content/pages/faq.md:block 76 (paragraph)
 msgid ""
 "Also, see [the question on NBS notifications](#i-am-seeing-too-many-nbs-"
 "notifications)."
 msgstr ""
 
-#: ../content/pages/faq.md:block 76 (header)
+#: ../content/pages/faq.md:block 77 (header)
 msgid "I am seeing too many NBS notifications"
 msgstr ""
 
-#: ../content/pages/faq.md:block 77 (paragraph)
+#: ../content/pages/faq.md:block 78 (paragraph)
 msgid ""
 "NBS protects from attacks that occur very rarely. JShelter users often "
 "complain about too many notifications when they employ DNS-based blocking. "
@@ -956,65 +949,65 @@ msgid ""
 "resolver to return `0.0.0.0` or `::`."
 msgstr ""
 
-#: ../content/pages/faq.md:block 78 (ordered list)
+#: ../content/pages/faq.md:block 79 (ordered list)
 msgid ""
-"Depending on your OS, you will consume fewer resources. For example, Windows"
-" machines do not create any TCP stream when a website connects to `0.0.0.0` "
+"Depending on your OS, you will consume fewer resources. For example, Windows "
+"machines do not create any TCP stream when a website connects to `0.0.0.0` "
 "or `::`, but it creates a TCP stream to `127.0.0.1` and `::1`. Hence, a "
 "remote web page can access a web server if it is running on the local "
 "machine. Note that Linux hosts try to establish a connection to a localhost "
 "port on all these addresses."
 msgstr ""
 
-#: ../content/pages/faq.md:block 78 (ordered list)
+#: ../content/pages/faq.md:block 79 (ordered list)
 msgid ""
-"If your DNS-based filtering returns `0.0.0.0` or `::`, it will give JShelter"
-" a report on the intentions. If it returns `127.0.0.1` or `::1`, JShelter "
-"has no way to differentiate between such DNS blocker and an attack like the "
-"one in the [blog](/localportscanning/)."
-msgstr ""
-
-#: ../content/pages/faq.md:block 79 (header)
-msgid "Browser fingerprinting"
+"If your DNS-based filtering returns `0.0.0.0` or `::`, it will give JShelter "
+"a report on the intentions. If it returns `127.0.0.1` or `::1`, JShelter has "
+"no way to differentiate between such DNS blocker and an attack like the one "
+"in the [blog](/localportscanning/)."
 msgstr ""
 
 #: ../content/pages/faq.md:block 80 (header)
+msgid "Browser fingerprinting"
+msgstr ""
+
+#: ../content/pages/faq.md:block 81 (header)
 msgid "What is the little lies approach to protect from fingerprinters?"
 msgstr ""
 
-#: ../content/pages/faq.md:block 81 (paragraph)
+#: ../content/pages/faq.md:block 82 (paragraph)
 msgid "Please see [the blog post](/farbling/)."
 msgstr ""
 
-#: ../content/pages/faq.md:block 82 (header)
+#: ../content/pages/faq.md:block 83 (header)
 msgid ""
 "What is the difference between the little lies and white lies approach to "
 "protect from fingerprinters and farbling?"
 msgstr ""
 
-#: ../content/pages/faq.md:block 83 (paragraph)
+#: ../content/pages/faq.md:block 84 (paragraph)
 msgid ""
-"None. All refer to the same technique [that is explained in another "
-"question](#what-is-the-little-lies-approach-to-protect-from-fingerprinters)."
+"None. All refer to the same technique [that is explained in another question]"
+"(#what-is-the-little-lies-approach-to-protect-from-fingerprinters)."
 msgstr ""
 
-#: ../content/pages/faq.md:block 84 (header)
+#: ../content/pages/faq.md:block 85 (header)
 msgid "What JShelter configuration should I pick?"
 msgstr ""
 
-#: ../content/pages/faq.md:block 85 (paragraph)
+#: ../content/pages/faq.md:block 86 (paragraph)
 msgid ""
-"First, see our [blog post](/fingerprinting/). Consult also other [blog "
-"posts](/blog/) and other questions in this FAQ."
+"First, see our [blog post](/fingerprinting/). Consult also other [blog posts]"
+"(/blog/) and other questions in this FAQ."
 msgstr ""
 
-#: ../content/pages/faq.md:block 86 (ordered list)
+#: ../content/pages/faq.md:block 87 (ordered list)
 msgid ""
-"If you want to have the same fingerprint as many users, We suggest going for"
-" Tor Browser (do not install JShelter in Tor Browser)."
+"If you want to have the same fingerprint as many users, We suggest going for "
+"Tor Browser (do not install JShelter in Tor Browser)."
 msgstr ""
 
-#: ../content/pages/faq.md:block 86 (ordered list)
+#: ../content/pages/faq.md:block 87 (ordered list)
 msgid ""
 "If you want to make cross-site fingerprinting linkage hard, go for the "
 "`Recommended` JShelter level. If you want better protection for the real "
@@ -1022,25 +1015,25 @@ msgid ""
 "the `Strict` JShelter level."
 msgstr ""
 
-#: ../content/pages/faq.md:block 86 (ordered list)
+#: ../content/pages/faq.md:block 87 (ordered list)
 msgid "Keep NBS active."
 msgstr ""
 
-#: ../content/pages/faq.md:block 86 (ordered list)
+#: ../content/pages/faq.md:block 87 (ordered list)
 msgid "If you want to detect and prevent fingerprinting attempts, use FPD."
 msgstr ""
 
-#: ../content/pages/faq.md:block 87 (header)
+#: ../content/pages/faq.md:block 88 (header)
 msgid ""
 "I have a unique fingerprint? Some properties wrapped by JShelter return "
 "random values."
 msgstr ""
 
-#: ../content/pages/faq.md:block 88 (paragraph)
+#: ../content/pages/faq.md:block 89 (paragraph)
 msgid "First, see our [blog post](/fingerprinting/)."
 msgstr ""
 
-#: ../content/pages/faq.md:block 89 (paragraph)
+#: ../content/pages/faq.md:block 90 (paragraph)
 msgid ""
 "JShelter indeed modifies some properties like WebGL strings (`renderer`, "
 "`vendor`) to random strings in the `Recommended` level. JShelter also does "
@@ -1049,22 +1042,22 @@ msgid ""
 "session."
 msgstr ""
 
-#: ../content/pages/faq.md:block 90 (paragraph)
+#: ../content/pages/faq.md:block 91 (paragraph)
 msgid ""
 "JShelter provides different lies on different domains, so cross-domain "
 "linking is hard. But remember that a single domain can link all your "
-"activities during a browser session. If you do not want JShelter to generate"
-" the random strings, use `Strict` protection (but see [other FAQ "
-"entries](#browser-fingerprinting))."
+"activities during a browser session. If you do not want JShelter to generate "
+"the random strings, use `Strict` protection (but see [other FAQ entries]"
+"(#browser-fingerprinting))."
 msgstr ""
 
-#: ../content/pages/faq.md:block 91 (paragraph)
+#: ../content/pages/faq.md:block 92 (paragraph)
 msgid ""
 "We are [considering](https://pagure.io/JShelter/webextension/issue/68) "
 "adding better control for the little lies approach."
 msgstr ""
 
-#: ../content/pages/faq.md:block 92 (paragraph)
+#: ../content/pages/faq.md:block 93 (paragraph)
 msgid ""
 "We are also [considering](https://pagure.io/JShelter/webextension/issue/69) "
 "replacing the random strings of the Web GL API with real-world strings. "
@@ -1075,91 +1068,90 @@ msgid ""
 "work on the issue."
 msgstr ""
 
-#: ../content/pages/faq.md:block 93 (header)
+#: ../content/pages/faq.md:block 94 (header)
 msgid "Is browser fingerprinting a real threat?"
 msgstr ""
 
-#: ../content/pages/faq.md:block 94 (paragraph)
+#: ../content/pages/faq.md:block 95 (paragraph)
 msgid ""
 "More than 100 advertisement companies reveal in the [adtech transparency a "
-"consent framework](https://www.fit.vutbr.cz/~polcak/tcf/tcf2.html) that they"
-" actually actively scan device characteristics for identification: devices "
+"consent framework](https://www.fit.vutbr.cz/~polcak/tcf/tcf2.html) that they "
+"actually actively scan device characteristics for identification: devices "
 "can be identified based on a scan of the device's unique combination of "
 "characteristics. Vendors can create an identifier using data collected via "
 "actively scanning a device for specific characteristics, e.g., installed "
 "fonts or screen resolution, use such an identifier to re-identify a device."
 msgstr ""
 
-#: ../content/pages/faq.md:block 95 (paragraph)
-msgid ""
-"![TCF participants actively scanning devices to create a "
-"fingerprint](https://www.fit.vutbr.cz/~polcak/tcf/graphs/v2sf2.svg)"
-msgstr ""
-
 #: ../content/pages/faq.md:block 96 (paragraph)
 msgid ""
-"See papers like [Browser Fingerprinting: A "
-"survey](https://arxiv.org/pdf/1905.01051.pdf), [Fingerprinting the "
-"Fingerprinters](https://uiowa-irl.github.io/FP-Inspector/) or [The Elephant "
-"in the Background](https://fpmon.github.io/fingerprinting-"
-"monitor/files/FPMON.pdf)."
+"![TCF participants actively scanning devices to create a fingerprint]"
+"(https://www.fit.vutbr.cz/~polcak/tcf/graphs/v2sf2.svg)"
 msgstr ""
 
-#: ../content/pages/faq.md:block 97 (header)
+#: ../content/pages/faq.md:block 97 (paragraph)
+msgid ""
+"See papers like [Browser Fingerprinting: A survey](https://arxiv.org/"
+"pdf/1905.01051.pdf), [Fingerprinting the Fingerprinters](https://uiowa-irl."
+"github.io/FP-Inspector/) or [The Elephant in the Background](https://fpmon."
+"github.io/fingerprinting-monitor/files/FPMON.pdf)."
+msgstr ""
+
+#: ../content/pages/faq.md:block 98 (header)
 msgid "Does FPD collect a list of pages/origins that fingerprinted me?"
 msgstr ""
 
-#: ../content/pages/faq.md:block 98 (paragraph)
+#: ../content/pages/faq.md:block 99 (paragraph)
 msgid ""
 "No, FPD does not store any information. Each page load starts a new "
-"detection that is not dependent on previous interactions between the browser"
-" and the site."
+"detection that is not dependent on previous interactions between the browser "
+"and the site."
 msgstr ""
 
-#: ../content/pages/faq.md:block 99 (header)
+#: ../content/pages/faq.md:block 100 (header)
 msgid ""
 "When FPD detects that an origin tried to fingerprint me, does it mean that "
 "the extension will apply stronger protection like switching to the `Strict` "
 "JSS level or applying the blocking of HTTP requests initiated by the domain?"
 msgstr ""
 
-#: ../content/pages/faq.md:block 100 (paragraph)
+#: ../content/pages/faq.md:block 101 (paragraph)
 msgid "No."
 msgstr ""
 
-#: ../content/pages/faq.md:block 101 (paragraph)
+#: ../content/pages/faq.md:block 102 (paragraph)
 msgid ""
 "First of all, the `Strict` JSS level does not mean stronger protection from "
 "fingerprinting. In fact, it makes your fingerprint stable. We do not "
 "recommend using `Strict` level as an anti-fingerprinting mechanism."
 msgstr ""
 
-#: ../content/pages/faq.md:block 102 (paragraph)
+#: ../content/pages/faq.md:block 103 (paragraph)
 msgid ""
 "Secondly, fingerprinting is quite common on login pages. If one page "
 "fingerprints you, it does not mean that all pages are going to fingerprint "
 "you."
 msgstr ""
 
-#: ../content/pages/faq.md:block 103 (paragraph)
+#: ../content/pages/faq.md:block 104 (paragraph)
 msgid ""
 "Thirdly, the fingerprinting script may be loaded into the page irregularly. "
 "We want to prevent blocking the site when no fingerprinting is detected."
 msgstr ""
 
-#: ../content/pages/faq.md:block 104 (paragraph)
+#: ../content/pages/faq.md:block 105 (paragraph)
 msgid ""
 "If you want to switch to a different level for the website, you can do so "
 "manually. We do not recommend such action."
 msgstr ""
 
-#: ../content/pages/faq.md:block 105 (header)
+#: ../content/pages/faq.md:block 106 (header)
 msgid ""
 "My bank (or another trusted site) fingerprinted me during a login attempt. "
 "Should I worry?"
 msgstr ""
 
-#: ../content/pages/faq.md:block 106 (paragraph)
+#: ../content/pages/faq.md:block 107 (paragraph)
 msgid ""
 "Browser fingerprinting is a common part of multi-factor authentication. The "
 "provider tries to protect your account. So you should not worry, but you "
@@ -1168,129 +1160,127 @@ msgid ""
 "protections."
 msgstr ""
 
-#: ../content/pages/faq.md:block 107 (paragraph)
-msgid ""
-"From the European perspective, [WP29 "
-"clarified](https://ec.europa.eu/justice/article-29/documentation/opinion-"
-"recommendation/files/2014/wp224_en.pdf) (use case 7.5) that user-centric "
-"security can be viewed as strictly necessary to provide a web service. So it"
-" seems likely that browser fingerprinting for security reasons does trigger "
-"the ePrivacy exception, and user consent is not necessary. Depending on the "
-"circumstances, a fingerprint can be personal data. GDPR might also apply. "
-"GDPR lists security as a possible legitimate interest of a data controller, "
-"see recital 49. Nevertheless, whether all fingerprinting is proportionate is"
-" an open question."
-msgstr ""
-
 #: ../content/pages/faq.md:block 108 (paragraph)
 msgid ""
+"From the European perspective, [WP29 clarified](https://ec.europa.eu/justice/"
+"article-29/documentation/opinion-recommendation/files/2014/wp224_en.pdf) "
+"(use case 7.5) that user-centric security can be viewed as strictly "
+"necessary to provide a web service. So it seems likely that browser "
+"fingerprinting for security reasons does trigger the ePrivacy exception, and "
+"user consent is not necessary. Depending on the circumstances, a fingerprint "
+"can be personal data. GDPR might also apply. GDPR lists security as a "
+"possible legitimate interest of a data controller, see recital 49. "
+"Nevertheless, whether all fingerprinting is proportionate is an open "
+"question."
+msgstr ""
+
+#: ../content/pages/faq.md:block 109 (paragraph)
+msgid ""
 "We understand that our users do not want to give information about their "
-"devices. Hence, we suggest having JavaScript Shield active on fingerprinting"
-" sites. It is up to you if you want to provide as little information as "
+"devices. Hence, we suggest having JavaScript Shield active on fingerprinting "
+"sites. It is up to you if you want to provide as little information as "
 "possible (`Strict` level), want to have a different fingerprint every visit "
 "(`Recommended` level, keep in mind that you are providing your login, so "
 "your actions are linkable), or you want to create your own level."
 msgstr ""
 
-#: ../content/pages/faq.md:block 109 (header)
+#: ../content/pages/faq.md:block 110 (header)
 msgid "Do you protect against font enumeration fingerprinting?"
-msgstr ""
-
-#: ../content/pages/faq.md:block 110 (paragraph)
-msgid ""
-"No. We currently do not have a consistent method that spoofs fonts reliably."
-" If you are concerned about font enumeration, you can track the relevant "
-"JShelter [issue](https://pagure.io/JShelter/webextension/issue/60)."
 msgstr ""
 
 #: ../content/pages/faq.md:block 111 (paragraph)
 msgid ""
+"No. We currently do not have a consistent method that spoofs fonts reliably. "
+"If you are concerned about font enumeration, you can track the relevant "
+"JShelter [issue](https://pagure.io/JShelter/webextension/issue/60)."
+msgstr ""
+
+#: ../content/pages/faq.md:block 112 (paragraph)
+msgid ""
 "If you are using Firefox and want your fonts hidden consistently, activate "
-"resistFingerprinting. However, cosider [the interaction between JShelter and"
-" resistFingerprinting](#i-am-using-firefox-fingerprinting-protection-"
+"resistFingerprinting. However, cosider [the interaction between JShelter and "
+"resistFingerprinting](#i-am-using-firefox-fingerprinting-protection-"
 "resistfingerprinting-should-i-continue-should-i-turn-firefox-fingerprinting-"
 "protection-on)."
 msgstr ""
 
-#: ../content/pages/faq.md:block 112 (header)
+#: ../content/pages/faq.md:block 113 (header)
 msgid "Does JShelter completely prevent browser fingerprinting?"
 msgstr ""
 
-#: ../content/pages/faq.md:block 113 (paragraph)
+#: ../content/pages/faq.md:block 114 (paragraph)
 msgid ""
 "No. See the [threat model](/threatmodel/). As explained there, JShelter "
 "applies reasonable precautions but:"
 msgstr ""
 
-#: ../content/pages/faq.md:block 114 (ordered list)
+#: ../content/pages/faq.md:block 115 (ordered list)
 msgid "There is no clear boundary between fingerprinting and benign behavior."
 msgstr ""
 
-#: ../content/pages/faq.md:block 114 (ordered list)
+#: ../content/pages/faq.md:block 115 (ordered list)
 msgid ""
 "A fingerprinter might deploy focused attacks. While we try to deploy "
 "undetectable and reasonable countermeasures, expect that a focused and "
 "motivated attacker will be able to detect JShelter users."
 msgstr ""
 
-#: ../content/pages/faq.md:block 114 (ordered list)
+#: ../content/pages/faq.md:block 115 (ordered list)
 msgid ""
 "We expect that users will run FPD and JSS in parallel. As both protect from "
 "fingerprinting differently, they complement each other."
 msgstr ""
 
-#: ../content/pages/faq.md:block 115 (paragraph)
+#: ../content/pages/faq.md:block 116 (paragraph)
 msgid ""
-"Also, read [the other questions in the browser fingerprinting "
-"section](#browser-fingerprinting)."
-msgstr ""
-
-#: ../content/pages/faq.md:block 116 (header)
-msgid "Other protections by JShelter"
+"Also, read [the other questions in the browser fingerprinting section]"
+"(#browser-fingerprinting)."
 msgstr ""
 
 #: ../content/pages/faq.md:block 117 (header)
+msgid "Other protections by JShelter"
+msgstr ""
+
+#: ../content/pages/faq.md:block 118 (header)
 msgid "What are Web Workers, and what are the threats that I face?"
 msgstr ""
 
-#: ../content/pages/faq.md:block 118 (paragraph)
-msgid ""
-"In essence, Web Workers are a threat to JShelter users for two reasons:"
+#: ../content/pages/faq.md:block 119 (paragraph)
+msgid "In essence, Web Workers are a threat to JShelter users for two reasons:"
 msgstr ""
 
-#: ../content/pages/faq.md:block 119 (ordered list)
+#: ../content/pages/faq.md:block 120 (ordered list)
 msgid ""
-"They allow access to some of the modified APIs. There is no simple call that"
-" JShelter can issue to apply the modifications to Web Workers. So, if you do"
-" not apply WebWorker protection, you risk that Web Workers can remove other "
+"They allow access to some of the modified APIs. There is no simple call that "
+"JShelter can issue to apply the modifications to Web Workers. So, if you do "
+"not apply WebWorker protection, you risk that Web Workers can remove other "
 "protections."
 msgstr ""
 
-#: ../content/pages/faq.md:block 119 (ordered list)
+#: ../content/pages/faq.md:block 120 (ordered list)
 msgid ""
 "They increase the capabilities of attackers. For example, malicious actors "
 "can install long-lived proxies to the browser."
 msgstr ""
 
-#: ../content/pages/faq.md:block 120 (paragraph)
+#: ../content/pages/faq.md:block 121 (paragraph)
 msgid ""
-"For more details, see [Web Worker "
-"documentation](https://developer.mozilla.org/en-"
-"US/docs/Web/API/Web_Workers_API/Using_web_workers), the [explanation of "
-"using Web Workers as Man-In-The-Middle "
-"proxy](https://betterprogramming.pub/man-in-the-middle-attacks-via-"
-"javascript-service-workers-52647ac929a2), papers like [Assessing the threat "
-"of web worker distributed "
-"attacks](https://www.researchgate.net/publication/313953354_Assessing_the_threat_of_web_worker_distributed_attacks),"
-" and other [works](http://www.diva-"
-"portal.se/smash/get/diva2:1218197/FULLTEXT01.pdf)."
+"For more details, see [Web Worker documentation](https://developer.mozilla."
+"org/en-US/docs/Web/API/Web_Workers_API/Using_web_workers), the [explanation "
+"of using Web Workers as Man-In-The-Middle proxy](https://betterprogramming."
+"pub/man-in-the-middle-attacks-via-javascript-service-workers-52647ac929a2), "
+"papers like [Assessing the threat of web worker distributed attacks](https://"
+"www.researchgate.net/"
+"publication/313953354_Assessing_the_threat_of_web_worker_distributed_attacks), "
+"and other [works](http://www.diva-portal.se/smash/get/diva2:1218197/"
+"FULLTEXT01.pdf)."
 msgstr ""
 
-#: ../content/pages/faq.md:block 121 (header)
+#: ../content/pages/faq.md:block 122 (header)
 msgid "What is Network Boundary Shield (NBS)?"
 msgstr ""
 
-#: ../content/pages/faq.md:block 122 (paragraph)
+#: ../content/pages/faq.md:block 123 (paragraph)
 msgid ""
 "Your browser can be instructed by the creators of the visited page (or "
 "malicious actors that successfully inserted their code into the visited "
@@ -1300,140 +1290,136 @@ msgid ""
 "information."
 msgstr ""
 
-#: ../content/pages/faq.md:block 123 (header)
+#: ../content/pages/faq.md:block 124 (header)
 msgid ""
 "My device has a lot of sensors. Are these accessible by web pages? Does "
 "JShelter help me?"
 msgstr ""
 
-#: ../content/pages/faq.md:block 124 (paragraph)
+#: ../content/pages/faq.md:block 125 (paragraph)
 msgid ""
 "Depending on your browser and your settings, web pages can read sensors "
 "leading to various attacks that include revealing hidden information, and "
 "fingerprinting. JShelter [deals with sensors](/sensorapi/)."
 msgstr ""
 
-#: ../content/pages/faq.md:block 125 (header)
+#: ../content/pages/faq.md:block 126 (header)
 msgid "Does JShelter help me against attacks exploiting hardware faults?"
 msgstr ""
 
-#: ../content/pages/faq.md:block 126 (paragraph)
+#: ../content/pages/faq.md:block 127 (paragraph)
 msgid ""
 "Yes, JShelter modifies all timestamps, which limits the precision of time "
 "measurements. JShelter rounds the timestamps and adds random number of "
 "milliseconds to the rounded value, preserving the monotony of the "
 "timestamps. The modifications also remove the possibility of [detecting "
-"clock "
-"skew](https://www.jucs.org/jucs_21_9/clock_skew_based_computer/jucs_21_09_1210_1233_polcak.pdf)"
-" of your device quickly. See [our paper](#what-is-the-proper-way-to-cite-"
-"jshelter-in-a-paper) for more details."
+"clock skew](https://www.jucs.org/jucs_21_9/clock_skew_based_computer/"
+"jucs_21_09_1210_1233_polcak.pdf) of your device quickly. See [our paper]"
+"(#what-is-the-proper-way-to-cite-jshelter-in-a-paper) for more details."
 msgstr ""
 
-#: ../content/pages/faq.md:block 127 (header)
+#: ../content/pages/faq.md:block 128 (header)
 msgid "Does JShelter protect my IP address?"
 msgstr ""
 
-#: ../content/pages/faq.md:block 128 (paragraph)
+#: ../content/pages/faq.md:block 129 (paragraph)
 msgid ""
 "No, and it never will. You need to find a VPN, Tor, or a similar technique "
 "to hide your IP address."
 msgstr ""
 
-#: ../content/pages/faq.md:block 129 (header)
+#: ../content/pages/faq.md:block 130 (header)
 msgid "Does JShelter replace a tracker blocker?"
 msgstr ""
 
-#: ../content/pages/faq.md:block 130 (paragraph)
+#: ../content/pages/faq.md:block 131 (paragraph)
 msgid ""
 "No, many extensions specialize in list-based tracking. We consider list-"
-"based tracking out-of-scope of the JShelter mission. You should keep using a"
-" tracker blocker like [uBlock "
-"Origin](https://github.com/gorhill/uBlock#ublock-origin) in parallel with "
-"JShelter."
+"based tracking out-of-scope of the JShelter mission. You should keep using a "
+"tracker blocker like [uBlock Origin](https://github.com/gorhill/"
+"uBlock#ublock-origin) in parallel with JShelter."
 msgstr ""
 
-#: ../content/pages/faq.md:block 131 (header)
+#: ../content/pages/faq.md:block 132 (header)
 msgid ""
 "Does JShelter modify identifiers in cookies, web storage or other tracking "
 "IDs?"
 msgstr ""
 
-#: ../content/pages/faq.md:block 132 (paragraph)
+#: ../content/pages/faq.md:block 133 (paragraph)
 msgid ""
 "Not directly. Use other tools to block such trackers. Firefox's built-in "
 "protection mechanisms and tracker blockers are excellent tools that "
 "complement JShelter well."
 msgstr ""
 
-#: ../content/pages/faq.md:block 133 (paragraph)
+#: ../content/pages/faq.md:block 134 (paragraph)
 msgid ""
 "Nevertheless, some IDs might be derived based on fingerprinting scripts. In "
-"that case, JShelter will modify such ID, and depending on the implementation"
-" and your JShelter settings, your identity might change for each visited "
+"that case, JShelter will modify such ID, and depending on the implementation "
+"and your JShelter settings, your identity might change for each visited "
 "origin and each session."
 msgstr ""
 
-#: ../content/pages/faq.md:block 134 (header)
+#: ../content/pages/faq.md:block 135 (header)
 msgid "Interactions between JShelter and other similar tools"
 msgstr ""
 
-#: ../content/pages/faq.md:block 135 (header)
+#: ../content/pages/faq.md:block 136 (header)
 msgid "What other extension do you recommend to run along JShelter?"
-msgstr ""
-
-#: ../content/pages/faq.md:block 136 (paragraph)
-msgid ""
-"We consider a tracker blocker like [uBlock "
-"Origin](https://github.com/gorhill/uBlock#ublock-origin) as a must. It will "
-"make your browsing faster, make your pages clean, and improve your privacy. "
-"Nevertheless, it is easy to evade blockers. The malicious web server needs "
-"to change the URL of the script. JShelter developers encountered several "
-"malicious scripts that evaded common lists. Hence, blocklist-based filtering"
-" is beneficial as a first-line defense. However, blockers are not enough as "
-"niche cases evade the blockers."
 msgstr ""
 
 #: ../content/pages/faq.md:block 137 (paragraph)
 msgid ""
-"Web extensions like [NoScript Security Suite](https://noscript.net/) or "
-"[uMatrix](https://github.com/gorhill/uMatrix) allow users to block "
-"JavaScript or other content, either completely or per domain. However, the "
-"user needs to evaluate which domains to allow scripts. [HTTP Archive "
-"reports](https://httparchive.org/reports/page-"
-"weight?start=earliest&end=latest&view=list#reqJs) that an average page "
-"includes (at the time of writing this text) 22 external requests (21 "
-"requests for mobile devices). Many pages depend on JavaScript. Users must "
-"select what content to trust. A typical page contains resources from many "
-"external sources, so such a user requires excellent knowledge. Moreover, "
-"malicious code may be only a part of a resource; the rest of the resource "
-"can be necessary for correct page functionality. We believe that web "
-"extensions like NoScript Security Suite and uMatrix origin are good but do "
-"not protect the user from accidentally allowing malicious code. The NoScript"
-" Suite main developer is a part of the JShelter team, and JShelter shares a "
-"lot of code with NoScript."
+"We consider a tracker blocker like [uBlock Origin](https://github.com/"
+"gorhill/uBlock#ublock-origin) as a must. It will make your browsing faster, "
+"make your pages clean, and improve your privacy. Nevertheless, it is easy to "
+"evade blockers. The malicious web server needs to change the URL of the "
+"script. JShelter developers encountered several malicious scripts that "
+"evaded common lists. Hence, blocklist-based filtering is beneficial as a "
+"first-line defense. However, blockers are not enough as niche cases evade "
+"the blockers."
 msgstr ""
 
 #: ../content/pages/faq.md:block 138 (paragraph)
 msgid ""
-"We suggest that you use other extensions like [Cookie "
-"AutoDelete](https://github.com/Cookie-AutoDelete/Cookie-AutoDelete), "
-"[Decentraleyes](https://decentraleyes.org), "
-"[ClearURLs](https://docs.clearurls.xyz). All these extensions are important "
-"in making your browser leak as little data as possible, and all these "
-"protections are out-of-scope of JShelter."
+"Web extensions like [NoScript Security Suite](https://noscript.net/) or "
+"[uMatrix](https://github.com/gorhill/uMatrix) allow users to block "
+"JavaScript or other content, either completely or per domain. However, the "
+"user needs to evaluate which domains to allow scripts. [HTTP Archive reports]"
+"(https://httparchive.org/reports/page-weight?"
+"start=earliest&end=latest&view=list#reqJs) that an average page includes (at "
+"the time of writing this text) 22 external requests (21 requests for mobile "
+"devices). Many pages depend on JavaScript. Users must select what content to "
+"trust. A typical page contains resources from many external sources, so such "
+"a user requires excellent knowledge. Moreover, malicious code may be only a "
+"part of a resource; the rest of the resource can be necessary for correct "
+"page functionality. We believe that web extensions like NoScript Security "
+"Suite and uMatrix origin are good but do not protect the user from "
+"accidentally allowing malicious code. The NoScript Suite main developer is a "
+"part of the JShelter team, and JShelter shares a lot of code with NoScript."
 msgstr ""
 
 #: ../content/pages/faq.md:block 139 (paragraph)
+msgid ""
+"We suggest that you use other extensions like [Cookie AutoDelete](https://"
+"github.com/Cookie-AutoDelete/Cookie-AutoDelete), [Decentraleyes](https://"
+"decentraleyes.org), [ClearURLs](https://docs.clearurls.xyz). All these "
+"extensions are important in making your browser leak as little data as "
+"possible, and all these protections are out-of-scope of JShelter."
+msgstr ""
+
+#: ../content/pages/faq.md:block 140 (paragraph)
 msgid ""
 "Also consider that [web extensions cannot hide your IP address](#does-"
 "jshelter-protect-my-ip-address)."
 msgstr ""
 
-#: ../content/pages/faq.md:block 140 (header)
+#: ../content/pages/faq.md:block 141 (header)
 msgid "I already have a blocking extension installed. Do I need JShelter?"
 msgstr ""
 
-#: ../content/pages/faq.md:block 141 (paragraph)
+#: ../content/pages/faq.md:block 142 (paragraph)
 msgid ""
 "Blocking extensions are typically based on a list of commonly known "
 "malicious URLs. Hence, someone needs to discover such a URL first. Some "
@@ -1442,7 +1428,7 @@ msgid ""
 "JShelter protects you from some threats not yet added to the lists."
 msgstr ""
 
-#: ../content/pages/faq.md:block 142 (paragraph)
+#: ../content/pages/faq.md:block 143 (paragraph)
 msgid ""
 "Some login pages fingerprint you during the login process. But you might "
 "want to keep your specific device configuration private from such a page. "
@@ -1450,34 +1436,34 @@ msgid ""
 "information commonly used for browser fingerprinting."
 msgstr ""
 
-#: ../content/pages/faq.md:block 143 (header)
+#: ../content/pages/faq.md:block 144 (header)
 msgid ""
 "I am using Firefox Fingerprinting Protection (resistFingerprinting). Should "
 "I continue? Should I turn Firefox Fingerprinting Protection on?"
 msgstr ""
 
-#: ../content/pages/faq.md:block 144 (paragraph)
+#: ../content/pages/faq.md:block 145 (paragraph)
 msgid ""
 "Mozilla is working on integrating fingerprinting resisting techniques [from "
-"Torbrowser](https://bugzilla.mozilla.org/show_bug.cgi?id=1329996) to Firefox"
-" (Firefox Fingerprinting Protection, also known as resist fingerprinting). "
+"Torbrowser](https://bugzilla.mozilla.org/show_bug.cgi?id=1329996) to Firefox "
+"(Firefox Fingerprinting Protection, also known as resist fingerprinting). "
 "However, the work is not done. Firefox Fingerprinting Protection tries to "
-"confuse simple fingerprinters with random data. Sophisticated fingerprinters"
-" will create a [homogeneous fingerprint](/fingerprinting/). It is a research"
-" question if the homogeneous fingerprint strategy makes sense before it is "
+"confuse simple fingerprinters with random data. Sophisticated fingerprinters "
+"will create a [homogeneous fingerprint](/fingerprinting/). It is a research "
+"question if the homogeneous fingerprint strategy makes sense before it is "
 "adopted by all users."
 msgstr ""
 
-#: ../content/pages/faq.md:block 145 (paragraph)
+#: ../content/pages/faq.md:block 146 (paragraph)
 msgid ""
 "Moreover, inconsistencies arise. For example, Torbrowser does not implement "
-"WebGL. As Firefox adopts fingerprinting protections from Torbrowser, Firefox"
-" modifies readings from 2D canvas and does not modify WebGL canvas. That "
+"WebGL. As Firefox adopts fingerprinting protections from Torbrowser, Firefox "
+"modifies readings from 2D canvas and does not modify WebGL canvas. That "
 "creates a false sense of protection. JShelter modifies 2D and WebGL canvas "
 "consistently."
 msgstr ""
 
-#: ../content/pages/faq.md:block 146 (paragraph)
+#: ../content/pages/faq.md:block 147 (paragraph)
 msgid ""
 "Firefox Fingerprinting Protection may be useful for cases like having an "
 "ordinary laptop with default settings that changes IP addresses a lot. But "
@@ -1485,17 +1471,17 @@ msgid ""
 "that you use Tor Browser."
 msgstr ""
 
-#: ../content/pages/faq.md:block 147 (paragraph)
+#: ../content/pages/faq.md:block 148 (paragraph)
 msgid ""
-"You cannot tweak Firefox Fingerprinting Protection. You must activate all or"
-" nothing. JShelter provides options to modify behavior per domain."
+"You cannot tweak Firefox Fingerprinting Protection. You must activate all or "
+"nothing. JShelter provides options to modify behavior per domain."
 msgstr ""
 
-#: ../content/pages/faq.md:block 148 (header)
+#: ../content/pages/faq.md:block 149 (header)
 msgid "Should I install JShelter if I am using Brave browser?"
 msgstr ""
 
-#: ../content/pages/faq.md:block 149 (paragraph)
+#: ../content/pages/faq.md:block 150 (paragraph)
 msgid ""
 "Many JShelter protections come from Brave. While JShelter offers some "
 "additional protections, the key parts are shared with Brave. You should not "
@@ -1505,19 +1491,19 @@ msgid ""
 "specifically tailored for Brave. If you have one, please let us know."
 msgstr ""
 
-#: ../content/pages/faq.md:block 150 (header)
+#: ../content/pages/faq.md:block 151 (header)
 msgid ""
 "I am using some other anti-fingerprinting extension. Should I continue? "
 "Should I combine such extensions?"
 msgstr ""
 
-#: ../content/pages/faq.md:block 151 (paragraph)
+#: ../content/pages/faq.md:block 152 (paragraph)
 msgid ""
 "You should consider (at least) the following. But first, see our blog post "
 "on [fingerprinting](/fingerprinting/)."
 msgstr ""
 
-#: ../content/pages/faq.md:block 152 (paragraph)
+#: ../content/pages/faq.md:block 153 (paragraph)
 msgid ""
 "JSS modifies your fingerprint while FPD detects or prevents (if allowed) "
 "fingerprinting. If you combine more approaches to modify the fingerprint, "
@@ -1528,17 +1514,17 @@ msgid ""
 "fingerprintable by a focused or advanced fingerprinter."
 msgstr ""
 
-#: ../content/pages/faq.md:block 153 (paragraph)
+#: ../content/pages/faq.md:block 154 (paragraph)
 msgid ""
-"Let us see an example. Suppose that you install an extension A that modifies"
-" the content of the canvas element. As JShelter modifies only data during "
+"Let us see an example. Suppose that you install an extension A that modifies "
+"the content of the canvas element. As JShelter modifies only data during "
 "reading from canvas, it will apply its countermeasures after the "
 "countermeasures of A. In `Strict` level, it will override all modifications "
-"by A. The little lies approach would slightly modify the modifications of A."
-" That would likely be pointless or even counterproductive."
+"by A. The little lies approach would slightly modify the modifications of A. "
+"That would likely be pointless or even counterproductive."
 msgstr ""
 
-#: ../content/pages/faq.md:block 154 (paragraph)
+#: ../content/pages/faq.md:block 155 (paragraph)
 msgid ""
 "Now, consider another extension B that modifies the read data as well. Both "
 "extensions try to change the same APIs, which likely creates a race "
@@ -1548,20 +1534,20 @@ msgid ""
 "Which one is correct depends on how smart and focused the fingerprinter is."
 msgstr ""
 
-#: ../content/pages/faq.md:block 155 (paragraph)
+#: ../content/pages/faq.md:block 156 (paragraph)
 msgid ""
 "Jshelter tries to apply consistent modifications. However, if B modifies "
 "only a subset of APIs that JShelter modifies, and an advanced fingerprinter "
 "can misuse that information to improve the fingerprint."
 msgstr ""
 
-#: ../content/pages/faq.md:block 156 (paragraph)
+#: ../content/pages/faq.md:block 157 (paragraph)
 msgid ""
 "If you use more approaches similar to FPD, they will likely not interact "
 "badly with each other."
 msgstr ""
 
-#: ../content/pages/faq.md:block 157 (paragraph)
+#: ../content/pages/faq.md:block 158 (paragraph)
 msgid ""
 "You can tweak JShelter to apply only some protections. For example, by "
 "creating your own JSS levels. You can also use the \"Turn fingerprinting "
@@ -1569,18 +1555,18 @@ msgid ""
 "countermeasures. You can also turn JSS off and benefit from FPD and NBS."
 msgstr ""
 
-#: ../content/pages/faq.md:block 158 (paragraph)
+#: ../content/pages/faq.md:block 159 (paragraph)
 msgid ""
-"JShelter includes advanced techniques through "
-"[NSCL](https://noscript.net/commons-library) to inject API [wrappers](#what-"
-"is-a-wrapper) in time and reliably. Other extensions might not apply their "
-"protection reliably. See also [the question](#i-saw-several-extensions-that-"
-"claim-that-it-is-not-possible-to-modify-the-javascript-environment-reliably-"
-"are-you-aware-of-the-firefox-bug-1267027) on [Firefox bug "
-"1267027](https://bugzilla.mozilla.org/show_bug.cgi?id=1267027)."
+"JShelter includes advanced techniques through [NSCL](https://noscript.net/"
+"commons-library) to inject API [wrappers](#what-is-a-wrapper) in time and "
+"reliably. Other extensions might not apply their protection reliably. See "
+"also [the question](#i-saw-several-extensions-that-claim-that-it-is-not-"
+"possible-to-modify-the-javascript-environment-reliably-are-you-aware-of-the-"
+"firefox-bug-1267027) on [Firefox bug 1267027](https://bugzilla.mozilla.org/"
+"show_bug.cgi?id=1267027)."
 msgstr ""
 
-#: ../content/pages/faq.md:block 159 (paragraph)
+#: ../content/pages/faq.md:block 160 (paragraph)
 msgid ""
 "Most other tools focus on [homogeneous fingerprints](/fingerprinting/). By "
 "running the `Recommended` JShelter JSS level, you will modify the "
@@ -1589,7 +1575,7 @@ msgid ""
 "might be less identifiable by such dumb fingerprinters."
 msgstr ""
 
-#: ../content/pages/faq.md:block 160 (paragraph)
+#: ../content/pages/faq.md:block 161 (paragraph)
 msgid ""
 "Suppose a dumb fingerprinter that creates a single number by combining all "
 "fingerprintable data. As JShelter modifies the APIs differently in each "
@@ -1597,7 +1583,7 @@ msgid ""
 "fingerprint-modifying extensions."
 msgstr ""
 
-#: ../content/pages/faq.md:block 161 (paragraph)
+#: ../content/pages/faq.md:block 162 (paragraph)
 msgid ""
 "Suppose a more clever fingerprinter that somehow analyses the "
 "fingerprintable data. It might detect that you use JShelter or a similar "
@@ -1606,51 +1592,50 @@ msgid ""
 "help you confuse the fingerprinter."
 msgstr ""
 
-#: ../content/pages/faq.md:block 162 (paragraph)
+#: ../content/pages/faq.md:block 163 (paragraph)
 msgid ""
 "An even more clever fingerprinter can focus on unique traits of your "
 "extensions (that modify the page, including page decorators or extensions "
 "that include buttons to the page, like downloaders or password managers. As "
 "the JShelter's [threat model](/threatmodel/) does not protect from such "
-"fingerprinters, you will be better off if you do not let JShelter modify the"
-" fingerprint."
+"fingerprinters, you will be better off if you do not let JShelter modify the "
+"fingerprint."
 msgstr ""
 
-#: ../content/pages/faq.md:block 163 (header)
+#: ../content/pages/faq.md:block 164 (header)
 msgid ""
 "I saw several extensions that claim that it is not possible to modify the "
-"JavaScript environment reliably. Are you aware of the [Firefox bug "
-"1267027](https://bugzilla.mozilla.org/show_bug.cgi?id=1267027)"
+"JavaScript environment reliably. Are you aware of the [Firefox bug 1267027]"
+"(https://bugzilla.mozilla.org/show_bug.cgi?id=1267027)"
 msgstr ""
 
-#: ../content/pages/faq.md:block 164 (paragraph)
+#: ../content/pages/faq.md:block 165 (paragraph)
 msgid ""
-"Yes, we are aware of the issues concerning reliable script injections before"
-" page scripts can permanently access original API calls. In fact, JShelter "
-"(then JavaScript Restrictor) [suffered from the "
-"bug](https://github.com/polcak/jsrestrictor/issues/25) for several versions."
-" JShelter integrates [NSCL](https://noscript.net/commons-library) that "
-"allows JShelter to insert its scripts reliably before page scripts start "
-"running. Hence, the APIs are guaranteed to be protected. NSCL provides a "
-"cross-browser layer that aims at modifying all ways to obtain API functions "
-"like iframes, pages protected by CSP, and others. See our "
-"[paper](https://arxiv.org/pdf/1905.01051.pdf) for more details on the "
-"integration of NSCL to JShelter."
+"Yes, we are aware of the issues concerning reliable script injections before "
+"page scripts can permanently access original API calls. In fact, JShelter "
+"(then JavaScript Restrictor) [suffered from the bug](https://github.com/"
+"polcak/jsrestrictor/issues/25) for several versions. JShelter integrates "
+"[NSCL](https://noscript.net/commons-library) that allows JShelter to insert "
+"its scripts reliably before page scripts start running. Hence, the APIs are "
+"guaranteed to be protected. NSCL provides a cross-browser layer that aims at "
+"modifying all ways to obtain API functions like iframes, pages protected by "
+"CSP, and others. See our [paper](https://arxiv.org/pdf/1905.01051.pdf) for "
+"more details on the integration of NSCL to JShelter."
 msgstr ""
 
-#: ../content/pages/faq.md:block 165 (header)
+#: ../content/pages/faq.md:block 166 (header)
 msgid ""
 "How does NBS interact with proxies? Do my DNS requests leak through NBS?"
 msgstr ""
 
-#: ../content/pages/faq.md:block 166 (paragraph)
+#: ../content/pages/faq.md:block 167 (paragraph)
 msgid ""
 "If you are using a proxy, the attacks, which the NBS tries to prevent, go "
 "through the proxy to the local network of the proxy (but keep in mind that "
 "this might not be true for more complex configurations)."
 msgstr ""
 
-#: ../content/pages/faq.md:block 167 (paragraph)
+#: ../content/pages/faq.md:block 168 (paragraph)
 msgid ""
 "NBS in Chromium-based browsers works the same way as it would work without "
 "the proxy. NBS protects the local network of the proxy in that case. "
@@ -1658,80 +1643,78 @@ msgid ""
 "your local network."
 msgstr ""
 
-#: ../content/pages/faq.md:block 168 (paragraph)
+#: ../content/pages/faq.md:block 169 (paragraph)
 msgid ""
 "NBS in Firefox employs the DNS API that initiates DNS requests. Contextual "
-"identities allow users to go through a proxy in some tabs and not in others."
-" We decided not to perform DNS resolution in NBS for proxied requests. See "
-"<a href=\"https://pagure.io/JShelter/webextension/issue/41\">issue 41</a> "
-"and <a href=\"https://pagure.io/JShelter/webextension/issue/85\">issue "
-"85</a> for more details. We might decide to reimplement NBS in Firefox "
-"similarly to the Chromium version in the future for proxied requests. "
-"Another possible option, we might consider in the future, is adding a "
-"configuration option to allow users to opt-in to perform DNS resolution in "
-"NBS, which would be useful for users running an HTTP proxy in their local "
-"network. If you have good arguments for changing the behavior, please share "
-"them with us."
-msgstr ""
-
-#: ../content/pages/faq.md:block 169 (header)
-msgid "Limitations of supported browsers"
+"identities allow users to go through a proxy in some tabs and not in others. "
+"We decided not to perform DNS resolution in NBS for proxied requests. See <a "
+"href=\"https://pagure.io/JShelter/webextension/issue/41\">issue 41</a> and "
+"<a href=\"https://pagure.io/JShelter/webextension/issue/85\">issue 85</a> "
+"for more details. We might decide to reimplement NBS in Firefox similarly to "
+"the Chromium version in the future for proxied requests. Another possible "
+"option, we might consider in the future, is adding a configuration option to "
+"allow users to opt-in to perform DNS resolution in NBS, which would be "
+"useful for users running an HTTP proxy in their local network. If you have "
+"good arguments for changing the behavior, please share them with us."
 msgstr ""
 
 #: ../content/pages/faq.md:block 170 (header)
-msgid "Why does JShelter/NSCL initiate web requests to ff00::?"
+msgid "Limitations of supported browsers"
 msgstr ""
 
-#: ../content/pages/faq.md:block 171 (paragraph)
-msgid ""
-"First, see [question on reliable JavaScript environment "
-"modifications](#i-saw-several-extensions-that-claim-that-it-is-not-possible-"
-"to-modify-the-javascript-environment-reliably-are-you-aware-of-the-firefox-"
-"bug-1267027)."
+#: ../content/pages/faq.md:block 171 (header)
+msgid "Why does JShelter/NSCL initiate web requests to ff00::?"
 msgstr ""
 
 #: ../content/pages/faq.md:block 172 (paragraph)
 msgid ""
-"NSCL needs a synchronous way to transfer data between different scripts of "
-"the extension. Web Extension APIs only allow asynchronous communication. But"
-" do not worry. The request is canceled in the "
-"[code](https://github.com/hackademix/nscl/blob/40e765f0d66a10b25a27a375bc62ea141a73734f/common/SyncMessage.js#L106)."
+"First, see [question on reliable JavaScript environment modifications](#i-"
+"saw-several-extensions-that-claim-that-it-is-not-possible-to-modify-the-"
+"javascript-environment-reliably-are-you-aware-of-the-firefox-bug-1267027)."
 msgstr ""
 
 #: ../content/pages/faq.md:block 173 (paragraph)
+msgid ""
+"NSCL needs a synchronous way to transfer data between different scripts of "
+"the extension. Web Extension APIs only allow asynchronous communication. But "
+"do not worry. The request is canceled in the [code](https://github.com/"
+"hackademix/nscl/blob/40e765f0d66a10b25a27a375bc62ea141a73734f/common/"
+"SyncMessage.js#L106)."
+msgstr ""
+
+#: ../content/pages/faq.md:block 174 (paragraph)
 msgid "Additionally [ff00::]"
 msgstr ""
 
-#: ../content/pages/faq.md:block 174 (unordered list)
+#: ../content/pages/faq.md:block 175 (unordered list)
 msgid ""
-"is a [reserved multicast IPV6 "
-"address](https://www.iana.org/assignments/ipv6-multicast-"
-"addresses/ipv6-multicast-addresses.xhtml#ipv6-scope),"
+"is a [reserved multicast IPV6 address](https://www.iana.org/assignments/ipv6-"
+"multicast-addresses/ipv6-multicast-addresses.xhtml#ipv6-scope),"
 msgstr ""
 
-#: ../content/pages/faq.md:block 174 (unordered list)
+#: ../content/pages/faq.md:block 175 (unordered list)
 msgid ""
-"hence, it is not a valid HTTP endpoint (if you try to navigate "
-"http://[ff00::] the browser will always tell you that the resource is "
-"unreachable),"
+"hence, it is not a valid HTTP endpoint (if you try to navigate http://"
+"[ff00::] the browser will always tell you that the resource is unreachable),"
 msgstr ""
 
-#: ../content/pages/faq.md:block 174 (unordered list)
+#: ../content/pages/faq.md:block 175 (unordered list)
 msgid ""
-"the [SyncMessage back-end cancels the "
-"webRequest](https://github.com/hackademix/nscl/blob/40e765f0d66a10b25a27a375bc62ea141a73734f/common/SyncMessage.js#L106)."
+"the [SyncMessage back-end cancels the webRequest](https://github.com/"
+"hackademix/nscl/blob/40e765f0d66a10b25a27a375bc62ea141a73734f/common/"
+"SyncMessage.js#L106)."
 msgstr ""
 
-#: ../content/pages/faq.md:block 175 (paragraph)
+#: ../content/pages/faq.md:block 176 (paragraph)
 msgid ""
 "Some tools can see such a request, but it will never leave your browser."
 msgstr ""
 
-#: ../content/pages/faq.md:block 176 (header)
+#: ../content/pages/faq.md:block 177 (header)
 msgid "Does NBS work the same way in Firefox and Chromium-based browsers?"
 msgstr ""
 
-#: ../content/pages/faq.md:block 177 (paragraph)
+#: ../content/pages/faq.md:block 178 (paragraph)
 msgid ""
 "No. Firefox allows webextensions to perform DNS resolution of the domain "
 "name that the browser is about to get information from. The resolution of "
@@ -1740,7 +1723,7 @@ msgid ""
 "prevent each attempt to cross the network boundary."
 msgstr ""
 
-#: ../content/pages/faq.md:block 178 (paragraph)
+#: ../content/pages/faq.md:block 179 (paragraph)
 msgid ""
 "Chromium-based browsers do not offer the DNS resolution APIs. JShelter "
 "collects resolution results in a cache that is filled during the processing "
@@ -1749,22 +1732,21 @@ msgid ""
 "subsequent requests only."
 msgstr ""
 
-#: ../content/pages/faq.md:block 179 (paragraph)
+#: ../content/pages/faq.md:block 180 (paragraph)
 msgid ""
 "Keep in mind that an adversary can change the domain with each request. For "
-"example, the attacker can use a.attacker.com, b.a.attacker.com, "
-"c.b.a.attacker.com in sequence for its requests to go through. So it is easy"
-" for an attacker to bypass NBS. In practice, we know about attackers that do"
-" not change domain names (for example, see [our blog](/localportscanning/))."
-" So we keep the NBS in Chromium-based browsers, even though it is not "
-"perfect."
+"example, the attacker can use a.attacker.com, b.a.attacker.com, c.b.a."
+"attacker.com in sequence for its requests to go through. So it is easy for "
+"an attacker to bypass NBS. In practice, we know about attackers that do not "
+"change domain names (for example, see [our blog](/localportscanning/)). So "
+"we keep the NBS in Chromium-based browsers, even though it is not perfect."
 msgstr ""
 
-#: ../content/pages/faq.md:block 180 (header)
+#: ../content/pages/faq.md:block 181 (header)
 msgid "Do you support Firefox for Android?"
 msgstr ""
 
-#: ../content/pages/faq.md:block 181 (paragraph)
+#: ../content/pages/faq.md:block 182 (paragraph)
 msgid ""
 "We tested JShelter in Firefox for Android in the past and it worked as "
 "expected. We do not test JShelter in Firefox for Android regularly but a "
@@ -1772,12 +1754,12 @@ msgid ""
 "welcomed."
 msgstr ""
 
-#: ../content/pages/faq.md:block 182 (header)
+#: ../content/pages/faq.md:block 183 (header)
 msgid ""
 "I cannot see JShelter listed in the addons supported by Firefox for Android."
 msgstr ""
 
-#: ../content/pages/faq.md:block 183 (paragraph)
+#: ../content/pages/faq.md:block 184 (paragraph)
 msgid ""
 "For whatever reason, Mozilla decided to only present [a small number of "
 "curated extensions](https://support.mozilla.org/en-US/kb/find-and-install-"
@@ -1786,28 +1768,28 @@ msgid ""
 "but JShelter was not one of them."
 msgstr ""
 
-#: ../content/pages/faq.md:block 184 (paragraph)
+#: ../content/pages/faq.md:block 185 (paragraph)
 msgid ""
 "You should be able to workaround the limitations by creating a [collection "
 "with JShelter](https://www.androidpolice.com/install-add-on-extension-"
 "mozilla-firefox-android/)."
 msgstr ""
 
-#: ../content/pages/faq.md:block 185 (paragraph)
+#: ../content/pages/faq.md:block 186 (paragraph)
 msgid ""
-"A change in the policy of the default extensions listed by Addons "
-"Mozilla.org is out of our control."
-msgstr ""
-
-#: ../content/pages/faq.md:block 186 (header)
-msgid "Other questions"
+"A change in the policy of the default extensions listed by Addons Mozilla."
+"org is out of our control."
 msgstr ""
 
 #: ../content/pages/faq.md:block 187 (header)
+msgid "Other questions"
+msgstr ""
+
+#: ../content/pages/faq.md:block 188 (header)
 msgid "What is a wrapper?"
 msgstr ""
 
-#: ../content/pages/faq.md:block 188 (paragraph)
+#: ../content/pages/faq.md:block 189 (paragraph)
 msgid ""
 "Wrapper is typically a small block of code that JShelter attach to some of "
 "the APIs offered by the browser. These code typically reads the original "
@@ -1819,107 +1801,105 @@ msgid ""
 "bug-1267027)."
 msgstr ""
 
-#: ../content/pages/faq.md:block 189 (header)
+#: ../content/pages/faq.md:block 190 (header)
 msgid "What is WebAssembly speed-up?"
-msgstr ""
-
-#: ../content/pages/faq.md:block 190 (paragraph)
-msgid ""
-"In 2023, we improved the speed of some code inside JShelter. Some of the "
-"[wrappers](#what-is-a-wrapper) were reimplemented in WebAssembly with the "
-"focus on providing the same results as the original JavaScript-only "
-"wrappers."
 msgstr ""
 
 #: ../content/pages/faq.md:block 191 (paragraph)
 msgid ""
+"In 2023, we improved the speed of some code inside JShelter. Some of the "
+"[wrappers](#what-is-a-wrapper) were reimplemented in WebAssembly with the "
+"focus on providing the same results as the original JavaScript-only wrappers."
+msgstr ""
+
+#: ../content/pages/faq.md:block 192 (paragraph)
+msgid ""
 "Unless hit by Chrome-bug that prevents injecting WebAssembly wrappers to "
-"some pages, WebAssembly wrappers are enabled by default. We suggest that you"
-" keep WebAssembly wrappers activated. However, you can turn off WebAssembly "
+"some pages, WebAssembly wrappers are enabled by default. We suggest that you "
+"keep WebAssembly wrappers activated. However, you can turn off WebAssembly "
 "speed-up and return to JavaScript-only wrappers."
 msgstr ""
 
-#: ../content/pages/faq.md:block 192 (header)
+#: ../content/pages/faq.md:block 193 (header)
 msgid "I am a web developer, can JShelter help me?"
 msgstr ""
 
-#: ../content/pages/faq.md:block 193 (paragraph)
+#: ../content/pages/faq.md:block 194 (paragraph)
 msgid "Possibly yes."
 msgstr ""
 
-#: ../content/pages/faq.md:block 194 (paragraph)
+#: ../content/pages/faq.md:block 195 (paragraph)
 msgid ""
 "First of all, you can use [FPD and its reports](/fpd/) to learn the APIs "
 "that your page calls. Of course, FPD focuses on APIs that are often misused "
 "during browser fingerprinting, so that you learn only some APIs."
 msgstr ""
 
-#: ../content/pages/faq.md:block 195 (paragraph)
+#: ../content/pages/faq.md:block 196 (paragraph)
 msgid ""
 "You can create JSS levels that remove some functionality like geolocation, "
 "workers, or access to sensor API to test that your page handles such "
 "browsers."
 msgstr ""
 
-#: ../content/pages/faq.md:block 196 (header)
+#: ../content/pages/faq.md:block 197 (header)
 msgid ""
 "I am a data protection officer or I work for a data protection agency. Can "
 "JShelter help me?"
 msgstr ""
 
-#: ../content/pages/faq.md:block 197 (paragraph)
+#: ../content/pages/faq.md:block 198 (paragraph)
 msgid "Yes. Change JShelter configuration to passive mode:"
 msgstr ""
 
-#: ../content/pages/faq.md:block 198 (ordered list)
+#: ../content/pages/faq.md:block 199 (ordered list)
 msgid "*Turn JavaScript Shield off*,"
 msgstr ""
 
-#: ../content/pages/faq.md:block 198 (ordered list)
+#: ../content/pages/faq.md:block 199 (ordered list)
 msgid "disable blocking behaviour of [NBS](/nbs/) but keep the notifications,"
 msgstr ""
 
-#: ../content/pages/faq.md:block 198 (ordered list)
+#: ../content/pages/faq.md:block 199 (ordered list)
 msgid ""
 "set [FPD](/fpd/) to passive, keep the notifications on, and depending on "
 "your use case, set the detection mode to *default* or *strict*."
 msgstr ""
 
-#: ../content/pages/faq.md:block 199 (paragraph)
+#: ../content/pages/faq.md:block 200 (paragraph)
 msgid ""
 "Compare the information provided by NBS and FPD in notifications and [FPD "
 "report](/fpd/) to the information in the privacy policy of the tested "
 "website."
 msgstr ""
 
-#: ../content/pages/faq.md:block 200 (paragraph)
+#: ../content/pages/faq.md:block 201 (paragraph)
 msgid ""
 "[Let us know](mailto:jshelter@gnu.org) about any question or experience."
 msgstr ""
 
-#: ../content/pages/faq.md:block 201 (header)
+#: ../content/pages/faq.md:block 202 (header)
 msgid "What is the proper way to cite JShelter in a paper?"
 msgstr ""
 
-#: ../content/pages/faq.md:block 202 (paragraph)
+#: ../content/pages/faq.md:block 203 (paragraph)
 msgid ""
 "Please cite *POLČÁK Libor, SALOŇ Marek, MAONE Giorgio, HRANICKÝ Radek and "
 "McMAHON Michael. JShelter: Give Me My Browser Back. In: Proceedings of the "
-"20th International Conference on Security and Cryptography. Rome: SciTePress"
-" - Science and Technology Publications, 2023, pp. 287-294. ISBN "
+"20th International Conference on Security and Cryptography. Rome: SciTePress "
+"- Science and Technology Publications, 2023, pp. 287-294. ISBN "
 "978-989-758-666-8.*"
 msgstr ""
 
-#: ../content/pages/faq.md:block 204 (paragraph)
+#: ../content/pages/faq.md:block 205 (paragraph)
 msgid ""
-"That paper has an extended version at [ArXiv "
-"paper](https://arxiv.org/abs/2204.01392). Please cite the published version "
-"if possible. We are working on other publications. We will update this "
-"answer in the future."
+"That paper has an extended version at [ArXiv paper](https://arxiv.org/"
+"abs/2204.01392). Please cite the published version if possible. We are "
+"working on other publications. We will update this answer in the future."
 msgstr ""
 
 #: ../content/pages/fpd.md:block 1 (paragraph)
-msgid "Title: Fingerprint Detector Slug: fpd"
+msgid "Title: Fingerprint Detector"
 msgstr ""
 
 #: ../content/pages/fpd.md:block 2 (paragraph)
@@ -1928,8 +1908,8 @@ msgid ""
 "behaviour. FPD monitors APIs that are commonly used by fingerprinters and "
 "applies a heuristic approach to detect fingerprinting behaviour in real-"
 "time. When a fingerprinting attempt is detected, FPD notifies the user. The "
-"user can configure JShelter to reactively block subsequent asynchronous HTTP"
-" requests initiated by the fingerprinting page and clear the storage "
+"user can configure JShelter to reactively block subsequent asynchronous HTTP "
+"requests initiated by the fingerprinting page and clear the storage "
 "facilities where the page could have stored a (partial) fingerprint. "
 "However, this behaviour may break the page. The goal of the aggressive mode "
 "is to prevent the page from uploading the full fingerprint to a server. "
@@ -1947,8 +1927,7 @@ msgstr ""
 
 #: ../content/pages/fpd.md:block 4 (ordered list)
 msgid ""
-"JavaScript API endpoints, which are relevant for fingerprinting detection "
-"and"
+"JavaScript API endpoints, which are relevant for fingerprinting detection and"
 msgstr ""
 
 #: ../content/pages/fpd.md:block 4 (ordered list)
@@ -1963,14 +1942,14 @@ msgid ""
 "covers access to the same hardware properties. The heuristics allow "
 "clustering groups to other groups and creating a hierarchy of groups. "
 "Ultimately, the heuristics are a tree-like structure that computes the "
-"threat that a webpage tried to obtain enough information to compute a unique"
-" fingerprint."
+"threat that a webpage tried to obtain enough information to compute a unique "
+"fingerprint."
 msgstr ""
 
 #: ../content/pages/fpd.md:block 6 (paragraph)
 msgid ""
-"The whole evaluation process dynamically observes the API calls performed by"
-" a web page. FPD analyses the calls themselves. Hence, the dynamic analysis "
+"The whole evaluation process dynamically observes the API calls performed by "
+"a web page. FPD analyses the calls themselves. Hence, the dynamic analysis "
 "overcomes any obfuscation of fingerprinting scripts."
 msgstr ""
 
@@ -2010,8 +1989,8 @@ msgstr ""
 
 #: ../content/pages/install.md:block 3 (unordered list)
 msgid ""
-"[Chrome](https://chrome.google.com/webstore/detail/javascript-"
-"restrictor/ammoloihpcbognfddfjcljgembpibcmb)"
+"[Chrome](https://chrome.google.com/webstore/detail/javascript-restrictor/"
+"ammoloihpcbognfddfjcljgembpibcmb)"
 msgstr ""
 
 #: ../content/pages/install.md:block 3 (unordered list)
@@ -2066,11 +2045,11 @@ msgstr ""
 
 #: ../content/pages/integration_tests.md:block 6 (unordered list)
 msgid ""
-"Mozilla Firefox - Be careful, [ESR](https://www.mozilla.org/en-"
-"US/firefox/all/#product-desktop-esr), "
-"[Developer](https://www.mozilla.org/en-US/firefox/developer/), or "
-"[Nightly](https://www.mozilla.org/en-US/firefox/channel/desktop/#nightly) "
-"edition are required. The standard edition is not supported."
+"Mozilla Firefox - Be careful, [ESR](https://www.mozilla.org/en-US/firefox/"
+"all/#product-desktop-esr), [Developer](https://www.mozilla.org/en-US/firefox/"
+"developer/), or [Nightly](https://www.mozilla.org/en-US/firefox/channel/"
+"desktop/#nightly) edition are required. The standard edition is not "
+"supported."
 msgstr ""
 
 #: ../content/pages/integration_tests.md:block 6 (unordered list)
@@ -2079,11 +2058,11 @@ msgstr ""
 
 #: ../content/pages/integration_tests.md:block 7 (paragraph)
 msgid ""
-"A [web browser driver](#webdrivers) selects the installed version of the web"
-" browser. One option is to install only a single version of each browser. "
-"The web browser's profiles must not have JShelter installed. The testing "
-"script installs JShelter by itself. We suggest that you use a separate "
-"profile for testing."
+"A [web browser driver](#webdrivers) selects the installed version of the web "
+"browser. One option is to install only a single version of each browser. The "
+"web browser's profiles must not have JShelter installed. The testing script "
+"installs JShelter by itself. We suggest that you use a separate profile for "
+"testing."
 msgstr ""
 
 #: ../content/pages/integration_tests.md:block 8 (header)
@@ -2092,12 +2071,11 @@ msgstr ""
 
 #: ../content/pages/integration_tests.md:block 9 (paragraph)
 msgid ""
-"We recommend downloading Firefox binaries from the "
-"[ESR](https://www.mozilla.org/en-US/firefox/all/#product-desktop-esr), "
-"[Developer](https://www.mozilla.org/en-US/firefox/developer/), or "
-"[Nightly](https://www.mozilla.org/en-US/firefox/channel/desktop/#nightly) "
-"channels to a local directories. Set `firefox_binary_location` in the test "
-"configuration accordingly."
+"We recommend downloading Firefox binaries from the [ESR](https://www.mozilla."
+"org/en-US/firefox/all/#product-desktop-esr), [Developer](https://www.mozilla."
+"org/en-US/firefox/developer/), or [Nightly](https://www.mozilla.org/en-US/"
+"firefox/channel/desktop/#nightly) channels to a local directories. Set "
+"`firefox_binary_location` in the test configuration accordingly."
 msgstr ""
 
 #: ../content/pages/integration_tests.md:block 10 (paragraph)
@@ -2110,12 +2088,11 @@ msgstr ""
 
 #: ../content/pages/integration_tests.md:block 13 (paragraph)
 msgid ""
-"Open Mozilla Firefox ESR and change preference "
-"`xpinstall.signatures.required` to `false` in the Firefox Configuration "
-"Editor (`about:config` page). You can follow [official Mozilla "
-"support](https://support.mozilla.org/en-US/kb/add-on-signing-in-"
-"firefox#w_what-are-my-options-if-i-want-to-use-an-unsigned-add-on-advanced-"
-"users)."
+"Open Mozilla Firefox ESR and change preference `xpinstall.signatures."
+"required` to `false` in the Firefox Configuration Editor (`about:config` "
+"page). You can follow [official Mozilla support](https://support.mozilla.org/"
+"en-US/kb/add-on-signing-in-firefox#w_what-are-my-options-if-i-want-to-use-an-"
+"unsigned-add-on-advanced-users)."
 msgstr ""
 
 #: ../content/pages/integration_tests.md:block 14 (paragraph)
@@ -2139,32 +2116,31 @@ msgstr ""
 #: ../content/pages/integration_tests.md:block 17 (paragraph)
 msgid ""
 "Selenium needs web browser drivers to control the browser. If the Selenium "
-"drivers are not in your package repository or you do not want to use drivers"
-" from your repository, download the web browser drivers for your web "
-"browsers - Google Chrome and Mozilla Firefox - and your platform - Windows "
-"and Linux."
+"drivers are not in your package repository or you do not want to use drivers "
+"from your repository, download the web browser drivers for your web browsers "
+"- Google Chrome and Mozilla Firefox - and your platform - Windows and Linux."
 msgstr ""
 
 #: ../content/pages/integration_tests.md:block 18 (paragraph)
 msgid ""
-"Download the ChromeDriver from [download "
-"page](https://chromedriver.chromium.org/downloads) for Google Chrome. Select"
-" the version corresponding to the version of your Google Chrome web browser."
-" Download the correct ChromeDriver to folder "
-"`../common_files/webbrowser_drivers` with the name `chromedriver.exe` (for "
-"Windows) or `chromedriver` (for Linux). If you download an incompatible "
-"version, you will see an error during the initialization of the tests."
+"Download the ChromeDriver from [download page](https://chromedriver.chromium."
+"org/downloads) for Google Chrome. Select the version corresponding to the "
+"version of your Google Chrome web browser. Download the correct ChromeDriver "
+"to folder `../common_files/webbrowser_drivers` with the name `chromedriver."
+"exe` (for Windows) or `chromedriver` (for Linux). If you download an "
+"incompatible version, you will see an error during the initialization of the "
+"tests."
 msgstr ""
 
 #: ../content/pages/integration_tests.md:block 19 (paragraph)
 msgid ""
-"Download the GeckoDriver from [download "
-"page](https://github.com/mozilla/geckodriver/releases) for Mozilla Firefox. "
-"Select the version corresponding to the version of your Mozilla Firefox web "
-"browser (typically the newest version). Download the correct GeckoDriver to "
-"folder `../common_files/webbrowser_drivers` with the name `geckodriver.exe` "
-"(for Windows) or `geckodriver` (for Linux). If you download an incompatible "
-"version, you will see an error during starting tests."
+"Download the GeckoDriver from [download page](https://github.com/mozilla/"
+"geckodriver/releases) for Mozilla Firefox. Select the version corresponding "
+"to the version of your Mozilla Firefox web browser (typically the newest "
+"version). Download the correct GeckoDriver to folder `../common_files/"
+"webbrowser_drivers` with the name `geckodriver.exe` (for Windows) or "
+"`geckodriver` (for Linux). If you download an incompatible version, you will "
+"see an error during starting tests."
 msgstr ""
 
 #: ../content/pages/integration_tests.md:block 20 (header)
@@ -2173,8 +2149,8 @@ msgstr ""
 
 #: ../content/pages/integration_tests.md:block 21 (paragraph)
 msgid ""
-"You can change selected browsers, their profiles, and tested JShelter levels"
-" by modifying the file `./testing/configuration.py`."
+"You can change selected browsers, their profiles, and tested JShelter levels "
+"by modifying the file `./testing/configuration.py`."
 msgstr ""
 
 #: ../content/pages/integration_tests.md:block 22 (header)
@@ -2187,8 +2163,8 @@ msgstr ""
 
 #: ../content/pages/integration_tests.md:block 24 (ordered list)
 msgid ""
-"Install Windows Subsystem for Linux (WSL): https://docs.microsoft.com/en-"
-"us/windows/wsl/install-win10."
+"Install Windows Subsystem for Linux (WSL): https://docs.microsoft.com/en-us/"
+"windows/wsl/install-win10."
 msgstr ""
 
 #: ../content/pages/integration_tests.md:block 24 (ordered list)
@@ -2206,24 +2182,24 @@ msgstr ""
 
 #: ../content/pages/integration_tests.md:block 24 (ordered list)
 msgid ""
-"Open PowerShell in folder *integration_tests* and run command: "
-"`.\\start_integration_tests.ps1`"
+"Open PowerShell in folder *integration_tests* and run command: `."
+"\\start_integration_tests.ps1`"
 msgstr ""
 
 #: ../content/pages/integration_tests.md:block 25 (paragraph)
 msgid ""
-"The script may ask you for the path into the directory where the file "
-"chrome.exe is stored and where the files of the Firefox ESR default profile "
-"are stored."
+"The script may ask you for the path into the directory where the file chrome."
+"exe is stored and where the files of the Firefox ESR default profile are "
+"stored."
 msgstr ""
 
 #: ../content/pages/integration_tests.md:block 26 (paragraph)
 msgid ""
 "The default location of chrome.exe is: `C:\\Program Files "
 "(x86)\\Google\\Chrome\\Application` The default location of Firefox ESR "
-"profile is: "
-"`C:\\Users\\<username>\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\<profilename>.default-"
-"esr`"
+"profile is: `C:"
+"\\Users\\<username>\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\<profilename>."
+"default-esr`"
 msgstr ""
 
 #: ../content/pages/integration_tests.md:block 27 (paragraph)
@@ -2244,15 +2220,15 @@ msgstr ""
 
 #: ../content/pages/integration_tests.md:block 30 (paragraph)
 msgid ""
-"Open Terminal in folder *integration_tests* and run command: "
-"`./start_integration_tests.sh`"
+"Open Terminal in folder *integration_tests* and run command: `./"
+"start_integration_tests.sh`"
 msgstr ""
 
 #: ../content/pages/integration_tests.md:block 31 (paragraph)
 msgid ""
 "The script may ask you for the path of the Firefox ESR default profile. The "
-"default location of the default profile is: "
-"`/home/<username>/.mozilla/firefox/<profilename>.default-esr`"
+"default location of the default profile is: `/home/<username>/.mozilla/"
+"firefox/<profilename>.default-esr`"
 msgstr ""
 
 #: ../content/pages/integration_tests.md:block 32 (paragraph)
@@ -2261,7 +2237,7 @@ msgid ""
 "prompts you for the path."
 msgstr ""
 
-#: ../content/pages/levels.md:block 1 (header)
+#: ../content/pages/levels.md:block 1 (paragraph)
 msgid "Title: JavaScript Shield"
 msgstr ""
 
@@ -2275,10 +2251,10 @@ msgstr ""
 
 #: ../content/pages/levels.md:block 3 (paragraph)
 msgid ""
-"JavaScript Shield internally consists of wrappers, small pieces of code that"
-" modify the original behaviour of a JavaScript API (a function or a "
-"property) defined by standards. The behaviour of the most of the wrappers "
-"can be divided into several categories:"
+"JavaScript Shield internally consists of wrappers, small pieces of code that "
+"modify the original behaviour of a JavaScript API (a function or a property) "
+"defined by standards. The behaviour of the most of the wrappers can be "
+"divided into several categories:"
 msgstr ""
 
 #: ../content/pages/levels.md:block 4 (unordered list)
@@ -2320,26 +2296,26 @@ msgstr ""
 
 #: ../content/pages/levels.md:block 8 (unordered list)
 msgid ""
-"**Turn JavaScript Shield off**: Use for pages that you trust and you want to"
-" give them access to full APIs supported by the browser."
+"**Turn JavaScript Shield off**: Use for pages that you trust and you want to "
+"give them access to full APIs supported by the browser."
 msgstr ""
 
 #: ../content/pages/levels.md:block 8 (unordered list)
 msgid ""
-"**Turn fingerprinting protection off**: Apply security counter-measures that"
-" are likely not to break web pages but do not defend against fingerprinting."
-" Disable APIs that are not commonly used. Use this level if Fingerprint "
+"**Turn fingerprinting protection off**: Apply security counter-measures that "
+"are likely not to break web pages but do not defend against fingerprinting. "
+"Disable APIs that are not commonly used. Use this level if Fingerprint "
 "Detector reports low likelihood of fingerprinting, you trust the visited "
 "service, and/or you think that the protection makes the page slow or broken "
-"and your temptation to use the service is so high that you do not want to be"
-" protected."
+"and your temptation to use the service is so high that you do not want to be "
+"protected."
 msgstr ""
 
 #: ../content/pages/levels.md:block 8 (unordered list)
 msgid ""
 "**Recommended**: Make the browser appear differently to distinct "
-"fingerprinters. Apply security counter-measures that are likely not to break"
-" web pages. Slightly modify the results of API calls in different way on "
+"fingerprinters. Apply security counter-measures that are likely not to break "
+"web pages. Slightly modify the results of API calls in different way on "
 "different domains so that the cross-site fingerprint is not stable. The "
 "generated fingerprint values also differ with each browser restart. If you "
 "need a different fingerprint for the same website without restart, use "
@@ -2352,12 +2328,12 @@ msgstr ""
 #: ../content/pages/levels.md:block 8 (unordered list)
 msgid ""
 "**Strict**: Enable all non-experimental protection. The wrapped APIs return "
-"fake values. Some APIs are blocked completely, others provide meaningful but"
-" rare values. Some return values are meaningless. This level will make you "
+"fake values. Some APIs are blocked completely, others provide meaningful but "
+"rare values. Some return values are meaningless. This level will make you "
 "fingerprintable because the results of API calls are generally modified in "
-"the same way on all webistes and in each session. Use this level if you want"
-" to limit the information provided by your browser. If you are worried about"
-" fingerprinters, make sure the Fingerprint Detector is activated."
+"the same way on all webistes and in each session. Use this level if you want "
+"to limit the information provided by your browser. If you are worried about "
+"fingerprinters, make sure the Fingerprint Detector is activated."
 msgstr ""
 
 #: ../content/pages/license.md:block 1 (paragraph)
@@ -2374,8 +2350,8 @@ msgstr ""
 
 #: ../content/pages/license.md:block 4 (paragraph)
 msgid ""
-"Everyone is permitted to copy and distribute verbatim copies of this license"
-" document, but changing it is not allowed."
+"Everyone is permitted to copy and distribute verbatim copies of this license "
+"document, but changing it is not allowed."
 msgstr ""
 
 #: ../content/pages/license.md:block 5 (header)
@@ -2395,8 +2371,8 @@ msgid ""
 "General Public License is intended to guarantee your freedom to share and "
 "change all versions of a program--to make sure it remains free software for "
 "all its users. We, the Free Software Foundation, use the GNU General Public "
-"License for most of our software; it applies also to any other work released"
-" this way by its authors. You can apply it to your programs, too."
+"License for most of our software; it applies also to any other work released "
+"this way by its authors. You can apply it to your programs, too."
 msgstr ""
 
 #: ../content/pages/license.md:block 8 (paragraph)
@@ -2445,10 +2421,10 @@ msgstr ""
 msgid ""
 "Some devices are designed to deny users access to install or run modified "
 "versions of the software inside them, although the manufacturer can do so. "
-"This is fundamentally incompatible with the aim of protecting users' freedom"
-" to change the software. The systematic pattern of such abuse occurs in the "
-"area of products for individuals to use, which is precisely where it is most"
-" unacceptable. Therefore, we have designed this version of the GPL to "
+"This is fundamentally incompatible with the aim of protecting users' freedom "
+"to change the software. The systematic pattern of such abuse occurs in the "
+"area of products for individuals to use, which is precisely where it is most "
+"unacceptable. Therefore, we have designed this version of the GPL to "
 "prohibit the practice for those products. If such problems arise "
 "substantially in other domains, we stand ready to extend this provision to "
 "those domains in future versions of the GPL, as needed to protect the "
@@ -2533,10 +2509,10 @@ msgid ""
 "extent that it includes a convenient and prominently visible feature that "
 "(1) displays an appropriate copyright notice, and (2) tells the user that "
 "there is no warranty for the work (except to the extent that warranties are "
-"provided), that licensees may convey the work under this License, and how to"
-" view a copy of this License. If the interface presents a list of user "
-"commands or options, such as a menu, a prominent item in the list meets this"
-" criterion."
+"provided), that licensees may convey the work under this License, and how to "
+"view a copy of this License. If the interface presents a list of user "
+"commands or options, such as a menu, a prominent item in the list meets this "
+"criterion."
 msgstr ""
 
 #: ../content/pages/license.md:block 26 (header)
@@ -2568,8 +2544,8 @@ msgid ""
 "the public in source code form. A \"Major Component\", in this context, "
 "means a major essential component (kernel, window system, and so on) of the "
 "specific operating system (if any) on which the executable work runs, or a "
-"compiler used to produce the work, or an object code interpreter used to run"
-" it."
+"compiler used to produce the work, or an object code interpreter used to run "
+"it."
 msgstr ""
 
 #: ../content/pages/license.md:block 30 (paragraph)
@@ -2589,8 +2565,8 @@ msgstr ""
 
 #: ../content/pages/license.md:block 31 (paragraph)
 msgid ""
-"The Corresponding Source need not include anything that users can regenerate"
-" automatically from other parts of the Corresponding Source."
+"The Corresponding Source need not include anything that users can regenerate "
+"automatically from other parts of the Corresponding Source."
 msgstr ""
 
 #: ../content/pages/license.md:block 32 (paragraph)
@@ -2609,8 +2585,8 @@ msgid ""
 "This License explicitly affirms your unlimited permission to run the "
 "unmodified Program. The output from running a covered work is covered by "
 "this License only if the output, given its content, constitutes a covered "
-"work. This License acknowledges your rights of fair use or other equivalent,"
-" as provided by copyright law."
+"work. This License acknowledges your rights of fair use or other equivalent, "
+"as provided by copyright law."
 msgstr ""
 
 #: ../content/pages/license.md:block 35 (paragraph)
@@ -2619,12 +2595,12 @@ msgid ""
 "without conditions so long as your license otherwise remains in force. You "
 "may convey covered works to others for the sole purpose of having them make "
 "modifications exclusively for you, or provide you with facilities for "
-"running those works, provided that you comply with the terms of this License"
-" in conveying all material for which you do not control copyright. Those "
-"thus making or running the covered works for you must do so exclusively on "
-"your behalf, under your direction and control, on terms that prohibit them "
-"from making any copies of your copyrighted material outside their "
-"relationship with you."
+"running those works, provided that you comply with the terms of this License "
+"in conveying all material for which you do not control copyright. Those thus "
+"making or running the covered works for you must do so exclusively on your "
+"behalf, under your direction and control, on terms that prohibit them from "
+"making any copies of your copyrighted material outside their relationship "
+"with you."
 msgstr ""
 
 #: ../content/pages/license.md:block 36 (paragraph)
@@ -2641,17 +2617,17 @@ msgstr ""
 #: ../content/pages/license.md:block 38 (paragraph)
 msgid ""
 "No covered work shall be deemed part of an effective technological measure "
-"under any applicable law fulfilling obligations under article 11 of the WIPO"
-" copyright treaty adopted on 20 December 1996, or similar laws prohibiting "
-"or restricting circumvention of such measures."
+"under any applicable law fulfilling obligations under article 11 of the WIPO "
+"copyright treaty adopted on 20 December 1996, or similar laws prohibiting or "
+"restricting circumvention of such measures."
 msgstr ""
 
 #: ../content/pages/license.md:block 39 (paragraph)
 msgid ""
 "When you convey a covered work, you waive any legal power to forbid "
 "circumvention of technological measures to the extent such circumvention is "
-"effected by exercising rights under this License with respect to the covered"
-" work, and you disclaim any intention to limit operation or modification of "
+"effected by exercising rights under this License with respect to the covered "
+"work, and you disclaim any intention to limit operation or modification of "
 "the work as a means of enforcing, against the work's users, your or third "
 "parties' legal rights to forbid circumvention of technological measures."
 msgstr ""
@@ -2663,8 +2639,8 @@ msgstr ""
 #: ../content/pages/license.md:block 41 (paragraph)
 msgid ""
 "You may convey verbatim copies of the Program's source code as you receive "
-"it, in any medium, provided that you conspicuously and appropriately publish"
-" on each copy an appropriate copyright notice; keep intact all notices "
+"it, in any medium, provided that you conspicuously and appropriately publish "
+"on each copy an appropriate copyright notice; keep intact all notices "
 "stating that this License and any non-permissive terms added in accord with "
 "section 7 apply to the code; keep intact all notices of the absence of any "
 "warranty; and give all recipients a copy of this License along with the "
@@ -2705,8 +2681,8 @@ msgstr ""
 msgid ""
 "c) You must license the entire work, as a whole, under this License to "
 "anyone who comes into possession of a copy. This License will therefore "
-"apply, along with any applicable section 7 additional terms, to the whole of"
-" the work, and all its parts, regardless of how they are packaged. This "
+"apply, along with any applicable section 7 additional terms, to the whole of "
+"the work, and all its parts, regardless of how they are packaged. This "
 "License gives no permission to license the work in any other way, but it "
 "does not invalidate such permission if you have separately received it."
 msgstr ""
@@ -2715,8 +2691,8 @@ msgstr ""
 msgid ""
 "d) If the work has interactive user interfaces, each must display "
 "Appropriate Legal Notices; however, if the Program has interactive "
-"interfaces that do not display Appropriate Legal Notices, your work need not"
-" make them do so."
+"interfaces that do not display Appropriate Legal Notices, your work need not "
+"make them do so."
 msgstr ""
 
 #: ../content/pages/license.md:block 46 (paragraph)
@@ -2746,8 +2722,7 @@ msgstr ""
 msgid ""
 "a) Convey the object code in, or embodied in, a physical product (including "
 "a physical distribution medium), accompanied by the Corresponding Source "
-"fixed on a durable physical medium customarily used for software "
-"interchange."
+"fixed on a durable physical medium customarily used for software interchange."
 msgstr ""
 
 #: ../content/pages/license.md:block 49 (unordered list)
@@ -2760,8 +2735,8 @@ msgid ""
 "software in the product that is covered by this License, on a durable "
 "physical medium customarily used for software interchange, for a price no "
 "more than your reasonable cost of physically performing this conveying of "
-"source, or (2) access to copy the Corresponding Source from a network server"
-" at no charge."
+"source, or (2) access to copy the Corresponding Source from a network server "
+"at no charge."
 msgstr ""
 
 #: ../content/pages/license.md:block 49 (unordered list)
@@ -2774,9 +2749,9 @@ msgstr ""
 
 #: ../content/pages/license.md:block 49 (unordered list)
 msgid ""
-"d) Convey the object code by offering access from a designated place (gratis"
-" or for a charge), and offer equivalent access to the Corresponding Source "
-"in the same way through the same place at no further charge. You need not "
+"d) Convey the object code by offering access from a designated place (gratis "
+"or for a charge), and offer equivalent access to the Corresponding Source in "
+"the same way through the same place at no further charge. You need not "
 "require recipients to copy the Corresponding Source along with the object "
 "code. If the place to copy the object code is a network server, the "
 "Corresponding Source may be on a different server (operated by you or a "
@@ -2807,22 +2782,22 @@ msgid ""
 "A \"User Product\" is either (1) a \"consumer product\", which means any "
 "tangible personal property which is normally used for personal, family, or "
 "household purposes, or (2) anything designed or sold for incorporation into "
-"a dwelling. In determining whether a product is a consumer product, doubtful"
-" cases shall be resolved in favor of coverage. For a particular product "
+"a dwelling. In determining whether a product is a consumer product, doubtful "
+"cases shall be resolved in favor of coverage. For a particular product "
 "received by a particular user, \"normally used\" refers to a typical or "
 "common use of that class of product, regardless of the status of the "
-"particular user or of the way in which the particular user actually uses, or"
-" expects or is expected to use, the product. A product is a consumer product"
-" regardless of whether the product has substantial commercial, industrial or"
-" non-consumer uses, unless such uses represent the only significant mode of "
+"particular user or of the way in which the particular user actually uses, or "
+"expects or is expected to use, the product. A product is a consumer product "
+"regardless of whether the product has substantial commercial, industrial or "
+"non-consumer uses, unless such uses represent the only significant mode of "
 "use of the product."
 msgstr ""
 
 #: ../content/pages/license.md:block 52 (paragraph)
 msgid ""
 "\"Installation Information\" for a User Product means any methods, "
-"procedures, authorization keys, or other information required to install and"
-" execute modified versions of a covered work in that User Product from a "
+"procedures, authorization keys, or other information required to install and "
+"execute modified versions of a covered work in that User Product from a "
 "modified version of its Corresponding Source. The information must suffice "
 "to ensure that the continued functioning of the modified object code is in "
 "no case prevented or interfered with solely because modification has been "
@@ -2832,8 +2807,8 @@ msgstr ""
 #: ../content/pages/license.md:block 53 (paragraph)
 msgid ""
 "If you convey an object code work under this section in, or with, or "
-"specifically for use in, a User Product, and the conveying occurs as part of"
-" a transaction in which the right of possession and use of the User Product "
+"specifically for use in, a User Product, and the conveying occurs as part of "
+"a transaction in which the right of possession and use of the User Product "
 "is transferred to the recipient in perpetuity or for a fixed term "
 "(regardless of how the transaction is characterized), the Corresponding "
 "Source conveyed under this section must be accompanied by the Installation "
@@ -2845,11 +2820,11 @@ msgstr ""
 #: ../content/pages/license.md:block 54 (paragraph)
 msgid ""
 "The requirement to provide Installation Information does not include a "
-"requirement to continue to provide support service, warranty, or updates for"
-" a work that has been modified or installed by the recipient, or for the "
-"User Product in which it has been modified or installed. Access to a network"
-" may be denied when the modification itself materially and adversely affects"
-" the operation of the network or violates the rules and protocols for "
+"requirement to continue to provide support service, warranty, or updates for "
+"a work that has been modified or installed by the recipient, or for the User "
+"Product in which it has been modified or installed. Access to a network may "
+"be denied when the modification itself materially and adversely affects the "
+"operation of the network or violates the rules and protocols for "
 "communication across the network."
 msgstr ""
 
@@ -2871,8 +2846,8 @@ msgid ""
 "\"Additional permissions\" are terms that supplement the terms of this "
 "License by making exceptions from one or more of its conditions. Additional "
 "permissions that are applicable to the entire Program shall be treated as "
-"though they were included in this License, to the extent that they are valid"
-" under applicable law. If additional permissions apply only to part of the "
+"though they were included in this License, to the extent that they are valid "
+"under applicable law. If additional permissions apply only to part of the "
 "Program, that part may be used separately under those permissions, but the "
 "entire Program remains governed by this License without regard to the "
 "additional permissions."
@@ -2883,15 +2858,15 @@ msgid ""
 "When you convey a copy of a covered work, you may at your option remove any "
 "additional permissions from that copy, or from any part of it. (Additional "
 "permissions may be written to require their own removal in certain cases "
-"when you modify the work.) You may place additional permissions on material,"
-" added by you to a covered work, for which you have or can give appropriate "
+"when you modify the work.) You may place additional permissions on material, "
+"added by you to a covered work, for which you have or can give appropriate "
 "copyright permission."
 msgstr ""
 
 #: ../content/pages/license.md:block 59 (paragraph)
 msgid ""
-"Notwithstanding any other provision of this License, for material you add to"
-" a covered work, you may (if authorized by the copyright holders of that "
+"Notwithstanding any other provision of this License, for material you add to "
+"a covered work, you may (if authorized by the copyright holders of that "
 "material) supplement the terms of this License with terms:"
 msgstr ""
 
@@ -2943,8 +2918,8 @@ msgid ""
 "received it, or any part of it, contains a notice stating that it is "
 "governed by this License along with a term that is a further restriction, "
 "you may remove that term. If a license document contains a further "
-"restriction but permits relicensing or conveying under this License, you may"
-" add to a covered work material governed by the terms of that license "
+"restriction but permits relicensing or conveying under this License, you may "
+"add to a covered work material governed by the terms of that license "
 "document, provided that the further restriction does not survive such "
 "relicensing or conveying."
 msgstr ""
@@ -2959,8 +2934,8 @@ msgstr ""
 
 #: ../content/pages/license.md:block 63 (paragraph)
 msgid ""
-"Additional terms, permissive or non-permissive, may be stated in the form of"
-" a separately written license, or stated as exceptions; the above "
+"Additional terms, permissive or non-permissive, may be stated in the form of "
+"a separately written license, or stated as exceptions; the above "
 "requirements apply either way."
 msgstr ""
 
@@ -2971,8 +2946,8 @@ msgstr ""
 #: ../content/pages/license.md:block 65 (paragraph)
 msgid ""
 "You may not propagate or modify a covered work except as expressly provided "
-"under this License. Any attempt otherwise to propagate or modify it is void,"
-" and will automatically terminate your rights under this License (including "
+"under this License. Any attempt otherwise to propagate or modify it is void, "
+"and will automatically terminate your rights under this License (including "
 "any patent licenses granted under the third paragraph of section 11)."
 msgstr ""
 
@@ -2990,16 +2965,16 @@ msgid ""
 "Moreover, your license from a particular copyright holder is reinstated "
 "permanently if the copyright holder notifies you of the violation by some "
 "reasonable means, this is the first time you have received notice of "
-"violation of this License (for any work) from that copyright holder, and you"
-" cure the violation prior to 30 days after your receipt of the notice."
+"violation of this License (for any work) from that copyright holder, and you "
+"cure the violation prior to 30 days after your receipt of the notice."
 msgstr ""
 
 #: ../content/pages/license.md:block 68 (paragraph)
 msgid ""
 "Termination of your rights under this section does not terminate the "
 "licenses of parties who have received copies or rights from you under this "
-"License. If your rights have been terminated and not permanently reinstated,"
-" you do not qualify to receive new licenses for the same material under "
+"License. If your rights have been terminated and not permanently reinstated, "
+"you do not qualify to receive new licenses for the same material under "
 "section 10."
 msgstr ""
 
@@ -3011,11 +2986,11 @@ msgstr ""
 msgid ""
 "You are not required to accept this License in order to receive or run a "
 "copy of the Program. Ancillary propagation of a covered work occurring "
-"solely as a consequence of using peer-to-peer transmission to receive a copy"
-" likewise does not require acceptance. However, nothing other than this "
-"License grants you permission to propagate or modify any covered work. These"
-" actions infringe copyright if you do not accept this License. Therefore, by"
-" modifying or propagating a covered work, you indicate your acceptance of "
+"solely as a consequence of using peer-to-peer transmission to receive a copy "
+"likewise does not require acceptance. However, nothing other than this "
+"License grants you permission to propagate or modify any covered work. These "
+"actions infringe copyright if you do not accept this License. Therefore, by "
+"modifying or propagating a covered work, you indicate your acceptance of "
 "this License to do so."
 msgstr ""
 
@@ -3026,9 +3001,9 @@ msgstr ""
 #: ../content/pages/license.md:block 72 (paragraph)
 msgid ""
 "Each time you convey a covered work, the recipient automatically receives a "
-"license from the original licensors, to run, modify and propagate that work,"
-" subject to this License. You are not responsible for enforcing compliance "
-"by third parties with this License."
+"license from the original licensors, to run, modify and propagate that work, "
+"subject to this License. You are not responsible for enforcing compliance by "
+"third parties with this License."
 msgstr ""
 
 #: ../content/pages/license.md:block 73 (paragraph)
@@ -3050,8 +3025,8 @@ msgid ""
 "granted or affirmed under this License. For example, you may not impose a "
 "license fee, royalty, or other charge for exercise of rights granted under "
 "this License, and you may not initiate litigation (including a cross-claim "
-"or counterclaim in a lawsuit) alleging that any patent claim is infringed by"
-" making, using, selling, offering for sale, or importing the Program or any "
+"or counterclaim in a lawsuit) alleging that any patent claim is infringed by "
+"making, using, selling, offering for sale, or importing the Program or any "
 "portion of it."
 msgstr ""
 
@@ -3070,10 +3045,10 @@ msgstr ""
 msgid ""
 "A contributor's \"essential patent claims\" are all patent claims owned or "
 "controlled by the contributor, whether already acquired or hereafter "
-"acquired, that would be infringed by some manner, permitted by this License,"
-" of making, using, or selling its contributor version, but do not include "
-"claims that would be infringed only as a consequence of further modification"
-" of the contributor version. For purposes of this definition, \"control\" "
+"acquired, that would be infringed by some manner, permitted by this License, "
+"of making, using, or selling its contributor version, but do not include "
+"claims that would be infringed only as a consequence of further modification "
+"of the contributor version. For purposes of this definition, \"control\" "
 "includes the right to grant patent sublicenses in a manner consistent with "
 "the requirements of this License."
 msgstr ""
@@ -3081,9 +3056,9 @@ msgstr ""
 #: ../content/pages/license.md:block 78 (paragraph)
 msgid ""
 "Each contributor grants you a non-exclusive, worldwide, royalty-free patent "
-"license under the contributor's essential patent claims, to make, use, sell,"
-" offer for sale, import and otherwise run, modify and propagate the contents"
-" of its contributor version."
+"license under the contributor's essential patent claims, to make, use, sell, "
+"offer for sale, import and otherwise run, modify and propagate the contents "
+"of its contributor version."
 msgstr ""
 
 #: ../content/pages/license.md:block 79 (paragraph)
@@ -3091,22 +3066,22 @@ msgid ""
 "In the following three paragraphs, a \"patent license\" is any express "
 "agreement or commitment, however denominated, not to enforce a patent (such "
 "as an express permission to practice a patent or covenant not to sue for "
-"patent infringement). To \"grant\" such a patent license to a party means to"
-" make such an agreement or commitment not to enforce a patent against the "
+"patent infringement). To \"grant\" such a patent license to a party means to "
+"make such an agreement or commitment not to enforce a patent against the "
 "party."
 msgstr ""
 
 #: ../content/pages/license.md:block 80 (paragraph)
 msgid ""
-"If you convey a covered work, knowingly relying on a patent license, and the"
-" Corresponding Source of the work is not available for anyone to copy, free "
+"If you convey a covered work, knowingly relying on a patent license, and the "
+"Corresponding Source of the work is not available for anyone to copy, free "
 "of charge and under the terms of this License, through a publicly available "
 "network server or other readily accessible means, then you must either (1) "
-"cause the Corresponding Source to be so available, or (2) arrange to deprive"
-" yourself of the benefit of the patent license for this particular work, or "
+"cause the Corresponding Source to be so available, or (2) arrange to deprive "
+"yourself of the benefit of the patent license for this particular work, or "
 "(3) arrange, in a manner consistent with the requirements of this License, "
-"to extend the patent license to downstream recipients. \"Knowingly relying\""
-" means you have actual knowledge that, but for the patent license, your "
+"to extend the patent license to downstream recipients. \"Knowingly relying\" "
+"means you have actual knowledge that, but for the patent license, your "
 "conveying the covered work in a country, or your recipient's use of the "
 "covered work in a country, would infringe one or more identifiable patents "
 "in that country that you have reason to believe are valid."
@@ -3118,8 +3093,8 @@ msgid ""
 "you convey, or propagate by procuring conveyance of, a covered work, and "
 "grant a patent license to some of the parties receiving the covered work "
 "authorizing them to use, propagate, modify or convey a specific copy of the "
-"covered work, then the patent license you grant is automatically extended to"
-" all recipients of the covered work and works based on it."
+"covered work, then the patent license you grant is automatically extended to "
+"all recipients of the covered work and works based on it."
 msgstr ""
 
 #: ../content/pages/license.md:block 82 (paragraph)
@@ -3158,8 +3133,8 @@ msgid ""
 "covered work so as to satisfy simultaneously your obligations under this "
 "License and any other pertinent obligations, then as a consequence you may "
 "not convey it at all. For example, if you agree to terms that obligate you "
-"to collect a royalty for further conveying from those to whom you convey the"
-" Program, the only way you could satisfy both those terms and this License "
+"to collect a royalty for further conveying from those to whom you convey the "
+"Program, the only way you could satisfy both those terms and this License "
 "would be to refrain entirely from conveying the Program."
 msgstr ""
 
@@ -3170,12 +3145,12 @@ msgstr ""
 #: ../content/pages/license.md:block 87 (paragraph)
 msgid ""
 "Notwithstanding any other provision of this License, you have permission to "
-"link or combine any covered work with a work licensed under version 3 of the"
-" GNU Affero General Public License into a single combined work, and to "
-"convey the resulting work. The terms of this License will continue to apply "
-"to the part which is the covered work, but the special requirements of the "
-"GNU Affero General Public License, section 13, concerning interaction "
-"through a network will apply to the combination as such."
+"link or combine any covered work with a work licensed under version 3 of the "
+"GNU Affero General Public License into a single combined work, and to convey "
+"the resulting work. The terms of this License will continue to apply to the "
+"part which is the covered work, but the special requirements of the GNU "
+"Affero General Public License, section 13, concerning interaction through a "
+"network will apply to the combination as such."
 msgstr ""
 
 #: ../content/pages/license.md:block 88 (header)
@@ -3194,18 +3169,18 @@ msgstr ""
 msgid ""
 "Each version is given a distinguishing version number. If the Program "
 "specifies that a certain numbered version of the GNU General Public License "
-"\"or any later version\" applies to it, you have the option of following the"
-" terms and conditions either of that numbered version or of any later "
-"version published by the Free Software Foundation. If the Program does not "
-"specify a version number of the GNU General Public License, you may choose "
-"any version ever published by the Free Software Foundation."
+"\"or any later version\" applies to it, you have the option of following the "
+"terms and conditions either of that numbered version or of any later version "
+"published by the Free Software Foundation. If the Program does not specify a "
+"version number of the GNU General Public License, you may choose any version "
+"ever published by the Free Software Foundation."
 msgstr ""
 
 #: ../content/pages/license.md:block 91 (paragraph)
 msgid ""
 "If the Program specifies that a proxy can decide which future versions of "
-"the GNU General Public License can be used, that proxy's public statement of"
-" acceptance of a version permanently authorizes you to choose that version "
+"the GNU General Public License can be used, that proxy's public statement of "
+"acceptance of a version permanently authorizes you to choose that version "
 "for the Program."
 msgstr ""
 
@@ -3241,8 +3216,8 @@ msgid ""
 "IN NO EVENT UNLESS REQUIRED BY APPLICABLE LAW OR AGREED TO IN WRITING WILL "
 "ANY COPYRIGHT HOLDER, OR ANY OTHER PARTY WHO MODIFIES AND/OR CONVEYS THE "
 "PROGRAM AS PERMITTED ABOVE, BE LIABLE TO YOU FOR DAMAGES, INCLUDING ANY "
-"GENERAL, SPECIAL, INCIDENTAL OR CONSEQUENTIAL DAMAGES ARISING OUT OF THE USE"
-" OR INABILITY TO USE THE PROGRAM (INCLUDING BUT NOT LIMITED TO LOSS OF DATA "
+"GENERAL, SPECIAL, INCIDENTAL OR CONSEQUENTIAL DAMAGES ARISING OUT OF THE USE "
+"OR INABILITY TO USE THE PROGRAM (INCLUDING BUT NOT LIMITED TO LOSS OF DATA "
 "OR DATA BEING RENDERED INACCURATE OR LOSSES SUSTAINED BY YOU OR THIRD "
 "PARTIES OR A FAILURE OF THE PROGRAM TO OPERATE WITH ANY OTHER PROGRAMS), "
 "EVEN IF SUCH HOLDER OR OTHER PARTY HAS BEEN ADVISED OF THE POSSIBILITY OF "
@@ -3273,9 +3248,9 @@ msgstr ""
 
 #: ../content/pages/license.md:block 101 (paragraph)
 msgid ""
-"If you develop a new program, and you want it to be of the greatest possible"
-" use to the public, the best way to achieve this is to make it free software"
-" which everyone can redistribute and change under these terms."
+"If you develop a new program, and you want it to be of the greatest possible "
+"use to the public, the best way to achieve this is to make it free software "
+"which everyone can redistribute and change under these terms."
 msgstr ""
 
 #: ../content/pages/license.md:block 102 (paragraph)
@@ -3293,8 +3268,8 @@ msgstr ""
 
 #: ../content/pages/license.md:block 105 (paragraph)
 msgid ""
-"If the program does terminal interaction, make it output a short notice like"
-" this when it starts in an interactive mode:"
+"If the program does terminal interaction, make it output a short notice like "
+"this when it starts in an interactive mode:"
 msgstr ""
 
 #: ../content/pages/license.md:block 107 (paragraph)
@@ -3319,12 +3294,12 @@ msgid ""
 "into proprietary programs. If your program is a subroutine library, you may "
 "consider it more useful to permit linking proprietary applications with the "
 "library. If this is what you want to do, use the GNU Lesser General Public "
-"License instead of this License. But first, please read "
-"<https://www.gnu.org/licenses/why-not-lgpl.html>."
+"License instead of this License. But first, please read <https://www.gnu.org/"
+"licenses/why-not-lgpl.html>."
 msgstr ""
 
 #: ../content/pages/nbs.md:block 1 (paragraph)
-msgid "Title: Network Boundary Shield Slug: nbs"
+msgid "Title: Network Boundary Shield"
 msgstr ""
 
 #: ../content/pages/nbs.md:block 2 (paragraph)
@@ -3332,9 +3307,9 @@ msgid ""
 "The Network Boundary Shield (NBS) is a protection against attacks from an "
 "external network (the Internet) to an internal network - especially against "
 "a reconnaissance attacks when a web browser is abused as a proxy. See, for "
-"example, [our blog post](/localportscanning/) or the [ForcePoint "
-"report](https://www.forcepoint.com/blog/x-labs/attacking-internal-network-"
-"public-internet-using-browser-proxy)."
+"example, [our blog post](/localportscanning/) or the [ForcePoint report]"
+"(https://www.forcepoint.com/blog/x-labs/attacking-internal-network-public-"
+"internet-using-browser-proxy)."
 msgstr ""
 
 #: ../content/pages/nbs.md:block 3 (paragraph)
@@ -3348,21 +3323,20 @@ msgstr ""
 #: ../content/pages/nbs.md:block 4 (paragraph)
 msgid ""
 "The main goal of NBS is to prevent attacks like a public website requests a "
-"resource from the internal network (e.g. the logo of the manufacturer of the"
-" local router); NBS will detect that a web page hosted on the public "
-"Internet tries to connect to a local IP address. NBS blocks only HTTP "
-"requests from a web page hosted on a public IP address to a private network "
-"resource. The user can allow specific web pages to access local resources "
-"(e.g. when using Intranet services)."
+"resource from the internal network (e.g. the logo of the manufacturer of the "
+"local router); NBS will detect that a web page hosted on the public Internet "
+"tries to connect to a local IP address. NBS blocks only HTTP requests from a "
+"web page hosted on a public IP address to a private network resource. The "
+"user can allow specific web pages to access local resources (e.g. when using "
+"Intranet services)."
 msgstr ""
 
 #: ../content/pages/nbs.md:block 5 (paragraph)
 msgid ""
-"NBS uses [CSV files provided by "
-"IANA](https://www.iana.org/assignments/locally-served-dns-zones/locally-"
-"served-dns-zones.xml) to determine public and local IP address prefixes. "
-"Both IPv4 and IPv6 is supported. The CSV files are downloaded during the "
-"JShelter building process."
+"NBS uses [CSV files provided by IANA](https://www.iana.org/assignments/"
+"locally-served-dns-zones/locally-served-dns-zones.xml) to determine public "
+"and local IP address prefixes. Both IPv4 and IPv6 is supported. The CSV "
+"files are downloaded during the JShelter building process."
 msgstr ""
 
 #: ../content/pages/nbs.md:block 6 (paragraph)
@@ -3374,8 +3348,8 @@ msgstr ""
 #: ../content/pages/nbs.md:block 7 (paragraph)
 msgid ""
 "More information about the Network Boundary Shield can be obtained from the "
-"[master thesis by Pavel Pohner](https://www.vutbr.cz/studenti/zav-"
-"prace/detail/129272) (in Czech)."
+"[master thesis by Pavel Pohner](https://www.vutbr.cz/studenti/zav-prace/"
+"detail/129272) (in Czech)."
 msgstr ""
 
 #: ../content/pages/new-wrapper.md:block 1 (paragraph)
@@ -3387,9 +3361,9 @@ msgid ""
 "The primary focus of jShelter is to provide security and privacy oriented "
 "wrappers of JavaScript APIs. As some of the code is very similar for each "
 "wrapper, we use a unified approach to describe wrappers. The approach is "
-"described below. This approach also helps to automatically modify `toString`"
-" conversions of the wrapped APIs, i.e. a correctly written wrapper creates a"
-" modified function but `wrapper.toString()` returns the original string."
+"described below. This approach also helps to automatically modify `toString` "
+"conversions of the wrapped APIs, i.e. a correctly written wrapper creates a "
+"modified function but `wrapper.toString()` returns the original string."
 msgstr ""
 
 #: ../content/pages/new-wrapper.md:block 4 (header)
@@ -3425,8 +3399,8 @@ msgstr ""
 #: ../content/pages/new-wrapper.md:block 5 (unordered list)
 msgid ""
 "`wrappingS-XYZ` are files dealing with APIs introduced by specific web or "
-"ECMA standard. See the **naming conventions** for details on the XYZ part of"
-" the name. See the **wrapper specification** section for the properties of "
+"ECMA standard. See the **naming conventions** for details on the XYZ part of "
+"the name. See the **wrapper specification** section for the properties of "
 "the wrapper objects."
 msgstr ""
 
@@ -3436,18 +3410,18 @@ msgstr ""
 
 #: ../content/pages/new-wrapper.md:block 7 (paragraph)
 msgid ""
-"jShelter adopted the naming conventions of the [Web API "
-"Manager](https://github.com/pes10k/web-api-"
-"manager/tree/master/sources/standards). See the paper:"
+"jShelter adopted the naming conventions of the [Web API Manager](https://"
+"github.com/pes10k/web-api-manager/tree/master/sources/standards). See the "
+"paper:"
 msgstr ""
 
 #: ../content/pages/new-wrapper.md:block 8 (paragraph)
 msgid ""
 "Peter Snyder, Cynthia Taylor, and Chris Kanich, “[Most Websites Don’t Need "
-"to Vibrate: A Cost–Benefit Approach to Improving Browser "
-"Security](https://arxiv.org/abs/1708.08510),” in Proceedings of the [2017 "
-"ACM Conference on Computer and Communications "
-"Security](https://www.sigsac.org/ccs/CCS2017/), 2017."
+"to Vibrate: A Cost–Benefit Approach to Improving Browser Security](https://"
+"arxiv.org/abs/1708.08510),” in Proceedings of the [2017 ACM Conference on "
+"Computer and Communications Security](https://www.sigsac.org/ccs/CCS2017/), "
+"2017."
 msgstr ""
 
 #: ../content/pages/new-wrapper.md:block 9 (header)
@@ -3456,8 +3430,8 @@ msgstr ""
 
 #: ../content/pages/new-wrapper.md:block 10 (paragraph)
 msgid ""
-"Once you are set with the file name for your wrappers, you can start coding."
-" The basic structure of the file is:"
+"Once you are set with the file name for your wrappers, you can start coding. "
+"The basic structure of the file is:"
 msgstr ""
 
 #: ../content/pages/new-wrapper.md:block 12 (paragraph)
@@ -3476,24 +3450,23 @@ msgid ""
 "`parent_object` and `parent_object_property` are used to define the name of "
 "the wrapping (`parent_object.parent_object_property`) that is referenced by "
 "level wrappers. Additionally, it is used if `wrapper_prototype` is defined "
-"to provide the object name to have the prototype changed. Finally, "
-"`Object.freeze` can be optionally called on "
-"`parent_object.parent_object_property`."
+"to provide the object name to have the prototype changed. Finally, `Object."
+"freeze` can be optionally called on `parent_object.parent_object_property`."
 msgstr ""
 
 #: ../content/pages/new-wrapper.md:block 14 (unordered list)
 msgid ""
 "`apply_if` optionally provides a condition that needs to be fullfilled to "
 "apply the wrapper. For example if a wrapper should be applied only when an "
-"API already provides some information. For example, `apply_if: "
-"\"navigator.plugins.length > 0\"`."
+"API already provides some information. For example, `apply_if: \"navigator."
+"plugins.length > 0\"`."
 msgstr ""
 
 #: ../content/pages/new-wrapper.md:block 14 (unordered list)
 msgid ""
-"`wrapped_objects` is a list of objects, each having the following properties"
-" (1 mandatory, 2 optional, typically, wrappers use one of the optional names"
-" in the wrapper code to access the original result of the call):"
+"`wrapped_objects` is a list of objects, each having the following properties "
+"(1 mandatory, 2 optional, typically, wrappers use one of the optional names "
+"in the wrapper code to access the original result of the call):"
 msgstr ""
 
 #: ../content/pages/new-wrapper.md:block 14 (unordered list)
@@ -3517,15 +3490,15 @@ msgid ""
 "`callable_name` - is similar to the `wrapped_name` but the variable refers "
 "to a proxy of the original object. The proxy intercepts calls and "
 "automatically marshals parameters and return values. Wrappers MUST define "
-"`callable_name` if the object is passed to other code like `Promise` objects"
-" or callbacks. The variable is available only in the code generate by this "
+"`callable_name` if the object is passed to other code like `Promise` objects "
+"or callbacks. The variable is available only in the code generate by this "
 "wrapper. `callable_name` is specifically **meant to be used for native "
 "methods and functions** which the wrapper needs to call. This is especially "
-"important if it **accepts callback arguments or returns `Promise` objects**:"
-" invoking them through their `callable_name` automates complex steps "
+"important if it **accepts callback arguments or returns `Promise` objects**: "
+"invoking them through their `callable_name` automates complex steps "
 "otherwise required for [sandboxed browser extensions to interact with web "
-"pages](https://developer.mozilla.org/en-US/docs/Mozilla/Add-"
-"ons/WebExtensions/Sharing_objects_with_page_scripts)."
+"pages](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/"
+"WebExtensions/Sharing_objects_with_page_scripts)."
 msgstr ""
 
 #: ../content/pages/new-wrapper.md:block 15 (paragraph)
@@ -3551,31 +3524,30 @@ msgstr ""
 #: ../content/pages/new-wrapper.md:block 17 (unordered list)
 msgid ""
 "`wrapping_function_body` specified the behaviour of the wrapped function. "
-"You can provide a completely different implementation but often, you want to"
-" refer to the original implementation (available in the variable "
+"You can provide a completely different implementation but often, you want to "
+"refer to the original implementation (available in the variable "
 "`wrapped_name`) and modify the original implementation."
 msgstr ""
 
 #: ../content/pages/new-wrapper.md:block 17 (unordered list)
 msgid ""
-"`wrapping_code_function_name` can be used to call the wrapping function from"
-" the other code inside the wrapper. For example to create another wrapper "
+"`wrapping_code_function_name` can be used to call the wrapping function from "
+"the other code inside the wrapper. For example to create another wrapper "
 "similar to the original wrapper."
 msgstr ""
 
 #: ../content/pages/new-wrapper.md:block 17 (unordered list)
 msgid ""
 "`wrapper_prototype` - if defined, `parent_object.parent_object_property` "
-"prototype is set to the prototype identifier provided by "
-"`wrapper_prototype`."
+"prototype is set to the prototype identifier provided by `wrapper_prototype`."
 msgstr ""
 
 #: ../content/pages/new-wrapper.md:block 17 (unordered list)
 msgid ""
-"`original_function` if not provided, it defaults to "
-"`parent_object.parent_object_property`. This name is used for overloading "
-"the `toString` function. Instead of the wrapping code, `toString` returns "
-"the content of the original function."
+"`original_function` if not provided, it defaults to `parent_object."
+"parent_object_property`. This name is used for overloading the `toString` "
+"function. Instead of the wrapping code, `toString` returns the content of "
+"the original function."
 msgstr ""
 
 #: ../content/pages/new-wrapper.md:block 17 (unordered list)
@@ -3592,8 +3564,8 @@ msgstr ""
 
 #: ../content/pages/new-wrapper.md:block 17 (unordered list)
 msgid ""
-"`post_replacement_code` Allows to provide additional code with the access to"
-" the original function and to the wrapped function"
+"`post_replacement_code` Allows to provide additional code with the access to "
+"the original function and to the wrapped function"
 msgstr ""
 
 #: ../content/pages/new-wrapper.md:block 17 (unordered list)
@@ -3609,8 +3581,8 @@ msgstr ""
 
 #: ../content/pages/new-wrapper.md:block 17 (unordered list)
 msgid ""
-"`post_wrapping_code` is a list of additional wrapping objects with a similar"
-" structure to the wrappers, see the section bellow."
+"`post_wrapping_code` is a list of additional wrapping objects with a similar "
+"structure to the wrappers, see the section bellow."
 msgstr ""
 
 #: ../content/pages/new-wrapper.md:block 18 (header)
@@ -3623,8 +3595,8 @@ msgstr ""
 
 #: ../content/pages/new-wrapper.md:block 20 (paragraph)
 msgid ""
-"You can make the generation of the post wrapping code generation conditional"
-" by using `apply_if`, e.g.:"
+"You can make the generation of the post wrapping code generation conditional "
+"by using `apply_if`, e.g.:"
 msgstr ""
 
 #: ../content/pages/new-wrapper.md:block 22 (paragraph)
@@ -3665,13 +3637,13 @@ msgstr ""
 #: ../content/pages/new-wrapper.md:block 33 (paragraph)
 msgid ""
 "A `WrapHelper` object is globally available to wrappers code, exposing some "
-"methods and properties which are mostly used internally by the code builders"
-" to automate tasks such as handling [Firefox's content script "
-"sandbox](https://developer.mozilla.org/en-US/docs/Mozilla/Add-"
-"ons/WebExtensions/Sharing_objects_with_page_scripts) or making replacement "
-"objects look as native as possible. However a few of them may be useful to "
-"complex wrappers or in edge case not covered by `callable_name` and other "
-"declarative object replacement / property definition wrapper constructs:"
+"methods and properties which are mostly used internally by the code builders "
+"to automate tasks such as handling [Firefox's content script sandbox]"
+"(https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/"
+"Sharing_objects_with_page_scripts) or making replacement objects look as "
+"native as possible. However a few of them may be useful to complex wrappers "
+"or in edge case not covered by `callable_name` and other declarative object "
+"replacement / property definition wrapper constructs:"
 msgstr ""
 
 #: ../content/pages/new-wrapper.md:block 34 (unordered list)
@@ -3687,37 +3659,36 @@ msgstr ""
 msgid ""
 "`WrapHelper.overlay(obj, data)` - Proxies the prototype of the `obj` object "
 "in order to return the properties of the `data` object as if they were "
-"native properties (e.g. as if they were returned by getters on the prototype"
-" chain, rather than defined on the instance). This allows spoofing some "
-"native objects data in a less detectable / fingerprintable way than by using"
-" `Object.defineProperty()`. See `wrappingS-MCS.js` for an example."
+"native properties (e.g. as if they were returned by getters on the prototype "
+"chain, rather than defined on the instance). This allows spoofing some "
+"native objects data in a less detectable / fingerprintable way than by using "
+"`Object.defineProperty()`. See `wrappingS-MCS.js` for an example."
 msgstr ""
 
 #: ../content/pages/new-wrapper.md:block 34 (unordered list)
 msgid ""
-"`WrapHelper.forPage(obj)` - it's mostly used internally and transparently by"
-" `code_builder.js`, but may be useful to very complex proxies in edge cases "
+"`WrapHelper.forPage(obj)` - it's mostly used internally and transparently by "
+"`code_builder.js`, but may be useful to very complex proxies in edge cases "
 "needing to explicitly prepare an object/function created in [Firefox's "
-"sandboxed content script environment](https://developer.mozilla.org/en-"
-"US/docs/Mozilla/Add-ons/WebExtensions/Sharing_objects_with_page_scripts) to "
-"be consumed/called from the page context, and to make replacements for "
-"native objects and functions provided by the wrappers look as much native as"
-" possible (on Chromium, too). In most cases, however, this gets automated by"
-" the code builders replacing Object methods with their WrapHelper "
-"counterpart in the wrapper sources and by proxying \"callable_name\" "
-"function references through `WrapHelper.pageAPI()` (see below)."
+"sandboxed content script environment](https://developer.mozilla.org/en-US/"
+"docs/Mozilla/Add-ons/WebExtensions/Sharing_objects_with_page_scripts) to be "
+"consumed/called from the page context, and to make replacements for native "
+"objects and functions provided by the wrappers look as much native as "
+"possible (on Chromium, too). In most cases, however, this gets automated by "
+"the code builders replacing Object methods with their WrapHelper counterpart "
+"in the wrapper sources and by proxying \"callable_name\" function references "
+"through `WrapHelper.pageAPI()` (see below)."
 msgstr ""
 
 #: ../content/pages/new-wrapper.md:block 34 (unordered list)
 msgid ""
 "`WrapHelper.pageAPI(f)` - proxies the function/method f so that arguments "
 "and return values, and especially callbacks and `Promise` objects, are "
-"recursively managed in order to transparently marshal objects back and forth"
-" [Firefox's sandbox for extensions (https://developer.mozilla.org/en-"
-"US/docs/Mozilla/Add-ons/WebExtensions/Sharing_objects_with_page_scripts). "
-"**Wrapper implementors should almost never need to use this API directly**, "
-"since any function referenced via its \"callable_name\" goes automatically "
-"through it."
+"recursively managed in order to transparently marshal objects back and forth "
+"[Firefox's sandbox for extensions (https://developer.mozilla.org/en-US/docs/"
+"Mozilla/Add-ons/WebExtensions/Sharing_objects_with_page_scripts). **Wrapper "
+"implementors should almost never need to use this API directly**, since any "
+"function referenced via its \"callable_name\" goes automatically through it."
 msgstr ""
 
 #: ../content/pages/new-wrapper.md:block 35 (header)
@@ -3727,8 +3698,8 @@ msgstr ""
 #: ../content/pages/new-wrapper.md:block 36 (paragraph)
 msgid ""
 "To get a better idea how the code is generated see the following pseudo "
-"code. Please do not refer to any name created by the code builders from your"
-" wrapper. Use your custom names. If it is not available, please, open an "
+"code. Please do not refer to any name created by the code builders from your "
+"wrapper. Use your custom names. If it is not available, please, open an "
 "issue where you explain what you are trying to achieve. It is probable that "
 "we will introduce a new property that allows to provide your name to the "
 "code builders. The code lives in an anonymous namespaces, so variables "
@@ -3826,8 +3797,8 @@ msgstr ""
 #: ../content/pages/permissions.md:block 3 (unordered list)
 msgid ""
 "**webRequest, webRequestBlocking, all_urls**: for modifying JavaScript "
-"objects and APIs on all pages, and for capturing and blocking malicious HTTP"
-" requests"
+"objects and APIs on all pages, and for capturing and blocking malicious HTTP "
+"requests"
 msgstr ""
 
 #: ../content/pages/permissions.md:block 3 (unordered list)
@@ -3841,16 +3812,16 @@ msgstr ""
 
 #: ../content/pages/permissions.md:block 3 (unordered list)
 msgid ""
-"**browsingData**: Fingerprint Detector needs to remove data from any storage"
-" that can save the fingerprint"
+"**browsingData**: Fingerprint Detector needs to remove data from any storage "
+"that can save the fingerprint"
 msgstr ""
 
 #: ../content/pages/permissions.md:block 3 (unordered list)
 msgid ""
-"**webNavigation**: for deploying wrappers as early as possible to avoid page"
-" scripts accessing unwrapped objects. NSCL use a different approch for this "
-"purpose in Chromium-based browsers. All brosers need the permission to apply"
-" `window.name` protection"
+"**webNavigation**: for deploying wrappers as early as possible to avoid page "
+"scripts accessing unwrapped objects. NSCL use a different approch for this "
+"purpose in Chromium-based browsers. All brosers need the permission to apply "
+"`window.name` protection"
 msgstr ""
 
 #: ../content/pages/permissions.md:block 4 (paragraph)
@@ -3867,8 +3838,8 @@ msgstr ""
 msgid ""
 "JShelter focuses on threats that affect the mainstream population. Our "
 "adversary creates attacks/derives information in a way that works in "
-"mainstream browsers. The attacker focuses on these browsers and attacks that"
-" are light on performance. For example, the adversary is interested in "
+"mainstream browsers. The attacker focuses on these browsers and attacks that "
+"are light on performance. For example, the adversary is interested in "
 "identifying the user for targeted advertisement. So they need to identify "
 "the user quickly to display an advertisement. It does not make sense for "
 "such an attacker to deploy scripts that take minutes to compute a "
@@ -3880,14 +3851,14 @@ msgid ""
 "Our adversary might try to apply low-performance counterattacks. For "
 "example, previous literature identified extensions that modify calls in a "
 "wrong position in the JavaScript prototype chain. It is straightforward for "
-"an adversary to use `Performance.prototype.now()` instead of "
-"`performance.now()` so we apply code that modifies the original method, "
-"`Performance.prototype.now()`, in the example. Another example is an "
-"adversary running canvas fingerprinting several times. If the adversary "
-"receives different results, they can compute an average value (or a minimal "
-"or maximal value) and use this information to derive the correct "
-"fingerprint. As these modifications to fingerprinting are not performance-"
-"heavy, we consider them in the threat model."
+"an adversary to use `Performance.prototype.now()` instead of `performance."
+"now()` so we apply code that modifies the original method, `Performance."
+"prototype.now()`, in the example. Another example is an adversary running "
+"canvas fingerprinting several times. If the adversary receives different "
+"results, they can compute an average value (or a minimal or maximal value) "
+"and use this information to derive the correct fingerprint. As these "
+"modifications to fingerprinting are not performance-heavy, we consider them "
+"in the threat model."
 msgstr ""
 
 #: ../content/pages/threatmodel.md:block 4 (paragraph)
@@ -3898,35 +3869,34 @@ msgid ""
 "example, an adversary might fill a canvas with content controlled by the "
 "adversary and detect modifications after reading back the content. Or, the "
 "adversary might time the length of each/some operation(s). We modify the "
-"time readings, and the countermeasures take some time. Hence, we expect that"
-" an adversary will be able to detect that the user has modified the "
-"JavaScript environment with a patch or an extension. Our goal is to create a"
-" bigger anonymity set into which the user belongs. Hence, we try to "
-"eliminate the possibility of an attacker identifying the user uniquely. "
-"Still, we accept that the attacker can detect a JShelter user in the worst "
-"case. To do so reliably, the attacker should need to keep track of the code "
-"base changes."
+"time readings, and the countermeasures take some time. Hence, we expect that "
+"an adversary will be able to detect that the user has modified the "
+"JavaScript environment with a patch or an extension. Our goal is to create a "
+"bigger anonymity set into which the user belongs. Hence, we try to eliminate "
+"the possibility of an attacker identifying the user uniquely. Still, we "
+"accept that the attacker can detect a JShelter user in the worst case. To do "
+"so reliably, the attacker should need to keep track of the code base changes."
 msgstr ""
 
 #: ../content/pages/threatmodel.md:block 5 (paragraph)
 msgid ""
 "Nevertheless, we want to avoid allowing the attacker to identify JShelter "
 "users easily. We are not aware of any isolated side-effect that reveals "
-"JShelter. For example, some similar webextensions do not modify "
-"`Function.prototype.toString`. A page script could detect such a "
-"webextension as each webextension modifying the same API call by the same "
-"technique will likely use a different code. Our goal is to offer protection "
-"indistinguishable from another privacy-improving tool for each modified API."
-" Nevertheless, a focused observer will very likely be always able to learn "
-"that a user is using JShelter if they aggregate the observable "
-"inconsistencies of all APIs produced by JShelter. We are aware and do not "
-"hide that users of JShelter are vulnerable to focused attacks."
+"JShelter. For example, some similar webextensions do not modify `Function."
+"prototype.toString`. A page script could detect such a webextension as each "
+"webextension modifying the same API call by the same technique will likely "
+"use a different code. Our goal is to offer protection indistinguishable from "
+"another privacy-improving tool for each modified API. Nevertheless, a "
+"focused observer will very likely be always able to learn that a user is "
+"using JShelter if they aggregate the observable inconsistencies of all APIs "
+"produced by JShelter. We are aware and do not hide that users of JShelter "
+"are vulnerable to focused attacks."
 msgstr ""
 
 #: ../content/pages/threatmodel.md:block 6 (paragraph)
 msgid ""
-"JShelter's goal is to make targeted attacks harder. Still, we do not believe"
-" that we are in a position to prevent them completely. We suggest using Tor "
+"JShelter's goal is to make targeted attacks harder. Still, we do not believe "
+"that we are in a position to prevent them completely. We suggest using Tor "
 "Browser or a similar privacy-enhancing tool for users concerned with "
 "targeted attacks."
 msgstr ""
@@ -3975,8 +3945,8 @@ msgstr ""
 msgid ""
 "Besides fingerprinting, JShelter also focuses on other threats appearing on "
 "the web. For example, JShelter prevents web pages from turning the browser "
-"into a proxy to the local [network](/localportscanning/). The user should be"
-" able to decouple anti-fingerprinting countermeasures and other "
+"into a proxy to the local [network](/localportscanning/). The user should be "
+"able to decouple anti-fingerprinting countermeasures and other "
 "countermeasures."
 msgstr ""
 
@@ -4035,9 +4005,9 @@ msgstr ""
 #: ../content/pages/unit_tests.md:block 8 (paragraph)
 msgid ""
 "The test cases are based on top of Jasmine framework. `start_unit_tests.sh` "
-"preprocesses the files using shell commands. Use `bash` if in doubt. Patches"
-" for other shells might be accepted but will probably not be supported by "
-"the core team."
+"preprocesses the files using shell commands. Use `bash` if in doubt. Patches "
+"for other shells might be accepted but will probably not be supported by the "
+"core team."
 msgstr ""
 
 #: ../content/pages/unit_tests.md:block 9 (header)
@@ -4046,10 +4016,10 @@ msgstr ""
 
 #: ../content/pages/unit_tests.md:block 10 (paragraph)
 msgid ""
-"The test cases are stored in the `tests` directory. The file names typically"
-" mirror the tested files in the `common` webextension directory with the "
-"suffix `_tests.js`. Each file and its requirements needs to be registered in"
-" `config/global.json` file."
+"The test cases are stored in the `tests` directory. The file names typically "
+"mirror the tested files in the `common` webextension directory with the "
+"suffix `_tests.js`. Each file and its requirements needs to be registered in "
+"`config/global.json` file."
 msgstr ""
 
 #: ../content/pages/unit_tests.md:block 11 (paragraph)
@@ -4063,8 +4033,8 @@ msgstr ""
 #: ../content/pages/unit_tests.md:block 13 (unordered list)
 msgid ""
 "`remove_custom_namespace` modifies the source file to remove the IIFE to "
-"make its internals global. This is typically necessary to test wrappers that"
-" commonly create IIFE."
+"make its internals global. This is typically necessary to test wrappers that "
+"commonly create IIFE."
 msgstr ""
 
 #: ../content/pages/unit_tests.md:block 13 (unordered list)
@@ -4088,8 +4058,8 @@ msgstr ""
 
 #: ../content/pages/unit_tests.md:block 13 (unordered list)
 msgid ""
-"`extra_exports` appends export line to the file under test and imports these"
-" objects to the file with the test cases."
+"`extra_exports` appends export line to the file under test and imports these "
+"objects to the file with the test cases."
 msgstr ""
 
 #: ../content/pages/unit_tests.md:block 13 (unordered list)
@@ -4101,15 +4071,15 @@ msgstr ""
 #: ../content/pages/unit_tests.md:block 13 (unordered list)
 msgid ""
 "`inject_code_to_src` allows injecting additional code to the file under "
-"test. Currently only inserting to `begin` (first line) and `end` (last line)"
-" are supported."
+"test. Currently only inserting to `begin` (first line) and `end` (last line) "
+"are supported."
 msgstr ""
 
 #: ../content/pages/unit_tests.md:block 14 (paragraph)
 msgid ""
 "Note that the preprocessor (`start_unit_tests.sh`) modifies the files under "
-"test and the file with test cases according to the instuctions in "
-"`global.json`. The files are temporarily stored in the `tmp` directory."
+"test and the file with test cases according to the instuctions in `global."
+"json`. The files are temporarily stored in the `tmp` directory."
 msgstr ""
 
 #: ../content/pages/unit_tests.md:block 15 (header)
@@ -4125,11 +4095,11 @@ msgstr ""
 
 #: ../content/pages/unit_tests.md:block 17 (paragraph)
 msgid ""
-"You may need to update the requirements in the global configuration "
-"(*./config/global.json* file). Open the global configuration file for "
-"editing and find the configuration of the target script (according to the "
-"`name` property). Add the necessary requirements to the "
-"`src_script_requirements` and `test_script_requirements` sections."
+"You may need to update the requirements in the global configuration (*./"
+"config/global.json* file). Open the global configuration file for editing "
+"and find the configuration of the target script (according to the `name` "
+"property). Add the necessary requirements to the `src_script_requirements` "
+"and `test_script_requirements` sections."
 msgstr ""
 
 #: ../content/pages/unit_tests.md:block 18 (header)
@@ -4140,8 +4110,8 @@ msgstr ""
 msgid ""
 "If a test set does not already exists for the target modul (e.g. a test set "
 "*background_tests.js* for the *background.js* file), create new file (e.g. "
-"*background_tests.js* file) in the *./tests* directory. It is recommended to"
-" create a new test script by copying any existing test script, deleting its "
+"*background_tests.js* file) in the *./tests* directory. It is recommended to "
+"create a new test script by copying any existing test script, deleting its "
 "tests, and creating new ones."
 msgstr ""
 
@@ -4153,8 +4123,8 @@ msgid ""
 "(*./config/global-schema.json* file)."
 msgstr ""
 
-#: ../content/pages/versions.md:block 1 (header)
-msgid "title: Release history"
+#: ../content/pages/versions.md:block 1 (paragraph)
+msgid "Title: Release history"
 msgstr ""
 
 #: ../content/pages/versions.md:block 2 (header)
@@ -4164,9 +4134,9 @@ msgstr ""
 #: ../content/pages/versions.md:block 3 (unordered list)
 msgid ""
 "Added support for built-in tweaks for specific domains. The goal is to list "
-"several domains that break unnecessarily. Typically, an addition to the list"
-" should be well explained and must not lower protection. A nice candidate is"
-" WebWorker and the protection of Strict (break) and Remove."
+"several domains that break unnecessarily. Typically, an addition to the list "
+"should be well explained and must not lower protection. A nice candidate is "
+"WebWorker and the protection of Strict (break) and Remove."
 msgstr ""
 
 #: ../content/pages/versions.md:block 3 (unordered list)
@@ -4180,8 +4150,8 @@ msgstr ""
 #: ../content/pages/versions.md:block 3 (unordered list)
 msgid ""
 "Do not refresh report automatically when tracking callers but introduce an "
-"update button so that users refresh when convenient (prevent glitches in the"
-" interfaces)"
+"update button so that users refresh when convenient (prevent glitches in the "
+"interfaces)"
 msgstr ""
 
 #: ../content/pages/versions.md:block 3 (unordered list)
@@ -4204,9 +4174,9 @@ msgstr ""
 
 #: ../content/pages/versions.md:block 3 (unordered list)
 msgid ""
-"Add support for [signing for Android on "
-"AMO](https://blog.mozilla.org/addons/2023/10/05/changes-to-android-"
-"extension-signing/), so we needed to increase minimal supported version"
+"Add support for [signing for Android on AMO](https://blog.mozilla.org/"
+"addons/2023/10/05/changes-to-android-extension-signing/), so we needed to "
+"increase minimal supported version"
 msgstr ""
 
 #: ../content/pages/versions.md:block 4 (header)
@@ -4216,24 +4186,22 @@ msgstr ""
 #: ../content/pages/versions.md:block 5 (unordered list)
 msgid ""
 "Remove Workers in Recommended JSS level to make JShelter compatible with "
-"some pages. This change might be reverted when [Pagure issue "
-"80](https://pagure.io/JShelter/webextension/issue/80#comment-852202) is "
-"solved."
+"some pages. This change might be reverted when [Pagure issue 80](https://"
+"pagure.io/JShelter/webextension/issue/80#comment-852202) is solved."
 msgstr ""
 
 #: ../content/pages/versions.md:block 5 (unordered list)
 msgid ""
 "FPD: Add possibility to learn the calling stack of functions that lead to "
-"the tracked APIs ([Pagure issue "
-"52](https://pagure.io/JShelter/webextension/issue/52)). This information can"
-" be used to create block list or to study the calling code and its effects."
+"the tracked APIs ([Pagure issue 52](https://pagure.io/JShelter/webextension/"
+"issue/52)). This information can be used to create block list or to study "
+"the calling code and its effects."
 msgstr ""
 
 #: ../content/pages/versions.md:block 5 (unordered list)
 msgid ""
-"FPD: Fix browser overloading by FPD messages by "
-"HTMLElement.prototype.offsetHeight and offsetWidth wrappers that might have "
-"crashed browsers."
+"FPD: Fix browser overloading by FPD messages by HTMLElement.prototype."
+"offsetHeight and offsetWidth wrappers that might have crashed browsers."
 msgstr ""
 
 #: ../content/pages/versions.md:block 5 (unordered list)
@@ -4246,8 +4214,8 @@ msgstr ""
 
 #: ../content/pages/versions.md:block 7 (unordered list)
 msgid ""
-"Fix `window.name` protection, do not clear the property in the first visited"
-" page see https://pagure.io/JShelter/webextension/issue/116#comment-875070 "
+"Fix `window.name` protection, do not clear the property in the first visited "
+"page see https://pagure.io/JShelter/webextension/issue/116#comment-875070 "
 "for more details. The fix affects all Chromium-based browsers and Firefox "
 "installs with the protection active (by default it is off in Firefox as "
 "Firefox contains the protection since Firefox 88). This fixes, for example, "
@@ -4256,8 +4224,8 @@ msgstr ""
 
 #: ../content/pages/versions.md:block 7 (unordered list)
 msgid ""
-"options: Improve space distribution, see "
-"https://github.com/polcak/jsrestrictor/pull/204#issuecomment-1727519706"
+"options: Improve space distribution, see https://github.com/polcak/"
+"jsrestrictor/pull/204#issuecomment-1727519706"
 msgstr ""
 
 #: ../content/pages/versions.md:block 8 (header)
@@ -4300,16 +4268,14 @@ msgstr ""
 msgid ""
 "Improved performance of Canvas and Audio little-lies wrappers by executing "
 "in WebAssembly, there will be a separate blog post with additional "
-"explanations. See the [bachelor thesis of Martin "
-"Zmitko](https://www.vut.cz/en/students/final-thesis/detail/147218) for more "
-"details."
+"explanations. See the [bachelor thesis of Martin Zmitko](https://www.vut.cz/"
+"en/students/final-thesis/detail/147218) for more details."
 msgstr ""
 
 #: ../content/pages/versions.md:block 13 (unordered list)
 msgid ""
-"Improved performance of FPD. See the [bachelor thesis of Martin "
-"Zmitko](https://www.vut.cz/en/students/final-thesis/detail/147218) for more "
-"details."
+"Improved performance of FPD. See the [bachelor thesis of Martin Zmitko]"
+"(https://www.vut.cz/en/students/final-thesis/detail/147218) for more details."
 msgstr ""
 
 #: ../content/pages/versions.md:block 13 (unordered list)
@@ -4392,8 +4358,7 @@ msgstr ""
 
 #: ../content/pages/versions.md:block 20 (unordered list)
 msgid ""
-"bugfix: Return the correctly created Worker object from the `Strict` "
-"wrapper."
+"bugfix: Return the correctly created Worker object from the `Strict` wrapper."
 msgstr ""
 
 #: ../content/pages/versions.md:block 21 (header)
@@ -4403,10 +4368,10 @@ msgstr ""
 #: ../content/pages/versions.md:block 22 (unordered list)
 msgid ""
 "Cope with the changes of reported plugins and supported MIME types in the "
-"HTML standard and browsers: The purpose of the wrappers is solely to prevent"
-" fingerprinting. As browsers return the same 5 plugins, browsers modyfing "
-"the array stand out, which makes them more fingerprintable. Hence, JShelter "
-"does not modify the empty list or the list of five standard plugins."
+"HTML standard and browsers: The purpose of the wrappers is solely to prevent "
+"fingerprinting. As browsers return the same 5 plugins, browsers modyfing the "
+"array stand out, which makes them more fingerprintable. Hence, JShelter does "
+"not modify the empty list or the list of five standard plugins."
 msgstr ""
 
 #: ../content/pages/versions.md:block 23 (paragraph)
@@ -4425,8 +4390,8 @@ msgstr ""
 
 #: ../content/pages/versions.md:block 24 (unordered list)
 msgid ""
-"`Medium` WebWorker policy renamed to `Low` as it only tackles a single issue"
-" with Workers."
+"`Medium` WebWorker policy renamed to `Low` as it only tackles a single issue "
+"with Workers."
 msgstr ""
 
 #: ../content/pages/versions.md:block 25 (paragraph)
@@ -4469,8 +4434,8 @@ msgstr ""
 #: ../content/pages/versions.md:block 30 (unordered list)
 msgid ""
 "bugfix: Prevent DNS leaks in NBS in the presence of HTTP proxy in Firefox, "
-"see pagure issues #41 and #85 and FAQ for more details on the interaction of"
-" NBS and proxies."
+"see pagure issues #41 and #85 and FAQ for more details on the interaction of "
+"NBS and proxies."
 msgstr ""
 
 #: ../content/pages/versions.md:block 30 (unordered list)
@@ -4482,8 +4447,7 @@ msgid "0.11.2"
 msgstr ""
 
 #: ../content/pages/versions.md:block 32 (unordered list)
-msgid ""
-"bugfix: check domains property in advanced options (introduced in 0.10)"
+msgid "bugfix: check domains property in advanced options (introduced in 0.10)"
 msgstr ""
 
 #: ../content/pages/versions.md:block 32 (unordered list)
@@ -4566,8 +4530,8 @@ msgstr ""
 
 #: ../content/pages/versions.md:block 37 (unordered list)
 msgid ""
-"FPD: Clear storage during navigation (prevent the page from storing the hash"
-" to a local storage and loading the hash after page reload)"
+"FPD: Clear storage during navigation (prevent the page from storing the hash "
+"to a local storage and loading the hash after page reload)"
 msgstr ""
 
 #: ../content/pages/versions.md:block 37 (unordered list)
@@ -4640,8 +4604,8 @@ msgstr ""
 
 #: ../content/pages/versions.md:block 39 (unordered list)
 msgid ""
-"Add possibility to set NBS as passive (notify user but do not block), github"
-" issue 66"
+"Add possibility to set NBS as passive (notify user but do not block), github "
+"issue 66"
 msgstr ""
 
 #: ../content/pages/versions.md:block 39 (unordered list)
@@ -4663,8 +4627,8 @@ msgstr ""
 
 #: ../content/pages/versions.md:block 39 (unordered list)
 msgid ""
-"Better storages removal through content script in the absence of browserData"
-" permissions by FPD"
+"Better storages removal through content script in the absence of browserData "
+"permissions by FPD"
 msgstr ""
 
 #: ../content/pages/versions.md:block 39 (unordered list)
@@ -4712,8 +4676,8 @@ msgstr ""
 
 #: ../content/pages/versions.md:block 41 (unordered list)
 msgid ""
-"Enable webworker wrappers by default, see the paper "
-"https://arxiv.org/abs/2204.01392, §4.3"
+"Enable webworker wrappers by default, see the paper https://arxiv.org/"
+"abs/2204.01392, §4.3"
 msgstr ""
 
 #: ../content/pages/versions.md:block 41 (unordered list)
@@ -4780,8 +4744,8 @@ msgstr ""
 
 #: ../content/pages/versions.md:block 45 (unordered list)
 msgid ""
-"Unify the wrappers in Strict and Farbling wrapping of WebGL parameters (some"
-" were farbled but not disabled on Strict)"
+"Unify the wrappers in Strict and Farbling wrapping of WebGL parameters (some "
+"were farbled but not disabled on Strict)"
 msgstr ""
 
 #: ../content/pages/versions.md:block 45 (unordered list)
@@ -4802,8 +4766,8 @@ msgstr ""
 
 #: ../content/pages/versions.md:block 45 (unordered list)
 msgid ""
-"Strict: Return empty UNMASKED VENDOR and RENDERER - Previosuly, these values"
-" depended on the domainHash, that meant that the unique value could be used "
+"Strict: Return empty UNMASKED VENDOR and RENDERER - Previosuly, these values "
+"depended on the domainHash, that meant that the unique value could be used "
 "to uniquely fingerprint the device."
 msgstr ""
 
@@ -4819,8 +4783,7 @@ msgstr ""
 
 #: ../content/pages/versions.md:block 45 (unordered list)
 msgid ""
-"Try to improve speed as possible but the wrapping is likely slower than "
-"0.7.x"
+"Try to improve speed as possible but the wrapping is likely slower than 0.7.x"
 msgstr ""
 
 #: ../content/pages/versions.md:block 45 (unordered list)
@@ -4887,8 +4850,8 @@ msgstr ""
 
 #: ../content/pages/versions.md:block 49 (unordered list)
 msgid ""
-"It is possible to create per-domain JavaScript Shield tweaks, i.e. enable or"
-" disable specific group of wrappers for certain domain only without the "
+"It is possible to create per-domain JavaScript Shield tweaks, i.e. enable or "
+"disable specific group of wrappers for certain domain only without the "
 "necessity to create a new level."
 msgstr ""
 
@@ -4899,8 +4862,8 @@ msgstr ""
 #: ../content/pages/versions.md:block 49 (unordered list)
 msgid ""
 "The badge icon does not show level ID anymore. JShelter shows the number of "
-"wrapping groups accessed by the current page. Report the number of calls for"
-" wrapped APIs in the pop up."
+"wrapping groups accessed by the current page. Report the number of calls for "
+"wrapped APIs in the pop up."
 msgstr ""
 
 #: ../content/pages/versions.md:block 49 (unordered list)
@@ -4944,8 +4907,8 @@ msgstr ""
 
 #: ../content/pages/versions.md:block 49 (unordered list)
 msgid ""
-"New colour scheme based on the logo and JShelter.org web site for both light"
-" and dark theme."
+"New colour scheme based on the logo and JShelter.org web site for both light "
+"and dark theme."
 msgstr ""
 
 #: ../content/pages/versions.md:block 49 (unordered list)
@@ -4960,8 +4923,8 @@ msgstr ""
 
 #: ../content/pages/versions.md:block 49 (unordered list)
 msgid ""
-"Level settings are not backward-comptible, backup 0.6.x configuration if you"
-" plan to downgrade."
+"Level settings are not backward-comptible, backup 0.6.x configuration if you "
+"plan to downgrade."
 msgstr ""
 
 #: ../content/pages/versions.md:block 50 (header)
@@ -4974,9 +4937,9 @@ msgstr ""
 
 #: ../content/pages/versions.md:block 51 (unordered list)
 msgid ""
-"Use HTTPS endpoint for Chromium (works around lack of file access by default"
-" on packed extensions), see also "
-"https://forums.informaction.com/viewtopic.php?p=104921#p104921"
+"Use HTTPS endpoint for Chromium (works around lack of file access by default "
+"on packed extensions), see also https://forums.informaction.com/viewtopic."
+"php?p=104921#p104921"
 msgstr ""
 
 #: ../content/pages/versions.md:block 51 (unordered list)
@@ -5048,16 +5011,15 @@ msgid "0.6"
 msgstr ""
 
 #: ../content/pages/versions.md:block 61 (unordered list)
-msgid ""
-"New protection: Fingerprint detector, see the blogpost for explanation."
+msgid "New protection: Fingerprint detector, see the blogpost for explanation."
 msgstr ""
 
 #: ../content/pages/versions.md:block 61 (unordered list)
 msgid ""
 "Physical environment wrapper group added. It contains `Sensor`, "
-"`Magnetometer`, `Accelerometer`, `LinearAccelerationSensor`, `GravitySensor`"
-" wrappers. Some readings might be inconsistent. `Gyroscope` and "
-"`Orientation` sensors will be a part of a future release."
+"`Magnetometer`, `Accelerometer`, `LinearAccelerationSensor`, `GravitySensor` "
+"wrappers. Some readings might be inconsistent. `Gyroscope` and `Orientation` "
+"sensors will be a part of a future release."
 msgstr ""
 
 #: ../content/pages/versions.md:block 61 (unordered list)
@@ -5141,8 +5103,8 @@ msgstr ""
 
 #: ../content/pages/versions.md:block 67 (unordered list)
 msgid ""
-"Bugfix (Chromium-based browsers): Fix per-domain level options/settings page"
-" (Github issue #147)"
+"Bugfix (Chromium-based browsers): Fix per-domain level options/settings page "
+"(Github issue #147)"
 msgstr ""
 
 #: ../content/pages/versions.md:block 67 (unordered list)
@@ -5189,8 +5151,8 @@ msgstr ""
 
 #: ../content/pages/versions.md:block 71 (unordered list)
 msgid ""
-"Chromium-based browsers: revise Battery API protection that should match the"
-" expectations of page scripts (mimic Firefox behaviour)."
+"Chromium-based browsers: revise Battery API protection that should match the "
+"expectations of page scripts (mimic Firefox behaviour)."
 msgstr ""
 
 #: ../content/pages/versions.md:block 71 (unordered list)
@@ -5203,8 +5165,8 @@ msgstr ""
 
 #: ../content/pages/versions.md:block 73 (unordered list)
 msgid ""
-"Add fingerprinting defenses based on Farbling developed by the Brave browser"
-" (improved or added wrappers for Canvas, Audio, WebGL, device memory, "
+"Add fingerprinting defenses based on Farbling developed by the Brave browser "
+"(improved or added wrappers for Canvas, Audio, WebGL, device memory, "
 "hardware concurrency, enumerateDevices). Most wrappers support provisioning "
 "of little lies that differ between origins and sessions (the fingeprint is "
 "different across origins and across sessions)."
@@ -5213,8 +5175,8 @@ msgstr ""
 #: ../content/pages/versions.md:block 73 (unordered list)
 msgid ""
 "We claimed to generate white image fake Canvas value but instead generated "
-"fully transparent black image. We now generate the white image as it is more"
-" common in other anti-canvas fingerprinting tools (level 3)."
+"fully transparent black image. We now generate the white image as it is more "
+"common in other anti-canvas fingerprinting tools (level 3)."
 msgstr ""
 
 #: ../content/pages/versions.md:block 73 (unordered list)
@@ -5274,8 +5236,8 @@ msgstr ""
 
 #: ../content/pages/versions.md:block 73 (unordered list)
 msgid ""
-"Limit precision of high resolution timestamps in the Event, VRFrameData, and"
-" Gamepad interface to be consistent with Date and Performance precision"
+"Limit precision of high resolution timestamps in the Event, VRFrameData, and "
+"Gamepad interface to be consistent with Date and Performance precision"
 msgstr ""
 
 #: ../content/pages/versions.md:block 74 (header)
@@ -5292,8 +5254,7 @@ msgstr ""
 
 #: ../content/pages/versions.md:block 75 (unordered list)
 msgid ""
-"Fix exception throwing in the code generator dealing with Firefox bug "
-"1267027"
+"Fix exception throwing in the code generator dealing with Firefox bug 1267027"
 msgstr ""
 
 #: ../content/pages/versions.md:block 76 (header)
@@ -5363,8 +5324,8 @@ msgstr ""
 
 #: ../content/pages/versions.md:block 85 (unordered list)
 msgid ""
-"Rewrite the NBS for Chromium-based browsers with custom DNS cache build with"
-" resolved data available in onResponseStartedListener()"
+"Rewrite the NBS for Chromium-based browsers with custom DNS cache build with "
+"resolved data available in onResponseStartedListener()"
 msgstr ""
 
 #: ../content/pages/versions.md:block 86 (header)
@@ -5411,10 +5372,10 @@ msgstr ""
 
 #: ../content/pages/versions.md:block 91 (unordered list)
 msgid ""
-"Time wrappers in Firefox affected by the <a "
-"href=\"https://bugzilla.mozilla.org/show_bug.cgi?id=1267027\">Fiefox CSP "
-"bug</a> should work better. However, the precise timers are not wrapped, see"
-" also <a href=\"https://github.com/polcak/jsrestrictor/issues/25\">#25</a>."
+"Time wrappers in Firefox affected by the <a href=\"https://bugzilla.mozilla."
+"org/show_bug.cgi?id=1267027\">Fiefox CSP bug</a> should work better. "
+"However, the precise timers are not wrapped, see also <a href=\"https://"
+"github.com/polcak/jsrestrictor/issues/25\">#25</a>."
 msgstr ""
 
 #: ../content/pages/versions.md:block 91 (unordered list)
@@ -5446,8 +5407,8 @@ msgstr ""
 #: ../content/pages/versions.md:block 95 (unordered list)
 msgid ""
 "Network Boundary Shield prevents web pages to use the browser as a proxy "
-"between local network and the public Internet. See the [Force Point "
-"report](https://www.forcepoint.com/sites/default/files/resources/files/report-"
+"between local network and the public Internet. See the [Force Point report]"
+"(https://www.forcepoint.com/sites/default/files/resources/files/report-"
 "attacking-internal-network-en_0.pdf) for an example of the attack. The "
 "protection encapsulates the WebRequest API, so it captures all outgoing "
 "requests."
@@ -5477,15 +5438,14 @@ msgstr ""
 #: ../content/pages/versions.md:block 95 (unordered list)
 msgid ""
 "Unfortunately, we do not migrate old settings as the levels were redesigned "
-"and several features were removed. We expect to migrate previous settings in"
-" the future."
+"and several features were removed. We expect to migrate previous settings in "
+"the future."
 msgstr ""
 
 #: ../content/pages/versions.md:block 95 (unordered list)
 msgid ""
-"Initial attempt to deal with a bug "
-"<https://bugzilla.mozilla.org/show_bug.cgi?id=1267027> but it does not work "
-"completely as expected, yet."
+"Initial attempt to deal with a bug <https://bugzilla.mozilla.org/show_bug."
+"cgi?id=1267027> but it does not work completely as expected, yet."
 msgstr ""
 
 #: ../content/pages/versions.md:block 95 (unordered list)
@@ -5515,9 +5475,8 @@ msgstr ""
 #: ../content/pages/versions.md:block 95 (unordered list)
 msgid ""
 "*Removed feature* Do not change request HTTP headers. See the paper FP-"
-"Scanner: The privacy implications of browser fingerprint inconsistencies and"
-" pages like "
-"<https://ghacksuserjs.github.io/TorZillaPrint/TorZillaPrint.html>."
+"Scanner: The privacy implications of browser fingerprint inconsistencies and "
+"pages like <https://ghacksuserjs.github.io/TorZillaPrint/TorZillaPrint.html>."
 msgstr ""
 
 #: ../content/pages/versions.md:block 95 (unordered list)
