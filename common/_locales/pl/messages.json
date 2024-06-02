@@ -769,5 +769,73 @@
     "nbsBlockingOffDescription": {
         "message": "Wyłączono blokowanie zapytań.",
         "description": "Displayed during NBS configuration, further explanation of the selected configuration level"
+    },
+    "networkBoundaryShield": {
+        "message": "Ochrona sieci",
+        "description": "The name of the Network Boundary Shield displayed at multiple places"
+    },
+    "jssgroupLittleLies": {
+        "message": "Drobne podmiany",
+        "description": "Displayed during JSS level tweaking for several API groups"
+    },
+    "jssgroupConfuse": {
+        "message": "Podmienianie",
+        "description": "Displayed during JSS level tweaking for several API groups"
+    },
+    "jssgroupFake": {
+        "message": "Fałszowanie",
+        "description": "Displayed during JSS level tweaking for InstalledBrowserPlugins and possibly more (in the future)"
+    },
+    "jssgroupGraphicCardInformationDescription3": {
+        "message": "$apis$ zwraca zmodyfikowane wartości."
+    },
+    "jssgroupInstalledBrowserPluginsFakeDescription": {
+        "message": "Zwróć dwie fałszywe wtyczki."
+    },
+    "jssgroupConnectedCamerasAndMicrophones": {
+        "message": "Podłączone kamery i mikrofony"
+    },
+    "jssgroupHardware": {
+        "message": "Pamięć urządzenia i procesor",
+        "description": "hardware group"
+    },
+    "jssgroupNetworkConditions": {
+        "message": "Warunek sieci",
+        "description": "net group"
+    },
+    "jssgroupPhysicalEnvironmentSensors": {
+        "message": "Czujniki środowiska fizycznego",
+        "description": "physical_environment group"
+    },
+    "jssgroupGeolocationRemoveDescription": {
+        "message": "Całkowicie usuń usługi geolokalizacji.",
+        "description": "Explains the protection to the user"
+    },
+    "jssgroupNFC": {
+        "message": "Near Field Communication (NFC)",
+        "description": "nfc group"
+    },
+    "jssgroupWASM": {
+        "message": "Przyspieszenie WebAssembly",
+        "description": "webassembly group"
+    },
+    "fpdNotificationTitle": {
+        "message": "Wykryto próby fingerprintingu!",
+        "description": "Title of a notification"
+    },
+    "jssgroupTimePrecision": {
+        "message": "Precyzja czasu"
+    },
+    "threatModel": {
+        "message": "Model zagrożenia",
+        "description": "Displayed in options in the navigation bar"
+    },
+    "FPDReportTitle": {
+        "message": "Raport o próbach fingerprintingu",
+        "description": "Title of a fingeprint report"
+    },
+    "jssgroupGeolocationTownDescription": {
+        "message": "Użyj dokładności co do kilometrów.",
+        "description": "Explains the protection to the user"
     }
 }
