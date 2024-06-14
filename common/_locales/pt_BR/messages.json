@@ -42,5 +42,9 @@
     "jssgroupHigh": {
         "message": "Alto",
         "description": "Displayed during JSS level tweaking for several API groups"
+    },
+    "settingsForDomain": {
+        "message": "Configurações do domínio",
+        "description": "The text in the popup that introduces the context of the information in the popup"
     }
 }
