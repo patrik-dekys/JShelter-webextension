@@ -1,13 +1,20 @@
 #
 msgid ""
 msgstr ""
+"PO-Revision-Date: 2024-06-14 14:09+0000\n"
+"Last-Translator: Linus Virtanen <linus.virtanen@protonmail.com>\n"
+"Language-Team: Finnish <https://hosted.weblate.org/projects/jshelter/"
+"website-wrappers/fi/>\n"
 "Language: fi\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 5.6-dev\n"
 
 #: ../content/wrappers/ajax.md:block 1 (paragraph)
+#, fuzzy
 msgid "Title: Ajax Filename: ../common/wrappingS-AJAX.js"
-msgstr ""
+msgstr "Otsake: Ajax-tiedostonimi: ../common/wrappingS-AJAX.js"
 
 #: ../content/wrappers/ajax.md:block 2 (paragraph)
 msgid ""
@@ -15,6 +22,9 @@ msgid ""
 "provide a wrapper that either blocks all XHR requests or lets the user "
 "decide."
 msgstr ""
+"XHR:ää voidaan käyttää väärin tietojen suodattamiseen selaimesta "
+"palvelimelle. Tarjoamme kääreen, joka estää kaikki XHR-pyynnöt tai antaa "
+"käyttäjän päättää."
 
 #: ../content/wrappers/ajax.md:block 3 (paragraph)
 msgid "**Known bug**: There are two flaws in the current implementation:"
