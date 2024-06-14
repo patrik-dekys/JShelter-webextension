@@ -1,1 +1,46 @@
-{}
+{
+    "descriptionLess": {
+        "message": "(menos...)",
+        "description": "Used for example in the popup in the description text of the currently applied level when JShelter gives user the option to get less information about the level."
+    },
+    "extensionName": {
+        "message": "JShelter",
+        "description": "Name of the extension. Please, do not translate unless properly justified."
+    },
+    "extensionDescription": {
+        "message": "Extensão para aumentar o nível de segurança e privacidade do usuário.",
+        "description": "Description of the extension."
+    },
+    "refreshPage": {
+        "message": "Atualizar página",
+        "description": "The button in the popup that refreshes the currently displayed page"
+    },
+    "modifyJSSPopup": {
+        "message": "Modificar",
+        "description": "The button in the popup that tweaks JSS"
+    },
+    "descriptionMore": {
+        "message": "(mais...)",
+        "description": "Used for example in the popup in the description text of the currently applied level when JShelter gives user the option to get more information about the level."
+    },
+    "levelOfDefense": {
+        "message": "Nível de defesa",
+        "description": "Column headding in the popup detailed JSS shield"
+    },
+    "jssgroupUnprotected": {
+        "message": "Desprotegido",
+        "description": "Displayed during JSS level tweaking in case the API group is completely disabled"
+    },
+    "jssgroupMedium": {
+        "message": "Médio",
+        "description": "Displayed during JSS level tweaking for several API groups"
+    },
+    "jssgroupLow": {
+        "message": "Baixo",
+        "description": "Displayed during JSS level tweaking for several API groups"
+    },
+    "jssgroupHigh": {
+        "message": "Alto",
+        "description": "Displayed during JSS level tweaking for several API groups"
+    }
+}
