@@ -236,46 +236,46 @@ msgstr ""
 
 #: ../content/pages/credits.md:block 4 (paragraph)
 msgid ""
-"**[Libor Polčák](https://www.fit.vutbr.cz/~polcak)** was behind an idea to "
-"implement a webextension that works as a firewall for JavaScript APIs. He is "
-"the current main maintainer. He received support for this project through "
-"the <a href=\"https://nlnet.nl/project/JSRestrictor/\">JavaScript "
-"Restrictor</a> project of NGI0 PET Fund, a fund established by NLnet with "
-"financial support from the European Commission's Next Generation Internet "
-"programme, under the aegis of DG Communications Networks, Content and "
-"Technology under grant agreement No 825310. He supervised/supervises diploma "
-"theses that improve the web extension."
+"**[Libor Polčák](https://www.fit.vutbr.cz/~polcak)** is behind the idea to "
+"implement a web extension that works as a firewall for JavaScript APIs. He "
+"is the current lead maintainer of JShelter. He received support for this "
+"project through the <a href=\"https://nlnet.nl/project/JSRestrictor/"
+"\">JavaScript Restrictor</a> project of NGI0 PET Fund, a fund established by "
+"NLnet with financial support from the European Commission's Next Generation "
+"Internet programme, under the aegis of DG Communications Networks, Content "
+"and Technology under grant agreement No 825310. He supervised/supervises "
+"diploma theses that improve the web extension."
 msgstr ""
 
 #: ../content/pages/credits.md:block 5 (paragraph)
 msgid ""
 "**Giorgio Maone** is working on the extension as a part of the [JS Shield "
-"project](https://nlnet.nl/project/JavascriptShield/), for example, he is "
-"working on cross-browser support, improvements on code injection and the "
-"compatibility between the global JS environment, Workers, and iframes."
+"project](https://nlnet.nl/project/JavascriptShield/). Among other efforts, "
+"he is working on cross-browser support, improvements on code injection and "
+"the compatibility between the global JS environment, Workers, and iframes."
 msgstr ""
 
 #: ../content/pages/credits.md:block 6 (paragraph)
 msgid ""
 "**Zbyněk Červinka** developed a [proof-of-concept version](https://github."
-"com/cervinka-zbynek/masters-thesis) of this extension as a part of his "
+"com/cervinka-zbynek/masters-thesis) of the extension as a part of his "
 "[master's thesis](https://www.fit.vut.cz/study/thesis/21274/) (in Czech)."
 msgstr ""
 
 #: ../content/pages/credits.md:block 7 (paragraph)
 msgid ""
-"**Martin Timko** developed first public versions upto [0.2.1](https://pagure."
-"io/JShelter/webextension/archive/0.2.1/webextension-0.2.1.zip) as a part of "
-"his [master's thesis](https://www.fit.vut.cz/study/thesis/21824/). He also "
-"ported the extension to Chrome and Opera."
+"**Martin Timko** developed the first public versions up to [0.2.1](https://"
+"pagure.io/JShelter/webextension/archive/0.2.1/webextension-0.2.1.zip) as a "
+"part of his [master's thesis](https://www.fit.vut.cz/study/thesis/21824/). "
+"He also ported the extension to Chrome and Opera."
 msgstr ""
 
 #: ../content/pages/credits.md:block 8 (paragraph)
 msgid ""
-"**Martin Bednář** developed test suites of the extension as a part of his "
-"[master's thesis](https://www.fit.vut.cz/study/thesis/22376/) and continued "
-"to work on the extension for some time afterwards. He also fixed some bugs "
-"found during the testing."
+"**Martin Bednář** developed test suites as a part of his [master's thesis]"
+"(https://www.fit.vut.cz/study/thesis/22376/) and continued to work on the "
+"project for some time afterwards. He also fixed some bugs found during the "
+"testing."
 msgstr ""
 
 #: ../content/pages/credits.md:block 9 (paragraph)
@@ -3296,29 +3296,29 @@ msgstr ""
 msgid ""
 "The Network Boundary Shield (NBS) is a protection against attacks from an "
 "external network (the Internet) to an internal network - especially against "
-"a reconnaissance attacks when a web browser is abused as a proxy. See, for "
-"example, [our blog post](/localportscanning/) or the [ForcePoint report]"
-"(https://www.forcepoint.com/blog/x-labs/attacking-internal-network-public-"
-"internet-using-browser-proxy)."
+"a reconnaissance attack where a web browser is abused as a proxy. See, for "
+"example, [our blog post on port scanning](/localportscanning/) or the "
+"[ForcePoint report](https://www.forcepoint.com/blog/x-labs/attacking-"
+"internal-network-public-internet-using-browser-proxy)."
 msgstr ""
 
 #: ../content/pages/nbs.md:block 3 (paragraph)
 msgid ""
-"The NBS functionality is based on filtering HTTP requests. The Network "
-"Boundary Shield uses blocking webRequest API to handle HTTP requests. This "
-"means that processing of each HTTP request is paused before it is analyzed "
-"and allowed (if it seems benign) or blocked (if it is suspicious)."
+"It works by filtering HTTP requests by means of the blocking webRequest API "
+"to handle HTTP requests. This means that the processing of each HTTP request "
+"is paused before it is analyzed and allowed (if it seems benign) or blocked "
+"(if it is suspicious)."
 msgstr ""
 
 #: ../content/pages/nbs.md:block 4 (paragraph)
 msgid ""
-"The main goal of NBS is to prevent attacks like a public website requests a "
+"The main goal of NBS is to prevent attacks where a public website requests a "
 "resource from the internal network (e.g. the logo of the manufacturer of the "
 "local router); NBS will detect that a web page hosted on the public Internet "
-"tries to connect to a local IP address. NBS blocks only HTTP requests from a "
-"web page hosted on a public IP address to a private network resource. The "
-"user can allow specific web pages to access local resources (e.g. when using "
-"Intranet services)."
+"is trying to connect to a local IP address. NBS only blocks HTTP requests "
+"from a web page hosted on a public IP address to a private network resource; "
+"the user can allow specific web pages to access local resources (e.g. when "
+"using Intranet services)."
 msgstr ""
 
 #: ../content/pages/nbs.md:block 5 (paragraph)
@@ -3331,8 +3331,8 @@ msgstr ""
 
 #: ../content/pages/nbs.md:block 6 (paragraph)
 msgid ""
-"The NBS has only a small impact on the web browser performance. The impact "
-"differs for each implementation."
+"The NBS has a small performance footprint, which differs for each browser "
+"implementation."
 msgstr ""
 
 #: ../content/pages/nbs.md:block 7 (paragraph)
@@ -3826,17 +3826,20 @@ msgstr ""
 
 #: ../content/pages/threatmodel.md:block 2 (paragraph)
 msgid ""
-"JShelter focuses on threats that affect the mainstream population. Our "
-"adversary creates attacks/derives information in a way that works in "
-"mainstream browsers. The attacker focuses on these browsers and attacks that "
-"are light on performance. For example, the adversary is interested in "
-"identifying the user for targeted advertisement. So they need to identify "
-"the user quickly to display an advertisement. It does not make sense for "
-"such an attacker to deploy scripts that take minutes to compute a "
-"fingerprint."
+"JShelter focuses on threats that target mainstream internet users. Attackers "
+"derive information and create attacks aimed at mainstream browsers, using "
+"approaches that minimize the performance requirements for such attacks. For "
+"example, we can consider an adversary interested in identifying the user for "
+"targeted advertisement purposes. So, they will need to identify the user "
+"quickly to display an advertisement; it does not make sense for such an "
+"attacker to deploy scripts that take minutes to compute a fingerprint."
 msgstr ""
 
-#: ../content/pages/threatmodel.md:block 3 (paragraph)
+#: ../content/pages/threatmodel.md:block 3 (header)
+msgid "Fingerprinting countermeasures"
+msgstr ""
+
+#: ../content/pages/threatmodel.md:block 4 (paragraph)
 msgid ""
 "Our adversary might try to apply low-performance counterattacks. For "
 "example, previous literature identified extensions that modify calls in a "
@@ -3848,10 +3851,63 @@ msgid ""
 "results, they can compute an average value (or a minimal or maximal value) "
 "and use this information to derive the correct fingerprint. As these "
 "modifications to fingerprinting are not performance-heavy, we consider them "
-"in the threat model."
+"in the JShelter threat model."
 msgstr ""
 
-#: ../content/pages/threatmodel.md:block 4 (paragraph)
+#: ../content/pages/threatmodel.md:block 5 (paragraph)
+msgid ""
+"It is well-known that some extensions modify the environment of the browser "
+"or the web page. For example, password managers add buttons to fill in "
+"passwords automatically. Page tweakers add additional buttons to web pages "
+"to simplify common tasks or add information likely wanted by a user. "
+"JShelter expects such users and tries to help such users from being "
+"identifiable. For example, a dumb fingerprinter can combine all "
+"fingerprintable data to create a single number. Such a fingerprinter would "
+"unintentionally create a unique fingerprint of the users with a unique set "
+"of extensions. Such a dumb fingerprinter would not link different visits of "
+"the user with Jshelter. JShelter should confuse a more advanced "
+"fingerprinter if they identify single or multiple users."
+msgstr ""
+
+#: ../content/pages/threatmodel.md:block 6 (paragraph)
+msgid ""
+"We also want to provide an option that will limit the information that is "
+"readable from the computer, even if such behaviour generally results in "
+"better fingerprintability. For example, a user might want to disable canvas "
+"operations for pages that should not use canvas (from the user's "
+"standpoint). As the webpage is in a better position to deploy "
+"countermeasures for JShelter anti-fingerprinting techniques, the user might "
+"want the page to always read an empty, white, or random canvas. That would "
+"limit the information available for the web page at the cost of giving the "
+"page an easy way to determine that some countermeasures are in place. Our "
+"aim is to explain the consequences of taking such an option but letting the "
+"user decide for themselves."
+msgstr ""
+
+#: ../content/pages/threatmodel.md:block 7 (paragraph)
+msgid ""
+"Previous literature identified that it is easy for an adversary to detect "
+"inconsistencies in API calls. For example, a fingerprinter can learn the "
+"operating system from HTTP headers, `navigator.oscpu`, installed fonts, "
+"results of mathematical operations, and other techniques. We do not want to "
+"replace such techniques as we do not have the resources to create a "
+"consistent environment."
+msgstr ""
+
+#: ../content/pages/threatmodel.md:block 8 (paragraph)
+msgid ""
+"Besides fingerprinting, JShelter also focuses on other threats appearing on "
+"the web. For example, JShelter prevents web pages from turning the browser "
+"into a proxy to the local [network](/localportscanning/). The user should be "
+"able to decouple anti-fingerprinting countermeasures and other "
+"countermeasures."
+msgstr ""
+
+#: ../content/pages/threatmodel.md:block 9 (header)
+msgid "Limitations and mitigation methods"
+msgstr ""
+
+#: ../content/pages/threatmodel.md:block 10 (paragraph)
 msgid ""
 "We do not have the resources to create a bullet-proof solution that "
 "eliminates all side channels. For example, we expect that an adversary will "
@@ -3868,7 +3924,7 @@ msgid ""
 "so reliably, the attacker should need to keep track of the code base changes."
 msgstr ""
 
-#: ../content/pages/threatmodel.md:block 5 (paragraph)
+#: ../content/pages/threatmodel.md:block 11 (paragraph)
 msgid ""
 "Nevertheless, we want to avoid allowing the attacker to identify JShelter "
 "users easily. We are not aware of any isolated side-effect that reveals "
@@ -3883,61 +3939,12 @@ msgid ""
 "are vulnerable to focused attacks."
 msgstr ""
 
-#: ../content/pages/threatmodel.md:block 6 (paragraph)
+#: ../content/pages/threatmodel.md:block 12 (paragraph)
 msgid ""
 "JShelter's goal is to make targeted attacks harder. Still, we do not believe "
-"that we are in a position to prevent them completely. We suggest using Tor "
-"Browser or a similar privacy-enhancing tool for users concerned with "
-"targeted attacks."
-msgstr ""
-
-#: ../content/pages/threatmodel.md:block 7 (paragraph)
-msgid ""
-"It is well-known that some extensions modify the environment of the browser "
-"or the web page. For example, password managers add buttons to fill in "
-"passwords automatically. Page tweakers add additional buttons to web pages "
-"to simplify common tasks or add information likely wanted by a user. "
-"JShelter expects such users and tries to help such users from being "
-"identifiable. For example, a dumb fingerprinter can combine all "
-"fingerprintable data to create a single number. Such a fingerprinter would "
-"unintentionally create a unique fingerprint of the users with a unique set "
-"of extensions. Such a dumb fingerprinter would not link different visits of "
-"the user with Jshelter. JShelter should confuse a more advanced "
-"fingerprinter if they identify single or multiple users."
-msgstr ""
-
-#: ../content/pages/threatmodel.md:block 8 (paragraph)
-msgid ""
-"We also want to provide an option that will limit the information that is "
-"readable from the computer, even if such behaviour generally results in "
-"better fingerprintability. For example, a user might want to disable canvas "
-"operations for pages that should not use canvas (from the user's "
-"standpoint). As the webpage is in a better position to deploy "
-"countermeasures for JShelter anti-fingerprinting techniques, the user might "
-"want the page to always read an empty, white, or random canvas. That would "
-"limit the information available for the web page at the cost of giving the "
-"page an easy way to determine that some countermeasures are in place. Our "
-"aim is to explain the consequences of taking such an option but letting the "
-"user decide for themselves."
-msgstr ""
-
-#: ../content/pages/threatmodel.md:block 9 (paragraph)
-msgid ""
-"Previous literature identified that it is easy for an adversary to detect "
-"inconsistencies in API calls. For example, a fingerprinter can learn the "
-"operating system from HTTP headers, `navigator.oscpu`, installed fonts, "
-"results of mathematical operations, and other techniques. We do not want to "
-"replace such techniques as we do not have the resources to create a "
-"consistent environment."
-msgstr ""
-
-#: ../content/pages/threatmodel.md:block 10 (paragraph)
-msgid ""
-"Besides fingerprinting, JShelter also focuses on other threats appearing on "
-"the web. For example, JShelter prevents web pages from turning the browser "
-"into a proxy to the local [network](/localportscanning/). The user should be "
-"able to decouple anti-fingerprinting countermeasures and other "
-"countermeasures."
+"that we are in a position to prevent them completely. We suggest using [Tor "
+"Browser](https://www.torproject.org/download/) or a similar privacy-"
+"enhancing tool for users concerned with targeted attacks."
 msgstr ""
 
 #: ../content/pages/unit_tests.md:block 1 (paragraph)
@@ -5513,4 +5520,137 @@ msgstr ""
 
 #: ../content/pages/versions.md:block 101 (unordered list)
 msgid "Initial public version"
+msgstr ""
+
+#: ../content/pages/home-tmp.md:block 2 (header)
+msgid ""
+"JShelter logo\n"
+"JShelter"
+msgstr ""
+
+#: ../content/pages/home-tmp.md:block 3 (paragraph)
+msgid ""
+"An anti-malware Web browser extension to mitigate potential threats from "
+"JavaScript, including fingerprinting, tracking, and data collection!"
+msgstr ""
+
+#: ../content/pages/home-tmp.md:block 4 (paragraph)
+msgid ""
+"[Install in Firefox](https://addons.mozilla.org/firefox/addon/javascript-"
+"restrictor/ \"https://addons.mozilla.org/firefox/addon/javascript-restrictor/"
+"\") [Install in Chrome](https://chrome.google.com/webstore/detail/javascript-"
+"restrictor/ammoloihpcbognfddfjcljgembpibcmb \"https://chrome.google.com/"
+"webstore/detail/javascript-restrictor/ammoloihpcbognfddfjcljgembpibcmb\") "
+"[Install in Opera](https://addons.opera.com/extensions/details/javascript-"
+"restrictor/ \"https://addons.opera.com/extensions/details/javascript-"
+"restrictor/\")"
+msgstr ""
+
+#: ../content/pages/home-tmp.md:block 5 (paragraph)
+msgid "Visit the [Install page](/install \"/install\") for other options"
+msgstr ""
+
+#: ../content/pages/home-tmp.md:block 6 (header)
+msgid "About"
+msgstr ""
+
+#: ../content/pages/home-tmp.md:block 7 (header)
+msgid "What is JShelter?"
+msgstr ""
+
+#: ../content/pages/home-tmp.md:block 8 (paragraph)
+msgid ""
+"JShelter is a browser extension to give you control over what your browser "
+"is doing. A JavaScript-enabled web page can access much of the browser's "
+"functionality, with little control over this process available to the user: "
+"malicious websites can uniquely identify you through fingerprinting and use "
+"other tactics for tracking your activity. JShelter improves the privacy and "
+"security of your web browsing. For more details, see JShelter [threat model]"
+"(/threatmodel/ \"/threatmodel/\")."
+msgstr ""
+
+#: ../content/pages/home-tmp.md:block 9 (header)
+msgid "How does it work?"
+msgstr ""
+
+#: ../content/pages/home-tmp.md:block 10 (paragraph)
+msgid ""
+"Like a firewall that controls network connections, JShelter controls the "
+"APIs provided by the browser, restricting the data that they gather and send "
+"out to websites. JShelter adds a safety layer that allows the user to choose "
+"if a certain action should be forbidden on a site, or if it should be "
+"allowed with restrictions, such as reducing the precision of geolocation to "
+"the city area. This layer can also aid as a countermeasure against attacks "
+"targeting the browser, operating system or hardware."
+msgstr ""
+
+#: ../content/pages/home-tmp.md:block 11 (header)
+msgid "How can I get started?"
+msgstr ""
+
+#: ../content/pages/home-tmp.md:block 12 (paragraph)
+msgid ""
+"First, install the extension using the button above or checking the various "
+"[installation options](/install/ \"/install/\")."
+msgstr ""
+
+#: ../content/pages/home-tmp.md:block 13 (paragraph)
+msgid ""
+"Afterwards, read our [FAQ](/faq/ \"/faq/\"), the [required permissions](/"
+"permissions/ \"/permissions/\") and the different protection [levels](/"
+"levels/ \"/levels/\")."
+msgstr ""
+
+#: ../content/pages/home-tmp.md:block 14 (paragraph)
+msgid ""
+"For more details about what's going on under the hood, check out the "
+"[JShelter blog](/blog/ \"/blog/\") and [paper](https://arxiv.org/"
+"abs/2204.01392 \"https://arxiv.org/abs/2204.01392\")."
+msgstr ""
+
+#: ../content/pages/home-tmp.md:block 15 (header)
+msgid "Who's behind this project?"
+msgstr ""
+
+#: ../content/pages/home-tmp.md:block 16 (paragraph)
+msgid "See the [credits page](/credits/ \"/credits/\")."
+msgstr ""
+
+#: ../content/pages/home-tmp.md:block 17 (header)
+msgid "Contribute"
+msgstr ""
+
+#: ../content/pages/home-tmp.md:block 18 (header)
+msgid "I found a bug!"
+msgstr ""
+
+#: ../content/pages/home-tmp.md:block 19 (paragraph)
+msgid ""
+"If you have any questions or you spotted a bug, the project's [issue tracker]"
+"(https://pagure.io/JShelter/webextension/issues \"https://pagure.io/JShelter/"
+"webextension/issues\") is the place for posting those. We especially "
+"appreciate feedback, so feel free to use the issue tracker for chiming in."
+msgstr ""
+
+#: ../content/pages/home-tmp.md:block 20 (header)
+msgid "How can I help?"
+msgstr ""
+
+#: ../content/pages/home-tmp.md:block 21 (paragraph)
+msgid ""
+"Using JShelter and reporting any problems you find in our [issue tracker]"
+"(https://pagure.io/JShelter/webextension/issues \"https://pagure.io/JShelter/"
+"webextension/issues\") is a huge help. If you want to contribute to the "
+"project itself, post your ideas on the issue tracker or just go ahead and "
+"make a pull request."
+msgstr ""
+
+#: ../content/pages/home-tmp.md:block 22 (header)
+msgid "What is the license?"
+msgstr ""
+
+#: ../content/pages/home-tmp.md:block 23 (paragraph)
+msgid ""
+"JShelter is copylefted software, available under the [GNU General Public "
+"License](/license/ \"/license/\")."
 msgstr ""
