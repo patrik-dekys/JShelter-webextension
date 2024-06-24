@@ -1,1 +1,14 @@
-{}
+{
+    "extensionName": {
+        "message": "JShelter",
+        "description": "Name of the extension. Please, do not translate unless properly justified."
+    },
+    "extensionDescription": {
+        "message": "Laajennus käyttäjän turvallisuuden ja yksityisyyden tason lisäämiseksi.",
+        "description": "Description of the extension."
+    },
+    "javascriptShield": {
+        "message": "JavaScript Shield -kilpi",
+        "description": "The name of the JavaScript Shield displayed at multiple places"
+    }
+}
