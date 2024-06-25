@@ -1,6 +1,15 @@
 #
 msgid ""
-msgstr "Content-Type: text/plain; charset=utf-8\n"
+msgstr ""
+"PO-Revision-Date: 2024-06-26 16:09+0000\n"
+"Last-Translator: Ana Isabel Carvalho <ana@manufacturaindependente.org>\n"
+"Language-Team: Portuguese <https://hosted.weblate.org/projects/jshelter/"
+"website-posts/pt/>\n"
+"Language: pt\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 5.6-rc\n"
+"Content-Transfer-Encoding: 8bit\n"
 
 #: ../content/posts/cooperation.md:block 1 (header)
 msgid ""
@@ -4808,6 +4817,8 @@ msgstr ""
 msgid ""
 "![JShelter blocks the scan]({attach}/images/portscan-2_request_blocked.png)"
 msgstr ""
+"![JShelter bloqueia a verificação]({attach}/images/portscan-2_request_blocked"
+".png)"
 
 #: ../content/posts/localportscanning.md:block 23 (paragraph)
 msgid ""
