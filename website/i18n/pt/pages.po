@@ -1,7 +1,7 @@
 #
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2024-06-25 11:05+0000\n"
+"PO-Revision-Date: 2024-06-25 11:10+0000\n"
 "Last-Translator: Ana Isabel Carvalho <ana@manufacturaindependente.org>\n"
 "Language-Team: Portuguese <https://hosted.weblate.org/projects/jshelter/"
 "website/pt/>\n"
@@ -566,26 +566,29 @@ msgid ""
 "Otherwise, try [other options](/fingerprinting/)."
 msgstr ""
 "Neste momento o JShelter precisa de mais atenção tua do que o que "
-"gostaríamos. Algumas das proteções precisam de melhoramentos. E há "
-"funcionalidades que precisam de ser incluídas. Quando atingirmos o estado em "
-"que que resolvemos os bugs e tornamos o JShelter fácil de gerir vamos lançar "
-"a versão 1.0. Se não conseguires lidar com os ajustes ocasionais que o "
+"gostaríamos. Algumas das proteções precisam de melhoramentos e há "
+"funcionalidades que faltam incluir. Quando atingirmos o estado em que que "
+"resolvemos os bugs e tornamos o JShelter fácil de gerir vamos lançar a "
+"versão 1.0. Se não conseguires lidar com os ajustes ocasionais que o "
 "JShelter requer, considera usá-lo quando lançarmos a versão 1.0. Se "
 "preferires, podes experimentar [outras ferramentas](/fingerprinting/)."
 
 #: ../content/pages/faq.md:block 15 (header)
 msgid "What is the best source of information about JShelter?"
-msgstr ""
+msgstr "Qual é a melhor fonte de informação sobre o JShelter?"
 
 #: ../content/pages/faq.md:block 16 (paragraph)
 msgid ""
 "The best sources for JShelter information can be found on [our website]"
 "(https://jshelter.org/) and our [paper](https://arxiv.org/abs/2204.01392)."
 msgstr ""
+"As melhores fontes de informação sobre o JShelter estão listadas no [nosso "
+"website](https://jshelter.org/) e no [nosso paper](https://arxiv.org/abs/2204"
+".01392)."
 
 #: ../content/pages/faq.md:block 17 (header)
 msgid "What is the threat model?"
-msgstr ""
+msgstr "O que é o modelo de ameças?"
 
 #: ../content/pages/faq.md:block 18 (paragraph)
 msgid ""
@@ -593,10 +596,14 @@ msgid ""
 "JShelter. You should read the page before you install the extension. Make "
 "sure that JShelter aligns with the threats you see on the web."
 msgstr ""
+"Criamos uma [página dedicada para descrever o modelo de ameaças](/"
+"threatmodel/) do JShelter. Lê a página antes de instalar a extensão. Desta "
+"forma podes ter a certeza que o JShelter está de acordo com as ameaças que "
+"encontras online."
 
 #: ../content/pages/faq.md:block 19 (header)
 msgid "JShelter broke a page, what should I do?"
-msgstr ""
+msgstr "O JShelter estragou uma página. O que posso fazer?"
 
 #: ../content/pages/faq.md:block 20 (paragraph)
 msgid ""
