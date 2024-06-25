@@ -1,7 +1,7 @@
 #
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2024-06-25 12:54+0000\n"
+"PO-Revision-Date: 2024-06-26 16:09+0000\n"
 "Last-Translator: Ana Isabel Carvalho <ana@manufacturaindependente.org>\n"
 "Language-Team: Portuguese <https://hosted.weblate.org/projects/jshelter/"
 "website/pt/>\n"
@@ -627,20 +627,30 @@ msgid ""
 "believe the owner of the visited page or are tempted to view the content so "
 "much that you turn the protection off."
 msgstr ""
+"A página pode ter deixado de funcionar porque a [Barreira de Proteção da "
+"Rede](/nbs/) (BPR) ou o [Detetor de impressões digitais](/fpd/) (DID) "
+"encontraram um problema. Nestes casos aparece uma notificação exceto se "
+"tiveres desligado as notificações. Não recomendamos desligar as notificações "
+"(vê as [perguntas sobre notificações](#why-do-i-see-so-many-notifications-"
+"from-jshelter)). Quando o BPR ou o DID detetam um problema fica ao teu "
+"critério decidir se acreditas no criador da página visitada ou se sentes "
+"tentado a ver o conteúdo ao ponto de desligar a proteção."
 
 #: ../content/pages/faq.md:block 22 (header)
 msgid "Fingerprint Detector (FPD)"
-msgstr ""
+msgstr "Detetor de Impressão Digital (DID)"
 
 #: ../content/pages/faq.md:block 23 (paragraph)
 msgid "If you see a notification like:"
-msgstr ""
+msgstr "Se vires uma notificação como:"
 
 #: ../content/pages/faq.md:block 24 (paragraph)
 msgid ""
 "![Fingerprint Detector notification]({attach}/images/fpdetection/"
 "notifications.png)"
 msgstr ""
+"![Notificação do Detetor de Impressão Digital]({attach}/images/fpdetection/"
+"notifications.png)"
 
 #: ../content/pages/faq.md:block 25 (paragraph)
 msgid ""
@@ -652,25 +662,38 @@ msgid ""
 "fingerprint you in such a case. Open the popup by clicking on the JShelter "
 "logo badge icon and turn off the FPD for the visited site."
 msgstr ""
+"Neste caso, o DID avaliou a página que te está a tentar identificar. "
+"Opcionalmente, o DID pode ser configurado para bloquear o upload da "
+"impressão para o servidor. Nesse caso, o DID vai bloquear todos os pedidos "
+"da página visitada e remover os armazenamentos disponíveis para a página. "
+"Algumas páginas usam deteção de impressão digital por motivos de segurança. "
+"Nestes casos podes querer permitir que a página detete a tua impressão "
+"digital. Na notificação, carrega no ícone do JSHelter para abrir o popup que "
+"te permite desligar o DID nesse site."
 
 #: ../content/pages/faq.md:block 26 (paragraph)
 msgid "![Turn FPD off](/images/faq/fpd_off.png)"
-msgstr ""
+msgstr "![Desligar o DID](/images/faq/fpd_off.png)"
 
 #: ../content/pages/faq.md:block 27 (paragraph)
 msgid ""
 "The depicted setting will turn FPD off for all pages of the visited origin. "
 "If you want to disable FPD for all pages, change the `Global settings`."
 msgstr ""
+"A definição representada vai desligar o DID em todas as páginas da origem "
+"visitada. Se quiseres desligar o DID para todas as páginas, "
+"independentemente da origem, muda as `definições gerais`."
 
 #: ../content/pages/faq.md:block 28 (header)
 msgid "Network Boundary Shield (NBS)"
-msgstr ""
+msgstr "Barreira de Proteção de Rede (BPR)"
 
 #: ../content/pages/faq.md:block 30 (paragraph)
 msgid ""
 "![JShelter blocks the scan]({attach}/images/portscan-2_request_blocked.png)"
 msgstr ""
+"![JShelter bloqueia a verificação]({attach}/images/portscan-2_request_blocked"
+".png)"
 
 #: ../content/pages/faq.md:block 31 (paragraph)
 msgid ""
@@ -681,10 +704,16 @@ msgid ""
 "false positives when using DNS-based filtering programs. If you use one, "
 "make sure that DNS returns 0.0.0.0 for the blocked domains."
 msgstr ""
+"Então, foi o BPR que bloqueou alguns pedidos. Raramente as páginas podem "
+"ficar estragadas porque requerem uma interação entre a internet pública e a "
+"rede local. Por exemplo, a Barreira de Proteção de Rede pode estragar alguns "
+"sistemas de intranet. Utilizadorees do JShelter também reportaram um maior "
+"de falsos positivos quando usam programas de filtragem baseados no DNS. Se "
+"usas algum, garante que o DNS revolver 0.0.0.0 para os domínios bloqueados."
 
 #: ../content/pages/faq.md:block 32 (paragraph)
 msgid "![Turn NBS off](/images/faq/nbs_off.png)"
-msgstr ""
+msgstr "![Desligar o BPR](/images/faq/nbs_off.png)"
 
 #: ../content/pages/faq.md:block 33 (paragraph)
 msgid ""
