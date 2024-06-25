@@ -1,7 +1,7 @@
 #
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2024-06-18 14:47+0000\n"
+"PO-Revision-Date: 2024-06-25 11:05+0000\n"
 "Last-Translator: Ana Isabel Carvalho <ana@manufacturaindependente.org>\n"
 "Language-Team: Portuguese <https://hosted.weblate.org/projects/jshelter/"
 "website/pt/>\n"
@@ -9,7 +9,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 5.6-dev\n"
+"X-Generator: Weblate 5.6-rc\n"
 
 #: ../content/pages/build.md:block 1 (paragraph)
 msgid "Title: Building from scratch"
@@ -397,15 +397,15 @@ msgstr ""
 
 #: ../content/pages/faq.md:block 1 (paragraph)
 msgid "Title: Frequently Asked Questions"
-msgstr ""
+msgstr "Title: Perguntas Frequentes"
 
 #: ../content/pages/faq.md:block 3 (header)
 msgid "Project information"
-msgstr ""
+msgstr "Informação do projeto"
 
 #: ../content/pages/faq.md:block 4 (header)
 msgid "How can I get active and participate?"
-msgstr ""
+msgstr "Como posso ser ativo e participar?"
 
 #: ../content/pages/faq.md:block 5 (paragraph)
 msgid ""
@@ -420,10 +420,21 @@ msgid ""
 "account. Join our [mailing list](https://lists.nongnu.org/archive/html/js-"
 "shield/) to follow updates and join in our discussions."
 msgstr ""
+"Começa a usar o JShelter e diz aos teus amigos. Podes registar um problema "
+"no nosso [bug tracker](https://pagure.io/JShelter/webextension/issues) "
+"([alternativa](https://github.com/polcak/jsrestrictor/issues)) ou escolher "
+"um dos que lá estão para começar a trabalhar no JShelter. Podes seguir o "
+"nosso progresso no [repositório](https://pagure.io/JShelter/webextension) "
+"([alternativa](https://github.com/polcak/jsrestrictor)). Por favor entra em "
+"contacto connosco antes de começares a implementar, idealmente comentando no "
+"problema que escolheste. Podes-nos contactar por [e-mail](mailto:jshelter@gnu"
+".org) se quiseres reportar problemas de forma privada ou se não tiveres uma "
+"conta forge. Junta-te à [mailing list](https://lists.nongnu.org/archive/html/"
+"js-shield/) para estar a par das novidades e participar nas conversas."
 
 #: ../content/pages/faq.md:block 6 (header)
 msgid "Can I translate the extension to a new language?"
-msgstr ""
+msgstr "Posso traduzir a extensão para uma língua nova?"
 
 #: ../content/pages/faq.md:block 7 (paragraph)
 msgid ""
@@ -436,12 +447,21 @@ msgid ""
 "meaning, let us know in an [issue](https://pagure.io/JShelter/webextension/"
 "issues) or send us [e-mail](mailto:jshelter@gnu.org)."
 msgstr ""
+"Sim. Vê as [instruções](/i18n/), vai ao [Weblate](https://hosted.weblate.org/"
+"projects/jshelter/) ou traduz a extensão nos ficheiros JSON. Se quiseres "
+"começar a tradução numa língua nova entra em contacto. Por exemplo, podes "
+"registar um problema no [issue tracker](https://pagure.io/JShelter/"
+"webextension/issues) ou enviar um [e-mail](mailto:jshelter@gnu.org). Se "
+"tiveres dúvidas sobre como traduzir uma frase ou não compreenderes o seu "
+"significado, regista um [problema](https://pagure.io/JShelter/webextension/"
+"issues) ou envia-nos um [e-mail](mailto:jshelter@gnu.org)."
 
 #: ../content/pages/faq.md:block 8 (header)
 msgid ""
 "What is the current JShelter status? Is it ready, or is it still a work in "
 "progress?"
 msgstr ""
+"Qual é o estado atual do JShelter? Está terminado ou ainda está em contrução?"
 
 #: ../content/pages/faq.md:block 9 (paragraph)
 msgid ""
@@ -449,6 +469,9 @@ msgid ""
 "that JShelter in the current state fulfills the goal of giving you control "
 "over your browser and the APIs available for the web page."
 msgstr ""
+"O JShelter está pronto para ser usado no browsing quotidiano. Acreditamos "
+"que o estado atual do JShelter cumpre o seu objetivo de te dar controlo "
+"sobre o teu browser e as APIs que disponibiliza para as páginas web."
 
 #: ../content/pages/faq.md:block 10 (paragraph)
 msgid ""
@@ -460,6 +483,14 @@ msgid ""
 "other tools](#interactions-between-jshelter-and-other-similar-tools) for "
 "possible caveats."
 msgstr ""
+"Acreditamos que o nível `Recommended`modifica a tua pegada digital e por "
+"isso os métodos habituais de recolha de pegada digital vão falhar a "
+"correlacionar as tuas atividades cross-origin e atividades na mesma origiem "
+"durante sessões diferentes do browser. Vê o [modelo de ameaças]](/"
+"threatmodel/), as perguntas na [secção sobre recolha de pegada digital no "
+"browser](#browser-fingerprinting) e a [secção sobre interação com outras "
+"ferramentas](#interactions-between-jshelter-and-other-similar-tools) para "
+"possíveis exceções."
 
 #: ../content/pages/faq.md:block 11 (paragraph)
 msgid ""
@@ -467,35 +498,42 @@ msgid ""
 "level and test again to see that it considerably lowers the information "
 "about your computer:"
 msgstr ""
+"Testa o teu browser nos avaliadores de recolha de pegada digital mais "
+"comuns. Depois ativa o nível `Strict` e volta a testar para veres como reduz "
+"consideravelmente a informação sobre o teu computado:"
 
 #: ../content/pages/faq.md:block 12 (unordered list)
 msgid "[EFF Cover your tracks](https://coveryourtracks.eff.org/)"
-msgstr ""
+msgstr "[EFF Apaga o teu rasto](https://coveryourtracks.eff.org/)"
 
 #: ../content/pages/faq.md:block 12 (unordered list)
 msgid "[Am I unique?](https://amiunique.org/)"
-msgstr ""
+msgstr "[Sou único?](https://amiunique.org/)"
 
 #: ../content/pages/faq.md:block 12 (unordered list)
+#, fuzzy
 msgid "[Audio and font fingerprinting](https://audiofingerprint.openwpm.com/)"
-msgstr ""
+msgstr "[Audio and font fingerprinting](https://audiofingerprint.openwpm.com/)"
 
 #: ../content/pages/faq.md:block 12 (unordered list)
+#, fuzzy
 msgid "[Device info](https://www.deviceinfo.me/)"
-msgstr ""
+msgstr "[Device info](https://www.deviceinfo.me/)"
 
 #: ../content/pages/faq.md:block 12 (unordered list)
 msgid "[Bromite](https://www.bromite.org/detect)"
-msgstr ""
+msgstr "[Bromite](https://www.bromite.org/detect)"
 
 #: ../content/pages/faq.md:block 12 (unordered list)
 msgid "[Browser leaks](https://browserleaks.com/)"
-msgstr ""
+msgstr "[Browser leaks](https://browserleaks.com/)"
 
 #: ../content/pages/faq.md:block 12 (unordered list)
 msgid ""
 "[JShelter test page](https://polcak.github.io/jsrestrictor/test/test.html)"
 msgstr ""
+"[Página de teste do JShelter](https://polcak.github.io/jsrestrictor/test/test"
+".html)"
 
 #: ../content/pages/faq.md:block 13 (paragraph)
 msgid ""
@@ -508,6 +546,15 @@ msgid ""
 "considerably safer. At the same time, it will make JShelter break fewer "
 "sites."
 msgstr ""
+"Apesar disso, temos conhecimento de vários [bugs e problemas](https://pagure."
+"io/JShelter/webextension/issues/) no JShelter. Continuamos a trabalhar como "
+"o objetivo de tornar o JShelter livre de bugs. Não queremos estragar páginas "
+"bem intencionadas. Resolver alguns dos problemas demora. Outros problemas "
+"precisam de um equilíbrio entre diferentes variantes. O JShelter é feito "
+"para usar em conjunto com bloqueadores de anúncios como o [uBlock "
+"Origin](https://github.com/gorhill/uBlock#ublock-origin). Usar um bloqueador "
+"de anúncios vai tornar a tua atividade online mais segura. Ao mesmo tempo, "
+"vai ajudar a que o JShelter cause menos estragos em páginas web."
 
 #: ../content/pages/faq.md:block 14 (paragraph)
 msgid ""
@@ -518,6 +565,13 @@ msgid ""
 "JShelter occasionally, consider returning once we release version 1.0. "
 "Otherwise, try [other options](/fingerprinting/)."
 msgstr ""
+"Neste momento o JShelter precisa de mais atenção tua do que o que "
+"gostaríamos. Algumas das proteções precisam de melhoramentos. E há "
+"funcionalidades que precisam de ser incluídas. Quando atingirmos o estado em "
+"que que resolvemos os bugs e tornamos o JShelter fácil de gerir vamos lançar "
+"a versão 1.0. Se não conseguires lidar com os ajustes ocasionais que o "
+"JShelter requer, considera usá-lo quando lançarmos a versão 1.0. Se "
+"preferires, podes experimentar [outras ferramentas](/fingerprinting/)."
 
 #: ../content/pages/faq.md:block 15 (header)
 msgid "What is the best source of information about JShelter?"
