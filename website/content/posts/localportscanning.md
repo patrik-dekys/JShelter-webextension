@@ -1,7 +1,5 @@
----
-title: How JavaScript Restrictor prevents other parties from sniffing on your local applications?
-date: 2021-06-15 09:00
----
+Title: How JShelter prevents other parties from sniffing on your local applications?
+Date: 2021-06-15 09:00
 
 We recently found a [blog post](https://blog.nem.ec/2020/05/24/ebay-port-scanning/) about
 ThreatMetrix Inc. (a part of LexisNexis) scanning locally open ports for about 30,000 web
@@ -38,7 +36,7 @@ does not even know that such information can leak. If the information
 stays with ThreatMetrix, then the benefits could appear to be greater than the disadvantages.
 However, adversaries could stole information from ThreatMetrix (see for example the [Ecquifax breach](https://en.wikipedia.org/wiki/2017_Equifax_data_breach)) or the company can start to [sell](https://www.vice.com/en/article/qjdkq7/avast-antivirus-sells-user-browsing-data-investigation) the [information](https://www.pcmag.com/news/the-cost-of-avasts-free-antivirus-companies-can-spy-on-your-clicks) or even [share with others](https://brave.com/rtb-evidence/).
 
-So is the scanning and data collecting legal? As we are based in the EU, we will dig into the EU perspective. You might want to
+So is the scanning and data collecting legal? As some of our developers and users are based in the EU, we will dig into the EU perspective. You might want to
 consult your local laws if you are outside the EU. Moreover, as we are not lawyers, you might want to
 consult one even in the EU.
 
@@ -73,11 +71,11 @@ need to be applied in this case.
 
 ### Network Boundary Shield to the rescue
 
-JSR contains a Network Boundary Shield (NBS) that blocks outgoing browser requests based on the observed behaviour, i.e. a
+JShelter contains a Network Boundary Shield (NBS) that blocks outgoing browser requests based on the observed behaviour, i.e. a
 page hosted on public internet tries to access local URLs.
 NBS just works and cannot be fooled by changes in the URL path, DNS cloaking or other techniques.
 
-![JSR blocks the scan]({attach}/images/portscan-2_request_blocked.png)
+![JShelter blocks the scan]({attach}/images/portscan-2_request_blocked.png)
 
 Firefox contains DNS API, so NBS works flawlessly. In Chromium-based browsers, the exact blocking
 behaviour depends on how quickly a scanning script can fire the requests and the precise

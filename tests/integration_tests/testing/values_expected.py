@@ -1,10 +1,10 @@
 #
-#  JavaScript Restrictor is a browser extension which increases level
+#  JShelter is a browser extension which increases level
 #  of security, anonymity and privacy of the user while browsing the
 #  internet.
 #
-#  Copyright (C) 2021  Martin Bednar
 #  Copyright (C) 2021  Matus Svancar
+#  Copyright (C) 2022  Martin Bednar
 #
 # SPDX-License-Identifier: GPL-3.0-or-later
 #
@@ -26,7 +26,7 @@ from values_tested import TestedValues
 from web_browser_type import BrowserType
 
 
-## Module contains definitions for expected values of default levels od JSR.
+## Module contains definitions for expected values of default levels od JShelter.
 #
 #  Expected values are comparing during testing with current values of variables.
 #  'REAL VALUE' means that current value should not be spoofed.
@@ -35,7 +35,15 @@ from web_browser_type import BrowserType
 #  This module can be edited when definition of default levels will be changed.
 
 
-## Expected values for default level 0 of JSR.
+#  Note that we ignore Plugins and mimeTypes tests in Chrome:
+#  The Selenium environment modifies the navigator.plugins object inconsistently
+#  during the tests. We manually checked that
+#  this difference only appears in a browser controlled by Selenium.
+#  This issue is not caused by JShield, but by Selenium.
+#  So until there is a proper fix, we IGNORE the Plugins and mimeTypes tests in Chrome.
+
+
+## Expected values for default level 0 of JShelter.
 level0 = TestedValues(
     user_agent={BrowserType.FIREFOX: 'REAL VALUE',
                 BrowserType.CHROME: 'REAL VALUE'},
@@ -71,11 +79,11 @@ level0 = TestedValues(
     referrer='REAL VALUE',
     time={'value': 'REAL VALUE',
           'accuracy': 'EXACTLY'},
-    plugins={'count': {BrowserType.FIREFOX: 'REAL VALUE',
-                       BrowserType.CHROME: 'REAL VALUE'},
-             'value': {BrowserType.FIREFOX: 'REAL VALUE',
-                       BrowserType.CHROME: 'REAL VALUE'}},
-    mimeTypes='REAL VALUE',
+    plugins={'count': {BrowserType.FIREFOX: 0,
+                       BrowserType.CHROME: 'IGNORE'}, # See note above
+             'value': {BrowserType.FIREFOX: 'EMPTY',
+                       BrowserType.CHROME: 'IGNORE'}}, # See note above
+    mimeTypes='IGNORE', # See note above
     get_channel= 'REAL VALUE',
     copy_channel= 'REAL VALUE',
     byte_time_domain= 'REAL VALUE',
@@ -94,10 +102,11 @@ level0 = TestedValues(
     webgl_precisions = 'REAL VALUE',
     webgl_pixels = 'REAL VALUE',
     webgl_dataURL = 'REAL VALUE',
+    worker = 'REAL VALUE',
     methods_toString='REAL VALUE'
 )
 
-## Expected values for default level 1 of JSR.
+## Expected values for default level 1 of JShelter.
 level1 = TestedValues(
     user_agent={BrowserType.FIREFOX: 'REAL VALUE',
                 BrowserType.CHROME: 'REAL VALUE'},
@@ -111,73 +120,7 @@ level1 = TestedValues(
     cookie_enabled='REAL VALUE',
     oscpu='REAL VALUE',
     gps_accuracy={'value': 'REAL VALUE',
-                  'accuracy': 10},
-    altitude={'value': 'REAL VALUE',
-              'accuracy': 10},
-    altitude_accurac={'value': 'REAL VALUE',
-                      'accuracy': 10},
-    heading={'value': 'REAL VALUE',
-             'accuracy': 10},
-    latitude={'value': 'REAL VALUE',
-              # Use accuracy of hundreds of meters. It means maximally +- 0.01 degree from the real position. Look at: https://www.nhc.noaa.gov/gccalc.shtml
-              'accuracy': 0.01},
-    longitude={'value': 'REAL VALUE',
-               # Use accuracy of hundreds of meters. It means maximally +- 0.01 degree from the real position. Look at: https://www.nhc.noaa.gov/gccalc.shtml
-               'accuracy': 0.01},
-    speed={'value': 'REAL VALUE',
-           'accuracy': 10},
-    timestamp={'value': 'REAL VALUE',
-               'accuracy': 0.01},
-    device_memory={BrowserType.FIREFOX: None,
-                   BrowserType.CHROME: 'SPOOF VALUE',
-                   'valid_values': {0.25,0.5,1,2,4,8,16,32,64,128,256,512,1024}},
-    hardware_concurrency={'value':'SPOOF VALUE',
-                          'valid_values': "UP TO REAL VALUE"},
-    IOdevices='REAL VALUE',
-    referrer='REAL VALUE',
-    time={'value': 'REAL VALUE',
-          'accuracy': 0.01},
-    plugins={'count': {BrowserType.FIREFOX: 'REAL VALUE',
-                       BrowserType.CHROME: 'REAL VALUE'},
-             'value': {BrowserType.FIREFOX: 'REAL VALUE',
-                       BrowserType.CHROME: 'REAL VALUE'}},
-    mimeTypes='REAL VALUE',
-    get_channel= 'REAL VALUE',
-    copy_channel= 'REAL VALUE',
-    byte_time_domain= 'REAL VALUE',
-    float_time_domain= 'REAL VALUE',
-    byte_frequency= 'REAL VALUE',
-    float_frequency= 'REAL VALUE',
-    performance={'value': 'REAL VALUE',
-                 'accuracy': 10},
-    protect_canvas=False,
-    canvas_imageData = 'REAL VALUE',
-    canvas_dataURL = 'REAL VALUE',
-    canvas_blob = 'REAL VALUE',
-    canvas_point_path = 'REAL VALUE',
-    canvas_point_stroke = 'REAL VALUE',
-    webgl_parameters = 'REAL VALUE',
-    webgl_precisions = 'REAL VALUE',
-    webgl_pixels = 'REAL VALUE',
-    webgl_dataURL = 'REAL VALUE',
-    methods_toString='REAL VALUE'
-)
-
-## Expected values for default level 2 of JSR.
-level2 = TestedValues(
-    user_agent={BrowserType.FIREFOX: 'REAL VALUE',
-                BrowserType.CHROME: 'REAL VALUE'},
-    app_version='REAL VALUE',
-    platform='REAL VALUE',
-    vendor={BrowserType.FIREFOX: 'REAL VALUE',
-            BrowserType.CHROME: 'REAL VALUE'},
-    language='REAL VALUE',
-    languages='REAL VALUE',
-    do_not_track='REAL VALUE',
-    cookie_enabled='REAL VALUE',
-    oscpu='REAL VALUE',
-    gps_accuracy={'value': 'REAL VALUE',
-                  'accuracy': 100},
+                  'accuracy': 1},
     altitude={'value': 'REAL VALUE',
               'accuracy': 100},
     altitude_accurac={'value': 'REAL VALUE',
@@ -193,7 +136,74 @@ level2 = TestedValues(
     speed={'value': 'REAL VALUE',
            'accuracy': 100},
     timestamp={'value': 'REAL VALUE',
+               'accuracy': 0.001},
+    device_memory={BrowserType.FIREFOX: None,
+                   BrowserType.CHROME: 'SPOOF VALUE',
+                   'valid_values': {0.25,0.5,1,2,4,8,16,32,64,128,256,512,1024}},
+    hardware_concurrency={'value':'SPOOF VALUE',
+                          'valid_values': "UP TO REAL VALUE"},
+    IOdevices='REAL VALUE',
+    referrer='REAL VALUE',
+    time={'value': 'REAL VALUE',
+          'accuracy': 1},
+    plugins={'count': {BrowserType.FIREFOX: 0,
+                       BrowserType.CHROME: 'IGNORE'}, # See note above
+             'value': {BrowserType.FIREFOX: 'EMPTY',
+                       BrowserType.CHROME: 'IGNORE'}}, # See note above
+    mimeTypes='IGNORE', # See note above
+    get_channel= 'REAL VALUE',
+    copy_channel= 'REAL VALUE',
+    byte_time_domain= 'REAL VALUE',
+    float_time_domain= 'REAL VALUE',
+    byte_frequency= 'REAL VALUE',
+    float_frequency= 'REAL VALUE',
+    performance={'value': 'REAL VALUE',
+                 'accuracy': 1},
+    protect_canvas=False,
+    canvas_imageData = 'REAL VALUE',
+    canvas_dataURL = 'REAL VALUE',
+    canvas_blob = 'REAL VALUE',
+    canvas_point_path = 'REAL VALUE',
+    canvas_point_stroke = 'REAL VALUE',
+    webgl_parameters = 'REAL VALUE',
+    webgl_precisions = 'REAL VALUE',
+    webgl_pixels = 'REAL VALUE',
+    webgl_dataURL = 'REAL VALUE',
+    worker = 'REMOVED',
+    methods_toString='REAL VALUE'
+)
+
+## Expected values for default level 2 of JShelter.
+level2 = TestedValues(
+    user_agent={BrowserType.FIREFOX: 'REAL VALUE',
+                BrowserType.CHROME: 'REAL VALUE'},
+    app_version='REAL VALUE',
+    platform='REAL VALUE',
+    vendor={BrowserType.FIREFOX: 'REAL VALUE',
+            BrowserType.CHROME: 'REAL VALUE'},
+    language='REAL VALUE',
+    languages='REAL VALUE',
+    do_not_track='REAL VALUE',
+    cookie_enabled='REAL VALUE',
+    oscpu='REAL VALUE',
+    gps_accuracy={'value': 'REAL VALUE',
+                  'accuracy': 1},
+    altitude={'value': 'REAL VALUE',
+              'accuracy': 100},
+    altitude_accurac={'value': 'REAL VALUE',
+                      'accuracy': 100},
+    heading={'value': 'REAL VALUE',
+             'accuracy': 100},
+    latitude={'value': 'REAL VALUE',
+              # Use accuracy of kilometers. It means maximally +- 0.1 degree from the real position. Look at: https://www.nhc.noaa.gov/gccalc.shtml
+              'accuracy': 0.1},
+    longitude={'value': 'REAL VALUE',
+               # Use accuracy of kilometers. It means maximally +- 0.1 degree from the real position. Look at: https://www.nhc.noaa.gov/gccalc.shtml
                'accuracy': 0.1},
+    speed={'value': 'REAL VALUE',
+           'accuracy': 100},
+    timestamp={'value': 'REAL VALUE',
+               'accuracy': 0.001},
     device_memory={BrowserType.FIREFOX: None,
                    BrowserType.CHROME: 'SPOOF VALUE',
                    'valid_values': {0.25,0.5,1,2,4,8}},
@@ -202,12 +212,12 @@ level2 = TestedValues(
     IOdevices= {0,1,2,3,4,5,6,7,8,9},
     referrer='REAL VALUE',
     time={'value': 'REAL VALUE',
-          'accuracy': 0.1},
-    plugins={'count': {BrowserType.FIREFOX: 'REAL VALUE',
-                       BrowserType.CHROME: 'PLUS_2'},
+          'accuracy': 1},
+    plugins={'count': {BrowserType.FIREFOX: 0,
+                       BrowserType.CHROME: 'IGNORE'}, # See note above
              'value': {BrowserType.FIREFOX: 'EMPTY',
-                       BrowserType.CHROME: 'SPOOF VALUE'}},
-    mimeTypes='SPOOF VALUE',
+                       BrowserType.CHROME: 'IGNORE'}}, # See note above
+    mimeTypes='IGNORE', # See note above
     get_channel= 'SPOOF VALUE',
     copy_channel= 'SPOOF VALUE',
     byte_time_domain= 'SPOOF VALUE',
@@ -215,7 +225,7 @@ level2 = TestedValues(
     byte_frequency= 'SPOOF VALUE',
     float_frequency= 'SPOOF VALUE',
     performance={'value': 'REAL VALUE',
-                 'accuracy': 100},
+                 'accuracy': 1},
     protect_canvas=False,
     canvas_imageData = 'SPOOF VALUE',
     canvas_dataURL = 'SPOOF VALUE',
@@ -226,10 +236,11 @@ level2 = TestedValues(
     webgl_precisions = 'REAL VALUE',
     webgl_pixels = 'SPOOF VALUE',
     webgl_dataURL = 'SPOOF VALUE',
+    worker = 'REMOVED',
     methods_toString='REAL VALUE'
 )
 
-## Expected values for default level 3 of JSR.
+## Expected values for default level 3 of JShelter.
 level3 = TestedValues(
     user_agent={BrowserType.FIREFOX: 'REAL VALUE',
                 BrowserType.CHROME: 'REAL VALUE'},
@@ -260,10 +271,10 @@ level3 = TestedValues(
     time={'value': 'REAL VALUE',
           'accuracy': 1.0},
     plugins={'count': {BrowserType.FIREFOX: 0,
-                       BrowserType.CHROME: 0},
+                       BrowserType.CHROME: 0}, # Modified by JShelter
              'value': {BrowserType.FIREFOX: 'EMPTY',
-                       BrowserType.CHROME: 'EMPTY'}},
-    mimeTypes='EMPTY',
+                       BrowserType.CHROME: 'EMPTY'}}, # Modified by JShelter
+    mimeTypes='EMPTY', # Modified by JShelter
     get_channel= 'SPOOF VALUE',
     copy_channel= 'SPOOF VALUE',
     byte_time_domain= 'SPOOF VALUE',
@@ -279,72 +290,9 @@ level3 = TestedValues(
     canvas_point_path = 'FALSE VALUE',
     canvas_point_stroke = 'FALSE VALUE',
     webgl_parameters = 'ZERO VALUE',
-    webgl_precisions = 'SPOOF VALUE',
+    webgl_precisions = 'ZERO VALUE',
     webgl_pixels = 'SPOOF VALUE',
     webgl_dataURL = 'SPOOF VALUE',
-    methods_toString='REAL VALUE'
-)
-
-## Expected values for custom level 4 of JSR.
-## The hard-coded configuration of the level 4 is defined in the file web_browser.py in function define_test_level.
-level4 = TestedValues(
-    user_agent={BrowserType.FIREFOX: 'REAL VALUE',
-                BrowserType.CHROME: 'REAL VALUE'},
-    app_version='REAL VALUE',
-    platform='REAL VALUE',
-    vendor={BrowserType.FIREFOX: 'REAL VALUE',
-            BrowserType.CHROME: 'REAL VALUE'},
-    language='REAL VALUE',
-    languages='REAL VALUE',
-    do_not_track='REAL VALUE',
-    cookie_enabled='REAL VALUE',
-    oscpu='REAL VALUE',
-    gps_accuracy={'value': 'REAL VALUE',
-                  'accuracy': 100},
-    altitude={'value': 'REAL VALUE',
-              'accuracy': 100},
-    altitude_accurac={'value': 'REAL VALUE',
-                      'accuracy': 100},
-    heading={'value': 'REAL VALUE',
-             'accuracy': 100},
-    latitude={'value': 'REAL VALUE',
-              # Use accuracy of tens of kilometers. It means maximally +- 1 degree from the real position. Look at: https://www.nhc.noaa.gov/gccalc.shtml
-              'accuracy': 1},
-    longitude={'value': 'REAL VALUE',
-              # Use accuracy of tens of kilometers. It means maximally +- 1 degree from the real position. Look at: https://www.nhc.noaa.gov/gccalc.shtml
-              'accuracy': 1},
-    speed={'value': 'REAL VALUE',
-           'accuracy': 100},
-    timestamp={'value': 'REAL VALUE',
-               'accuracy': 0.1},
-    device_memory={BrowserType.FIREFOX: None,
-                   BrowserType.CHROME: 'SPOOF VALUE',
-                   'valid_values': {0.25,0.5,1,2,4,8}},
-    hardware_concurrency={'value':'SPOOF VALUE',
-                          'valid_values': {2,3,4,5,6,7,8}},
-    IOdevices=0,
-    referrer='REAL VALUE',
-    time={'value': 'REAL VALUE',
-          'accuracy': 0.1},
-    plugins='SPOOF VALUE',
-    mimeTypes='SPOOF VALUE',
-    get_channel= 'SPOOF VALUE',
-    copy_channel= 'SPOOF VALUE',
-    byte_time_domain= 'SPOOF VALUE',
-    float_time_domain= 'SPOOF VALUE',
-    byte_frequency= 'SPOOF VALUE',
-    float_frequency= 'SPOOF VALUE',
-    performance={'value': 'REAL VALUE',
-                 'accuracy': 100},
-    protect_canvas=False,
-    canvas_imageData = 'SPOOF VALUE',
-    canvas_dataURL = 'SPOOF VALUE',
-    canvas_blob = 'SPOOF VALUE',
-    canvas_point_path = 'SPOOF VALUE',
-    canvas_point_stroke = 'SPOOF VALUE',
-    webgl_parameters = 'SPOOF VALUE',
-    webgl_precisions = 'REAL VALUE',
-    webgl_pixels = 'SPOOF VALUE',
-    webgl_dataURL = 'SPOOF VALUE',
+    worker = 'REMOVED',
     methods_toString='REAL VALUE'
 )

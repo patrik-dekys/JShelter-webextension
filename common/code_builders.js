@@ -4,6 +4,7 @@
  *  \author Copyright (C) 2019  Libor Polcak
  *  \author Copyright (C) 2021  Giorgio Maone
  *  \author Copyright (C) 2022  Marek Salon
+ *  \author Copyright (C) 2023  Martin Zmitko
  *
  *  \license SPDX-License-Identifier: GPL-3.0-or-later
  */
@@ -43,25 +44,29 @@ function enclose_wrapping2(code, name, params, call_with_window) {
 /**
  * Create code containing call of API counting function.
  */
-function create_counter_call(wrapper, type) {
+function create_counter_call(wrapper, type, fpdTrackCallers) {
 	let {parent_object, parent_object_property} = wrapper;
-	let updateCount = `${parent_object}.${parent_object_property}`;
-	
-	if ("update_count" in wrapper) {
-		if (typeof wrapper.update_count === "string") updateCount = wrapper.update_count;
-	}
-	
-	return updateCount ? `if (fp_enabled && fp_${type}_count < 1000) {
-		updateCount(${JSON.stringify(updateCount)}, "${type}", args.map(x => JSON.stringify(x)));
+	let resource = `${parent_object}.${parent_object_property}`;
+	let args = wrapper.report_args ? "args.map(x => JSON.stringify(x))" : "[]"
+	return `if (fp_enabled && fp_${type}_count < 1000) {
+		var stack = undefined;
+		if (${fpdTrackCallers}) {
+			try {
+				throw new Error("FPDCallerTracker");
+			} catch (e) {
+				stack = e.stack.toString();
+			}
+		}
+		updateCount(${JSON.stringify(resource)}, "${type}", ${args}, stack);
 		fp_${type}_count += 1;
-	}` : "";
+	}`;
 }
 
 /**
  * This function create code (as string) that creates code that can be used to inject (or overwrite)
  * a function in the page context.
  */
-function define_page_context_function(wrapper) {
+function define_page_context_function(fpdTrackCallers, wrapper) {
 	let {parent_object, parent_object_property, original_function, replace_original_function} = wrapper;
 	if (replace_original_function) {
 		let lastDot = original_function.lastIndexOf(".");
@@ -73,10 +78,10 @@ function define_page_context_function(wrapper) {
 	let originalF = ${originalF};
 	var fp_call_count = 0;
 	let replacementF = function(${wrapper.wrapping_function_args}) {
-		{
-			let args = [].slice.apply(arguments);
-			${create_counter_call(wrapper, "call")}
-		}`
+		try {
+			${create_counter_call(wrapper, "call", fpdTrackCallers)}
+		}
+		catch (e) { /* No action: let the wrapper continue uninterupted. TODO: let the user decide? */ }`
 	
 	// if apply_if condition is present, we need to wrap for FPD anyhow
 	if (wrapper.apply_if !== undefined) {
@@ -91,30 +96,37 @@ function define_page_context_function(wrapper) {
 	else {
 		code += `${wrapper.wrapping_function_body}`
 	}
-	
 	code += `
 	};
-	if (WrapHelper.XRAY) {
-		let innerF = replacementF;
-		replacementF = function(...args) {
+	`;
 
-			// prepare callbacks
-			args = args.map(a => typeof a === "function" ? WrapHelper.pageAPI(a) : a);
+	if (typeof browser_polyfill_used === "undefined") {
+		code += `
+			let innerF = replacementF;
+			replacementF = function(...args) {
+				let jshelter_debug_timestamp = xrayWindow.performance.now(); console.debug('JShelter performance ${originalF} start:', jshelter_debug_timestamp); // Intentionally one line
 
-			let ret = WrapHelper.forPage(innerF.call(this, ...args));
-			if (ret) {
-				if (ret instanceof xrayWindow.Promise || ret instanceof WrapHelper.unX(xrayWindow).Promise) {
-					ret = Promise.resolve(ret);
+				// prepare callbacks
+				args = args.map(a => typeof a === "function" ? WrapHelper.pageAPI(a) : a);
+
+				let ret = WrapHelper.forPage(innerF.call(this, ...args));
+				if (ret) {
+					if (ret instanceof xrayWindow.Promise || ret instanceof WrapHelper.unX(xrayWindow).Promise) {
+						ret = Promise.resolve(ret);
+					}
+					try {
+						ret = WrapHelper.unX(ret);
+					} catch (e) {}
 				}
-				try {
-					ret = WrapHelper.unX(ret);
-				} catch (e) {}
-			}
-			return ret;
-		}
+				console.debug('JShelter performance ${originalF} duration:', xrayWindow.performance.now() - jshelter_debug_timestamp);
+				return ret;
+			};
+		`;
 	}
-	exportFunction(replacementF, ${parent_object}, {defineAs: '${parent_object_property}'});
-	${wrapper.post_replacement_code || ''}`
+	code += `
+		exportFunction(replacementF, ${parent_object}, {defineAs: '${parent_object_property}'});
+		${wrapper.post_replacement_code || ''}
+	`;
 	
 	return enclose_wrapping2(code, wrapper.wrapping_code_function_name, wrapper.wrapping_code_function_params, wrapper.wrapping_code_function_call_window);
 }
@@ -132,7 +144,7 @@ function generate_assign_function_code(code_spec_obj) {
 /**
  * This function wraps object properties using WrapHelper.defineProperties().
  */
-function generate_object_properties(code_spec_obj, fpd_only) {
+function generate_object_properties(fpdTrackCallers, code_spec_obj, fpd_only) {
 	var code = `
 		if (!("${code_spec_obj.parent_object_property}" in ${code_spec_obj.parent_object})) {
 			// Do not wrap an object that is not defined, e.g. because it is experimental feature.
@@ -145,23 +157,7 @@ function generate_object_properties(code_spec_obj, fpd_only) {
 	}
 	code += `
 	{
-		let obj = ${code_spec_obj.parent_object};
-		let prop = "${code_spec_obj.parent_object_property}";
-		let descriptor = Object.getOwnPropertyDescriptor(obj, prop);
-		if (!descriptor) {
-			// let's traverse the prototype chain in search of this property
-			for (let proto = Object.getPrototypeOf(obj); proto; proto = Object.getPrototypeOf(obj)) {
-				if (descriptor = Object.getOwnPropertyDescriptor(proto, prop)) {
-					obj = WrapHelper.unX(obj);
-					break;
-				}
-			}
-			if (!descriptor) descriptor = {
-				// Originally not a descriptor, fallback
-				enumerable: true,
-				configurable: true,
-			};
-		}
+		let descriptor = WrapHelper.getDescriptor(${code_spec_obj.parent_object}, "${code_spec_obj.parent_object_property}");
 	`
 	for (let wrap_spec of code_spec_obj.wrapped_properties) {
 		// variable name used for distinguishing between different original properties of the same wrapper
@@ -169,7 +165,7 @@ function generate_object_properties(code_spec_obj, fpd_only) {
 
 		var counting_wrapper = `
 			function(...args) {
-				${create_counter_call(code_spec_obj, wrap_spec.property_name)}
+				${create_counter_call(code_spec_obj, wrap_spec.property_name, fpdTrackCallers)}
 
 				// checks type of underlying wrapper/definition and returns it (no changes to semantics)
 				if (typeof (${fpd_only ? original_property : wrap_spec.property_value}) === 'function') {
@@ -229,11 +225,11 @@ function generate_assignement(code_spec_obj) {
 /**
  * This function builds the wrapping code.
  */
-var build_code = function(wrapper, ...args) {
+var build_code = function(fpdTrackCallers, wrapper, ...args) {
 	let post_wrapping_functions = {
-		function_define: define_page_context_function,
+		function_define: define_page_context_function.bind(null, fpdTrackCallers),
 		function_export: generate_assign_function_code,
-		object_properties: generate_object_properties,
+		object_properties: generate_object_properties.bind(null, fpdTrackCallers),
 		delete_properties: generate_delete_properties,
 		assign: generate_assignement,
 	};
@@ -262,89 +258,204 @@ var build_code = function(wrapper, ...args) {
 	}
 
 	for (let {original_name = target, wrapped_name, callable_name} of wrapper.wrapped_objects || []) {
-		if (original_name !== target) code += `
-		if (typeof ${original_name} === undefined) return;
-		`;
-		if (wrapped_name) code += `var ${wrapped_name} = window.${original_name};`;
-		if (callable_name) code += `var ${callable_name} = WrapHelper.pageAPI(window.${original_name});`;
+		if (original_name !== target) {
+			code += `
+				if (typeof ${original_name} === undefined) return;
+				`;
+		}
+		if (wrapped_name) {
+			code += `var ${wrapped_name} = window.${original_name};`;
+		}
+		if (callable_name) {
+			code += `var ${callable_name} = WrapHelper.pageAPI(window.${original_name});`;
+		}
 	}
 	code += `
 		${wrapper.helping_code || ''}`;
 
 	if (wrapper.wrapping_function_body){
-		code += `${define_page_context_function(wrapper)}`;
+		code += `${define_page_context_function(fpdTrackCallers, wrapper)}`;
 	}
-	if (wrapper["post_wrapping_code"] !== undefined) {
-		for (code_spec of wrapper["post_wrapping_code"]) {
-			if (code_spec.apply_if !== undefined) {
-				code += `if (${code_spec.apply_if}) {`
-			}
-			code += post_wrapping_functions[code_spec.code_type](code_spec);
-			if (code_spec.apply_if !== undefined) {
-				code += "}";
-			}
-			// if not wrapped because of apply_if condition, still needs to be wrapped for FPD
-			if (code_spec.apply_if !== undefined && code_spec.code_type == "object_properties") {
-				code += "else {" + generate_object_properties(code_spec, true) + "}";
+
+	let build_post_normal = () => {
+		if (wrapper["post_wrapping_code"] !== undefined) {
+			for (code_spec of wrapper["post_wrapping_code"]) {
+				if (code_spec.apply_if !== undefined) {
+					code += `if (${code_spec.apply_if}) {`
+				}
+				code += post_wrapping_functions[code_spec.code_type](code_spec);
+				if (code_spec.apply_if !== undefined) {
+					code += "}";
+				}
+				// if not wrapped because of apply_if condition in post wrapping object, still needs to be wrapped for FPD
+				if (code_spec.apply_if !== undefined && code_spec.code_type == "object_properties") {
+					code += "else {" + generate_object_properties(fpdTrackCallers, code_spec, true) + "}";
+				}
 			}
 		}
 	}
+
+	let build_post_fpd = () => {
+		if (wrapper["post_wrapping_code"] !== undefined) {
+			for (code_spec of wrapper["post_wrapping_code"]) {
+				// if not wrapped because of apply_if condition in post wrapping object, still needs to be wrapped for FPD
+				if (code_spec.apply_if !== undefined && code_spec.code_type == "object_properties") {
+					code += generate_object_properties(fpdTrackCallers,code_spec, true);
+				}
+			}
+		}
+	}
+
+	// if apply_if is present in main wrapper object and contains post wrapping code -> wrap for FPD only if condition is FALSE
+	if (wrapper.apply_if !== undefined) {
+		code += `if (${wrapper.apply_if}) {`
+		build_post_normal();
+		code += `} else {`
+		build_post_fpd();
+		code += `}`
+	}
+	else {
+		build_post_normal();
+	}
+
 	if (wrapper["wrapper_prototype"] !== undefined) {
 		let source = wrapper.wrapper_prototype;
 		code += `if (${target.prototype} !== ${source.prototype}) { // prevent cyclic __proto__ errors on Proxy
 			Object.setPrototypeOf(${target}, ${source});
 		}`;
 	}
-	code += `
-		if (${wrapper.freeze}) {
-			Object.freeze(${wrapper.parent_object}.${wrapper.parent_object_property});
-		}
-	`;
+	if (wrapper.freeze !== undefined) {
+		code += `
+			if (${wrapper.freeze}) {
+				Object.freeze(${wrapper.parent_object}.${wrapper.parent_object_property});
+			}
+		`;
+	}
 
 	return enclose_wrapping(code, ...args);
 };
 
 /**
- * Transform wrapping arrays into code.
- *
- * @param Object of protection level containing wrapping arrays.
+ * Transform wrapping arrays into injectable code.
  */
-function wrap_code(level) {
-	if (level.wrappers.length === 0 && fp_wrappers_length(level.id) === 0) {
+function wrap_code(wrappers, fpdTrackCallers) {
+	if (wrappers.length === 0) {
 		return; // Nothing to wrap
 	}
 
-	// get all implicit wrappers for FPD logging
-	var fpd_build_wrapping_code = fp_wrappers_create(level);
-
-	let joinCode = code => {
-		return code.join("\n").replace(/\bObject\.(create|definePropert)/g, "WrapHelper.$1")
-	}
-
-	let build = (wrapper, fpd) => {
+	let build = (wrapper) => {
 		try {
-			if (fpd) {
-				// create code for implicit wrappers (FPD)
-				return build_code(fpd_build_wrapping_code[wrapper]);
-			}
-			return build_code(build_wrapping_code[wrapper[0]], wrapper.slice(1));
+			return build_code(fpdTrackCallers, build_wrapping_code[wrapper[0]], wrapper.slice(1));
 		} catch (e) {
 			console.error(e);
 			return "";
 		}
 	};
 
+	let fpd_placeholder = "\n\n// FPD_S\n\n// FPD_E"
+	return generate_code(joinWrappingCode(wrappers.map(x => build(x))) + fpd_placeholder);
+}
+
+/**
+ * Join array of wrapping codes into single string.
+ */
+let joinWrappingCode = code => {
+	return code.join("\n").replace(/\bObject\.(create|definePropert)/g, "WrapHelper.$1");
+}
+
+/**
+ * Insert WebAssembly initialization code into wrapped injection code.
+ */
+function insert_wasm_code(code) {
+	let wasm_code = (() => {
+		const wasm_memory = new WebAssembly.Memory({initial: 1});
+		// Memory layout:
+		// +-----------------+--------------+----------+---------------------------------------- - -
+		// | CRC table       | Xoring table | Reserved | Data
+		// | 256 * u16       | 8 * u32      |          | 
+		// +-----------------+--------------+----------+---------------------------------------- - -
+		// 0                 512            544        1024
+		const crc_offset = 0;
+		const xoring_offset = 512;
+		const reserved_offset = 544;
+		const data_offset = 1024;
+
+		WebAssembly.instantiateStreaming(fetch("/* WASM_URL */"), {env: {memory: wasm_memory}}).then(result => {
+			new Uint16Array(wasm_memory.buffer, crc_offset, crc16_table.length).set(crc16_table);
+			const xoring = new Uint32Array(wasm_memory.buffer, xoring_offset, 8);
+			for (let i = 0; i < 64; i += 8) {
+				xoring[i / 8] = parseInt(domainHash.slice(i, i + 8), 16) >>> 0;
+			}
+
+			wasm = {
+				// Getter and setter for data in WASM memory. Because we need access from page context,
+				// we can't just get a memory view and use it directly. The view needs to be exported to be
+				// usable in the page context on Firefox.
+				// This means that views returned by wasm.get() aren't actually views of the WASM memory,
+				// but rather copies of the data and modifying them won't affect the underlying memory.
+				// We can't export the wasm memory directly either, it is bound to the WASM instance and
+				// it's not possible to export the instance as well.
+				// For constructing views of the correct type, we can't use constructors passed from page context,
+				// a content script constructor must be used. For now, we use just 2 types, so passing a bool 
+				// to differentiate is enough.
+				get(length, offset = 0, float = false) {
+					if (float) {
+						return WrapHelper.forPage(new Float32Array(wasm_memory.buffer, data_offset + offset, length));
+					} else {
+						return WrapHelper.forPage(new Uint8Array(wasm_memory.buffer, data_offset + offset, length));
+					}
+				},
+				set(data, offset = 0, float = false) {
+					if (float) {
+						new Float32Array(wasm_memory.buffer, data_offset + offset, data.length).set(data);
+					} else {
+						new Uint8Array(wasm_memory.buffer, data_offset + offset, data.length).set(data);
+					}
+				},
+				// Grow the WASM memory if needed.
+				grow(needed_bytes) {
+					const memory_size = wasm_memory.buffer.byteLength;
+					needed_bytes += data_offset;
+					if (memory_size < needed_bytes) {
+						try {
+							wasm_memory.grow(Math.ceil((needed_bytes - memory_size) / 65536));
+						} catch (e) {
+							console.debug("Failed to grow WASM memory, falling back to JS implementation", e);
+							return false;
+						}
+					}
+					return true;
+				},
+				// Make WASM exported functions available to wrappers.
+				...result.instance.exports,
+				ready: true
+			}
+			Object.freeze(wasm);
+			console.debug("WASM farbling module initialized");
+		}).catch(e => {
+			console.debug("Failed to instantiate WASM farbling module, falling back to JS implementation", e);
+		});
+	}).toString().replace("/* WASM_URL */", browser.runtime.getURL("farble.wasm"));
+
+	return code.replace("// WASM_CODE //", `(${wasm_code})()`);
+}
+
+/**
+ * Append wrapped codes to NSCL helpers and create injectable code.
+ */
+function generate_code(wrapped_code) {
 	let code = (w => {
-		
+
 		// cross-wrapper globals
 		let xrayWindow = window; // the "privileged" xray window wrapper in Firefox
 		{
 			let {port} = env;
-			function updateCount(wrapperName, wrapperType, wrapperArgs) {
+			function updateCount(wrapperName, wrapperType, wrapperArgs, stack) {
 				port.postMessage({
 					wrapperName,
 					wrapperType,
-					wrapperArgs
+					wrapperArgs,
+					stack
 				});
 			}
 		}
@@ -544,7 +655,7 @@ function wrap_code(level) {
 					return obj;
 				}
 			}
-
+			let createObj = unX(xrayWindow).Object.create;
 			WrapHelper = {
 				XRAY, // boolean, are we in a xray environment (i.e. on Firefox)?
 				shared: {}, // shared storage object for in inter-wrapper coordination
@@ -573,8 +684,35 @@ function wrap_code(level) {
 					return Object.defineProperties(obj, descriptors, ...args);
 				},
 				create(proto, descriptors) {
-					let obj = forPage(Object.create(unX(proto)));
+					let unwrappedProto = unX(proto);
+					let obj = unX(createObj(unwrappedProto));
+					try {
+						if (proto && !obj.__proto__) {
+							obj = Object.create(XPCNativeWrapper(proto));
+						}
+					} catch (e) {
+						// access denied to obj.__proto__, wrappers mismatch
+						obj = forPage(Object.create(proto));
+					}
 					return descriptors ? this.defineProperties(obj, descriptors) && obj : obj;
+				},
+				getDescriptor(obj, prop) {
+					let descriptor = Object.getOwnPropertyDescriptor(obj, prop);
+					if (!descriptor) {
+						// let's traverse the prototype chain in search of this property
+						for (let proto = Object.getPrototypeOf(obj); proto; proto = Object.getPrototypeOf(obj)) {
+							if (descriptor = Object.getOwnPropertyDescriptor(proto, prop)) {
+								obj = unX(obj);
+								break;
+							}
+						}
+						if (!descriptor) descriptor = {
+							// Originally not a descriptor, fallback
+							enumerable: true,
+							configurable: true,
+						};
+					}
+					return descriptor;
 				},
 
 				// WrapHelper.overlay(obj, data)
@@ -597,6 +735,12 @@ function wrap_code(level) {
 			Object.freeze(WrapHelper);
 		}
 
+		// The object available to wrappers later containing farbling WASM optmitimized functions if enabled
+		let wasm = Object.freeze({ready: false});
+
+		// Farbling WebAssembly module initialization placeholder
+		// WASM_CODE //
+
 		with(unwrappedWindow) {
 			let window = unwrappedWindow;
 			let {Proxy} = WrapHelper;
@@ -607,12 +751,6 @@ function wrap_code(level) {
 			
 			try {
 				// WRAPPERS //
-				
-				// FPD_S
-				
-				// FPD //
-				
-				// FPD_E
 			} finally {
 				// cleanup environment if necessary
 			}
@@ -620,10 +758,9 @@ function wrap_code(level) {
 			// after injection code completed, allow messages (calls from wrappers won't be counted)
 			fp_enabled = true;
 		}
-	}).toString()
-		.replace('// WRAPPERS //', joinCode(level.wrappers.map(x => build(x, false))))
-		.replace('// FPD //', joinCode(Object.keys(fpd_build_wrapping_code).map(x => build(x, true))));
+	}).toString().replace('// WRAPPERS //', wrapped_code)
 
+	console.debug(code);
 	return `(${code})();`;
 }
 

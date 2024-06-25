@@ -91,31 +91,30 @@ function beforeSendHeadersListener(requestDetail) {
 	{
 		return {cancel:false};
 	}
-	var sourceUrl = new URL(requestDetail.initiator);
-	//Removing www. from hostname, so the hostnames are uniform
-	sourceUrl.hostname = wwwRemove(sourceUrl.hostname);
-	var targetUrl = new URL(requestDetail.url);
-	//Removing www. from hostname, so the hostnames are uniform
-	targetUrl.hostname = wwwRemove(targetUrl.hostname);
+	var sourceDomain = getEffectiveDomain(requestDetail.initiator);
+	var targetDomain = getEffectiveDomain(requestDetail.url);
 
 	//Host found among user's trusted hosts, allow it right away
-	if (checkWhitelist(sourceUrl.hostname))
+	if (isNbsWhitelisted(sourceDomain))
 	{
 		return {cancel:false};
 	}
 
 	//Host found among blocked hosts, cancel HTTPS request right away
-	if (sourceUrl.hostname in blockedHosts)
+	if (sourceDomain in blockedHosts)
 	{
-		notifyBlockedRequest(sourceUrl.hostname, targetUrl.hostname, requestDetail.type);
-		return {cancel:true};
+		notifyBlockedRequest(sourceDomain, targetDomain, requestDetail.tabId);
+		return {cancel: nbsSettings.blocking ? true : false};
 	}
 	
 	//Blocking direction Public -> Private
-	if (isRequestFromPublicToPrivateNet(sourceUrl.hostname, targetUrl.hostname))
+	var requestAnalysis = isRequestFromPublicToPrivateNet(sourceDomain, targetDomain);
+	if (requestAnalysis.crossboundary)
 	{
-		notifyBlockedRequest(sourceUrl.hostname, targetUrl.hostname, requestDetail.type);
-		return {cancel:true}
+		if (!requestAnalysis.undefinedtargetip) {
+			notifyBlockedRequest(sourceDomain, targetDomain, requestDetail.tabId);
+		}
+		return {cancel: nbsSettings.blocking ? true : false}
 	}
 	else //Permitting others
 	{
@@ -132,14 +131,21 @@ function beforeSendHeadersListener(requestDetail) {
  * \param sourceHostname Hostname without "www" from HTTP request source URL.
  * \param targetHostname Hostname without "www" from HTTP request target URL.
  *
- * Returns TRUE when HTTP request is going from the public to the private network, FALSE otherwise.
+ * \return Returns an object with two properties:
+ *
+ *  * crossboundary: boolean (true when HTTP request is going from the public to the private network, false otherwise),
+ *  * undefinedtargetip: boolean (true if the IP address of the target is undefined, i.e. 0.0.0.0 or [::], false otherwise).
  */
 function isRequestFromPublicToPrivateNet(sourceHostname, targetHostname) {
 	var targetIP;
 	var sourceIP;
 	var isSourcePrivate = false;
 	var isDestinationPrivate = false;
-	
+	var result = {
+		crossboundary: false,
+		undefinedtargetip: false
+	}
+
 	//Checking type of SOURCE URL
 	if (isIPV4(sourceHostname)) //SOURCE is IPV4 adddr
 	{
@@ -194,7 +200,9 @@ function isRequestFromPublicToPrivateNet(sourceHostname, targetHostname) {
 		if (isIPV4Private(targetHostname))
 		{
 			isDestinationPrivate = true;
-
+			if (targetHostname === "0.0.0.0") {
+				result.undefinedtargetip = true;
+			}
 		}
 	}
 	else if(isIPV6(targetHostname))
@@ -202,6 +210,9 @@ function isRequestFromPublicToPrivateNet(sourceHostname, targetHostname) {
 		if (isIPV6Private(targetHostname))
 		{
 			isDestinationPrivate = true;
+			if (targetHostname === "::") {
+				result.undefinedtargetip = true;
+			}
 		}
 	}
 	else //Target is hostname
@@ -218,6 +229,9 @@ function isRequestFromPublicToPrivateNet(sourceHostname, targetHostname) {
 					{
 						//Destination is IPv4 private
 						isDestinationPrivate = true;
+						if (ip === "0.0.0.0") {
+							result.undefinedtargetip = true;
+						}
 					}
 				}
 				else if (isIPV6(ip))
@@ -226,14 +240,18 @@ function isRequestFromPublicToPrivateNet(sourceHostname, targetHostname) {
 					{
 						//Destination is IPv6 private
 						isDestinationPrivate = true;
+						if (ip === "::") {
+							result.undefinedtargetip = true;
+						}
 					}
 				}
 			}
 		}
 	}
-	
+
 	//Return if is direction Public -> Private	
-	return (!isSourcePrivate && isDestinationPrivate);
+	result.crossboundary = !isSourcePrivate && isDestinationPrivate;
+	return result;
 }
 
 /**
@@ -255,33 +273,31 @@ function onResponseStartedListener(responseDetails)
 		return;
 	}
 	
-	var targetUrl = new URL(responseDetails.url);
-	//Removing www. from hostname, so the hostnames are uniform.
-	targetUrl.hostname = wwwRemove(targetUrl.hostname);
+	var targetDomain = getEffectiveDomain(responseDetails.url);
 	
 	//If target hostname is IPv4 or IPv6 do not create any DNS record in cache.
-	if (!isIPV4(targetUrl.hostname) && !isIPV6(targetUrl.hostname)) {
-		if (dnsCache[targetUrl.hostname] === undefined) {
+	if (!isIPV4(targetDomain) && !isIPV6(targetDomain)) {
+		if (dnsCache[targetDomain] === undefined) {
 			//DNS entry for this domain not created yet.
-			dnsCache[targetUrl.hostname] = [responseDetails.ip];
+			dnsCache[targetDomain] = [responseDetails.ip];
 		}
-		else if (dnsCache[targetUrl.hostname].indexOf(responseDetails.ip) === -1) {
+		else if (dnsCache[targetDomain].indexOf(responseDetails.ip) === -1) {
 			//DNS entry or entries already created for this domain.
 			//Push new IP address if it does not already exist.
-			dnsCache[targetUrl.hostname].push(responseDetails.ip);
+			dnsCache[targetDomain].push(responseDetails.ip);
 		}
 	}
 	
 	//Analyze request direction only when responseDetails.initiator is defined.
 	//When responseDetails.initiator is undefined, can not analyze request direction.
 	if(responseDetails.initiator !== undefined) {
-		var sourceUrl = new URL(responseDetails.initiator);
-		//Removing www. from hostname, so the hostnames are uniform
-		sourceUrl.hostname = wwwRemove(sourceUrl.hostname);
+		var sourceDomain = getEffectiveDomain(responseDetails.initiator);
+
 		// Suspected of attacking, other HTTP requests by this host will be blocked.
-		if(isRequestFromPublicToPrivateNet(sourceUrl.hostname, targetUrl.hostname)) {
-			notifyBlockedHost(sourceUrl.hostname);
-			blockedHosts[sourceUrl.hostname] = true;
+		var requestAnalysis = isRequestFromPublicToPrivateNet(sourceDomain, targetDomain);
+		if (requestAnalysis.crossboundary) {
+			notifyBlockedHost(sourceDomain);
+			blockedHosts[sourceDomain] = true;
 		}
 	}
 }
@@ -294,10 +310,14 @@ function onResponseStartedListener(responseDetails)
  * \param host Host added to the black-list (blockedHosts).
  */
 function notifyBlockedHost(host) {
-	browser.notifications.create({
+	let message = nbsSettings.blocking ? browser.i18n.getMessage("NBSBlockedHost", host) : browser.i18n.getMessage("NBSDetectedHost", host);
+	browser.notifications.create("nbs-" + host, {
 		"type": "basic",
 		"iconUrl": browser.extension.getURL("img/icon-48.png"),
-		"title": "Network boundary shield blocked suspicious host!",
-		"message": `Host ${host} send suspicious request and therefore was added to black-list and all other HTTP request by this host will be blocked.\n\nIf you want to allow web requests from ${host}, please, go to the JS Restrictor settings and add an exception.`
+		"title": nbsSettings.blocking ? browser.i18n.getMessage("NBSBlockedHostTitle") : browser.i18n.getMessage("NBSDetectedHostTitle"),
+		"message": message
 	});
+	setTimeout(() => {
+		browser.notifications.clear("nbs-" + host);
+	}, 6000);
 }

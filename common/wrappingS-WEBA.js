@@ -4,6 +4,7 @@
  * \see https://webaudio.github.io/web-audio-api
  *
  *  \author Copyright (C) 2021  Matus Svancar
+ *  \author Copyright (C) 2023  Martin Zmitko
  *
  *  \license SPDX-License-Identifier: GPL-3.0-or-later
  *  \license SPDX-License-Identifier: MPL-2.0
@@ -49,31 +50,17 @@
  * is the same as the read one. Nevertheless, the aim of the wrappers is
  * to limit the finerprintability.
  *
+ * \bug Possibly inconsistant data between AudioBuffer and AnalyserNode wrappers.
+ *
+ * \bug Inconsistency between AudioBuffer.prototype.copyFromChannel and AudioBuffer.prototype.getChannelData.
+ * AudioBuffer.prototype.copyFromChannel should call AudioBuffer.prototype.getChannelData wrapper
+ * and then return result of the original call.
  */
 
 /*
  * Create private namespace
  */
 (function() {
-	/**
-	 * \brief shifts number bits to pick new number
-	 * \param v number to shift
-	 */
-	function lfsr_next32(v) {
-		return ((v >>> 1) | (((v << 30) ^ (v << 29)) & (~(~0 << 31) << 30)));
-	};
-	/**
-	 * \brief seeded pseudo random sequence using lfsr_next32
-	 * \param seed Number used as seed at first call
-	 */
-	function pseudoRandomSequence(seed){
-		if (typeof this.v == 'undefined'){
-				this.v = seed;
-			}
-		const maxUInt32n = 4294967295;
-		this.v = lfsr_next32(this.v);
-		return ((this.v>>>0) / maxUInt32n) / 10;
-	};
 	/**
 	 * \brief Modifies audio data
 	 *
@@ -83,29 +70,125 @@
 	 *	* (0) - multiplies values by fudge factor based on domain key
 	 *	* (1) - replace values by white noise based on domain key
 	 */
-	function audioFarble(arr){
-		if(args[0] == 0){
-			var fudge = BigInt(strToUint(domainHash,8))*1000n;
-			var maxUInt64 = 18446744073709551615n;
-			var fudge_factor = 0.99 + (Number(fudge / maxUInt64) / 100000);
-			for (var i = 0; i < arr.length; i++) {
-				arr[i] = arr[i]*fudge_factor;
+	function audioFarble(array){
+		if (wasm.ready && wasm.grow(array.byteLength)) {
+			try {
+				farbleAudioWASM();
+			} catch (e) {
+				console.error("WebAssembly optimized farbling failed, falling back to JavaScript implementation", e);
+				farbleAudioJS();
 			}
+		} else {
+			farbleAudioJS();
 		}
-		else if(args[0] == 1){
-		var seed = Number(strToUint(domainHash,4));
-			for (var i = 0; i < arr.length; i++) {
-				arr[i] = pseudoRandomSequence(seed);
+		
+		function farbleAudioWASM() {
+			const ARRAY_BYTE_LEN = array.byteLength;
+			wasm.set(array, 0, true);
+			const crc = wasm.crc16Float(ARRAY_BYTE_LEN);
+			const mash = new Mash();
+			mash.addData(' ');
+			mash.addData(domainHash);
+			mash.addData("AudioFarbling");
+			mash.addData(crc);
+			wasm.farbleFloats(ARRAY_BYTE_LEN, mash.n | 0);
+			array.set(wasm.get(array.length, 0, true));
+		}
+
+		function farbleAudioJS() {
+			console.debug(); /* Intentionally one the same line */let start_time = Date.now();
+			// PRNG function needs to depend on the original audio, so that the same
+			// audio is farbled the same way but different audio is farbled differently
+			// See https://pagure.io/JShelter/webextension/issue/23
+			const ARRAY_LEN = array.length;
+			const MAXUINT32 = 4294967295;
+			let crc = new CRC16();
+			for (let i = 0; i < ARRAY_LEN; i++) {
+				crc.single(array[i] * MAXUINT32);
 			}
+			console.debug("Timing audioFarble seed init", Date.now() - start_time);
+			var thisaudio_prng = alea(domainHash, "AudioFarbling", crc.crc);
+			console.debug("Timing audioFarble prng init", Date.now() - start_time);
+
+			for (let i = 0; i < ARRAY_LEN; i++) {
+				// Possible improvements:
+				// Copy neighbor data (possibly with modifications)
+				array[i] *= 0.99 + thisaudio_prng() / 100;
+			}
+			console.debug("Timing audioFarble farbled", Date.now() - start_time);
 		}
 	};
+
+	function audioFarbleInt(array) {
+		const ARRAY_LEN = array.byteLength;
+		if (wasm.ready && wasm.grow(ARRAY_LEN)) {
+			try {
+				farbleAudioIntWASM();
+			} catch (e) {
+				console.error("WebAssembly optimized farbling failed, falling back to JavaScript implementation", e);
+				farbleAudioIntJS();
+			}
+		} else {
+			farbleAudioIntJS();
+		}
+
+		function farbleAudioIntWASM() {
+			wasm.set(array);
+			const crc = wasm.crc16(ARRAY_LEN);
+			const mash = new Mash();
+			mash.addData(' ');
+			mash.addData(domainHash);
+			mash.addData("AudioFarbling");
+			mash.addData(crc);
+			wasm.farbleBytes(ARRAY_LEN, mash.n | 0, false);
+			array.set(wasm.get(ARRAY_LEN));
+		}
+
+		function farbleAudioIntJS() {
+			console.debug(); /* Intentionally one the same line */let start_time = Date.now();
+			// PRNG function needs to depend on the original audio, so that the same
+			// audio is farbled the same way but different audio is farbled differently
+			// See https://pagure.io/JShelter/webextension/issue/23
+			let crc = new CRC16();
+			for (let i = 0; i < ARRAY_LEN; i++) {
+				crc.single(array[i]);
+			}
+			console.debug("Timing audioFarbleInt seed init", Date.now() - start_time);
+			var thisaudio_prng = alea(domainHash, "AudioFarbling", crc.crc);
+			console.debug("Timing audioFarbleInt prng init", Date.now() - start_time);
+
+			for (let i = 0; i < ARRAY_LEN; i++) {
+				if (thisaudio_prng.get_bits(1)) { // Modify data with probability of 0.5
+					// Possible improvements:
+					// Copy neighbor data (possibly with modifications)
+					// Make bigger changes than xoring with 1
+					array[i] ^= 1;
+				}
+			}
+			console.debug("Timing audioFarbleInt farbled", Date.now() - start_time);
+		}
+	}
+	function whiteNoiseInt(array) {
+		noise_prng = alea(Date.now(), prng());
+		const ARRAY_LEN = array.length;
+		for (let i = 0; i < ARRAY_LEN; i++) {
+			array[i] = (noise_prng() * 256) | 0;
+		}
+	}
+	function whiteNoiseFloat(array) {
+		const ARRAY_LEN = array.length;
+		noise_prng = alea(Date.now(), prng());
+		for (let i = 0; i < ARRAY_LEN; i++) {
+			array[i] = (noise_prng() * 2) -1;
+		}
+	}
 	/** @var String audioFarbleBody.
 	 *
 	 * Contains functions for modyfing audio data according to chosen level of protection -
 	 * (0) - replace by white noise (range <0,0.1>) based on domain key
 	 * (1) - multiply array by fudge factor based on domain key
 	 */
-	var audioFarbleBody = strToUint + lfsr_next32 + pseudoRandomSequence + audioFarble;
+	var audioFarbleBody = audioFarble;
 	var wrappers = [
 		{
 			parent_object: "AudioBuffer.prototype",
@@ -116,7 +199,7 @@
 					wrapped_name: "origGetChannelData",
 				}
 			],
-			helping_code: audioFarbleBody,
+			helping_code: "var behaviour = args[0]; WrapHelper.shared['WEBA_gcd_pool'] = new Set(); WrapHelper.shared['WEBA_origGetChannelData'] = origGetChannelData;" + audioFarbleBody + whiteNoiseFloat,
 			original_function: "parent.AudioBuffer.prototype.getChannelData",
 			wrapping_function_args: "channel",
 			/** \fn fake AudioBuffer.prototype.getChannelData
@@ -127,7 +210,19 @@
 			 */
 			wrapping_function_body: `
 				var floatArr = origGetChannelData.call(this, channel);
-				audioFarble(floatArr);
+				if (WrapHelper.shared['WEBA_gcd_pool'].has(floatArr)) {
+					return floatArr;
+				}
+				if (behaviour == 0) {
+					audioFarble(floatArr);
+				}
+				else if (behaviour == 1) {
+					whiteNoiseFloat(floatArr);
+				}
+				WrapHelper.shared['WEBA_gcd_pool'].add(floatArr);
+				setTimeout(function() {
+						WrapHelper.shared['WEBA_gcd_pool'].delete(floatArr);
+					}, 300000); // Remove the information after 5 minutes, this might need tweaking
 				return floatArr;
 			`,
 		},
@@ -140,7 +235,7 @@
 					wrapped_name: "origCopyFromChannel",
 				}
 			],
-			helping_code: audioFarbleBody,
+			helping_code: "var behaviour = args[0]; WrapHelper.shared['WEBA_gcd_pool'] = new Set();" +  audioFarbleBody + whiteNoiseFloat,
 			original_function: "parent.AudioBuffer.prototype.copyFromChannel",
 			wrapping_function_args: "destination, channel, start",
 			/** \fn fake AudioBuffer.prototype.copyFromChannel
@@ -150,8 +245,19 @@
 			 * audioFarble with destination array as argument - which changes array values according to chosen level.
 			 */
 			wrapping_function_body: `
-				origCopyFromChannel.call(this, destination, channel, start);
-				audioFarble(destination);
+				if (behaviour == 1) {
+					whiteNoiseFloat(destination);
+				}
+				else if (behaviour == 0) {
+					var floatArr = WrapHelper.shared['WEBA_origGetChannelData'].call(this, channel);
+					origCopyFromChannel.call(this, destination, channel, start);
+					if (WrapHelper.shared['WEBA_gcd_pool'].has(floatArr)) {
+						// Already farbled, no additional farbling
+					}
+					else {
+						audioFarble(destination);
+					}
+				}
 			`,
 		},
 		{
@@ -163,7 +269,7 @@
 					wrapped_name: "origGetByteTimeDomainData",
 				}
 			],
-			helping_code:audioFarbleBody,
+			helping_code: "var behaviour = args[0];" +  audioFarbleInt + whiteNoiseInt,
 			wrapping_function_args: "destination",
 			/** \fn fake AnalyserNode.prototype.getByteTimeDomainData
 			 * \brief Modifies destination array after calling original function.
@@ -172,8 +278,13 @@
 			 * audioFarble with destination array as argument - which changes array values according to chosen level.
 			 */
 			wrapping_function_body: `
-				origGetByteTimeDomainData.call(this, destination);
-				audioFarble(destination);
+				if (behaviour == 0) {
+					origGetByteTimeDomainData.call(this, destination);
+					audioFarbleInt(destination);
+				}
+				else if (behaviour == 1) {
+					whiteNoiseInt(destination);
+				}
 			`,
 		},
 		{
@@ -185,7 +296,7 @@
 					wrapped_name: "origGetFloatTimeDomainData",
 				}
 			],
-			helping_code:audioFarbleBody,
+			helping_code: "var behaviour = args[0];" +  audioFarbleBody + whiteNoiseFloat,
 			wrapping_function_args: "destination",
 			/** \fn fake AnalyserNode.prototype.getFloatTimeDomainData
 			 * \brief Modifies destination array after calling original function.
@@ -194,8 +305,13 @@
 			 * audioFarble with destination array as argument - which changes array values according to chosen level.
 			 */
 			wrapping_function_body: `
-				origGetFloatTimeDomainData.call(this, destination);
-				audioFarble(destination);
+				if (behaviour == 0) {
+					origGetFloatTimeDomainData.call(this, destination);
+					audioFarble(destination);
+				}
+				else if (behaviour == 1) {
+					whiteNoiseFloat(destination);
+				}
 			`,
 		},
 		{
@@ -207,7 +323,7 @@
 					wrapped_name: "origGetByteFrequencyData",
 				}
 			],
-			helping_code:audioFarbleBody,
+			helping_code: "var behaviour = args[0];" +  audioFarbleInt + whiteNoiseInt,
 			wrapping_function_args: "destination",
 			/** \fn fake AnalyserNode.prototype.getByteFrequencyData
 			 * \brief Modifies destination array after calling original function.
@@ -216,8 +332,13 @@
 			 * audioFarble with destination array as argument - which changes array values according to chosen level.
 			 */
 			wrapping_function_body: `
-				origGetByteFrequencyData.call(this, destination);
-				audioFarble(destination);
+				if (behaviour == 0) {
+					origGetByteFrequencyData.call(this, destination);
+					audioFarbleInt(destination);
+				}
+				else if (behaviour == 1) {
+					whiteNoiseInt(destination);
+				}
 			`,
 		},
 		{
@@ -229,7 +350,7 @@
 					wrapped_name: "origGetFloatFrequencyData",
 				}
 			],
-			helping_code:audioFarbleBody,
+			helping_code: "var behaviour = args[0];" +  audioFarbleBody + whiteNoiseFloat,
 			wrapping_function_args: "destination",
 			/** \fn fake AnalyserNode.prototype.getFloatFrequencyData
 			 * \brief Modifies destination array after calling original function.
@@ -238,8 +359,13 @@
 			 * audioFarble with destination array as argument - which changes array values according to chosen level.
 			 */
 			wrapping_function_body: `
-				origGetFloatFrequencyData.call(this, destination);
-				audioFarble(destination);
+				if (behaviour == 0) {
+					origGetFloatFrequencyData.call(this, destination);
+					audioFarble(destination);
+				}
+				else if (behaviour == 1) {
+					whiteNoiseFloat(destination);
+				}
 			`,
 		}
 	];

@@ -47,13 +47,16 @@
  *
  * When modifying position:
  *
- * * Repeated calls of navigator.geolocation.getCurrentPosition() return the same position
+ * * Repeated calls of `navigator.geolocation.getCurrentPosition()` return the same position
  * without page load and typically return another position after page reload.
- * * navigator.geolocation.watchPosition() does not change position.
+ * * `navigator.geolocation.watchPosition()` does not change position.
  */
 
 (function() {
-	var processOriginalGPSDataObject_globals = gen_random32 + `
+	var processOriginalGPSDataObject_globals = `
+		let geo_prng = alea(domainHash, "Geolocation");
+		let randomx = geo_prng();
+		let randomy = geo_prng();
 		/**
 		 * Make sure that repeated calls shows the same position (BUT different objects, via cloning)
 		 * to reduce fingerprintablity.
@@ -159,8 +162,8 @@
 			// +----+----+----+
 			// |    |    |    |
 			// +----+----+----+
-			var newx = xmin + gen_random32()/2**32 * 3 * DESIRED_ACCURACY_KM - DESIRED_ACCURACY_KM;
-			var newy = ymin + gen_random32()/2**32 * 3 * DESIRED_ACCURACY_KM - DESIRED_ACCURACY_KM;
+			var newx = xmin + randomx * 3 * DESIRED_ACCURACY_KM - DESIRED_ACCURACY_KM;
+			var newy = ymin + randomy * 3 * DESIRED_ACCURACY_KM - DESIRED_ACCURACY_KM;
 
 			if (Math.abs(newy) > (HALF_MERIDIAN)) {
 				newy = (HALF_MERIDIAN + HALF_MERIDIAN - Math.abs(newy)) * (newy < 0 ? -1 : 1);
@@ -334,7 +337,7 @@
 			wrapping_function_args: "successCallback, errorCallback, origOptions",
 			/** \fn fake Geolocation.prototype.watchPosition
 			 * Geolocation.prototype.watchPosition intended use concerns tracking user position changes.
-			 * JSR provides four modes of operaion:
+			 * JShelter provides four modes of operaion:
 			 * * current position approximation: Always return the same data, the same as getCurrentPosition()
 			 * * accurate data: Return exact position but fake timestamp
 			 */

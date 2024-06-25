@@ -31,7 +31,9 @@
  * and handle messages (on message event).
  *
  * NBS for Firefox uses the DNS web extension API to resolve domain names. As the domain names are
- * cached and needs to be resolved without NBS, the performance impact should be negligible.
+ * cached and needs to be resolved without NBS, the performance impact should be negligible. The DNS
+ * API is not used for proxied requests to prevent DNS leaks of resolutions that would be initiated
+ * by the DNS proxy. See https://pagure.io/JShelter/webextension/issue/41 for more details.
  */
 
 /**
@@ -51,14 +53,11 @@ async function beforeSendHeadersListener(requestDetail)
 	{
 		return {cancel:false};
 	}
-	var sourceUrl = new URL(requestDetail.originUrl);
-	var fullSourceDomain = sourceUrl.hostname;
-	//Removing www. from hostname, so the hostnames are uniform
-	sourceUrl.hostname = wwwRemove(sourceUrl.hostname);
-	var targetUrl = new URL(requestDetail.url);
-	var fullTargetDomain = targetUrl.hostname;
-	//Removing www. from hostname, so the hostnames are uniform
-	targetUrl.hostname = wwwRemove(targetUrl.hostname);
+	var sourceDomain = getEffectiveDomain(requestDetail.originUrl);
+	var fullSourceDomain = new URL(requestDetail.originUrl).hostname;
+
+	var targetDomain = getEffectiveDomain(requestDetail.url);
+	var fullTargetDomain = new URL(requestDetail.url).hostname;
 
 	var targetIP;
 	var sourceIP;
@@ -66,35 +65,39 @@ async function beforeSendHeadersListener(requestDetail)
 	var isDestinationPrivate = false;
 	var destinationResolution = "";
 	var sourceResolution = "";
+	var blockNotifications = false;
+
+	const {proxyInfo} = requestDetail; // see https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/proxy/ProxyInfo
+	const dnsAllowed = !(proxyInfo && (proxyInfo.type && proxyInfo.type.startsWith("http") || proxyInfo.proxyDNS));
 
 	//Host found among user's trusted hosts, allow it right away
-	if (checkWhitelist(sourceUrl.hostname))
+	if (isNbsWhitelisted(sourceDomain))
 	{
 		return {cancel:false};
 	}
 
 	//Checking type of SOURCE URL
-	if (isIPV4(sourceUrl.hostname)) //SOURCE is IPV4 adddr
+	if (isIPV4(sourceDomain)) //SOURCE is IPV4 adddr
 	{
 		//Checking privacy of IPv4
-		if (isIPV4Private(sourceUrl.hostname))
+		if (isIPV4Private(sourceDomain))
 		{
 			//Source is IPv4 private
 			isSourcePrivate = true;
 		}
 	}
-	else if(isIPV6(sourceUrl.hostname)) //SOURCE is IPV6
+	else if(isIPV6(sourceDomain)) //SOURCE is IPV6
 	{
 		//Checking privacy of IPv6
-		if (isIPV6Private(sourceUrl.hostname))
+		if (isIPV6Private(sourceDomain))
 		{
 			//Source is IPv6 private
 			isSourcePrivate = true;
 		}
 	}
-	else //SOURCE is hostname
-	{
-		//Resoluting DNS query for source domain
+	else if (dnsAllowed) //SOURCE is hostname
+ 	{
+		//Resolving DNS query for source domain
 		sourceResolution = browser.dns.resolve(fullSourceDomain).then((val) =>
 		{
 			//Assigning source IPs
@@ -123,26 +126,31 @@ async function beforeSendHeadersListener(requestDetail)
 		});
 	}
 
-	//Analyzing targetUrl
+	//Analyzing targetDomain
 	//Check IPv4/IPv6 and privacy
-	if (isIPV4(targetUrl.hostname))
+	if (isIPV4(targetDomain))
 	{
-		if (isIPV4Private(targetUrl.hostname))
+		if (isIPV4Private(targetDomain))
 		{
 			isDestinationPrivate = true;
-
+			if (targetDomain === "0.0.0.0") {
+				blockNotifications = true;
+			}
 		}
 	}
-	else if(isIPV6(targetUrl.hostname))
+	else if(isIPV6(targetDomain))
 	{
-		if (isIPV6Private(targetUrl.hostname))
+		if (isIPV6Private(targetDomain))
 		{
 			isDestinationPrivate = true;
+			if (ip === "[::]") {
+				blockNotifications = true;
+			}
 		}
 	}
-	else //Target is hostname
+	else if (dnsAllowed) //Target is hostname
 	{
-		//Resoluting DNS query for destination domain
+		//Resolving DNS query for destination domain
 		destinationResolution = browser.dns.resolve(fullTargetDomain).then((val) =>
 		{
 			//Assigning source IPs
@@ -157,6 +165,9 @@ async function beforeSendHeadersListener(requestDetail)
 					{
 						//Destination is IPv4 private
 						isDestinationPrivate = true;
+						if (ip === "0.0.0.0") {
+							blockNotifications = true;
+						}
 					}
 				}
 				else if (isIPV6(ip))
@@ -165,6 +176,9 @@ async function beforeSendHeadersListener(requestDetail)
 					{
 						//Destination is IPv6 private
 						isDestinationPrivate = true;
+						if (ip === "[::]") {
+							blockNotifications = true;
+						}
 					}
 				}
 			}
@@ -176,8 +190,10 @@ async function beforeSendHeadersListener(requestDetail)
 	//Blocking direction Public -> Private
 	if (!isSourcePrivate && isDestinationPrivate)
 	{
-		notifyBlockedRequest(sourceUrl.hostname, targetUrl.hostname, requestDetail.type);
-		return {cancel:true}
+		if (!blockNotifications) {
+			notifyBlockedRequest(sourceDomain, targetDomain, requestDetail.tabId);
+		}
+		return {cancel: nbsSettings.blocking ? true : false}
 	}
 	else //Permitting others
 	{

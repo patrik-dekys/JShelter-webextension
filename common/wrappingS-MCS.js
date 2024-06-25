@@ -39,14 +39,13 @@
  * The goal is to prevent fingerprinting by modifying return value of enumerateDevices.
  *
  * This wrapper operates with three levels of protection:
- *	* (0) - return promise with suffled array
+ *
+ *	* (0) - return promise with shuffled array
  *	* (1) - return promise with shuffled array with additional 0-4 fake devices
  *	* (2) - return empty promise
  *
- *
- * Shuffling approach is inspired by the algorithms created by Brave Software <https://brave.com>
- * available at https://github.com/brave/brave-core/blob/master/chromium_src/third_party/blink/renderer/modules/mediastream/media_devices.cc
- *
+ * The shuffling approach is inspired by the algorithms created by [Brave Software](https://brave.com)
+ * available [here](https://github.com/brave/brave-core/blob/master/chromium_src/third_party/blink/renderer/modules/mediastream/media_devices.cc).
  */
 /*
 
@@ -71,16 +70,18 @@
 	/**
 	 * \brief create and return MediaDeviceInfo object by overlaying a native one with fake properties
 	 *
-	 * \param browserEnum enum specifying browser 0 - Chrome 1 - Firefox
+	 * \param device Device is any native MediaInfoDevice object (https://developer.mozilla.org/en-US/docs/Web/API/MediaDeviceInfo)
+	 * \param fd_prng Initialized PRNG to be deterministically used by the function
 	 */
-	function fakeDevice(device){
+	function fakeDevice(device, fd_prng){
 		var kinds = ["videoinput", "audioinput", "audiooutput"];
+		// browserEnum specifies the browser: 0 - Chrome 1 - Firefox
 		let browserEnum = device.groupId.length == 44 ? 1 : 0;
-		var deviceId = browserEnum == 1 ? randomString(43, browserEnum)+ "=" : "";
+		var deviceId = browserEnum == 1 ? randomString(43, browserEnum, fd_prng)+ "=" : "";
 		let fakeData = {
 			deviceId,
 			groupId: deviceRandomString(browserEnum),
-			kind: kinds[Math.floor(prng() * 3)],
+			kind: kinds[Math.floor(fd_prng() * 3)],
 			label: "",
 		};
 		let json = JSON.stringify(fakeData);
@@ -115,6 +116,7 @@
 					callable_name: "origEnumerateDevices",
 				}],
 			helping_code: farbleEnumerateDevices + shuffleArray + deviceRandomString + randomString + fakeDevice + `
+				var fd_prng = alea(domainHash, "S-MCS MediaDevices.prototype.enumerateDevices");
 				let [level] = args;
 				let cachedDevices = level < 2 ?
 					origEnumerateDevices.call(navigator.mediaDevices).then(result => {
@@ -125,13 +127,14 @@
 								return result;
 							};
 							if (level === 1 && result.length) {
-								let additional = Math.floor(prng()*4);
+								var enumd_prng = alea(domainHash, "MediaDevices.prototype.enumerateDevices");
+								let additional = Math.floor(enumd_prng()*4);
 								console.debug("Random additional devices to add:", additional);
 								if (additional > 0) {
 									let adding = [];
 									while (additional-- > 0) {
 										adding.push(origEnumerateDevices.call(navigator.mediaDevices).then(([device]) => {
-											let fake = fakeDevice(device);
+											let fake = fakeDevice(device, fd_prng);
 											console.debug("Faking", fake);
 											result.push(fake);
 										}));

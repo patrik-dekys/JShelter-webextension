@@ -11,29 +11,39 @@ titles = {
     "ajax": "Ajax",
     "battery-cr": "Battery level",
     "be": "Beacon API",
+    "coop-scheduling": "Cooperative Scheduling",
     "dm": "Device memory",
+    "dom": "DOM API",
     "ecma-array": "ECMAscript arrays",
     "ecma-date": "ECMAscript date",
     "ecma-shared": "ECMA shared buffers",
+    "eme": "Encrypted Media Extensions",
     "geo": "Geolocation",
+    "gp": "Gamepad",
     "h-c": "HTML Canvas",
     "hrt": "HTML Performance",
-    "html-ls": "HTML Workers",
     "html": "HTML window name",
+    "html-ls": "HTML Workers",
+    "html5": "HTML multimedia",
+    "idle": "Idle detection",
     "mcs": "Media devices",
+    "media-capabilities": "Media capabilities",
+    "net": "Network information",
+    "nfc": "Web NFC",
+    "np": "Navigator Plugins",
     "pt2": "PT2",
+    "sensor-accel": "Accelerometer",
+    "sensor-gyro": "Gyroscope",
+    "sensor-light": "Ambient light sensor",
+    "sensor-magnet": "Magnet",
+    "sensor-orient": "Orientation sensor",
+    "sensor": "Generic sensor",
+    "vr": "Virtual Reality 1.1",
     "weba": "WebAudio",
     "webgl": "WebGL",
-    "nbs" : "Network Boundary Shield",
-    "dom": "DOM API",
-    "gp": "Gamepad",
-    "np": "Navigator Plugins",
-    "pt2": "Performance Timeline (L2)",
-    "vr": "Virtual Reality 1.1",
     "xr": "Web XR",
-    "sensor-accelerometer": "Accelerometer",
-    "sensor-magnet": "Magnet",
-    "sensor": "Generic Sensor",
+    "nbs": "Network Boundary Shield",
+    "pt2": "Performance Timeline (L2)",
 }
 
 
@@ -56,14 +66,17 @@ def comment_to_md(text):
         elif line in ("* "):
             line = ""
         if line.startswith("\\note"):
-            line = line.replace("\\note", "Note: ")
+            line = line.replace("\\note", "**Note**: ")
+        if line.startswith("\\see"):
+            line = line.replace("\\see", "**See also**: ")
+        if line.startswith("\\bug"):
+            line = line.replace("\\bug", "**Known bug**: ")
         newtext += line + "\n"
     return newtext
 
 
 env = jinja2.Environment(
     loader=jinja2.FileSystemLoader([TEMPLATES_PATH]),
-    extensions=["jinja2.ext.with_"],
     trim_blocks=True,
     lstrip_blocks=True,
 )

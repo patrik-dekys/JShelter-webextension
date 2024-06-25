@@ -5,6 +5,7 @@
  *  \author Copyright (C) 2021  Matus Svancar
  *  \author Copyright (C) 2021  Giorgio Maone
  *  \author Copyright (C) 2021  Marek Salon
+ *  \author Copyright (C) 2023  Martin Zmitko
  *
  *  \license SPDX-License-Identifier: GPL-3.0-or-later
  */
@@ -24,17 +25,10 @@
 //
 
 var wrappersPort;
-var injectionConfigured = false;
-function configureInjection({code, wrappers, domainHash, sessionHash, fpdOn}) {
-	if (injectionConfigured) return; // one shot
-	injectionConfigured = true;
-	if (!code) return true; // nothing to wrap, bail out!
-	if (!fpdOn) {
-		code = code.replace(/\/\/ FPD_S[\s\S]*?\/\/ FPD_E/, ''); // remove fpd wrappers from injected code
-		if (wrappers.length === 0) {
-			return true; // nothing to wrap and fpd is also off
-		}
-	}
+var pageConfiguration = null;
+function configureInjection({currentLevel, fpdWrappers, fpdTrackCallers, domainHash}) {
+	if (pageConfiguration) return; // one shot
+	pageConfiguration = {currentLevel};
 	if(browser.extension.inIncognitoContext){
 		// Redefine the domainHash for incognito context:
 		// Compute the SHA256 hash of the original hash so that the incognito hash is:
@@ -45,23 +39,43 @@ function configureInjection({code, wrappers, domainHash, sessionHash, fpdOn}) {
 		hash.update(JSON.stringify(domainHash));
 		domainHash = hash.hex();
 	}
+	// Append argument reporting setting to JSS wrapper definitions
+	fp_append_reporting_to_jss_wrappers(fpdWrappers);
+	// Generate wrapping code
+	var code = wrap_code(currentLevel.wrappers, fpdTrackCallers);
+	// Generate FPD wrapping code
+	if (fpdWrappers) {
+		if (!code) {
+			code = fp_generate_wrapping_code(fpdWrappers, fpdTrackCallers);
+		}
+		else {
+			code = fp_update_wrapping_code(code, currentLevel.wrappers, fpdWrappers, fpdTrackCallers);
+		}
+	}
+	// Insert farbling WASM module into wrapped code if enabled, only when farbling is actually used 
+	if (currentLevel.wasm && (currentLevel.audiobuffer === 1 || currentLevel.htmlcanvaselement === 1)) {
+		code = insert_wasm_code(code);
+	}
+
 	var aleaCode = `(() => {
 	var domainHash =  ${JSON.stringify(domainHash)};
+	${crc16}
 	${alea}
-	var prng = new alea(domainHash);
+	var prng = alea(domainHash); // Do not use this in wrappers, create your own prng to generate repeatable sequences
 	${code}
 	})()`;
 	try {
 		wrappersPort = patchWindow(aleaCode);	
 		wrappersPort.onMessage = msg => {
 			if (msg.wrapperName) {
-				let {wrapperName, wrapperType, wrapperArgs} = msg;			
+				let {wrapperName, wrapperType, wrapperArgs, stack} = msg;
 				// pass access logs to FPD background script
 				browser.runtime.sendMessage({
 					purpose: "fp-detection",
 					resource: wrapperName,
 					type: wrapperType,
 					args: wrapperArgs,
+					stack: stack,
 				});
 			}
 		}
@@ -72,6 +86,12 @@ function configureInjection({code, wrappers, domainHash, sessionHash, fpdOn}) {
 	return false;
 }
 
+/**
+ * See https://pagure.io/JShelter/paper2022/c/a7e7e88edecfa19c3a52542b553bf1dc9b4388a9?branch=cnil,
+ * https://pagure.io/JShelter/webextension/issue/70 and
+ * https://pagure.io/JShelter/webextension/issue/46#comment-793783
+ * for more information on the early injection mechanism.
+ */
 if ("configuration" in window) {
 	console.debug("Early configuration found!", configuration);
 	configureInjection(configuration);
@@ -87,11 +107,46 @@ if ("configuration" in window) {
 /**
  * Event listener that listens for background script messages.
  *
- * \param callback Function that clears localStorage and sessionStorage.
+ * \param callback Function that clears certain storage facilities.
  */
- browser.runtime.onMessage.addListener(function (message) {
-    if (message.cleanStorage) { 
-        localStorage.clear();
-        sessionStorage.clear();
-    }
+browser.runtime.onMessage.addListener(function (message) {
+	if (message.cleanStorage) { 
+		localStorage.clear();
+		sessionStorage.clear();
+		window.name = "";
+
+		if (!message.ignoreWorkaround) {
+			// clear indexedDB (only Chrome)
+			if (window.indexedDB && indexedDB.databases) {	
+				indexedDB.databases().then(dbs => {
+					dbs.forEach(db => indexedDB.deleteDatabase(db.name))
+				}).catch(err => console.error(err));
+			}
+		
+			// clear cacheStorage
+			if (window.caches) {
+				caches.keys().then((names) => {
+					for (let name of names) {
+						caches.delete(name);
+					}
+				}).catch(err => console.error(err));
+			}
+
+			// clear cookies (only JS)
+			// Source: https://stackoverflow.com/a/66698063/17661959
+			document.cookie.replace(
+				/(?<=^|;).+?(?=\=|;|$)/g, 
+				name => location.hostname
+				  .split(/\.(?=[^\.]+\.)/)
+				  .reduceRight((acc, val, i, arr) => i ? arr[i]='.'+val+acc : (arr[i]='', arr), '')
+				  .map(domain => document.cookie=`${name}=;${location.protocol == 'https:' ? 'Secure;' : ''}max-age=0;path=/;domain=${domain}`)
+			);
+		}
+
+		// clear storages of all injected windows (using BrowsingData)
+		browser.runtime.sendMessage({
+			purpose: "fpd-clear-storage",
+			url: window.location.href
+		});
+	}
 });

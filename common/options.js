@@ -25,79 +25,12 @@
 //
 
 
-/// A map where to look for the values in HTML elements
-const html_element_value_source = {
-	"select": "value",
-	"input-checkbox": "checked",
-	"input-radio": "checked",
-};
+const MANDATORY_METADATA = ["level_id", "level_text", "level_description"];
 
-function prepare_level_config(action_descr, params = wrapping_groups.empty_level) {
+
+function prepare_level_config(action_descr, params) {
 	var configuration_area_el = document.getElementById("configuration_area");
 	configuration_area_el.textContent = "";
-	function create_wrapping_groups_html() {
-		function process_group(html, group) {
-			function process_select_option(param_property, html, option) {
-				return html + `
-						<option value="${option.value}" ${params[param_property] === option.value ? "selected" : ""}>${option.description}</option>
-					`
-			}
-			function process_select(group_option) {
-				return `
-					<span class="table-left-column">${group_option.description}:</span>
-					<select id="${group_option.id}">
-							${group_option.options.reduce(process_select_option.bind(null, group_option.id), "")}
-					</select>
-				`;
-			}
-			function process_checkbox(group_option) {
-				return `
-					<input type="checkbox" id="${group_option.id}" ${params[group_option.id] ? "checked" : ""}>
-					<span class="section-header">${group_option.description}</span>
-				`;
-			}
-			function process_radio_option(param_property, html, option) {
-				return html + `
-						<input type="radio" id="${option.id}" name="${param_property}"  ${params[option.id] ? "checked" : ""}></input>
-						<span class="section-header">${option.description}</span>
-					`
-			}
-			function process_radio(group_option) {
-				return `
-					${group_option.options.reduce(process_radio_option.bind(null, group_option.id), "")}
-				`;
-			}
-			function process_option(html, option) {
-				processors = {
-					select: process_select,
-					"input-checkbox": process_checkbox,
-					"input-radio": process_radio,
-				};
-				return html + `
-					<div class="row">
-						${processors[option.ui_elem](option)}
-					</div>
-					`;
-			}
-			function process_descriptions(html, descr) {
-				return html + `
-					<span class="table-left-column">${descr}</span><br>
-				`;
-			}
-			let = supportedapis = are_all_api_unsupported(group.wrappers) ? "notsupportedapis" : "";
-			return html + `
-				<div class="main-section ${supportedapis}">
-					<input type="checkbox" id="${group.id}"  ${params[group.id] ? "checked" : ""}>
-					<span class="section-header">${group.description}:</span>
-				</div>
-					<div id="${group.name}_options" class="${supportedapis} ${params[group.id] ? "" : "hidden"}">
-						${group.description2.reduce(process_descriptions, "")}
-						${group.options.reduce(process_option, "")}
-					</div>
-			`;
-		}
-		return wrapping_groups.groups.reduce(process_group, "");
-	}
 	function find_unsupported_apis(html, wrapper) {
 		if (is_api_undefined(wrapper)) {
 			return html + `<li> <code>${wrapper}</code>.</li>`;
@@ -107,76 +40,68 @@ function prepare_level_config(action_descr, params = wrapping_groups.empty_level
 	var unsupported_apis = wrapping_groups.groups.reduce((acc, group) =>
 		group.wrappers.reduce(find_unsupported_apis, acc), "");
 	if (unsupported_apis !== "") {
-		unsupported_apis = `<div class="unsupported_api"><p>Your browser does not support:</p>${unsupported_apis}</div>`;
+		unsupported_apis = `<div class="unsupported_api">${browser.i18n.getMessage("omittedAPIsHeading")} ${unsupported_apis}</div>`;
 	}
 	var fragment = document.createRange().createContextualFragment(`
 <div>
-		<p>Note that for fingerprintability prevention, JS Restrictor does not wrap objects that are not defined.</p>
-	${unsupported_apis}
 	<div>
 	  <h2>${action_descr}</h2>
 	</div>
+	<p class="alert">
+			${browser.i18n.getMessage("newLevelsNotRecommended")}
+	</p>
 	<form>
 
 		<!-- Metadata -->
 		<div class="main-section">
-			<span class="section-header">Name:</span>
+			<label for="level_text">${browser.i18n.getMessage("formlabelName")}</label>
 			<input id="level_text" value="${escape(params.level_text)}"></input>
+			<input type="hidden" id="level_id" ${params.level_id != "" ? "disabled" : ""} value="${escape(params.level_id)}"></input>
 		</div>
 		<div class="main-section">
-			<span class="section-header">Short ID:</span>
-			<input id="level_id" ${params.level_id != "" ? "disabled" : ""} value="${escape(params.level_id)}"></input>
-		</div>
-		<div>
-			<span class="table-left-column">This ID is displayed above the JSR icon. If you use an
-					already existing ID, this custom level will replace the original level.</span>
-		</div>
-		<div class="main-section">
-			<span class="section-header">Description:</span>
+			<label for="level_description">${browser.i18n.getMessage("formlabelDescription")}</label>
 			<input id="level_description" value="${escape(params.level_description)}"></input>
 		</div>
 
-		${create_wrapping_groups_html()}
+		<div id="tweaks"></div>
 		
-		<button id="save" class="jsr-button">Save custom level</button>
+		<button id="cancel" class="jsr-button">${browser.i18n.getMessage("ButtonCancel")}</button>
+		<button id="save" class="jsr-button">${browser.i18n.getMessage("ButtonSaveCustomLevel")}</button>
 	</form>
+	${unsupported_apis}
 </div>`);
-
 	configuration_area_el.appendChild(fragment);
-	function connect_options_group(group) {
-		document.getElementById(group.id).addEventListener("click", function(e) {
-			var options_el = document.getElementById(group.name + "_options");
-			if (this.checked) {
-				options_el.classList.remove("hidden");
-			}
-			else {
-				options_el.classList.add("hidden");
-			}
-		});
+
+	delete params["wrappers"];
+	let tweaks = Object.assign({}, wrapping_groups.empty_level, params);
+	let tweaksContainer = document.getElementById("tweaks");
+	let tweaksBusiness = Object.create(tweaks_gui);
+	tweaksBusiness.get_current_tweaks = function() {
+		let current = Object.assign({}, tweaks);
+		for (id of MANDATORY_METADATA) {
+			delete current[id];
+		}
+		return current;
+	};
+	tweaksBusiness.tweak_changed = function(group_id, desired_tweak) {
+		tweaks[group_id] = desired_tweak;
 	}
-	wrapping_groups.groups.forEach(g => connect_options_group(g));
+	tweaksBusiness.create_tweaks_html(tweaksContainer);
 
 	document.getElementById("save").addEventListener("click", function(e) {
 		e.preventDefault();
-		new_level = {};
-		for (property in wrapping_groups.empty_level) {
-			let p = wrapping_groups.option_map[property];
-			let convertor = (p && p.data_type) ? window[p.data_type] : (a) => a;
-			let elem = document.getElementById(property);
-			let value_getter = (p && p.ui_elem && (p.ui_elem in html_element_value_source)) ? html_element_value_source[p.ui_elem] : "value";
-			new_level[property] = convertor(elem[value_getter]);
+		let new_level = tweaks;
+		for (id of MANDATORY_METADATA) {
+			let elem = document.getElementById(id);
+			new_level[id] = elem.value;
 		};
 
 		if (new_level.level_id.length > 0 && new_level.level_text.length > 0 && new_level.level_description.length) {
-			if (new_level.level_id.length > 3) {
-				alert("Level ID too long, provide 3 characters or less");
-				return;
-			}
 			async function updateLevels(new_level, stored_levels) {
 				custom_levels = stored_levels.custom_levels;
 				let ok = false;
 				if (new_level.level_id in custom_levels) {
-					ok = window.confirm("Custom level " + new_level.level_id + " already exists. It will be overriden.");
+					ok = window.confirm(browser.i18n.getMessage("customLevelAlreadyExistsItWillBeOverridden", new_level.level_id));
 				}
 				else {
 					ok = true;
@@ -188,20 +113,23 @@ function prepare_level_config(action_descr, params = wrapping_groups.empty_level
 						location = "";
 					}
 					catch (err) {
-						alert("Custom level were not updated, please try again later.");
+						alert(browser.i18n.getMessage("customLevelWereNotUpdated"));
 					}
 				}
 			}
 			browser.storage.sync.get("custom_levels").then(updateLevels.bind(null, new_level));
 		}
 		else {
-			alert("Please provide all required fields: ID, Name, and Decription");
+			alert(browser.i18n.getMessage("NewLevelMissingNameOrDescription"));
 		}
+	});
+	document.getElementById("cancel").addEventListener("click", function(e) {
+		document.location = "options.html";
 	});
 }
 
 function edit_level(id) {
-	prepare_level_config("Edit level " + escape(id), levels[id]);
+	prepare_level_config(browser.i18n.getMessage("JSSeditLevelHeading", escape(levels[id].level_text)), levels[id]);
 }
 
 function restore_level(id, level_params) {
@@ -223,24 +151,24 @@ function show_existing_level(levelsEl, level) {
 	let currentId = `level-${level}`;
 	var fragment = document.createRange().createContextualFragment(`<li id="li-${escape(level)}">
 		<button class="level" id="${escape(currentId)}" title="${escape(levels[level].level_description)}">
-			${escape(level)}: ${escape(levels[level].level_text)}
-		</button>
-		<label for="${escape(currentId)}">${escape(levels[level].level_description)}</label>
+			${escape(levels[level].level_text)}
+		</button><span></span>
+		<p class="hidden_help_text"><label class="level_button_descr" for="${escape(currentId)}">${escape(levels[level].level_description)}</label></p>
 		</li>`);
 	levelsEl.appendChild(fragment);
+	var lielem = document.getElementById(`li-${level}`); // Note that FF here requires unescaped ID
 	if (levels[level].builtin !== true) {
-		var lielem = document.getElementById(`li-${level}`); // Note that FF here requires unescaped ID
 		var existPref = document.createElement("span");
 		existPref.setAttribute("id", `li-exist-group-${escape(level)}`);
 		lielem.appendChild(existPref);
 		var edit = document.createElement("button");
 		existPref.appendChild(edit);
 		edit.addEventListener("click", edit_level.bind(edit, level));
-		edit.appendChild(document.createTextNode("Edit"));
+		edit.appendChild(document.createTextNode(browser.i18n.getMessage("ButtonEdit")));
 		var remove = document.createElement("button");
 		existPref.appendChild(remove);
 		remove.addEventListener("click", remove_level.bind(remove, level));
-		remove.appendChild(document.createTextNode("Remove"));
+		remove.appendChild(document.createTextNode(browser.i18n.getMessage("ButtonRemove")));
 		var removedPref = document.createElement("span");
 		removedPref.setAttribute("id", `li-removed-group-${escape(level)}`);
 		removedPref.classList.add("hidden");
@@ -248,9 +176,10 @@ function show_existing_level(levelsEl, level) {
 		var restore = document.createElement("button");
 		removedPref.appendChild(restore);
 		restore.addEventListener("click", restore_level.bind(restore, level, levels[level]));
-		restore.appendChild(document.createTextNode("Restore"));
+		restore.appendChild(document.createTextNode(browser.i18n.getMessage("ButtonRestore")));
 	}
-	var current = document.getElementById(currentId)
+	prepareHiddenHelpText(lielem.getElementsByClassName('hidden_help_text'), []);
+	var current = document.getElementById(escape(currentId))
 	current.addEventListener("click", function() {
 		for (let child of levelsEl.children) {
 			child.children[0].classList.remove("active");
@@ -258,6 +187,13 @@ function show_existing_level(levelsEl, level) {
 		this.classList.add("active");
 		setDefaultLevel(level);
 	});
+	current.addEventListener("mouseenter", function() {
+		if (level !== default_level.level_id) {
+			lev = levels[level];
+			update_level_details(lev.level_text + " level (currently not applied by default), details:", lev);
+		}
+	});
+	current.addEventListener("mouseout", update_level_details_default);
 }
 
 function remove_level(id) {
@@ -276,6 +212,20 @@ function remove_level(id) {
 	browser.storage.sync.get("custom_levels").then(remove_level);
 }
 
+function update_level_details(heading, level) {
+	document.getElementById("current-level-tweaks-heading").textContent = heading;
+	var currentTweaksEl = document.getElementById("current-level-tweaks");
+	let tweaksBusiness = Object.create(tweaks_gui);
+	tweaksBusiness.get_current_tweaks = function() {
+		return getTweaksForLevel(level.level_id, {});
+	};
+	tweaksBusiness.create_tweaks_html(currentTweaksEl);
+}
+
+function update_level_details_default() {
+	update_level_details(default_level.level_text + " level (currently applied by default), details:", default_level);
+}
+
 function insert_levels() {
 	// Insert all known levels to GUI
 	var allLevelsElement = document.getElementById("levels-list");
@@ -284,35 +234,96 @@ function insert_levels() {
 	}
 	// Select default level
 	document.getElementById("level-" + default_level.level_id).classList.add("active");
+	update_level_details_default();
 }
 
-window.addEventListener("load", function() {
+window.addEventListener("load", async function() {
 	if (!levels_initialised) {
 		levels_updated_callbacks.push(insert_levels);
 	}
 	else {
 		insert_levels();
 	}
+	await Promise.all([
+		load_module_settings("nbs"),
+		load_module_settings("fpd")
+	])
 	loadWhitelist("nbs");
 	load_on_off_switch("nbs");
 	loadWhitelist("fpd");
 	load_on_off_switch("fpd");
 });
 
-document.getElementById("new_level").addEventListener("click",
-	() => prepare_level_config("Add new level"));
+document.getElementById("new_level").addEventListener("click", function() {
+	let new_level = Object.assign({}, wrapping_groups.empty_level);
+	let seq = Object.keys(levels).length;
+	let new_id;
+	do {
+		new_id = "Custom" + String(seq);
+		seq++;
+	}	while (levels[new_id] !== undefined)
+	new_level.level_id = new_id;
+	prepare_level_config(browser.i18n.getMessage("JSSaddLevelHeading"), new_level)
+});
 
+document.getElementById("nbs-whitelist-show").addEventListener("click", () => show_whitelist("nbs"));
+document.getElementById("nbs-whitelist-hide").addEventListener("click", () => hide_whitelist("nbs"));
 document.getElementById("nbs-whitelist-add-button").addEventListener("click", () => add_to_whitelist("nbs"));
 document.getElementById("nbs-whitelist-input").addEventListener('keydown', (e) => {if (e.key === 'Enter') add_to_whitelist("nbs")});
 document.getElementById("nbs-whitelist-remove-button").addEventListener("click", () => remove_from_whitelist("nbs"));
 document.getElementById("nbs-whitelist-select").addEventListener('keydown', (e) => {if (e.key === 'Delete') remove_from_whitelist("nbs")});
 document.getElementsByClassName("slider")[0].addEventListener("click", () => {setTimeout(control_slider, 200, "nbs")});
 
+document.getElementById("fpd-whitelist-show").addEventListener("click", () => show_whitelist("fpd"));
+document.getElementById("fpd-whitelist-hide").addEventListener("click", () => hide_whitelist("fpd"));
 document.getElementById("fpd-whitelist-add-button").addEventListener("click", () => add_to_whitelist("fpd"));
 document.getElementById("fpd-whitelist-input").addEventListener('keydown', (e) => {if (e.key === 'Enter') add_to_whitelist("fpd")});
 document.getElementById("fpd-whitelist-remove-button").addEventListener("click", () => remove_from_whitelist("fpd"));
 document.getElementById("fpd-whitelist-select").addEventListener('keydown', (e) => {if (e.key === 'Delete') remove_from_whitelist("fpd")});
 document.getElementsByClassName("slider")[1].addEventListener("click", () => {setTimeout(control_slider, 200, "fpd")});
+
+async function load_module_settings(prefix) {
+	let settings = await browser.runtime.sendMessage({purpose: prefix + "-get-settings"});
+	if (settings) {
+		let tweaksBusiness = Object.create(tweaks_gui);
+		tweaksBusiness.previousValues = new Object();
+		tweaksBusiness.tweak_changed = function(key, val) {
+			let permissions = settings.def[key].params[val].permissions || [];
+			browser.permissions.request({permissions: permissions}).then((granted) => {
+				if (granted) {
+					tweaksBusiness.previousValues[key] = val;
+				}
+				else {
+					let inputElement = document.querySelector(`#${prefix}-${key}-setting input`);
+					inputElement.value = tweaksBusiness.previousValues[key];
+					inputElement.dispatchEvent(new Event("input"));
+				}
+				browser.runtime.sendMessage({purpose: prefix + "-set-settings", id: key, value: tweaksBusiness.previousValues[key]});
+			});
+		}
+
+		let targetElement = document.getElementById(prefix + "-settings");
+		for ([key, setting] of Object.entries(settings.def)) {
+			tweaksBusiness.previousValues[key] = settings.val[key];
+			tweaksBusiness.add_tweak_row(targetElement, {}, key, settings.val[key], setting.label, setting, true);
+		}
+	}
+}
+
+function show_whitelist(prefix) {
+	loadWhitelist(prefix);
+	var whitelist = document.getElementById(prefix + "-whitelist-container");
+	whitelist.classList.toggle("hidden");
+	document.getElementById(prefix + "-whitelist-show").classList.add("hidden");
+	document.getElementById(prefix + "-whitelist-hide").classList.remove("hidden");
+}
+
+function hide_whitelist(prefix) {
+	var whitelist = document.getElementById(prefix + "-whitelist-container");
+	whitelist.classList.toggle("hidden");
+	document.getElementById(prefix + "-whitelist-show").classList.remove("hidden");
+	document.getElementById(prefix + "-whitelist-hide").classList.add("hidden");
+}
 
 function add_to_whitelist(prefix)
 {	
@@ -367,7 +378,7 @@ function update_whitelist(listbox, prefix)
 		whitelistedHosts[listbox.options[i].text] = true;
 	}
 
-	if (prefix == "nbs") setStorageAndSendMessage({"whitelistedHosts":whitelistedHosts}, {message:"whitelist updated"});
+	if (prefix == "nbs") setStorageAndSendMessage({"nbsWhitelist":whitelistedHosts}, {message:"whitelist updated"});
 	if (prefix == "fpd") setStorageAndSendMessage({"fpdWhitelist":whitelistedHosts}, {purpose:"update-fpd-whitelist"});
 }
 
@@ -400,10 +411,9 @@ function getSelectValues(select)
 function loadWhitelist(prefix)
 {	
 	var listbox = document.getElementById(prefix + "-whitelist-select");
+	listbox.options.length = 0;
 	
-	var whitelistName;
-	if (prefix == "nbs") whitelistName = "whitelistedHosts";
-	if (prefix == "fpd") whitelistName = "fpdWhitelist";
+	var whitelistName = prefix + "Whitelist";
 	
 	//Get the whitelist
 	browser.storage.sync.get([whitelistName]).then(function(result)
@@ -435,10 +445,12 @@ function load_on_off_switch(prefix)
 		if (result[flagName] || result[flagName] == undefined)
 		{
 			checkbox.checked = true;
+			toggleSettings(prefix, true);
 		}
 		else
 		{
 			checkbox.checked = false;
+			toggleSettings(prefix, false);
 		}
 	});
 }
@@ -452,28 +464,42 @@ function control_slider(prefix)
 	{
 		if (prefix == "nbs") setStorageAndSendMessage({"requestShieldOn": true}, {message:"turn request shield on"});
 		if (prefix == "fpd") setStorageAndSendMessage({"fpDetectionOn": true}, {purpose:"fpd-state-change"});
+		toggleSettings(prefix, true);
 	}
 	else
 	{
 		if (prefix == "nbs") setStorageAndSendMessage({"requestShieldOn": false}, {message:"turn request shield off"});
 		if (prefix == "fpd") setStorageAndSendMessage({"fpDetectionOn": false}, {purpose:"fpd-state-change"});
+		toggleSettings(prefix, false);
 	}
+}
+
+function toggleSettings(prefix, enable) {
+	tweaksArr = document.querySelectorAll(`#${prefix}-settings input.tlev`);
+	tweaksArr.forEach((node) => {
+		node.disabled = !enable;
+	})
+}
+
+function prepareHiddenHelpText(originally_hidden_elements, originally_visible_elements = []) {
+	Array.prototype.forEach.call(originally_hidden_elements, it => it.classList.add("hidden_descr"));
+	let all_elements = Array.from(originally_hidden_elements).concat(Array.from(originally_visible_elements));
+	var ctrl = document.createElement("button");
+	ctrl.innerText = "?";
+	ctrl.classList.add("help");
+	ctrl.addEventListener("click", function(ev) {
+		Array.prototype.forEach.call(all_elements, it => it.classList.toggle("hidden_descr"));
+		ev.preventDefault();
+	});
+	originally_hidden_elements[0].previousElementSibling.insertAdjacentElement("beforeend", ctrl);
 }
 
 window.addEventListener("DOMContentLoaded", function() {
 	function prepareHelpText(prefix) {
-		var descr = document.getElementsByClassName(prefix + "_description");
-		Array.prototype.forEach.call(descr, it => it.classList.add("hidden_descr"));
-		var ctrl = document.createElement("button");
-		ctrl.innerText = "?";
-		ctrl.classList.add("help");
-		ctrl.addEventListener("click", function(ev) {
-			Array.prototype.forEach.call(descr, it => it.classList.toggle("hidden_descr"));
-			ev.preventDefault();
-		});
-		descr[0].previousElementSibling.insertAdjacentElement("beforeend", ctrl);
+		prepareHiddenHelpText(document.getElementsByClassName(prefix + "_description"));
 	}
 
+	prepareHelpText("jss");
 	prepareHelpText("nbs");
 	prepareHelpText("fpd");
 });

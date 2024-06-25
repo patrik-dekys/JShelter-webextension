@@ -1,10 +1,10 @@
 #
-#  JavaScript Restrictor is a browser extension which increases level
+#  JShelter is a browser extension which increases level
 #  of security, anonymity and privacy of the user while browsing the
 #  internet.
 #
-#  Copyright (C) 2020  Martin Bednar
 #  Copyright (C) 2021  Matus Svancar
+#  Copyright (C) 2022  Martin Bednar
 #
 # SPDX-License-Identifier: GPL-3.0-or-later
 #
@@ -37,23 +37,35 @@ from configuration import get_config
 #  Javascript is called and returned values are processed and returned.
 
 
-## Get geolocation data through JSR test page.
+## Get geolocation data through JShelter test page.
 #
 #  Geolocation data is obtained asynchronously. Interaction with page is needed.
 #  We need element on page where geolocation data is shown after its loading.
 #  Function waits maximally 10 seconds for loading geolocation data.
 def get_position(driver):
-    driver.get(get_config("testing_page"))
-    driver.find_element_by_xpath("//button[text()='Show GPS data']").click()
-    WebDriverWait(driver, 10).until(
-        ec.presence_of_element_located((By.ID, 'mapnavi'))
-    )
-    location = driver.find_element_by_id('placeToWriteGPSDetails').text
-    location = location.replace(" ", "").split()
     position = {}
-    for property in location:
-        property = property.split(':')
-        position[property[0].lower()] = property[1]
+    driver.get(get_config("testing_page"))
+    driver.find_element(By.XPATH, "//button[text()='Show GPS data']").click()
+    try:
+        WebDriverWait(driver, 10).until(
+            ec.presence_of_element_located((By.ID, 'mapnavi'))
+        )
+        location = driver.find_element(By.ID, 'placeToWriteGPSDetails').text
+        location = location.replace(" ", "").split()
+        for property in location:
+            property = property.split(':')
+            position[property[0].lower()] = property[1]
+    except:
+        # return empty position in case of error (like Chromium not supporting the API)
+        position['timestamp'] = "null"
+        position['accuracy'] = "null"
+        position['altitude'] = "null"
+        position['altitudeaccurac'] = "null"
+        position['heading'] = "null"
+        position['latitude'] = "null"
+        position['longitude'] = "null"
+        position['speed'] = "null"
+        position['invalid'] = True
     return position
 
 
@@ -124,16 +136,16 @@ def get_referrer(driver):
 #  Draw 3 elements to canvas and then get canvas data and test if data is spoofed.
 #  Spoofed canvas means that canvas is represented by array with only 0 values.
 ##
-## This getter return "ERROR" in Google Chrome on JSR level 3 because of known bug:
+## This getter return "ERROR" in Google Chrome on JShelter level 3 because of known bug:
 ## selenium.common.exceptions.JavascriptException: Message: javascript error:
 ## Failed to execute 'getRandomValues' on 'Crypto': parameter 1 is not of type 'ArrayBufferView'.
 def is_canvas_spoofed(driver):
     try:
         driver.get(get_config("testing_page"))
-        driver.find_element_by_xpath("//button[text()='Add line to canvas']").click()
-        driver.find_element_by_xpath("//button[text()='Add circle to canvas']").click()
-        driver.find_element_by_xpath("//button[text()='Add text to canvas']").click()
-        driver.find_element_by_xpath("//button[text()='Get data and show image in canvas frame']").click()
+        driver.find_element(By.XPATH, "//button[text()='Add line to canvas']").click()
+        driver.find_element(By.XPATH, "//button[text()='Add circle to canvas']").click()
+        driver.find_element(By.XPATH, "//button[text()='Add text to canvas']").click()
+        driver.find_element(By.XPATH, "//button[text()='Get data and show image in canvas frame']").click()
         is_spoofed = driver.execute_script("var canvas = document.getElementById('canvas1'); return !canvas.getContext('2d')"
                                      ".getImageData(0, 0, canvas.width, canvas.height).data.some(channel => channel !== 255)")
     except:
@@ -252,6 +264,20 @@ def get_webgl_pixels(driver, name):
     else:
         return image
 
+def transformTextToFloatList(text):
+    if not text:
+        return []
+    elif "," == text[-1]:
+        text = text[:-1]
+    return [float(s) for s in text.split(",")]
+
+def transformTextToIntList(text):
+    if not text:
+        return []
+    elif "," == text[-1]:
+        text = text[:-1]
+    return [int(s) for s in text.split(",")]
+
 ## returns array of precisions outputed by WebGLRenderingContext.getShaderPrecisionFormat
 def get_webgl_precisions(driver, name):
     driver.get(get_config("testing_page"))
@@ -264,19 +290,24 @@ def get_webgl_precisions(driver, name):
                                             "}"
                                         "}"
                                         "return arr")
+    precisions = [[a["rangeMin"], a["rangeMax"], a["precision"]] if a != {} else {} for a in precisions] # Although the JS array is the same, it is extracted differently to python, normalize the differences
     return precisions
 
 ## returns object with attributes output by AudioContext.getChannelData, AudioContext.copyFromChannel, AnalyserNode.getFloatFrequencyData, AnalyserNode.getByteFrequencyData, AnalyserNode.getFloatTimeDomainData, AnalyserNode.getByteTimeDomainData which are saved in testing page
 def get_audio(driver):
     driver.get(get_config("testing_page"))
-    driver.find_element_by_xpath("//button[text()='Test audio']").click()
+    driver.find_element(By.XPATH, "//button[text()='Test audio']").click()
     sleep(3)
-    audio = {'get_channel': driver.execute_script("return document.getElementById('channel_data_result').innerHTML;"),
-             'copy_channel': driver.execute_script("return document.getElementById('copy_result').innerHTML;"),
-             'byte_time_domain': driver.execute_script("return document.getElementById('byte_time_result').innerHTML;"),
-             'float_time_domain': driver.execute_script("return document.getElementById('float_time_result').innerHTML;"),
-             'byte_frequency': driver.execute_script("return document.getElementById('byte_frequency_result').innerHTML;"),
-             'float_frequency': driver.execute_script("return document.getElementById('float_frequency_result').innerHTML;")}
+    audio = {
+                'get_channel': transformTextToFloatList(driver.execute_script("return document.getElementById('channel_data_result').innerHTML;")),
+                'get_channel2': transformTextToFloatList(driver.execute_script("return document.getElementById('channel_data_result2').innerHTML;")),
+                'copy_channel': transformTextToFloatList(driver.execute_script("return document.getElementById('copy_result').innerHTML;")),
+                'copy_channel2': transformTextToFloatList(driver.execute_script("return document.getElementById('copy_result2').innerHTML;")),
+                'byte_time_domain': transformTextToIntList(driver.execute_script("return document.getElementById('byte_time_result').innerHTML;")),
+                'float_time_domain': transformTextToFloatList(driver.execute_script("return document.getElementById('float_time_result').innerHTML;")),
+                'byte_frequency': transformTextToIntList(driver.execute_script("return document.getElementById('byte_frequency_result').innerHTML;")),
+                'float_frequency': transformTextToFloatList(driver.execute_script("return document.getElementById('float_frequency_result').innerHTML;"))
+            }
     return audio
 
 ## Get methods.toString().

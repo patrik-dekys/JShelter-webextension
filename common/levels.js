@@ -5,6 +5,8 @@
  *  \author Copyright (C) 2019  Martin Timko
  *  \author Copyright (C) 2021  Matus Svancar
  *	\author Copyright (C) 2022  Marek Salon
+ *  \author Copyright (C) 2022  Martin Bednar
+ *  \author Copyright (C) 2023  Martin Zmitko
  *
  *  \license SPDX-License-Identifier: GPL-3.0-or-later
  */
@@ -25,7 +27,7 @@
 /**
  * Wrapping groups
  *
- * Used to control the built-in levels and options GUI.
+ * Used to control the built-in levels and GUI (e.g. level tweaks).
  */
 var wrapping_groups = {
 	empty_level: { /// Automatically populated
@@ -33,17 +35,14 @@ var wrapping_groups = {
 		level_id: "",
 		level_description: "",
 	},
-	option_map: {}, ///Automatically populated
-	associated_params: {}, ///Automatically populated
+	group_map: {}, ///Automatically populated
+	wrapper_map: {}, ///Automatically populated
+	group_names: [], ///Automatically populated
 	get_wrappers: function(level) {
 		wrappers = [];
 		for (group of wrapping_groups.groups) {
-			if (level[group.id] === true) {
-				let arg_names = wrapping_groups.associated_params[group.id];
-				let arg_values = arg_names.reduce(function(prev, name) {
-					prev.push(level[name]);
-					return prev;
-				}, []);
+			if ((level[group.id] !== undefined) && level[group.id] !== 0) {
+				let arg_values = group.params[level[group.id] - 1].config;
 				group.wrappers.forEach((w) => wrappers.push([w, ...arg_values]));
 			}
 		}
@@ -52,36 +51,24 @@ var wrapping_groups = {
 	groups: [
 		{
 			name: "time_precision",
-			description: "Limit the precision of high resolution time stamps (Date, Performance, events, Gamepad API, Web VR API)",
-			description2: ["If you enable Geolocation API wrapping below, timestamps provided by the Geolocation API will be wrapped as well"],
-			options: [
+			label: browser.i18n.getMessage("jssgroupTimePrecision"),
+			description: browser.i18n.getMessage("jssgroupTimePrecision"),
+			description2: [browser.i18n.getMessage("jssgroupTimePrecisionDescription2", browser.i18n.getMessage("jssgroupPhysicalLocationGeolocation"))],
+			params: [
 				{
-					description: "Manipulate time to",
-					ui_elem: "select",
-					name: "precision",
-					default: 1,
-					data_type: "Number",
-					options: [
-						{
-							value: 2,
-							description: "Hundredths of a second (1.230)",
-						},
-						{
-							value: 1,
-							description: "Tenths of a second (1.200)",
-						},
-						{
-							value: 0,
-							description: "Full seconds (1.000)",
-						},
-					],
+					short: browser.i18n.getMessage("jssgroupPoor"),
+					description: browser.i18n.getMessage("jssgroupTimePoorDescription"),
+					config: [2, false],
 				},
 				{
-					ui_elem: "input-checkbox",
-					name: "randomize",
-					description: "Apply additional randomization after rounding (note that the random noise is influenced by the selected precision and consequently is more effective with lower time precision)",
-					data_type: "Boolean",
-					default: false,
+					short: browser.i18n.getMessage("jssgroupLow"),
+					description: browser.i18n.getMessage("jssgroupTimeLowDescription"),
+					config: [1, false],
+				},
+				{
+					short: browser.i18n.getMessage("jssgroupHigh"),
+					description: browser.i18n.getMessage("jssgroupTimeHighDescription"),
+					config: [0, true],
 				},
 			],
 			wrappers: [
@@ -103,30 +90,24 @@ var wrapping_groups = {
 		},
 		{
 			name: "htmlcanvaselement",
-			description: "Protect against canvas fingerprinting",
+			label: browser.i18n.getMessage("jssgroupLocallyRenderedImages"),
+			description: browser.i18n.getMessage("jssgroupLocallyRenderedImagesDescription"),
 			description2: [
-				"Functions canvas.toDataURL(), canvas.toBlob(), CanvasRenderingContext2D.getImageData(), OffscreenCanvas.convertToBlob() return modified image data to prevent fingerprinting",
-				"CanvasRenderingContext2D.isPointInStroke() and CanvasRenderingContext2D.isPointInPath() are modified to lie with probability"
+				browser.i18n.getMessage("jssgroupCanvasLocallyRenderedImagesDescription2"),
+				browser.i18n.getMessage("jssgroupCanvasLocallyRenderedImagesDescription3")
 			],
-			options: [
+			params: [
 				{
-				description: "farbling type",
-				ui_elem: "select",
-				name: "method",
-				default: 0,
-				data_type: "Number",
-				options: [
-					{
-						value: 0,
-						description: "Alter image data based on domain and session hashes",
-					},
-					{
-						value: 1,
-						description: "Replace by white image",
-					}
-				],
-			}
-		],
+					short: browser.i18n.getMessage("jssgroupLittleLies"),
+					description: browser.i18n.getMessage("jssgroupLocallyRenderedImagesLittleLiesDescription"),
+					config: [0],
+				},
+				{
+					short: browser.i18n.getMessage("jssgroupStrict"),
+					description: browser.i18n.getMessage("jssgroupLocallyRenderedImagesStrictDescription"),
+					config: [1],
+				},
+			],
 			wrappers: [
 				// H-C
 				"CanvasRenderingContext2D.prototype.getImageData",
@@ -134,33 +115,29 @@ var wrapping_groups = {
 				"HTMLCanvasElement.prototype.toDataURL",
 				"OffscreenCanvas.prototype.convertToBlob",
 				"CanvasRenderingContext2D.prototype.isPointInStroke",
-				"CanvasRenderingContext2D.prototype.isPointInPath"
+				"CanvasRenderingContext2D.prototype.isPointInPath",
+				"WebGLRenderingContext.prototype.readPixels",
+				"WebGL2RenderingContext.prototype.readPixels",
 			],
 		},
 		{
 			name: "audiobuffer",
-			description: "Protect against audio fingerprinting",
+			label: browser.i18n.getMessage("jssgroupLocallyGeneratedAudio"),
+			description: browser.i18n.getMessage("jssgroupLocallyGeneratedAudioDescription"),
 			description2: [
-				"Functions AudioBuffer.getChannelData(), AudioBuffer.copyFromChannel(), AnalyserNode.getByteTimeDomainData(), AnalyserNode.getFloatTimeDomainData(), AnalyserNode.getByteFrequencyData() and AnalyserNode.getFloatFrequencyData() are modified to alter audio data based on domain key"
+				browser.i18n.getMessage("jssgroupLocallyGeneratedAudioDescription2"),
 			],
-			options: [
+			params: [
 				{
-					description: "farbling type",
-					ui_elem: "select",
-					name: "method",
-					default: 0,
-					data_type: "Number",
-					options: [
-						{
-							value: 0,
-							description: "Add amplitude noise based on domain hash",
-						},
-						{
-							value: 1,
-							description: "Replace by white noise based on domain hash",
-						}
-					],
-				}
+					short: browser.i18n.getMessage("jssgroupLittleLies"),
+					description: browser.i18n.getMessage("jssgroupLocallyGeneratedAudioLittleLiesDescription"),
+					config: [0],
+				},
+				{
+					short: browser.i18n.getMessage("jssgroupStrict"),
+					description: browser.i18n.getMessage("jssgroupLocallyGeneratedAudioStrictDescription"),
+					config: [1],
+				},
 			],
 			wrappers: [
 				// AUDIO
@@ -174,29 +151,24 @@ var wrapping_groups = {
 		},
 		{
 			name: "webgl",
-			description: "Protect against WEBGL fingerprinting",
+			label: browser.i18n.getMessage("jssgroupGraphicCardInformation"),
+			description: browser.i18n.getMessage("jssgroupGraphicCardInformationDescription"),
 			description2: [
-				"Function WebGLRenderingContext.getParameter() returns modified/bottom values for certain parameters",
-				"WebGLRenderingContext functions .getFramebufferAttachmentParameter(), .getActiveAttrib(), .getActiveUniform(), .getAttribLocation(), .getBufferParameter(), .getProgramParameter(), .getRenderbufferParameter(), .getShaderParameter(), .getShaderPrecisionFormat(), .getTexParameter(), .getUniformLocation(), .getVertexAttribOffset(), .getSupportedExtensions() and .getExtension() return modified values",
-				"Function WebGLRenderingContext.readPixels() returns modified image data to prevent fingerprinting"
+				browser.i18n.getMessage("jssgroupGraphicCardInformationDescription2"),
+				browser.i18n.getMessage("jssgroupGraphicCardInformationDescription3"),
 		],
-			options: [{
-				description: "farbling type",
-				ui_elem: "select",
-				name: "method",
-				default: 0,
-				data_type: "Number",
-				options: [
-					{
-						value: 0,
-						description: "Generate random numbers/strings based on domain hash, modified canvas",
-					},
-					{
-						value: 1,
-						description: "Return bottom values (null, empty string), empty canvas",
-					}
-				],
-			}],
+			params: [
+				{
+					short: browser.i18n.getMessage("jssgroupLittleLies"),
+					description: browser.i18n.getMessage("jssgroupGraphicCardInformationLittleLiesDescription"),
+					config: [0],
+				},
+				{
+					short: browser.i18n.getMessage("jssgroupStrict"),
+					description: browser.i18n.getMessage("jssgroupGraphicCardInformationStrictDescription"),
+					config: [1],
+				},
+			],
 			wrappers: [
 				// WEBGL
 				"WebGLRenderingContext.prototype.getParameter",
@@ -229,35 +201,30 @@ var wrapping_groups = {
 				"WebGL2RenderingContext.prototype.getSupportedExtensions",
 				"WebGLRenderingContext.prototype.getExtension",
 				"WebGL2RenderingContext.prototype.getExtension",
-				"WebGLRenderingContext.prototype.readPixels",
-				"WebGL2RenderingContext.prototype.readPixels"
 			],
 		},
 		{
 			name: "plugins",
-			description: "Protect against plugin fingerprinting",
-			description2: [],
-			options: [{
-				description: "farbling type",
-				ui_elem: "select",
-				name: "method",
-				default: 0,
-				data_type: "Number",
-				options: [
-					{
-						value: 0,
-						description: "Edit current and add two fake plugins",
-					},
-					{
-						value: 1,
-						description: "Return two fake plugins",
-					},
-					{
-						value: 2,
-						description: "Return empty"
-					}
-				],
-			}],
+			label: browser.i18n.getMessage("jssgroupInstalledBrowserPlugins"),
+			description: browser.i18n.getMessage("jssgroupInstalledBrowserPluginsDescription"),
+			description2: [browser.i18n.getMessage("jssgroupInstalledBrowserPluginsDescription2")],
+			params: [
+				{
+					short: browser.i18n.getMessage("jssgroupLittleLies"),
+					description: browser.i18n.getMessage("jssgroupInstalledBrowserPluginsLittleLiesDescription"),
+					config: [0],
+				},
+				{
+					short: browser.i18n.getMessage("jssgroupFake"),
+					description: browser.i18n.getMessage("jssgroupInstalledBrowserPluginsFakeDescription"),
+					config: [1],
+				},
+				{
+					short: browser.i18n.getMessage("jssgroupStrict"),
+					description: browser.i18n.getMessage("jssgroupInstalledBrowserPluginsStrictDescription"),
+					config: [2],
+				},
+			],
 			wrappers: [
 				// NP
 				"Navigator.prototype.plugins", // also modifies "Navigator.prototype.mimeTypes",
@@ -265,31 +232,28 @@ var wrapping_groups = {
 		},
 		{
 			name: "enumerateDevices",
-			description: "Prevent fingerprinting based on the multimedia devices connected to the computer",
+			label: browser.i18n.getMessage("jssgroupConnectedCamerasAndMicrophones"),
+			description: browser.i18n.getMessage("jssgroupConnectedCamerasAndMicrophonesDescription"),
 			description2: [
-				"Function MediaDevices.enumerateDevices() is modified to return empty or modified result"
+				browser.i18n.getMessage("jssgroupConnectedCamerasAndMicrophonesDescription2"),
 		],
-			options: [{
-				description: "farbling type",
-				ui_elem: "select",
-				name: "method",
-				default: 0,
-				data_type: "Number",
-				options: [
-					{
-						value: 0,
-						description: "Randomize order",
-					},
-					{
-						value: 1,
-						description: "Add 0-4 fake devices and randomize order",
-					},
-					{
-						value: 2,
-						description: "Return empty promise"
-					}
-				],
-			}],
+			params: [
+				{
+					short: browser.i18n.getMessage("jssgroupLittleLies"),
+					description: browser.i18n.getMessage("jssgroupConnectedCamerasAndMicrophonesLittleLiesDescription"),
+					config: [0],
+				},
+				{
+					short: browser.i18n.getMessage("jssgroupAddFake"),
+					description: browser.i18n.getMessage("jssgroupConnectedCamerasAndMicrophonesAddFakeDescription"),
+					config: [1],
+				},
+				{
+					short: browser.i18n.getMessage("jssgroupStrict"),
+					description: browser.i18n.getMessage("jssgroupConnectedCamerasAndMicrophonesStrictDescription"),
+					config: [2],
+				},
+			],
 			wrappers: [
 				// MCS
 				"MediaDevices.prototype.enumerateDevices",
@@ -297,31 +261,28 @@ var wrapping_groups = {
 		},
 		{
 			name: "hardware",
-			description: "Spoof hardware information to the most popular HW",
+			label: browser.i18n.getMessage("jssgroupHardware"),
+			description: browser.i18n.getMessage("jssgroupHardwareDescription"),
 			description2: [
-				"Getters navigator.deviceMemory and navigator.hardwareConcurrency return modified values",
+				browser.i18n.getMessage("jssgroupHardwareDescription2"),
 			],
-			options: [{
-				description: "farbling type",
-				ui_elem: "select",
-				name: "method",
-				default: 0,
-				data_type: "Number",
-				options: [
-					{
-						value: 0,
-						description: "Return random valid value between minimum and real value",
-					},
-					{
-						value: 1,
-						description: "Return random valid value between minimum and 8.0",
-					},
-					{
-						value: 2,
-						description: "Return 4 for navigator.deviceMemory and 2 for navigator.hardwareConcurrency"
-					}
-				],
-			}],
+			params: [
+				{
+					short: browser.i18n.getMessage("jssgroupLow"),
+					description: browser.i18n.getMessage("jssgroupHardwareLowDescription"),
+					config: [0],
+				},
+				{
+					short: browser.i18n.getMessage("jssgroupMedium"),
+					description: browser.i18n.getMessage("jssgroupHardwareMediumDescription"),
+					config: [1],
+				},
+				{
+					short: browser.i18n.getMessage("jssgroupHigh"),
+					description: browser.i18n.getMessage("jssgroupHardwareHighDescription"),
+					config: [2],
+				},
+			],
 			wrappers: [
 				// HTML-LS
 				"Navigator.prototype.hardwareConcurrency",
@@ -330,26 +291,38 @@ var wrapping_groups = {
 			],
 		},
 		{
-			name: "xhr",
-			description: "Filter XMLHttpRequest requests",
+			name: "net",
+			label: browser.i18n.getMessage("jssgroupNetworkConditions"),
+			description: browser.i18n.getMessage("jssgroupNetworkConditionsDescription"),
 			description2: [],
-			options: [
+			params: [
 				{
-					ui_elem: "input-radio",
-					name: "behaviour",
-					data_type: "Boolean",
-					options: [
-						{
-							value: "block",
-							description: "Block all XMLHttpRequest.",
-							default: false,
-						},
-						{
-							value: "ask",
-							description: "Ask before executing an XHR request.",
-							default: true,
-						},
-					],
+					short: browser.i18n.getMessage("jssgroupRemove"),
+					description: browser.i18n.getMessage("jssgroupNetworkConditionsRemoveDescription"),
+					config: [0],
+				},
+			],
+			wrappers: [
+				// NET
+				"Navigator.prototype.connection",
+				"window.NetworkInformation",
+			],
+		},
+		{
+			name: "xhr",
+			label: browser.i18n.getMessage("jssgroupXMLHttpRequestRequests"),
+			description: browser.i18n.getMessage("jssgroupXMLHttpRequestRequestsDescription"),
+			description2: [browser.i18n.getMessage("jssgroupXMLHttpRequestRequestsDescription2")],
+			params: [
+				{
+					short: browser.i18n.getMessage("jssgroupAsk"),
+					description: browser.i18n.getMessage("jssgroupXMLHttpRequestRequestsAskDescription"),
+					config: [false, true],
+				},
+				{
+					short: browser.i18n.getMessage("jssgroupBlock"),
+					description: browser.i18n.getMessage("jssgroupXMLHttpRequestRequestsBlockDescription"),
+					config: [true, false],
 				},
 			],
 			wrappers: [
@@ -360,15 +333,19 @@ var wrapping_groups = {
 		},
 		{
 			name: "arrays",
-			description: "Protect against ArrayBuffer exploitation",
+			label: browser.i18n.getMessage("jssgroupArrays"),
+			description: browser.i18n.getMessage("jssgroupArraysDescription"),
 			description2: [],
-			options: [
+			params: [
 				{
-					ui_elem: "input-checkbox",
-					name: "mapping",
-					description: "Use random mapping of array indexing to memory.",
-					data_type: "Boolean",
-					default: false,
+					short: browser.i18n.getMessage("jssgroupArraysShift"),
+					description: browser.i18n.getMessage("jssgroupArraysShiftDescription"),
+					config: [false],
+				},
+				{
+					short: browser.i18n.getMessage("jssgroupArraysRandomize"),
+					description: browser.i18n.getMessage("jssgroupArraysRandomizeDescription"),
+					config: [true],
 				},
 			],
 			wrappers: [
@@ -382,29 +359,25 @@ var wrapping_groups = {
 				"window.Uint32Array",
 				"window.Float32Array",
 				"window.Float64Array",
+				'window.BigInt64Array',
+				'window.BigUint64Array',
 			],
 		},
 		{
 			name: "shared_array",
-			description: "Protect against SharedArrayBuffer exploitation:",
+			label: browser.i18n.getMessage("jssgroupSharedArraysBuffer"),
+			description: browser.i18n.getMessage("jssgroupSharedArraysBufferDescription"),
 			description2: [],
-			options: [
+			params: [
 				{
-					ui_elem: "input-radio",
-					name: "approach",
-					data_type: "Boolean",
-					options: [
-						{
-							value: "block",
-							description: "Block SharedArrayBuffer.",
-							default: true,
-						},
-						{
-							value: "polyfill",
-							description: "Randomly slow messages to prevent high resolution timers.",
-							default: false,
-						},
-					],
+					short: browser.i18n.getMessage("jssgroupMedium"),
+					description: browser.i18n.getMessage("jssgroupSharedArraysBufferMediumDescription"),
+					config: [false],
+				},
+				{
+					short: browser.i18n.getMessage("jssgroupStrict"),
+					description: browser.i18n.getMessage("jssgroupSharedArraysBufferStrictDescription"),
+					config: [true],
 				},
 			],
 			wrappers: [
@@ -414,25 +387,24 @@ var wrapping_groups = {
 		},
 		{
 			name: "webworker",
-			description: "Protect against WebWorker exploitation",
-			description2: [],
-			options: [
+			label: browser.i18n.getMessage("jssgroupWebWorker"),
+			description: browser.i18n.getMessage("jssgroupWebWorkerDescription"),
+			description2: [browser.i18n.getMessage("jssgroupWebWorkerDescription2")],
+			params: [
 				{
-					ui_elem: "input-radio",
-					name: "approach",
-					data_type: "Boolean",
-					options: [
-						{
-							value: "polyfill",
-							description: "Remove real parallelism, use WebWorker polyfill.",
-							default: true,
-						},
-						{
-							value: "slow",
-							description: "Randomly slow messages to prevent high resolution timers.",
-							default: false,
-						},
-					],
+					short: browser.i18n.getMessage("jssgroupLow"),
+					description: browser.i18n.getMessage("jssgroupWebWorkerLowDescription"),
+					config: [false, false],
+				},
+				{
+					short: browser.i18n.getMessage("jssgroupStrict"),
+					description: browser.i18n.getMessage("jssgroupWebWorkerStrictDescription"),
+					config: [true, false],
+				},
+				{
+					short: browser.i18n.getMessage("jssgroupRemove"),
+					description: browser.i18n.getMessage("jssgroupWebWorkerRemoveDescription"),
+					config: [false, true],
 				},
 			],
 			wrappers: [
@@ -441,45 +413,39 @@ var wrapping_groups = {
 		},
 		{
 			name: "geolocation",
-			description: "Geolocation API wrapping",
-			description2: [],
-			options: [
+			label: browser.i18n.getMessage("jssgroupPhysicalLocationGeolocation"),
+			description: browser.i18n.getMessage("jssgroupPhysicalLocationGeolocationDescription"),
+			description2: [browser.i18n.getMessage("jssgroupPhysicalLocationGeolocationDescription2")],
+			params: [
 				{
-					description: "Location obfuscation",
-					ui_elem: "select",
-					name: "locationObfuscationType",
-					default: 0,
-					data_type: "Number",
-					options: [
-						{
-							value: 0,
-							description: "Turn location services off",
-						},
-						//{
-						//	value: 1,
-						//	description: "Use the position below",
-						//},
-						{
-							value: 2,
-							description: "Use accuracy of hundreds of meters",
-						},
-						{
-							value: 3,
-							description: "Use accuracy of kilometers",
-						},
-						{
-							value: 4,
-							description: "Use accuracy of tens of kilometers",
-						},
-						{
-							value: 5,
-							description: "Use accuracy of hundreds of kilometers",
-						},
-						{
-							value: -1,
-							description: "Provide accurate data (use when you really need to provide exact location)",
-						},
-					],
+					short: browser.i18n.getMessage("jssgroupGeolocationTimestampOnly"),
+					description: browser.i18n.getMessage("jssgroupGeolocationTimestampOnlyDescription", browser.i18n.getMessage("jssgroupTimePrecision")),
+					config: [-1],
+				},
+				{
+					short: browser.i18n.getMessage("jssgroupGeolocationVillage"),
+					description: browser.i18n.getMessage("jssgroupGeolocationVillageDescription"),
+					config: [2],
+				},
+				{
+					short: browser.i18n.getMessage("jssgroupGeolocationTown"),
+					description: browser.i18n.getMessage("jssgroupGeolocationTownDescription"),
+					config: [3],
+				},
+				{
+					short: browser.i18n.getMessage("jssgroupGeolocationRegion"),
+					description: browser.i18n.getMessage("jssgroupGeolocationRegionDescription"),
+					config: [4],
+				},
+				{
+					short: browser.i18n.getMessage("jssgroupGeolocationLongDistance"),
+					description: browser.i18n.getMessage("jssgroupGeolocationLongDistanceDescription"),
+					config: [5],
+				},
+				{
+					short: browser.i18n.getMessage("jssgroupRemove"),
+					description: browser.i18n.getMessage("jssgroupGeolocationRemoveDescription"),
+					config: [0],
 				},
 			],
 			wrappers: [
@@ -496,15 +462,14 @@ var wrapping_groups = {
 		},
     {
 			name: "physical_environment",
-			description: "Wrapping APIs for scanning properties of the physical environment",
-			description2: [],
-			options: [
+			label: browser.i18n.getMessage("jssgroupPhysicalEnvironmentSensors"),
+			description: browser.i18n.getMessage("jssgroupPhysicalEnvironmentSensorsDescription"),
+			description2: [browser.i18n.getMessage("jssgroupPhysicalEnvironmentSensorsDescription2")],
+			params: [
 				{
-          name: "emulateStationaryDevice",
-          description: "Emulate stationary device",
-          data_type: "Boolean",
-          ui_elem: "input-checkbox",
-          default: true,
+					short: browser.i18n.getMessage("jssgroupHigh"),
+					description: browser.i18n.getMessage("jssgroupPhysicalEnvironmentSensorsHighDescription"),
+					config: [true],
 				},
 			],
 			wrappers: [
@@ -520,18 +485,78 @@ var wrapping_groups = {
         "Accelerometer.prototype.y",
         "Accelerometer.prototype.z",
 
-        // Here, we will add references to other GenericSensorAPI
-        // sensor wrappers (DeviceOrientationSensor, AmbientLightSensor,
-        // ProximitySensor, ...)
-        // We should also decide whether Bluetooth / NFC belongs here
+        // Gyroscope
+        "Gyroscope.prototype.x",
+        "Gyroscope.prototype.y",
+        "Gyroscope.prototype.z",
+
+        // AbsoluteOrientationSensor and RelativeOrientationSensor
+        "OrientationSensor.prototype.quaternion",
+
+        // AmbientLightSensor
+        "AmbientLightSensor.prototype.illuminance"
+			],
+		},
+		{
+			name: "useridle",
+			label: browser.i18n.getMessage("jssgroupUserIdleDetection"),
+			description: browser.i18n.getMessage("jssgroupUserIdleDetectionDescription"),
+			description2: [browser.i18n.getMessage("jssgroupUserIdleDetectionDescription2")],
+			params: [
+				{
+					short: browser.i18n.getMessage("jssgroupConfuse"),
+					description: browser.i18n.getMessage("jssgroupConfuseDescription"),
+					config: [0],
+				},
+				{
+					short: browser.i18n.getMessage("jssgroupBlock"),
+					description: browser.i18n.getMessage("jssgroupBlockDescription"),
+					config: [1],
+				},
+				{
+					short: browser.i18n.getMessage("jssgroupRemove"),
+					description: browser.i18n.getMessage("jssgroupRemoveDescription"),
+					config: [2],
+				},
+			],
+			wrappers: [
+				// COOP-SCHEDULING
+				"window.IdleDetector",
+				"IdleDetector.requestPermission",
+				"IdleDetector.prototype.screenState",
+				"IdleDetector.prototype.userState",
+			],
+		},
+		{
+			name: "coopschedule",
+			label: browser.i18n.getMessage("jssgroupCoopschedule"),
+			description: browser.i18n.getMessage("jssgroupCoopscheduleDescription"),
+			description2: [browser.i18n.getMessage("jssgroupCoopscheduleDescription2")],
+			params: [
+				{
+					short: browser.i18n.getMessage("jssgroupConfuse"),
+					description: browser.i18n.getMessage("jssgroupCoopscheduleConfuseDescription"),
+					config: [],
+				},
+			],
+			wrappers: [
+				// COOP-SCHEDULING
+				"IdleDeadline.prototype.didTimeout",
+				"IdleDeadline.prototype.timeRemaining",
 			],
 		},
 		{
 			name: "gamepads",
-			description: "Prevent websites from learning information on local gamepads",
+			label: browser.i18n.getMessage("jssgroupGamepads"),
+			description: browser.i18n.getMessage("jssgroupGamepadsDescription"),
 			description2: [],
-			default: true,
-			options: [],
+			params: [
+				{
+					short: browser.i18n.getMessage("jssgroupStrict"),
+					description: browser.i18n.getMessage("jssgroupGamepadsStrictDescription"),
+					config: [true],
+				},
+			],
 			wrappers: [
 				// GAMEPAD
 				"Navigator.prototype.getGamepads",
@@ -539,10 +564,16 @@ var wrapping_groups = {
 		},
 		{
 			name: "vr",
-			description: "Prevent websites from learning information on local Virtual Reality displays",
-			description2: [],
-			default: true,
-			options: [],
+			label: browser.i18n.getMessage("jssgroupVirtualAndAugmentedRealityDevices"),
+			description: browser.i18n.getMessage("jssgroupVirtualAndAugmentedRealityDevicesDescription"),
+			description2: [browser.i18n.getMessage("jssgroupVirtualAndAugmentedRealityDevicesDescription2")],
+			params: [
+				{
+					short: browser.i18n.getMessage("jssgroupStrict"),
+					description: browser.i18n.getMessage("jssgroupVirtualAndAugmentedRealityDevicesStrictDescription"),
+					config: [],
+				},
+			],
 			wrappers: [
 				// VR
 				"Navigator.prototype.activeVRDisplays",
@@ -551,11 +582,49 @@ var wrapping_groups = {
 			],
 		},
 		{
+			name: "playback",
+			label: browser.i18n.getMessage("jssgroupMultimediaPlayback"),
+			description: browser.i18n.getMessage("jssgroupMultimediaPlaybackDescription"),
+			description2: [browser.i18n.getMessage("jssgroupMultimediaPlaybackDescription2")],
+			params: [
+				{
+					short: browser.i18n.getMessage("jssgroupLittleLies"),
+					description: browser.i18n.getMessage("jssgroupMultimediaPlaybackLittleLiesDescription"),
+					config: [0],
+				},
+				{
+					short: browser.i18n.getMessage("jssgroupStrict"),
+					description: browser.i18n.getMessage("jssgroupMultimediaPlaybackStrictDescription"),
+					config: [1],
+				},
+				{
+					short: browser.i18n.getMessage("jssgroupBlock"),
+					description: browser.i18n.getMessage("jssgroupMultimediaPlaybackBlockDescription"),
+					config: [2],
+				},
+			],
+			wrappers: [
+				// EME
+				"Navigator.prototype.requestMediaKeySystemAccess",
+				// MEDIA-CAPABILITIES
+				"MediaCapabilities.prototype.encodingInfo",
+				"MediaCapabilities.prototype.decodingInfo",
+				// HTML5
+				"HTMLMediaElement.prototype.canPlayType",
+			],
+		},
+		{
 			name: "analytics",
-			description: "Prevent sending analytics through Beacon API",
-			description2: [],
-			default: true,
-			options: [],
+			label: browser.i18n.getMessage("jssgroupUnreliableTransfersToServerBeacons"),
+			description: browser.i18n.getMessage("jssgroupUnreliableTransfersToServerBeaconsDescription"),
+			description2: [browser.i18n.getMessage("jssgroupUnreliableTransfersToServerBeaconsDescription2"), browser.i18n.getMessage("jssgroupUnreliableTransfersToServerBeaconsDescription3")],
+			params: [
+				{
+					short: browser.i18n.getMessage("jssgroupBlock"),
+					description: browser.i18n.getMessage("jssgroupUnreliableTransfersToServerBeaconsBlockDescription"),
+					config: [],
+				},
+			],
 			wrappers: [
 				// BEACON
 				"Navigator.prototype.sendBeacon",
@@ -563,10 +632,16 @@ var wrapping_groups = {
 		},
 		{
 			name: "battery",
-			description: "Disable Battery status API",
+			label: browser.i18n.getMessage("jssgroupHardwareBattery"),
+			description: browser.i18n.getMessage("jssgroupHardwareBatteryDescription"),
 			description2: [],
-			default: true,
-			options: [],
+			params: [
+				{
+					short: browser.i18n.getMessage("jssgroupRemove"),
+					description: browser.i18n.getMessage("jssgroupHardwareBatteryRemoveDescription"),
+					config: [],
+				},
+			],
 			wrappers: [
 				// BATTERY
 				"Navigator.prototype.getBattery",
@@ -575,17 +650,74 @@ var wrapping_groups = {
 		},
 		{
 			name: "windowname",
-			description: "Clear window.name value on the webpage loading",
-			description2: [],
-			default: true,
-			options: [],
+			label: browser.i18n.getMessage("jssgroupPersistentIdentifierOfTheBrowserTab"),
+			description: browser.i18n.getMessage("jssgroupPersistentIdentifierOfTheBrowserTabDescription"),
+			description2: [browser.i18n.getMessage("jssgroupPersistentIdentifierOfTheBrowserTabDescription2")],
+			params: [
+				{
+					short: browser.i18n.getMessage("jssgroupStrict"),
+					description: browser.i18n.getMessage("jssgroupPersistentIdentifierOfTheBrowserTabStrictDescription"),
+					config: [],
+				},
+			],
 			wrappers: [
 				// WINDOW-NAME
 				"window.name",
 			],
 		},
+		{
+			name: "nfc",
+			label: browser.i18n.getMessage("jssgroupNFC"),
+			description: browser.i18n.getMessage("jssgroupNFCDescription"),
+			description2: [browser.i18n.getMessage("jssgroupNFCDescription2")],
+			params: [
+				{
+					short: browser.i18n.getMessage("jssgroupRemove"),
+					description: browser.i18n.getMessage("jssgroupNFCRemoveDescription"),
+					config: [],
+				},
+			],
+			wrappers: [
+				// BATTERY
+				"window.NDEFMessage",
+				"window.NDEFReader",
+				"window.NDEFRecord",
+			],
+		},
+		{
+			name: "wasm",
+			label: browser.i18n.getMessage("jssgroupWASM"),
+			description: browser.i18n.getMessage("jssgroupWASMDescription"),
+			description2: [
+				browser.i18n.getMessage("jssgroupWASMDescription2", [browser.i18n.getMessage("jssgroupLocallyRenderedImages"), browser.i18n.getMessage("jssgroupLocallyGeneratedAudio"), browser.i18n.getMessage("jssgroupLittleLies")]),
+				browser.i18n.getMessage("jssgroupWASMDescription3"),
+			],
+			params: [
+				{
+					short: browser.i18n.getMessage("jssgroupWASMDisabled"),
+					description: browser.i18n.getMessage("jssgroupWASMDisabledDescription"),
+					config: [0],
+				},
+				{
+					short: browser.i18n.getMessage("jssgroupWASMPassive"),
+					description: browser.i18n.getMessage("jssgroupWASMPassiveDescription"),
+					config: [1],
+				},
+				{
+					short: browser.i18n.getMessage("jssgroupWASMActive"),
+					description: browser.i18n.getMessage("jssgroupWASMActiveDescription"),
+					description2: [
+						"jssgroupWASMActiveDescription2","jssgroupWASMActiveDescription3","jssgroupWASMActiveDescription4"
+					],
+					config: [2],
+				},
+			],
+			wrappers: [], // Special case with no wrappers, this group is for modifying htmlcanvaselement, webgl and audiobuffer farbling behaviour
+		},
 	],
 }
+var modify_wrapping_groups = modify_wrapping_groups || (() => null); // Give other scripts the possibility to modify the wrapping_groups objects
+modify_wrapping_groups();
 
 /**
  * Check if the given API is supported by the browser
@@ -625,32 +757,14 @@ function are_all_api_unsupported(wrappers) {
 /// Automatically populate infered metadata in wrapping_groups.
 wrapping_groups.groups.forEach(function (group) {
 	group.id = group.name;
-	group.data_type = "Boolean";
-	group.ui_elem = "input-checkbox";
-	wrapping_groups.empty_level[group.id] = are_all_api_unsupported(group.wrappers) ? true : Boolean(group.default);
-	wrapping_groups.option_map[group.id] = group
-	wrapping_groups.associated_params[group.id] = [];
-	group.options.forEach((function (gid, option) {
-		option.id = `${gid}_${option.name}`;
-		if (option.default !== undefined) {
-			wrapping_groups.empty_level[option.id] = option.default;
-			wrapping_groups.associated_params[group.id].push(option.id);
-		}
-		wrapping_groups.option_map[option.id] = option;
-		if (option.options !== undefined) {
-			option.options.forEach((function (oid, choice) {
-				choice.id = `${oid}_${choice.value}`;
-				if (choice.default !== undefined) {
-					wrapping_groups.empty_level[choice.id] = choice.default;
-					wrapping_groups.associated_params[group.id].push(choice.id);
-				}
-				if (choice.ui_elem === undefined && option.ui_elem !== undefined) {
-					choice.ui_elem = option.ui_elem;
-				}
-				wrapping_groups.option_map[choice.id] = choice;
-			}).bind(null, option.id));
-		}
-	}).bind(null, group.id));
+	if (!are_all_api_unsupported(group.wrappers) || group.wrappers.length === 0) {
+		wrapping_groups.group_names.push(group.name);
+		wrapping_groups.empty_level[group.id] = 0;
+	}
+	wrapping_groups.group_map[group.id] = group
+	for (wrapper_name of group.wrappers) {
+		wrapping_groups.wrapper_map[wrapper_name] = group.name;
+	}
 });
 
 // *****************************************************************************
@@ -661,129 +775,143 @@ const L0 = "0";
 const L1 = "1";
 const L2 = "2";
 const L3 = "3";
+const L_EXPERIMENTAL = "Experiment"; // Use a long ID so that it is not in conflict with pre0.7 user-defined levels
 
 /// Built-in levels
 var level_0 = {
 	"builtin": true,
 	"level_id": L0,
-	"level_text": "Turn wrappers off",
-	"level_description": "No protection at all",
+	"level_text": browser.i18n.getMessage("JSSL0Name"),
+	"level_description": browser.i18n.getMessage("JSSL0Description"),
 };
 
 var level_1 = {
 	"builtin": true,
 	"level_id": L1,
-	"level_text": "Minimal",
-	"level_description": "Minimal level of protection",
-	"time_precision": true,
-	"time_precision_precision": 2,
-	"time_precision_randomize": false,
-	"hardware": true,
-	"hardware_method": 0,
-	"battery": true,
-	"geolocation": true,
-	"geolocation_locationObfuscationType": 2,
-	"analytics": true,
-	"windowname": true,
-  "physical_environment": true,
-  "physical_environment_emulateStationaryDevice": true,
+	"level_text": browser.i18n.getMessage("JSSL1Name"),
+	"level_description": browser.i18n.getMessage("JSSL1Description"),
+	"time_precision": 3,
+	"net": 1,
+	"webworker": 3,
+	"geolocation": 3,
+  "physical_environment": 1,
+	"useridle": 1,
+	"coopschedule": 1,
+	"gamepads": 1,
+	"vr": 1,
+	"analytics": 1,
+	"battery": 1,
+	"nfc": 1,
 };
 
 var level_2 = {
 	"builtin": true,
 	"level_id": L2,
-	"level_text": "Recommended",
-	"level_description": "Recommended level of protection for most sites",
-	"time_precision": true,
-	"time_precision_precision": 1,
-	"time_precision_randomize": false,
-	"hardware": true,
-	"hardware_method": 0,
-	"battery": true,
-	"htmlcanvaselement": true,
-	"htmlcanvaselement_method": 0,
-	"audiobuffer": true,
-	"audiobuffer_method": 0,
-	"webgl": true,
-	"webgl_method": 0,
-	"plugins": true,
-	"plugins_method": 0,
-	"enumerateDevices": true,
-	"enumerateDevices_method": 1,
-	"geolocation": true,
-	"geolocation_locationObfuscationType": 3,
-	"gamepads": true,
-	"vr": true,
-	"analytics": true,
-	"windowname": true,
-  "physical_environment": true,
-  "physical_environment_emulateStationaryDevice": true,
+	"level_text": browser.i18n.getMessage("JSSL2Name"),
+	"level_description": browser.i18n.getMessage("JSSL2Description"),
+	"time_precision": 3,
+	"htmlcanvaselement": 1,
+	"audiobuffer": 1,
+	"webgl": 1,
+	"plugins": 2,
+	"enumerateDevices": 2,
+	"hardware": 1,
+	"net": 1,
+	"webworker": 3,
+	"geolocation": 3,
+  "physical_environment": 1,
+	"useridle": 2,
+	"coopschedule": 1,
+	"gamepads": 1,
+	"vr": 1,
+	"analytics": 1,
+	"battery": 1,
+	"windowname": 1,
+	"nfc": 1,
+	"wasm": 1,
 };
 
 var level_3 = {
 	"builtin": true,
 	"level_id": L3,
-	"level_text": "High",
-	"level_description": "High level of protection",
-	"time_precision": true,
-	"time_precision_precision": 0,
-	"time_precision_randomize": true,
-	"hardware": true,
-	"hardware_method": 2,
-	"battery": true,
-	"htmlcanvaselement": true,
-	"htmlcanvaselement_method": 1,
-	"audiobuffer": true,
-	"audiobuffer_method": 1,
-	"webgl": true,
-	"webgl_method": 1,
-	"plugins": true,
-	"plugins_method": 2,
-	"enumerateDevices": true,
-	"enumerateDevices_method": 2,
-	"xhr": true,
-	"xhr_behaviour_block": false,
-	"xhr_behaviour_ask": true,
-	"arrays": true,
-	"arrays_mapping": true,
-	"shared_array": true,
-	"shared_array_approach_block": true,
-	"shared_array_approach_polyfill": false,
-	"webworker": true,
-	"webworker_approach_polyfill": true,
-	"webworker_approach_slow": false,
-	"geolocation": true,
-	"geolocation_locationObfuscationType": 0,
-	"gamepads": true,
-	"vr": true,
-	"analytics": true,
-	"windowname": true,
-  "physical_environment": true,
-  "physical_environment_emulateStationaryDevice": true,
+	"level_text": browser.i18n.getMessage("JSSL3Name"),
+	"level_description": browser.i18n.getMessage("JSSL3Description"),
+	"time_precision": 3,
+	"htmlcanvaselement": 2,
+	"audiobuffer": 2,
+	"webgl": 2,
+	"plugins": 3,
+	"enumerateDevices": 3,
+	"hardware": 3,
+	"net": 1,
+	"webworker": 3,
+	"geolocation": 6,
+  "physical_environment": 1,
+	"useridle": 3,
+	"coopschedule": 1,
+	"gamepads": 1,
+	"vr": 1,
+	"playback": 2,
+	"analytics": 1,
+	"battery": 1,
+	"windowname": 1,
+	"nfc": 1,
 };
 
-const BUILTIN_LEVEL_NAMES = [L0, L1, L2, L3];
+var level_experimental = {
+	"builtin": true,
+	"level_id": L_EXPERIMENTAL,
+	"level_text": browser.i18n.getMessage("JSSLexperimentalName"),
+	"level_description": browser.i18n.getMessage("JSSLexperimentalDescription"),
+	"time_precision": 3,
+	"htmlcanvaselement": 2,
+	"audiobuffer": 2,
+	"webgl": 2,
+	"plugins": 3,
+	"enumerateDevices": 3,
+	"hardware": 3,
+	"net": 1,
+	"xhr": 1,
+	"arrays": 2,
+	"shared_array": 2,
+	"webworker": 2,
+	"geolocation": 6,
+  "physical_environment": 1,
+	"useridle": 3,
+	"coopschedule": 1,
+	"gamepads": 1,
+	"vr": 1,
+	"playback": 3,
+	"analytics": 1,
+	"battery": 1,
+	"windowname": 1,
+	"nfc": 1,
+};
+
+var modify_builtin_levels = modify_builtin_levels || (() => null); // Give other scripts the possibility to modify builtin levels
+modify_builtin_levels();
 
 var levels = {};
 var default_level = {};
 var domains = {};
-var wrapped_codes = {};
 function init_levels() {
 	levels = {
 		[level_0.level_id]: level_0,
 		[level_1.level_id]: level_1,
 		[level_2.level_id]: level_2,
-		[level_3.level_id]: level_3
+		[level_3.level_id]: level_3,
+		[level_experimental.level_id]: level_experimental
 	};
 	default_level = Object.create(levels[L2]);
 	default_level.level_text = "Default";
 	domains = {};
-	wrapped_codes = {};
 }
 init_levels();
 
-let levels_initialised = false;
+let levels_initialised = false; // Initialized in updateLevels()
+let fp_levels_initialised = false; // Initialized in fp_levels.js/loadFpdConfig()
 let levels_updated_callbacks = [];
+var tweak_domains = tweak_domains || {};
 function updateLevels(res) {
 	init_levels();
 	custom_levels = res["custom_levels"] || {};
@@ -793,31 +921,49 @@ function updateLevels(res) {
 	for (let key in levels) {
 		levels[key].wrappers = wrapping_groups.get_wrappers(levels[key]);
 	}
-	if (window.wrap_code !== undefined) {
-		for (l in levels) {
-			wrapped_codes[l] = wrap_code(levels[l]) || "";
-		}
-	}
 	var new_default_level = res["__default__"];
 	if (new_default_level === undefined || new_default_level === null || !(new_default_level in levels)) {
-		default_level = Object.create(levels[L2]);
+		default_level = Object.assign({}, levels[L2]);
 		setDefaultLevel(L2);
 	}
 	else {
-		default_level = Object.create(levels[new_default_level]);
+		default_level = Object.assign({}, levels[new_default_level]);
 	}
 	default_level.is_default = true;
-	var new_domains = res["domains"] || {};
-	for (let d in new_domains) {
-		levid = levels[new_domains[d].level_id];
-		if (levid !== undefined) {
-			domains[d] = levid;
+	var redefined_domains = res["domains"] || {};
+	for (let [d, settings] of Object.entries(tweak_domains)) {
+		if ((default_level.level_id in settings.level_id) && !(d in redefined_domains)) {
+			redefined_domains[d] = {level_id: default_level.level_id, tweaks: settings.tweaks};
 		}
 	}
-	var orig_levels_updated_callbacks = levels_updated_callbacks;
-	levels_updated_callbacks = [];
-	orig_levels_updated_callbacks.forEach((it) => it());
+	for (let [d, {level_id, tweaks, restore, restore_tweaks}] of Object.entries(redefined_domains)) {
+		let level = levels[level_id];
+		if (level === undefined) {
+			domains[d] = default_level;
+		}
+		else {
+			if (tweaks) {
+				// this domain has "tweaked" wrapper groups from other levels, let's merge them
+				level = Object.assign({}, level, tweaks);
+				level.tweaks = tweaks;
+				delete level.wrappers; // we will lazy instantiate them on demand in getCurrentLevelJSON()
+			}
+			if (restore) {
+				level.restore = restore;
+				if (restore_tweaks) {
+					level.restore_tweaks = restore_tweaks;
+				}
+			}
+		}
+		domains[d] = level;
+	}
+
 	levels_initialised = true;
+	if (fp_levels_initialised) { // Wait for both levels_initialised and fp_levels_initialised
+		var orig_levels_updated_callbacks = levels_updated_callbacks;
+		levels_updated_callbacks = [];
+		orig_levels_updated_callbacks.forEach((it) => it());
+	}
 }
 browser.storage.sync.get(null).then(updateLevels);
 
@@ -833,22 +979,76 @@ function setDefaultLevel(level) {
 function saveDomainLevels() {
 	tobesaved = {};
 	for (k in domains) {
-		let level_id = domains[k].level_id;
+		let {level_id, tweaks, restore, restore_tweaks} = domains[k];
 		if (k[k.length - 1] === ".") {
 			k = k.substring(0, k.length-1);
 		}
-		tobesaved[k] = {level_id: level_id};
+		// Tweaks not contain the new value defined by the user. However, that might
+		// be the value of the level. Remove such tweaks as they to not change the
+		// level of protection
+		if (tweaks) {
+			for (let [group, param] of Object.entries(tweaks)) {
+				if (param === (levels[level_id][group] || 0)) {
+					delete tweaks[group]; // remove redundant entries
+				}
+			}
+			if (Object.keys(tweaks).length === 0) {
+				tweaks = undefined;
+			}
+			// Do not save built-in tweaks as they are automatically added in updateLevels
+			if (k in tweak_domains) {
+				// Skip further check if the user has a different default_level
+				if (default_level.level_id in tweak_domains[k].level_id) {
+					tdb_tweaks = Object.entries(tweak_domains[k].tweaks);
+					current_tweaks = Object.entries(tweaks || {});
+					if (tdb_tweaks.length === current_tweaks.length) {
+						var equal = true;
+						for ([name, val] of tdb_tweaks) {
+							if (tweaks[name] !== val) {
+								equal = false;
+								break;
+							}
+						}
+						if (equal) {
+							// This entry should not be saved
+							continue;
+						}
+					}
+				}
+			}
+		}
+		tobesaved[k] = tweaks ? {level_id, tweaks} : {level_id};
+		if (restore) {
+			tobesaved[k].restore = restore;
+			if (restore_tweaks) {
+				tobesaved[k].restore_tweaks = restore_tweaks;
+			}
+		}
 	}
 	browser.storage.sync.set({domains: tobesaved});
 }
 
 function getCurrentLevelJSON(url) {
-	var subDomains = extractSubDomains(wwwRemove(new URL(url).hostname));
+	var subDomains = extractSubDomains(getEffectiveDomain(url));
 	for (let domain of subDomains.reverse()) {
 		if (domain in domains) {
 			let l = domains[domain];
-			return [l, wrapped_codes[l.level_id]];
+			if (l.tweaks) {
+				l.wrappers = wrapping_groups.get_wrappers(l);
+			}
+			return l;
 		}
 	}
-	return [default_level, wrapped_codes[default_level.level_id]];
+	return default_level;
+}
+
+function getTweaksForLevel(level_id, tweaks_obj) {
+	tweaks_obj = tweaks_obj || {}; // Make sure that tweaks_obj is an object
+	let working = Object.assign({}, wrapping_groups.empty_level, levels[level_id], tweaks_obj);
+	Object.keys(working).forEach(function(key) {
+		if (!wrapping_groups.group_names.includes(key)) {
+			delete working[key];
+		}
+	});
+	return working;
 }

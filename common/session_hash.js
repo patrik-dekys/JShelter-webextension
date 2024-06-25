@@ -27,21 +27,28 @@
  *
  * \note cached visited domains with related keys are only deleted after end of the session
  */
+
+// depends on /nscl/common/CachedStorage.js
+
 var Hashes = {
-  sessionHash : gen_random64().toString(),
-  visitedDomains : {},
-  getFor(url){
-    if (!url.origin) url = new URL(url);
-	  let {origin} = url;
-	  let domainHash = this.visitedDomains[origin];
-	  if (!domainHash) {
-		  let hmac = sha256.hmac.create(this.sessionHash);
-		  hmac.update(url.origin);
-		  domainHash = hmac.hex();
-		  this.visitedDomains[origin] = domainHash;
-	  }
-    return {
-      domainHash
-    };
-  }
+	async getFor(url){
+		let site = getSiteForURL(url);
+		let {sessionHash, visitedDomains} = await CachedStorage.init({
+			sessionHash: null,
+			visitedDomains: {}
+		}, "Hashes");
+		this.sessionHash = sessionHash ??= gen_random64().toString();
+		let domainHash = visitedDomains[site];
+		if (!domainHash) {
+			let hmac = sha256.hmac.create(this.sessionHash);
+			hmac.update(site);
+			domainHash = hmac.hex();
+			visitedDomains[site] = domainHash;
+			await CachedStorage.save(this);
+		}
+		return {
+			domainHash
+		};
+	}
 };
+

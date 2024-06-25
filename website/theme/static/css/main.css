@@ -81,7 +81,6 @@ body {
 a {
   color: var(--text-color);
   text-decoration-color: var(--link-color);
-  transition: all 0.3s ease-in;
   padding-top: var(--mg-tiny);
   padding-bottom: var(--mg-tiny);
   position: relative;
@@ -108,6 +107,15 @@ a:focus-visible {
 
 a:active {
   color: var(--link-color);
+}
+
+a.toclink {
+  text-decoration: none;
+}
+
+a.toclink:hover {
+  text-decoration: underline;
+  text-decoration-color: var(--link-color);
 }
 
 /* remove formatting for external links
@@ -534,6 +542,7 @@ section > header {
 
 .menu-list li.active a {
   color: var(--link-color);
+  font-weight: 600;
 }
 
 .menu-heading strong {
@@ -565,7 +574,7 @@ section > header {
 }
 
 .menu-list a:hover {
-  font-weight: 600;
+  color: var(--link-color);
 }
 
 .menu-list li ul {
@@ -670,7 +679,7 @@ a.button {
 */
 
 .hero {
-  background: rgba(var(--hero-background-color), 0.5) url('../images/crumbled-paper.png') no-repeat 0 0 / cover;
+  background: rgba(var(--hero-background-color), 0.5) url('../images/crumpled-paper.jpg') no-repeat 0 0 / cover;
   padding: calc(2 * var(--mg-xlarge)) var(--mg-medium);
 }
 
@@ -749,6 +758,10 @@ p.download-buttons {
   margin-top: calc(var(--mg-medium) * -1);
 }
 
+.source-link {
+  margin-top: var(--mg-large);
+}
+
 /* Blog and article page
 */
 
@@ -819,6 +832,12 @@ p.download-buttons {
   line-height: 1.1;
   margin-top: 0;
   margin-bottom: var(--mg-small) !important;
+}
+
+article.post footer, .blog-index section.series_list {
+  border: 2px solid;
+  margin: 2em;
+  padding: 1em;
 }
 
 /* Mobile layout
@@ -972,6 +991,12 @@ p.download-buttons {
 
 }
 
+@media screen and (prefers-color-scheme: dark) and (max-width: 840px) {
+  .sidebar {
+    background-color: var(--dark-gray);
+  }
+}
+
 @media screen and (prefers-color-scheme: dark) {
 
   html {
@@ -986,11 +1011,13 @@ p.download-buttons {
   a { text-decoration-color: var(--light-link-color); }
   a:hover { color: white; }
 
-  .sidebar {
-    background-color: var(--dark-gray);
+  .menu-heading strong,
+  .menu-list li.active,
+  .menu-list li.active a {
+    color: var(--light-link-color);
   }
 
-  .menu-heading strong {
+  .menu-list a:hover {
     color: var(--light-link-color);
   }
 
@@ -1010,5 +1037,9 @@ p.download-buttons {
     color: var(--ghost-white);
     border-top: 1px solid var(--light-text-color);
   }
+
+	img {
+		background-color: white;
+	}
 
  }

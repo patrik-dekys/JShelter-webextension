@@ -4,6 +4,7 @@
  * \author Copyright (C) 2020  Libor Polcak
  * \author Copyright (C) 2021  Giorgio Maone
  * \author Copyright (C) 2022  Marek Salon
+ * \author Copyright (C) 2023  Martin Zmitko
  *
  * \license SPDX-License-Identifier: GPL-3.0-or-later
  */
@@ -27,19 +28,17 @@
  * @param {url} string
  * @param isPrivate bool specifying incognito mode
  */
-
-
 function getContentConfiguration(url, frameId, tabId) {
 	return new Promise(resolve => {
-		function resolve_promise() {
+		async function resolve_promise() {
 			let level = getCurrentLevelJSON(url);
-			if (level[0].is_default && frameId !== 0) {
+			if (level.is_default && frameId !== 0) {
 				/**
 				 * \bug iframes nested within an iframe with user-specific level do not get this level
 				 *
 				 * Suppose that there is an iframe from domain C nested in an iframe from
 				 * domain B that is iself nested in a visited domain A.
-				 * 
+				 *
 				 * +------------------------------------------------------------+
 				 * | visited domain a.example                                   |
 				 * |                                                            |
@@ -53,26 +52,23 @@ function getContentConfiguration(url, frameId, tabId) {
 				 * | |                                                        | |
 				 * | +--------------------------------------------------------+ |
 				 * +------------------------------------------------------------+
-				 * 
+				 *
 				 * Suppose that B has a user-defined specific level settings, and C does
 				 * not have a user-defined specific level settings. The iframe of domain B
 				 * gets the user-defined settings for domain B but the iframe from domain C
 				 * is set with the level of domain A.
 				 */
-				level =  getCurrentLevelJSON(TabCache.get(tabId).url);
+				level = getCurrentLevelJSON((await TabCache.async(tabId)).url);
 			}
-			let [{is_default, wrappers}, code] = level;
-			let {domainHash} = Hashes.getFor(url);
-			let fpdOn = isFpdOn(tabId);
+			let {domainHash} = await Hashes.getFor(url);
 			resolve({
-				is_default,
-				code,
-				wrappers,
-				domainHash,
-				fpdOn
+				currentLevel: level,
+				fpdWrappers: isFpdOn(tabId) ? fp_levels.page_wrappers[fpdSettings.detection] : [],
+				fpdTrackCallers: fpd_track_callers_tab === tabId,
+				domainHash
 			});
 		}
-		if (levels_initialised === true) {
+		if (levels_initialised && fp_levels_initialised) {
 			resolve_promise();
 		}
 		else {
@@ -89,6 +85,10 @@ function getContentConfiguration(url, frameId, tabId) {
  * Returns the promise with the message returned to the content script.
  */
 function contentScriptLevelSetter(message, {frameId, tab}) {
+	if (!tab) {
+		// privileged source, bail out
+		return;
+	}
 	switch (message.message) {
 	  case "get wrapping for URL":
 			return getContentConfiguration(message.url, frameId, tab.id)
@@ -111,4 +111,29 @@ DocStartInjection.register(async ({url, frameId, tabId}) => {
 		if (typeof configureInjection === "function") configureInjection(configuration);
 		console.debug("DocStartInjection while doc", document.readyState);
 		`;
+});
+
+/**
+ * We need to process both previous and the next URL. See
+ * https://pagure.io/JShelter/webextension/issue/46 and
+ * https://pagure.io/JShelter/webextension/issue/58 for more details.
+ * So far only window.name wrapper needs such information so we did not created any general
+ * mechanism.
+ * Beware that this mechanism is triggered even when the user clicks the back button while content
+ * scripts do not run again.
+ */
+NavCache.onUrlChanged.addListener(({tabId, frameId, previousUrl, url}) => {
+	if (getSiteForURL(previousUrl) === getSiteForURL(url)) return;
+	if (previousUrl === undefined) return; // First page in this window, see https://pagure.io/JShelter/webextension/issue/116#comment-875070
+	(async () => {
+		let configuration = await getContentConfiguration(url, frameId, tabId);
+		if (configuration.currentLevel.windowname) {
+			browser.tabs.executeScript(tabId, {
+				code: `window.name = "";`,
+				frameId,
+				runAt: "document_start",
+				matchAboutBlank: true,
+			});
+		}
+	})();
 });

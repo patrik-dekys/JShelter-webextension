@@ -33,18 +33,19 @@
 //  \copyright Copyright (c) 2020 The Brave Authors.
 
 /** \file
- * This file contains wrapper for navigator.deviceMemory https://developer.mozilla.org/en-US/docs/Web/API/Navigator/deviceMemory
+ * This file contains a wrapper for [navigator.deviceMemory](https://developer.mozilla.org/en-US/docs/Web/API/Navigator/deviceMemory).
  * \ingroup wrappers
  *
- * The goal is to prevent fingerprinting by modifying return value of navigator.deviceMemory parameter.
+ * The goal is to prevent fingerprinting by modifying the return value of the `navigator.deviceMemory` parameter.
  *
  * This wrapper operates with three levels of protection:
+ *
  *	* (0) - return random valid value from range [0.25 - real value]
  *	* (1) - return random valid value from range [0.25 - 8]
  *	* (2) - return 4
  *
- * These approaches are inspired by the algorithms created by Brave Software <https://brave.com>
- * available at <https://github.com/brave/brave-core/blob/master/chromium_src/third_party/blink/renderer/core/frame/navigator_device_memory.cc>
+ * These approaches are inspired by the algorithms created by [Brave Software](https://brave.com)
+ * available [here](https://github.com/brave/brave-core/blob/master/chromium_src/third_party/blink/renderer/core/frame/navigator_device_memory.cc).
  *
  */
 
@@ -58,6 +59,7 @@
 			parent_object_property: "deviceMemory",
 			wrapped_objects: [],
 			helping_code: `
+				let dm_prng = alea(domainHash, "navigator.deviceMemory");
 				var validValues = [0.25, 0.5, 1.0, 2.0, 4.0, 8.0];
 				var ret = 4;
 				var realValue = navigator.deviceMemory;
@@ -69,10 +71,10 @@
 					if(maxIndex == -1){
 						maxIndex = validValues.length-1;
 					}
-					ret = validValues[Math.floor((prng()*(maxIndex+1)))];
+					ret = validValues[Math.floor((dm_prng()*(maxIndex+1)))];
 				}
 				else if(args[0]==1){
-					ret = validValues[Math.floor(prng()*(validValues.length))];
+					ret = validValues[Math.floor(dm_prng()*(validValues.length))];
 				}
 			`,
 			post_wrapping_code: [

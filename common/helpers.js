@@ -3,6 +3,7 @@
  *
  *  \author Copyright (C) 2020  Libor Polcak
  *  \author Copyright (C) 2021  Matus Svancar
+ * 	\author Copyright (C) 2022  Marek Salon
  *
  *  \license SPDX-License-Identifier: GPL-3.0-or-later
  */
@@ -30,6 +31,15 @@ function escape(str) {
 		'>': '&gt;'
 	};
 	return str.replace(/["'&<>]/g, (c) =>  map[c]);
+}
+
+/**
+ * Get a property of an object, create it if it does not exist
+ */
+function get_or_create(parent, child, default_value) {
+	let obj = parent[child] || default_value;
+	parent[child] = obj;
+	return obj;
 }
 
 /**
@@ -67,10 +77,41 @@ function generateId(len = 32) {
 }
 
 /**
- * Remove "www." at the beggining of the given hostname.
+ * Parses given URL and converts it to a string that can be used to obtain JShelter settings for the
+ * page. For example, removes "www." at the beginning of the given hostname.
+ *
+ * www.fit.vutbr.cz -> fit.vutbr.cz
+ * merlin.fit.vutbr.cz -> merlin.fit.vutbr.cz
+ * example.co.uk -> example.co.uk
  */
-function wwwRemove(hostname) {
-	return String(hostname).replace(/^www\./,'');
+function getEffectiveDomain(url) {
+	let u = new URL(url);
+	if (u.protocol === "file:") {
+		return u.protocol;
+	}
+	return String(u.hostname).replace(/^www\./,'');
+}
+
+/**
+ * Parses given URL and converts to eTLD+1.
+ * page.
+ *
+ * www.fit.vutbr.cz -> vutbr.cz
+ * example.co.uk -> example.co.uk
+ */
+function getSiteForURL(url) {
+	try {
+		let u = new URL(url);
+		if (u.hostname) {
+			return tld.getDomain(u.hostname);
+		}
+		else if (u.protocol) {
+			return u.protocol;
+		}
+	} catch (e) {
+		// intentionally empty
+	}
+	return "";
 }
 
 /**
@@ -85,7 +126,7 @@ function lfsr_next(v) {
  * \param length Number length of generated string
  * \param charSetEnum Number enum choosing charset
  */
-function randomString(length, charSetEnum) {
+function randomString(length, charSetEnum, prng) {
 	var ret = "";
 	var charSets = ["abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789-_ ", "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789+/"];
 	var charSet = charSets[charSetEnum];
@@ -105,16 +146,143 @@ function shuffleArray(array) {
 			[array[i], array[j]] = [array[j], array[i]];
 	}
 }
+
 /**
- * \brief makes number from substring of given string - should work as reinterpret_cast
- * \param str String
- * \param length Number specifying substring length
+ * \brief Asynchronously sleep for given number of milliseconds
+ * \param ms Number of milliseconds to sleep
  */
-function strToUint(str, length){
-	var sub = str.substring(0,length);
-	var ret = "";
-	for (var i = sub.length-1; i >= 0; i--) {
-			ret += ((sub[i].charCodeAt(0)).toString(2).padStart(8, "0"));
+async function async_sleep(ms) {
+	return new Promise((resolve) => {
+		setTimeout(resolve, ms);
+	});
+}
+
+
+/**
+ * \brief Observable desing patter implementation.
+ *
+ *  All observers notified with each change.
+ */
+function Observable() {
+	Object.defineProperty(this, "observers", {
+		value: [],
+		writable: true,
+		configurable: true,
+		enumerable: false});
+};
+Observable.prototype = {
+	/**
+	 * \brief Notifies all observers
+	 *
+	 * \param notification An object passed to each observer.
+	 */
+	update: function(...args) {
+		for (o of this.observers) {
+			o.notify(...args);
+		}
+	},
+	/**
+	 * Adds an observer.
+	 *
+	 * \param observer An object implementing notify();
+	 */
+	add_observer: function(observer) {
+		this.observers.push(observer);
+	},
+	remove_observer: function(observer) {
+		const index = this.observers.indexOf(observer);
+		if (index > -1) {
+			array.splice(index, 1);
+		}
 	}
-	return "0b"+ret;
+};
+
+/**
+ * Return beginning sentences from a long description
+ *
+ * \param text The original text
+ * \param limit The suggested maximal length of the returned text
+ *
+ * \return A sentence or more sentences from the begining of the text
+ *
+ * Do not return information in parentheses. Always return at least one sentense. Return as much
+ * sentences as possible upto the LIMIT.
+ */
+function create_short_text(text, LIMIT) {
+	if (text.length > LIMIT) {
+		let remove_parentheses = / \([^)]*\)/;
+		text = text.replace(remove_parentheses, "");
+		let sentences = text.split(".");
+		sentences = sentences.map(function (s) {
+			if (s.length === 0) {
+				return s;
+			}
+			return s + ".";
+		});
+		let done = false;
+		text = sentences.reduce(function (acc, current) {
+			if (!done) {
+				if ((acc.length + current.length) <= LIMIT) {
+					return acc + current;
+				}
+				else {
+					done = true;
+				}
+			}
+			return acc;
+		});
+	}
+	return text;
+}
+
+/**
+ * Helper function that modifies settings after manual removal of optional permissions.
+ *
+ * \param permissions Array of removed permissions.
+ * \param settings Object of current module settings.
+ * \param definition Object of module settings definition.
+ */
+function correctSettingsForRemovedPermissions(permissions, settings, definition) {
+	for (let [name, value] of Object.entries(settings)) {
+		if (definition[name]) {
+			let option = definition[name].params[value];
+			while (value >= 0) {
+				if (!option.permissions || !option.permissions.filter(value => permissions.includes(value)).length) {
+					settings[name] = value;
+					break;
+				}
+				value -= 1;
+			}
+		}
+	}
+}
+
+/**
+ * The function for reading a locally stored file.
+ *
+ * \param _path String with a fully-qualified URL. E.g.: moz-extension://2c127fa4-62c7-7e4f-90e5-472b45eecfdc/beasts/frog.dat
+ *
+ * \returns promise for returning content of the file as a string.
+ */
+ let readFile = (_path) => {
+	return new Promise((resolve, reject) => {
+		//Fetching locally stored file in same-origin mode
+		fetch(_path, {mode:'same-origin'})
+			.then(function(_res) {
+				//Return data as a blob
+				return _res.blob();
+			})
+			.then(function(_blob) {
+				var reader = new FileReader();
+				//Wait until the whole file is read
+				reader.addEventListener("loadend", function() {
+					resolve(this.result);
+				});
+				//Read blob data as text
+				reader.readAsText(_blob);
+			})
+			.catch(error => {
+				reject(error);
+			});
+	});
 };

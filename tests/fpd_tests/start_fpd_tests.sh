@@ -1,7 +1,7 @@
 #!/bin/bash
 
 #
-#  JavaScript Restrictor is a browser extension which increases level
+#  JShelter is a browser extension which increases level
 #  of security, anonymity and privacy of the user while browsing the
 #  internet.
 #
@@ -193,22 +193,15 @@ browser.tabs.onUpdated.addListener(function (tabId, changeInfo, tab) {
 browser.runtime.onMessage.addListener(function (record, sender) {
 	let prepareDb = (tabId) => {
 		let tabLogs = {};
-		for (let resource in fpDb) {
-			tabLogs[resource] = fpDb[resource][tabId]
+		for (let resource in fpDb[tabId]) {
+			tabLogs[resource] = fpDb[tabId][resource]
 		}
 		refreshDb(tabId);
 		return tabLogs;
 	}
 
 	let getCurrentLevel = (url) => {	
-		var currentLevel = "";
-		if (getCurrentLevelJSON(url)[0].is_default) {
-			currentLevel = browser.storage.sync.get("__default__");
-		}
-
-		if (getCurrentLevelJSON(url)[0].level_id) {
-			currentLevel = getCurrentLevelJSON(url)[0].level_id;
-		}
+		var currentLevel = fpdSettings.detection ? fpdSettings.detection : 0;
 
 		currentWrappers = {};
 
@@ -225,10 +218,6 @@ browser.runtime.onMessage.addListener(function (record, sender) {
 			}
 
 			return [...new Set(acc)];
-		}
-		
-		if (!Object.keys(fp_levels.wrappers).includes(currentLevel)) {
-			currentLevel = "default";
 		}
 
 		for (let wrapper of fp_levels.wrappers[currentLevel]) {

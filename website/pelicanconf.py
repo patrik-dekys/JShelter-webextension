@@ -41,11 +41,13 @@ DEFAULT_LANG = "en"
 
 DEFAULT_PAGINATION = 15
 
+STATIC_LANG_SAVE_AS = "drafts/pages/{slug}-{lang}.html"
+
 # Uncomment following line if you want document-relative URLs when developing
 # RELATIVE_URLS = True
 
 PLUGIN_PATHS = ["plugins"]
-PLUGINS = ["i18n_subsites"]
+PLUGINS = ["i18n_subsites", "series"]
 I18N_UNTRANSLATED_PAGES = "remove"  # needed to avoid index overwrites
 I18N_SUBSITES = {
     "pt": {
@@ -64,4 +66,20 @@ def get_by_slug(objs, slug):
 
 JINJA_FILTERS = {
     "get_by_slug": get_by_slug,
+}
+
+# See https://docs.getpelican.com/en/stable/settings.html#example-settings and https://stackoverflow.com/questions/45605387/table-of-contents-in-pelican-blog-generator
+# The default configuration with the TOC plugin activated
+# See also https://jackdewinter.github.io/2019/10/16/fine-tuning-pelican-markdown-configuration/
+# and https://python-markdown.github.io/extensions/toc/
+MARKDOWN = {
+  'extension_configs': {
+    'markdown.extensions.toc': {
+      'anchorlink': True,
+    },
+    'markdown.extensions.codehilite': {'css_class': 'highlight'},
+    'markdown.extensions.extra': {},
+    'markdown.extensions.meta': {},
+  },
+  'output_format': 'html5',
 }

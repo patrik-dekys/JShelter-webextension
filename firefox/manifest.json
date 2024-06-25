@@ -1,27 +1,31 @@
 {
-  "author": "Libor Polčák, Martin Bednář, Martin Timko, Pavel Pohner, Peter Horňák, Matúš Švancár, Giorgio Maone, Marek Saloň, Radek Hranický",
+  "author": "Libor Polčák, Giorgio Maone, Martin Timko, Pavel Pohner, Peter Horňák, Matúš Švancár, Marek Saloň, Martin Bednář, Radek Hranický, Martin Zmitko",
   "background": {
       "scripts": [
         "nscl/lib/browser-polyfill.js",
         "nscl/service/TabCache.js",
+        "nscl/service/NavCache.js",
         "nscl/service/DocStartInjection.js",
-        "nscl/lib/sha256.js",
+        "nscl/common/CachedStorage.js",
         "nscl/common/log.js",
         "nscl/common/uuid.js",
         "nscl/common/SyncMessage.js",
+        "nscl/common/tld.js",
+        "lib/sha256.js",
         "helpers.js",
         "session_hash.js",
         "update.js",
         "url.js",
-        WRAPPING,
-        "fp_code_builders.js",
-        "code_builders.js",
-        "fp_detect_background.js",
+        "levels_browser.js",
+        "settings_tweaks.js",
         "levels.js",
+        "fp_levels.js",
+        "fp_detect_background.js",
         "background.js",
         "level_cache.js",
         "http_shield_firefox.js",
-        "http_shield_common.js"]
+        "http_shield_common.js"],
+        "persistent": false
   },
   "browser_action": {
     "browser_style": true,
@@ -35,7 +39,7 @@
       "256": "img/icon-256.png",
       "512": "img/icon-512.png"
     },
-    "default_title": "JavaScript Restrictor",
+    "default_title": "JShelter",
     "default_popup": "popup.html"
   },
   "content_scripts": [
@@ -47,17 +51,20 @@
         "nscl/common/uuid.js",
         "nscl/common/SyncMessage.js",
         "nscl/content/patchWindow.js",
-        "nscl/lib/sha256.js",
+        "lib/sha256.js",
         "alea.js",
+        "crc16.js",
         "helpers.js",
         WRAPPING,
         "code_builders.js",
+        "fp_code_builders.js",
         "document_start.js"],
       "run_at": "document_start"
     }
   ],
-  "description": "Extension for increasing security and privacy level of the user.",
-  "homepage_url": "https://polcak.github.io/jsrestrictor/",
+  "default_locale": "en",
+  "description": "__MSG_extensionDescription__",
+  "homepage_url": "https://JShelter.org",
   "icons": {
     "16": "img/icon-16.png",
     "32": "img/icon-32.png",
@@ -69,11 +76,12 @@
     "512": "img/icon-512.png"
   },
   "manifest_version": 2,
-  "name": "JavaScript Restrictor",
+  "name": "__MSG_extensionName__",
   "options_ui": {
     "page": "options.html",
     "open_in_tab": true
   },
+  "content_security_policy": "default-src 'none'; script-src 'self'; connect-src 'self'; img-src 'self' data:; style-src 'self';base-uri 'self';form-action 'self'",
   "permissions": [
     "storage",
     "tabs",
@@ -82,15 +90,16 @@
     "webNavigation",
     "dns",
     "<all_urls>",
-    "notifications",
-    "browsingData"
+    "notifications"
   ],
-  "short_name": "JSR",
-  "version": "0.6.1",
+  "optional_permissions": ["browsingData"],
+  "short_name": "JShelter",
+  "version": "0.18",
   "browser_specific_settings": {
     "gecko": {
         "id": "jsr@javascriptrestrictor",
-        "strict_min_version": "68.0"
-      }
+        "strict_min_version": "79.0"
+    },
+    "gecko_android": {}
   }
 }

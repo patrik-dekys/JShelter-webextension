@@ -1,5 +1,5 @@
 #
-#  JavaScript Restrictor is a browser extension which increases level
+#  JShelter is a browser extension which increases level
 #  of security, anonymity and privacy of the user while browsing the
 #  internet.
 #
@@ -52,5 +52,7 @@ def expected():
         return values_expected.level2
     elif get_shared_browser().jsr_level == 3:
         return values_expected.level3
-    elif get_shared_browser().jsr_level == 4:
-        return values_expected.level4
+    elif get_shared_browser().jsr_level == "Experiment":
+        return values_expected.level3
+    else:
+        return values_expected.level3

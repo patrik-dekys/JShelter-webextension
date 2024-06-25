@@ -7,8 +7,6 @@
  */
 
 body {
-	color: black;
-	background-color: white;
 	display: grid;
 	grid-template-columns: 10em 1fr;
 	grid-template-areas: 
@@ -53,9 +51,9 @@ footer {
 		/*  Redefine the grid into a three column layout with empty space on the left and right. */
 		grid-template-columns: 1fr 10em 1000px 10% 1fr;
 		grid-template-areas: 
-			"left-empty menu content logo     right-empty"
-			"left-empty menu content versions right-empty"
-			"left-empty menu footer  footer   right-empty"
+			"left-empty logo content right-empty"
+			"left-empty menu content right-empty"
+			"left-empty menu footer  right-empty"
 	}
 	section.logo {
 		padding-top: 3em;
@@ -66,6 +64,7 @@ section.logo img {
 	display: block;
 	margin-left: auto;
 	margin-right: auto;
+	background-color: white;
 }
 
 nav.menu {
@@ -85,7 +84,8 @@ nav.menu ul {
 }
 
 nav.menu {
-	background-color: #f7e032;
+	color: var(--title-color);
+	background-color: var(--menu-background);
 }
 
 nav.menu ul ul {
@@ -93,11 +93,13 @@ nav.menu ul ul {
 }
 
 nav.menu ul p:after {
-	content: "  »";
+	content: "__MSG_ExternalLinksSeparator__";
 }
 
 nav.menu ul a:visited, nav.menu ul a, nav.menu ul p {
-	color: black;
+	color: var(--menu-color);
+	background-color: var(--menu-background);
+	font-weight: bold;
 	display: block;
 	text-decoration: none;
 	padding-top: 1ex;
@@ -108,12 +110,16 @@ nav.menu ul a:visited, nav.menu ul a, nav.menu ul p {
 }
 
 nav.menu ul a:hover {
-	color: #f7e032;
-	background-color: #6c6216;
+	color: var(--light-logo-contrast);
+	background-color: var(--light-logo);
 }
 
 section.content {
 	text-align: justify;
+}
+
+section.content section#configuration_area #tweaks div.more, section.content div.tweakgrid div.more {
+	text-align: left;
 }
 
 .main-section {
@@ -129,31 +135,22 @@ section.content {
 #levels-list li, #domain-level-list li {
 	list-style-type: none;
 	margin: 0px;
-	padding: 0.5em;
+	padding-top: 0.5em;
 }
+
 .level {
 	margin: 0px;
 	padding: 0.5em;
+}
+
+.undo {
+	background-color: var(--attention-background);
+	color: var(--attention-color);
 	font-weight: bold;
-	border: 2px solid grey;
-	border-radius: 5px;
 }
 
-.level:hover {
-	cursor: pointer;
-	background-color: #f7e032;
-	color:  blue;
-}
-
-.active {
-	border: 2px solid black;
-	background-color: #f7e032;
-	color:  black;
-}
-
-.undo, .alert{
-	background-color: red;
-	color: white;
+.undo a, .alert a {
+	color: var(--attention-color);
 }
 
 .alert{
@@ -161,19 +158,19 @@ section.content {
 }
 
 .hidden{
-	visibility: hidden;
-}
-
-.hidden_descr{
 	display: none;
 }
 
-.help {
-	margin-left: 1em;
-	background-color: blue;
-	color: white;
-	border-radius: 10px;
+.domain {
 	font-weight: bold;
+	font-size: large;
+}
+
+.tweakgrid, #tweaks {
+	display: grid;
+	grid: auto / auto auto 5ex 1fr;
+	gap: 1em;
+	align-items: center;
 }
 
 #proxy-protection-config, #fingerprinting-protection-config
@@ -200,80 +197,8 @@ section.content {
 	font-size: 12pt;
 }
 
-/* The switch - the box around the slider */
-.switch {
-	position: relative;
-	display: inline-block;
-	width: 60px;
-	height: 34px;
-	margin-left: 3px;
-}
-
-/* Hide default HTML checkbox */
-.switch input {
-	opacity: 0;
-	width: 0;
-	height: 0;
-	
-}
-
-/* The slider */
-.slider {
-	position: absolute;
-	cursor: pointer;
-	top: 0;
-	left: 0;
-	right: 0;
-	bottom: 0;
-	background-color: red;
-	-webkit-transition: .4s;
-	transition: .4s;
-	font-size:10pt;
-	text-align: center;
-	vertical-align: middle;
-	line-height: 25px;	
-}
-
-.slider:before {
-	position: absolute;
-	content: "";
-	height: 26px;
-	width: 26px;
-	left: 4px;
-	bottom: 4px;
-	background-color: white;
-	-webkit-transition: .4s;
-	transition: .4s;
-	color: gray;
-	content:"OFF";
-}
-
-input:checked + .slider {
-	background-color: rgb(247,224,50);
-}
-
-input:focus + .slider {
-	box-shadow: 0 0 1px rgb(247,224,50);
-}
-
-input:checked + .slider:before {
-	-webkit-transform: translateX(26px);
-	-ms-transform: translateX(26px);
-	transform: translateX(26px);
-	content:"ON";
-	color:black;
-}
-
-#switch-label
-{
-	text-align: center;
-	vertical-align: middle;
-	font-size:14pt;
-	padding-top:5px;
-}
-
 .unsupported_api {
-	color: darkgreen;
+	color: var(--good-news);
 }
 
 .notsupportedapis {
@@ -284,6 +209,15 @@ section#sect-devel {
 	display: none;
 }
 
+button.level {
+	min-width: 80%;
+	max-width: 80%;
+}
+label.level_button_descr {
+	display: inline-block;
+	width: 80%;
+}
+
 #levels-storage-text {
 	width: 100%;
 	height: 50ex;
@@ -291,4 +225,52 @@ section#sect-devel {
 
 fieldset {
 	border: 0;
+}
+
+.more + .less {
+	display: none;
+}
+
+#current-level-tweaks input[type=range], #builtin-jss-tweaks input[type=range] {
+	pointer-events:none; /* do not allow modifications, https://developer.mozilla.org/en-US/docs/Web/CSS/pointer-events */
+}
+
+.protection-title {
+	display: flex;
+	align-items:center;
+}
+
+.protection-title > .shield-onoff-label {
+	padding-right: 10px;
+}
+
+#jss-shield-settings {
+	display: flex;
+}
+
+.jss-shield-settings-item {
+	flex: 1;
+}
+
+#current-level-tweaks-detail {
+	flex: 2;
+}
+
+form {
+	margin: 2em;
+}
+
+#builtin-jss-tweaks {
+	display: grid;
+	grid-template-columns: auto auto auto auto;
+	column-gap: 3em;
+	row-gap: 3ex;
+}
+
+#builtin-jss-tweaks span {
+	text-align: left;
+}
+
+#builtin-jss-tweaks .tweak_domain {
+	color: var(--title-color);
 }

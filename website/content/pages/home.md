@@ -40,13 +40,13 @@ URL:
         <h4>What is JShelter?</h4>
       </header>
       <div>
-        <p>JShelter is a browser extension to give back control over what your
+        <p>JShelter is a browser extension to give you control over what your
         browser is doing. A JavaScript-enabled web page can access much of the
         browser's functionality, with little control over this process available
         to the user: malicious websites can uniquely identify you through
         fingerprinting and use other tactics for tracking your activity.
-        JShelter aims to improve the privacy and security of your web
-        browsing.</p>
+        JShelter improves the privacy and security of your web
+        browsing. For more details, see JShelter <a href="/threatmodel/">threat model</a>.</p>
       </div>
     </article>
     <article>
@@ -70,7 +70,8 @@ URL:
       </header>
       <div>
         <p>First, install the extension using the button above or checking the various <a href="/install/">installation options</a>.</p>
-        <p>Afterwards, read about <a href="/configure/">how to configure</a> JShelter, the <a href="/permissions/">required permissions</a> and the different protection levels.</p>
+        <p>Afterwards, read our <a href="/faq/">FAQ</a>, the <a href="/permissions/">required permissions</a> and the different protection <a href="/levels/">levels</a>.</p>
+        <p>For more details about what's going on under the hood, check out the <a href="/blog/">JShelter blog</a> and <a href="https://arxiv.org/abs/2204.01392">paper</a>.</p>
       </div>
     </article>
     <article>
@@ -94,7 +95,7 @@ URL:
         <h4>I found a bug!</h4>
       </header>
       <div>
-        <p>If you have any questions or you spotted a bug, the project's <a href="https://pagure.io/JShelter/JShelter/issues">issue tracker</a> is the place for posting those. We especially appreciate feedback, so feel free to use the issue tracker for chiming in.</p>
+        <p>If you have any questions or you spotted a bug, the project's <a href="https://pagure.io/JShelter/webextension/issues">issue tracker</a> is the place for posting those. We especially appreciate feedback, so feel free to use the issue tracker for chiming in.</p>
 
       </div>
     </article>
@@ -104,7 +105,7 @@ URL:
         <h4>How can I help?</h4>
       </header>
       <div>
-        <p>Using JShelter and reporting any problems you find in our <a href="https://pagure.io/JShelter/JShelter/issues">issue tracker</a> is a huge help. If you want to contribute to the project itself, post your ideas on the issue tracker or just go ahead and make a pull request.</p>
+        <p>Using JShelter and reporting any problems you find in our <a href="https://pagure.io/JShelter/webextension/issues">issue tracker</a> is a huge help. If you want to contribute to the project itself, post your ideas on the issue tracker or just go ahead and make a pull request.</p>
       </div>
     </article>
 

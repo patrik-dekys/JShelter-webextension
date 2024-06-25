@@ -2,6 +2,7 @@
  * \brief Functions that help to automate process of building wrapping code for FPD module
  *
  *  \author Copyright (C) 2021  Marek Salon
+ *  \author Copyright (C) 2023  Martin Zmitko
  *
  *  \license SPDX-License-Identifier: GPL-3.0-or-later
  */
@@ -19,22 +20,13 @@
 //  along with this program.  If not, see <https://www.gnu.org/licenses/>.
 //
 
-/** \file
- *
- * \brief This file is part of Fingerprinting Detection (FPD) and contains helper functions for automated wrappers creation. 
- * File also contains loading routine for FPD configuration files (groups-lvl_X.json, wrappers-lvl_X.json, etc...).
- *
- * \ingroup FPD
- */
-
-/**
- *  Object containing parsed input from JSON configuration files of FPD module.
- */
-var fp_levels = {};
-
 /**
  *  Additional wrappers for specialized purposes.
  */
+var additional_wrappers_init_code = `
+	WrapHelper.shared["fpd_offsetHeight_set_cnt"] = 0;
+	WrapHelper.shared["fpd_offsetWidth_set_cnt"] = 0;
+`;
 var additional_wrappers = [
 	{
 		parent_object: "HTMLElement.prototype",
@@ -61,7 +53,10 @@ var additional_wrappers = [
 						property_value: `function() {
 							// workaround - style property is bound to HTMLElement instance, check fontFamily value with every access
 							let font = this.style.fontFamily;
-							updateCount("CSSStyleDeclaration.prototype.fontFamily", "set", [font]);
+							if (WrapHelper.shared["fpd_offsetHeight_set_cnt"] < 1000) {
+								updateCount("CSSStyleDeclaration.prototype.fontFamily", "set", [font]);
+								WrapHelper.shared["fpd_offsetHeight_set_cnt"] += 1;
+							}
 							return originalD_get.call(this);
 						}`
 					}
@@ -94,7 +89,10 @@ var additional_wrappers = [
 						property_value: `function() {
 							// workaround - style property is bound to HTMLElement instance, check fontFamily value with every access
 							let font = this.style.fontFamily;
-							updateCount("CSSStyleDeclaration.prototype.fontFamily", "set", [font]);
+							if (WrapHelper.shared["fpd_offsetWidth_set_cnt"] < 1000) {
+								updateCount("CSSStyleDeclaration.prototype.fontFamily", "set", [font]);
+								WrapHelper.shared["fpd_offsetWidth_set_cnt"] += 1;
+							}
 							return originalD_get.call(this);
 						}`
 					}
@@ -104,103 +102,74 @@ var additional_wrappers = [
 	}
 ]
 
-/// \cond (Exclude this section from the doxygen documentation. If this section is not excluded, it is documented as a separate function.)
-// parse input files from fp_config_code into fp_levels for each level
-for (let key in fp_config_code) {
-	// split file name and determine all asociated levels
-	var key_splitted = key.split("-");
-	var key_levels = key_splitted[1].split("_").filter(x => x != 'lvl');
-
-	// divide input into groups/wrappers and asociated levels
-	fp_levels[key_splitted[0]] = fp_levels[key_splitted[0]] || {};
-	for (let level of key_levels) {
-		fp_levels[key_splitted[0]][level] = JSON.parse(fp_config_code[key]);
-	}
-}
-
-// merge duplicit entries of the same resource to be wrapped only once
-{
-	let mergeWrappers = (sameResources) => {
-		let mergeGroups = () => {
-			let accArray = [];
-			for (let resource of sameResources) {
-				accArray.push(...resource.groups);
-			}
-			return accArray;
-		}
-
-		return {
-			resource: sameResources[0].resource,
-			type: sameResources[0].type,
-			groups: mergeGroups()
-		}
-	}
-	
-	for (let level in fp_levels.wrappers) {
-		let tmpWrappers = {};
-		for (let wrapper of fp_levels.wrappers[level]) {
-			if (!Object.keys(tmpWrappers).includes(wrapper.resource)) {
-				let sameResources = fp_levels.wrappers[level].filter(x => x.resource == wrapper.resource);
-				tmpWrappers[wrapper.resource] = mergeWrappers(sameResources);
-			}
-		}
-		fp_levels.wrappers[level] = Object.values(tmpWrappers);
-	}
-}
-
-/// \endcond
-
 /**
- * The function returning amount of FPD wrappers defined for specific level.
+ * The function that generates wrapping code from FPD wrappers when JSS hasn't wrapped anything.
  *
- * \param level_id Id of currently wrapped level.
- */
-function fp_wrappers_length(level_id) {
-	return fp_levels.wrappers[level_id] ? fp_levels.wrappers[level_id].length : fp_levels.wrappers["default"].length;
-}
-
-/**
- * The function for initialization of building new wrappers that are not explicitly defined (in wrappingS files).
- *
- * \param level Object of protection level containing array of explicitly wrapped resources.
+ * \param fpd_wrappers Array of wrappers defined by FPD configuration.
  * 
- * \returns Standard object for wrapping resources by code_builder (structurally same as build_wrapping_code).
+ * \returns Injectable code created from FPD wrappers.
  */
-function fp_wrappers_create(level) {
-	// return object initialization
-	var fpd_build_wrapping_code = {};
-	
-	// get id of wrapped level
-	var level_id = level.level_id;
-
-	// if level is not defined by FPD, use default FPD configuration
-    if (fp_levels.wrappers[level.level_id] == undefined) {
-		level_id = "default";
-	}
-
-	for (let wrap_item of fp_levels.wrappers[level_id]) {
-		// implicitly create wrapper object for every defined resource that is not explicitly defined
-		if (!(level.wrappers.map((x) => { return x[0] })).includes(wrap_item.resource)) {
-			if (wrap_item.type == "property") {
-				fpd_build_wrapping_code[wrap_item.resource] = fp_build_property_wrapper(wrap_item);
-			}
-			else if (wrap_item.type == "function") {
-				fpd_build_wrapping_code[wrap_item.resource] = fp_build_function_wrapper(wrap_item);
-			}
+function fp_generate_from_wrappers(fpd_wrappers, fpdTrackCallers) {
+	// define wrapper for each FPD endpoint (using default JSS definition of wrappers)
+	let tmp_build_wrapping_code = {};
+	for (let wrap_item of fpd_wrappers) {
+		if (wrap_item[1]) { // wrap_item.type === "property"
+			tmp_build_wrapping_code[wrap_item[0]] = fp_build_property_wrapper(wrap_item);
+		}
+		else { // wrap_item.type === "function"
+			tmp_build_wrapping_code[wrap_item[0]] = fp_build_function_wrapper(wrap_item);
 		}
 	}
 
-	// if there is an additional wrapper for resource, overwrite default declaration with it
+	// if there is an additional wrapper for resource, overwrite default definition with it
 	for (let additional_item of additional_wrappers) {
 		let { parent_object, parent_object_property } = additional_item;
 		let resource = `${parent_object}.${parent_object_property}`;
-		
-		if (resource in fpd_build_wrapping_code) {
-			fpd_build_wrapping_code[resource] = additional_item;
+		if (resource in tmp_build_wrapping_code) {
+			tmp_build_wrapping_code[resource] = additional_item;
 		}
 	}
 
-    return fpd_build_wrapping_code;
+	// transform each wrapper to wrapping code
+	let fp_wrapped_codes = {};
+	for (let build_item in tmp_build_wrapping_code) {
+		try {
+			fp_wrapped_codes[build_item] = build_code(fpdTrackCallers, tmp_build_wrapping_code[build_item]);
+		} catch (e) {
+			console.error(e);
+			fp_wrapped_codes[build_item] = "";
+		}
+	}
+	return fp_wrapped_codes;
+}
+
+/**
+ * The function that appends FPD wrappers into injectable code, if JSS hasn't wrapped certain FPD endpoints already.
+ *
+ * \param code String containing injectable code generated by "generate_code" method.
+ * \param jss_wrappers Array of wrappers defined by JSS level object.
+ * \param fpd_level Identifier of the current FPD level/config.
+ * 
+ * \returns Modified injectable code that also contains FPD wrapping code.
+ */
+function fp_update_wrapping_code(code, jss_wrappers, fpd_wrappers, fpdTrackCallers) {
+	const jss_wrapper_resources = jss_wrappers.map(x => x[0]);
+	const fpd_wrappers_filtered = fpd_wrappers.filter(w => !jss_wrapper_resources.includes(w[0]));
+	const fpd_wrapped_codes = fp_generate_from_wrappers(fpd_wrappers_filtered, fpdTrackCallers);
+	const fpd_code = joinWrappingCode(Object.values(fpd_wrapped_codes));
+	return code.replace("// FPD_S\n", `// FPD_S\n${additional_wrappers_init_code} ${fpd_code}`);
+}
+
+/**
+ * The function that creates injectable code specifically for FPD wrappers in case that JSS hasn't wrapped anything.
+ *
+ * \param fpd_wrappers Array of wrappers defined by FPD configuration.
+ * 
+ * \returns Injectable code containing only FPD wrapping code.
+ */
+function fp_generate_wrapping_code(fpd_wrappers, fpdTrackCallers) {
+	let fpd_wrapped_codes = fp_generate_from_wrappers(fpd_wrappers, fpdTrackCallers);
+	return generate_code("// FPD_S\n" + additional_wrappers_init_code + joinWrappingCode(Object.values(fpd_wrapped_codes)) + "\n// FPD_E");
 }
 
 /**
@@ -212,10 +181,10 @@ function fp_wrappers_create(level) {
  * \returns Object consisting of two properties (path, name) for given resource.
  */
 function split_resource(text) {
-    var index = text.lastIndexOf('.');
-    return { 
+	var index = text.lastIndexOf('.');
+	return {
 		path: text.slice(0, index),
-		name: text.slice(index + 1) 
+		name: text.slice(index + 1)
 	}
 }
 
@@ -229,14 +198,10 @@ function split_resource(text) {
 function fp_build_property_wrapper(wrap_item) {
 	// return object initialization
 	var wrapper_object = {};
-	
-	// get unique array of property types (set, get), if property not defined => implicit get
-	var propTypes = Array.from(new Set(wrap_item.groups.map(
-		(x) => { return x.property != undefined ? x.property : "get" })));
 
 	// if properties to wrap exist, create property wrapper based on wrap_item input
-	if (propTypes.size != 0) {
-		var resource_splitted = split_resource(wrap_item.resource);
+	if (wrap_item[2].size != 0) {
+		var resource_splitted = split_resource(wrap_item[0]);
 		wrapper_object = {
 			parent_object: resource_splitted["path"],
 			parent_object_property: resource_splitted["name"],
@@ -248,19 +213,20 @@ function fp_build_property_wrapper(wrap_item) {
 					parent_object_property: resource_splitted["name"],
 					wrapped_objects: [],
 					wrapped_properties: [],
+					report_args: wrap_item[3],
 				}
 			],
 		};
 
 		// create post_wrapping_code to wrap every property type
-		for (let type of propTypes) {
+		for (let type of wrap_item[2]) {
 
 			// save original resource - get property from descriptor, if do not exists, save it directly
 			wrapper_object.post_wrapping_code[0].wrapped_objects.push({
 				original_name: `
 					Object.getOwnPropertyDescriptor(${resource_splitted["path"]}, "${resource_splitted["name"]}") ?
 					Object.getOwnPropertyDescriptor(${resource_splitted["path"]}, "${resource_splitted["name"]}")["${type}"] :
-					${type == "get" ? wrap_item.resource : undefined}
+					${type == "get" ? wrap_item[0] : undefined}
 				`,
 				wrapped_name: `originalD_${type}`,
 			});
@@ -285,8 +251,8 @@ function fp_build_property_wrapper(wrap_item) {
  * \returns New declarative function wrapper supported by code_builder (same structure as explicitly defined wrappers).
  */
 function fp_build_function_wrapper(wrap_item) {
-	var resource_splitted = split_resource(wrap_item.resource);
-	
+	var resource_splitted = split_resource(wrap_item[0]);
+
 	var wrapper_object = {
 		parent_object: resource_splitted["path"],
 		parent_object_property: resource_splitted["name"],
@@ -297,22 +263,37 @@ function fp_build_function_wrapper(wrap_item) {
 			wrapped_name: `originalF_${resource_splitted["name"]}`
 		}],
 		wrapping_function_args: "...args",
-		
+
 		// call original function on return with same arguments and context (do not change semantics)
 		wrapping_function_body: `
 			return originalF_${resource_splitted["name"]}.call(this, ...args);
 		`,
+		report_args: wrap_item[3],
 	};
 	return wrapper_object;
 }
 
 /**
- * The function that try to remove prototype substrings from resource path and change first char to lower case.
- * Used in code_builder to optionally wrap existing object after its prototype is wrapped.
- *
- * \param input Path part of full resource name (parent_object in terms of code_builder).
+ * The function that adds argument reporting settings to every JSS wrapper definition where specified by FPD configuration.
+ * This is for removing unnecessary reporting of arguments in cases where the arguments may be large
+ * (such as arrays for image/audio data), which results in their slow synchronous serialization.
+ * 
+ * \param fpd_wrappers Array of wrappers defined by FPD configuration.
  */
-function fp_remove_proto(input) {
-	var replacedStr = input.replace(".prototype","").replace(".__proto__","");
-	return replacedStr.charAt(0).toLowerCase() + replacedStr.slice(1);
+function fp_append_reporting_to_jss_wrappers(fpd_wrappers) {
+	const resources_with_reporting = new Set(fpd_wrappers.map(w => w[3] ? w[0] : undefined));
+	resources_with_reporting.delete(undefined);
+	function append_reporting(wrapper) {
+		let {parent_object, parent_object_property} = wrapper;
+		let resource = `${parent_object}.${parent_object_property}`;
+		wrapper.report_args = resources_with_reporting.has(resource);
+	}
+
+	for (let wrapper of Object.values(build_wrapping_code)) {
+		append_reporting(wrapper);
+		if (wrapper.post_wrapping_code) {
+			// Objects wrapped in post wrapping code might be tracked as well
+			Object.values(wrapper.post_wrapping_code).forEach(append_reporting);
+		}
+	}
 }

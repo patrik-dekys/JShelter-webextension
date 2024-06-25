@@ -1,7 +1,7 @@
 /** \file
- * \brief Functions that help to automate process of building wrapping code for FPD module
+ * \brief Fingerprint Detector (FPD) main logic, fingerprinting evaluation and other essentials
  *
- *  \author Copyright (C) 2021  Marek Salon
+ *  \author Copyright (C) 2021-2022  Marek Salon
  *
  *  \license SPDX-License-Identifier: GPL-3.0-or-later
  */
@@ -21,48 +21,64 @@
 //
 
 /**
- * \defgroup FPD Fingerprinting Detection
+ * \defgroup FPD Fingerprint Detector
  *
- * \brief Fingerprinting Detection (FPD) is a module that detects browser fingerprint extraction and prevents
+ * \brief Fingerprint Detector (FPD) is a module that detects browser fingerprint extraction and prevents
  * its sharing. To learn more about Browser Fingerprinting topic, see study "Browser Fingerprinting: A survey" available
  * here: https://arxiv.org/pdf/1905.01051.pdf
  *
- * The FPD module uses JSR wrapping technique to inject logic that allows log API calls and accesses for every visited web page
- * and its frames. Logged JS APIs can be specified in wrappers-lvl_X.json file, where X represents corresponding JSR level.
+ * The FPD module uses wrapping technique to inject code that allows log API calls and accesses for every visited web page
+ * and its frames. Logged JS APIs can be specified in wrappers-lvl_X.json file, where X represents FPD config identifier.
  * 
- * Detection of fingeprinting activity is based on chosen heuristics that can be defined in form of API groups. Groups represents
- * a set of APIs that have similar but specific purpose. Access to group is triggered when a certain amount APIs is accessed. 
- * Hierarchy of groups creates a tree structure, where access to root group means fingerprinting activity. Groups can be configured in
- * groups-lvl_X.json file, where X represents corresponding JSR level.
+ * Fingerprint Detector is based on heuristic system that can be defined in form of API groups. A group represents
+ * a set of APIs that may have something in common. Access to the group is triggered when a certain amount APIs is accessed. 
+ * Hierarchy of groups creates a tree-like structure, where access to the root group means fingerprinting activity. Groups can 
+ * be configured in groups-lvl_X.json file, where X represents FPD config identifier.
  *
  * The FPD evaluate API groups with every request made in scope of certain browser tab. When FPD detects fingerprinting activity, 
- * blocking of subsequent requests is issued. Local browsing data of fingerprinting origin are cleared to prevent caching extracted 
- * fingerprint in local browser storage.
+ * blocking of subsequent requests is issued (if allowed in settings). Local browsing data of fingerprinting origin are also cleared 
+ * to prevent caching extracted fingerprint in browser storage.
  * 
  */
 
  /** \file
  *
- * \brief This file is part of Fingerprinting Detection (FPD) and contains API groups evaluation logic. File also contains
+ * \brief This file is part of Fingerprint Detector (FPD) and contains API groups evaluation logic. File also contains
  * event listeners used for API logging, requests blocking and tabs management. 
  *
  * \ingroup FPD
  */
 
+
+// START persistent configuration data
+
 /**
  * FPD enable flag. Evaluate only when active.
  */
- var fpDetectionEnabled;
+var fpDetectionOn;
 
- /**
- * Associtive array of hosts, that are currently among trusted ones.
+/**
+ * Associative array of hosts, that are currently among trusted ones.
  */
 var fpdWhitelist = {};
 
 /**
+ * Associative array of settings supported by this module.
+ */
+var fpdSettings = {};
+
+// END persistent configuration data
+
+
+/**
+ *  Array containing names of unsupported wrappers that should be treated like supported ones during groups evaluation.
+ */
+const exceptionWrappers = ["CSSStyleDeclaration.prototype.fontFamily"];
+
+/**
  * API logs database of following structure:
- * 		"resource" : {
- * 			"tabId" : {
+ * 		"tabId" : {
+ * 			"resource" : {
  * 				"type" : {
  * 					arguments {
  * 						arg : "access count"
@@ -73,82 +89,220 @@ var fpdWhitelist = {};
  *		}
  *
  *	*values in quotations are substituted by concrete names				
+ *
  */
-var fpDb = {};
+var fpdObservable = new Observable();
+
+// depends on /nscl/common/CachedStorage.js
+// session-bound globals
+var fpdGlobals = CachedStorage.init({
+
+	fpDb: {},
 
 /**
  *  Stores latest evaluation statistics for every examined tab. This statistics contains data about accessed groups and resources
  *  and their weights after evaluation. It can be used for debugging or as an informative statement in GUI.
  * 	It also contains flag for every tab to limit number of notifications.
  */
-var latestEvals = {};
+	latestEvals: {},
 
 /**
  *  Parsed groups object containing necessary group information needed for evaluation.
  * 	Groups are indexed by level and name for easier and faster access.
  */
-var fpGroups = {};
+	fpGroups: {},
 
 /**
  *  Object containing information about unsupported wrappers for given browser.
  */
-var unsupportedWrappers = {};
+	unsupportedWrappers: {},
 
 /**
- *  Array containing names of unsupported wrappers that should be treated like supported ones during groups evaluation.
+ *  Contains information about tabs current state.
  */
-var exceptionWrappers = ["CSSStyleDeclaration.prototype.fontFamily"];
+	availableTabs: {},
 
-/// \cond (Exclude this section from the doxygen documentation. If this section is not excluded, it is documented as a separate function.)
-// fill up fpGroups object with necessary data for evaluation
-for (let groupsLevel in fp_levels.groups) {
-	fpGroups[groupsLevel] = fpGroups[groupsLevel] || {};
-	processGroupsRecursive(fp_levels.groups[groupsLevel], groupsLevel);
+/**
+ * A global variable shared with level_cache that controls the collection of calling scripts for FPD
+ * report.
+ */
+	fpd_track_callers_tab: undefined,
+
+});
+/**
+* Definition of settings supported by this module.
+*/
+const FPD_DEF_SETTINGS = {
+	behavior: {
+		label: browser.i18n.getMessage("fpdBehavior"),
+		description: browser.i18n.getMessage("fpdBehaviorDescription"),
+		description2: [],
+		params: [
+			{
+				// 0
+				short: browser.i18n.getMessage("fpdBehaviorPassive"),
+				description: browser.i18n.getMessage("fpdBehaviorPassiveDescription")
+			},
+			{
+				// 1
+				short: browser.i18n.getMessage("fpdBehaviorLimitedBlocking"),
+				description: browser.i18n.getMessage("fpdBehaviorBlockingDescription"),
+				description2: [
+					browser.i18n.getMessage("fpdBehaviorBlockingDescription2"),
+					browser.i18n.getMessage("fpdBehaviorLimitedBlockingDescription3"),
+					browser.i18n.getMessage("fpdBehaviorLimitedBlockingDescription4"),
+					browser.i18n.getMessage("fpdBehaviorBlockingDescriptionWarning")
+				]
+			},
+			{
+				// 2
+				short: browser.i18n.getMessage("fpdBehaviorFullBlocking"),
+				description: browser.i18n.getMessage("fpdBehaviorBlockingDescription"),
+				description2: [
+					browser.i18n.getMessage("fpdBehaviorBlockingDescription2"),
+					browser.i18n.getMessage("fpdBehaviorFullBlockingDescription3"),
+					browser.i18n.getMessage("fpdBehaviorFullBlockingDescription4"),
+					browser.i18n.getMessage("fpdBehaviorBlockingDescriptionWarning")
+				],
+				permissions: ["browsingData"]
+			}
+		]
+	},
+	notifications: {
+		label: browser.i18n.getMessage("shieldNotifications"),
+		description: browser.i18n.getMessage("fpdNotificationsDescription"),
+		description2: [browser.i18n.getMessage("fpdNotificationsDescription2")],
+		params: [
+			{
+				// 0
+				short: browser.i18n.getMessage("protectionConfigurationOptionActivatedOff"),
+				description: browser.i18n.getMessage("fpdNotificationsOffDescription")
+			},
+			{
+				// 1
+				short: browser.i18n.getMessage("protectionConfigurationOptionActivatedOn"),
+				description: browser.i18n.getMessage("fpdNotificationsOnDescription")
+			}
+		]
+	},
+	detection: {
+		label: browser.i18n.getMessage("fpdDetection"),
+		description: browser.i18n.getMessage("fpdDetectionDescription"),
+		description2: [],
+		params: [
+			{
+				// 0
+				short: browser.i18n.getMessage("fpdDetectionDefault"),
+				description: browser.i18n.getMessage("fpdDetectionDefaultDescription"),
+				description2: [
+					browser.i18n.getMessage("fpdDetectionDefaultDescription2"),
+					browser.i18n.getMessage("fpdDetectionDefaultDescription3"),
+				]
+			},
+			{
+				// 1
+				short: browser.i18n.getMessage("fpdStrict"),
+				description: browser.i18n.getMessage("fpdStrictDescription"),
+				description2: [
+					browser.i18n.getMessage("fpdStrictDescription2"),
+					browser.i18n.getMessage("fpdStrictDescription3")
+				]
+			}
+		]
+	}
+};
+
+// unify default color of popup badge background between different browsers
+browser.browserAction.setBadgeBackgroundColor({color: "#6E7378"});
+
+// unify default color of popup badge text between different browsers
+if (typeof browser.browserAction.setBadgeTextColor === "function") {
+	browser.browserAction.setBadgeTextColor({color: "#FFFFFF"});
 }
-// load enabled flag from storage
-browser.storage.sync.get(["fpDetectionOn"]).then(function(result) {
-	if (result.fpDetectionOn != undefined)
-		fpDetectionEnabled = result.fpDetectionOn;
-});
-
-// load fpd whitelist from storage
-browser.storage.sync.get(["fpdWhitelist"]).then(function(result) {
-	if (result.fpdWhitelist != undefined)
-		fpdWhitelist = result.fpdWhitelist;
-});
-
-// take care of unsupported resources for cross-browser behaviour uniformity
-balanceUnsupportedWrappers();
-/// \endcond
 
 /**
- * The function transforming recursive groups definition into indexed fpGroups object.
- *
- * \param input Group object from loaded JSON format.
- * \param groupsLevel Level ID of groups to process.
+ * This function initializes FPD module, loads configuration from storage, and registers listeners needed for fingerprinting detection.
  */
-function processGroupsRecursive(input, groupsLevel) {
-	fpGroups[groupsLevel][input.name] = {};
-	fpGroups[groupsLevel][input.name]["description"] = input["description"] || "";
+async function initFpd() {
+	// fill up fpGroups object with necessary data for evaluation
+	for (let groupsLevel in fp_levels.groups) {
+		fpGroups[groupsLevel] = fpGroups[groupsLevel] || {};
+		processGroupsRecursive(fp_levels.groups[groupsLevel], groupsLevel);
+
+		// Translate severity names
+		for (record of fp_levels.groups[groupsLevel].severity) {
+			record[1] = browser.i18n.getMessage(record[1]);
+		}
+	}
+
+	// load configuration and settings from storage
+	await fpdLoadConfiguration();
+	await fpdGlobals;
+
+	// take care of unsupported resources for cross-browser behaviour uniformity
+	balanceUnsupportedWrappers();
+
+	// listen for messages intended for FPD module
+	browser.runtime.onMessage.addListener(fpdCommonMessageListener);
 	
-	// criteria missing => set implicit criteria
-	fpGroups[groupsLevel][input.name]["criteria"] = input["criteria"] || [{value:1, weight:1}];
-	fpGroups[groupsLevel][input.name]["items"] = {};
-
-	// retrieve associated resources (wrappers) for input group 
-	for (let resourceObj of fp_levels.wrappers[groupsLevel]) {
-		if (resourceObj.groups.filter((x) => (x.group == input.name)).length > 0) {
-			fpGroups[groupsLevel][input.name]["items"][resourceObj.resource] = resourceObj.type;
+	// listen for click on notification when FPD detects fingerprinting to create a report
+	browser.notifications.onClicked.addListener((notificationId) => {
+		if (notificationId.startsWith("fpd")) {
+			var tabId = notificationId.split("-")[1];
+			generateFpdReport(tabId);
 		}
-	}
-
-	// retrieve associated sub-groups for given input group and process them recursively
-	if (input["groups"]) {
-		for (let groupObj of input["groups"]) {
-			fpGroups[groupsLevel][input.name]["items"][groupObj.name] = "group";
-			processGroupsRecursive(groupObj, groupsLevel);
+	});
+	
+	// listen for update of browser tabs and start periodic FP evaluation
+	browser.tabs.onUpdated.addListener(function (tabId, changeInfo, tab) {
+		availableTabs[tabId] = tab;
+		if (changeInfo.status == "loading") {
+			refreshDb(tabId);
+			fpDb[tab.id] = {};
+			periodicEvaluation(tab.id, 500);
 		}
-	}
+	});
+
+	// listen for removal of browser tabs to clean fpDb object
+	browser.tabs.onRemoved.addListener(function (tabId) {
+		refreshDb(tabId);
+		delete availableTabs[tabId];
+	});
+
+	// listen for removal of optional permissions to adjust settings accordingly
+	browser.permissions.onRemoved.addListener((permissions) => {
+		correctSettingsForRemovedPermissions(permissions.permissions, fpdSettings, FPD_DEF_SETTINGS);
+		browser.storage.sync.set({"fpdSettings": fpdSettings});
+	});
+
+	// listen for requests through webRequest API and decide whether to block them
+	browser.webRequest.onBeforeRequest.addListener(
+		fpdRequestCancel,
+		{urls: ["<all_urls>"]},
+		["blocking"]
+	);
+
+	// listen for navigation events to initiate storage clearing of fingerprinting web pages
+	browser.webNavigation.onBeforeNavigate.addListener((details) => {
+		if (latestEvals[details.tabId] && latestEvals[details.tabId].stopNotifyFlag && fpdSettings.behavior > 0) {
+			// clear storages (using content script) for every frame in this tab
+			if (details.tabId >= 0) {
+				browser.tabs.sendMessage(details.tabId, {
+					cleanStorage: true,
+					ignoreWorkaround: fpdSettings.behavior > 1
+				});
+			}
+		}
+	});
+
+	// get state of all existing tabs and start periodic FP evaluation
+	browser.tabs.query({}).then(function(results) {
+		results.forEach(function(tab) {
+			availableTabs[tab.id] = tab;
+			fpDb[tab.id] ||= {};
+			periodicEvaluation(tab.id, 500);
+		});
+	});
 }
 
 /* 
@@ -225,15 +379,17 @@ function correctGroupCriteria(rootGroup, effectedGroups, level) {
 				// rootGroup is now also effected and added to "effectedGroups" with deleted subgroup
 				effectedGroups[rootGroup.name] = effectedGroups[rootGroup.name] || [];
 				effectedGroups[rootGroup.name].push(rootGroup.groups[groupIdx].name);
-				
-				//delete subgroup from rootGroup
-				rootGroup.groups.splice(groupIdx, 1);
 			}
 
 			// rootGroup is effected because at least one of its child was effected too
 			if (Object.keys(effectedGroups).includes(rootGroup.groups[groupIdx].name)) {
 				effectedGroups[rootGroup.name] = effectedGroups[rootGroup.name] || [];		
 			}
+		}
+
+		// remove deleted subgroups from original group object
+		if (effectedGroups[rootGroup.name]) {
+			rootGroup.groups = rootGroup.groups.filter((x) => (!effectedGroups[rootGroup.name].includes(x.name)))
 		}
 	}
 
@@ -322,36 +478,43 @@ function correctGroupCriteria(rootGroup, effectedGroups, level) {
  *
  * \param tabId Integer number representing ID of browser tab that is going to be evaluated.
  *
- * \returns 0 if no fingerprinting activity detected, otherwise weight value of root group
+ * \returns object where "weight" property represents evaluated weight of root group and "severity" property contain severity array
  */
 function evaluateGroups(tabId) {
 	// get url of evaluated tab
 	var url = availableTabs[tabId] ? availableTabs[tabId].url : "";
+	var ret = {
+		weight: 0,
+		severity: []
+	}
 
 	// inaccesible or invalid url - do not evaluate
 	if (!url) {
-		return 0;
+		return ret;
 	}
 	
 	// clear old evalStats
 	latestEvals[tabId] = latestEvals[tabId] || {};
 	latestEvals[tabId].evalStats = [];
 
-	// get level for tab url to determine valid group criteria
-	var level = getCurrentLevelJSON(url)[0].level_id;
-
 	// check if the level exists within FPD configuration, if not use default FPD configuration
-	level = fp_levels.groups[level] ? level : "default";
+	level = fpdSettings.detection ? fpdSettings.detection : 0;
 
 	// getting root group name as a start point for recursive evaluation
 	var rootGroup = fp_levels.groups[level] ? fp_levels.groups[level].name : undefined;
 	
 	// start recursive evaluation if all needed objects are defined
 	if (rootGroup && fpGroups[level] && fp_levels.wrappers[level]) {
-		return evaluateGroupsCriteria(rootGroup, level, tabId)[0].actualWeight;
+		let evalRes = evaluateGroupsCriteria(rootGroup, level, tabId)[0];
+		ret.weight = evalRes.actualWeight;
+		if (fp_levels.groups[level].severity) {
+			let sortedSeverity = fp_levels.groups[level].severity.sort((x, y) => x[0] - y[0]);
+			ret.severity = sortedSeverity.filter((x) => (x[0] <= evalRes.actualWeightsSum)).reverse()[0];
+		}
 	}
 
-	return 0;
+	CachedStorage.save();
+	return ret;
 }
 
 /**
@@ -406,9 +569,10 @@ function evaluateGroupsCriteria(rootGroup, level, tabId) {
 	// get maximal obtainable weight for rootGroup
 	res.maxWeight = fpGroups[level][rootGroup].criteria.reduce((x, {weight}) => (x > weight ? x : weight), 0);
 
-	// compute actualWeight of rootGroup with value of acsesses
+	// compute actualWeight of rootGroup with value of accesses
 	res.accesses = 0;
 	res.actualWeight = 0;
+	res.actualWeightsSum = 0;
 	if (groupTypes.length == 2) {
 		// groupTypes contains "value" and "percetange" - take weight of child items into account
 		var actualWeightsSum = scores.reduce((x, {actualWeight}) => (x + actualWeight), 0);
@@ -434,6 +598,7 @@ function evaluateGroupsCriteria(rootGroup, level, tabId) {
 		// filter criteria and take weight of highest achieved criteria
 		var filteredCriteria = relativeCriteria.filter((x) => (x.value <= actualWeightsSum)).reverse()[0];
 		res.actualWeight = filteredCriteria ? filteredCriteria.weight : 0;
+		res.actualWeightsSum = actualWeightsSum;
 	}
 	else {
 		// groupTypes contains "access" - take access of child items into account
@@ -445,16 +610,18 @@ function evaluateGroupsCriteria(rootGroup, level, tabId) {
 		// filter criteria and take weight of highest achieved criteria
 		var filteredCriteria = relevantCriteria.filter((x) => (x.access <= accessesSum)).reverse()[0];
 		res.actualWeight = filteredCriteria ? filteredCriteria.weight : 0;
+		res.actualWeightsSum = accessesSum;
 	}
 
-	// if group access was triggered (have some weight), save it to evalStats
-	if (res.actualWeight) {
-		latestEvals[tabId].evalStats.push({ 
-			title: rootGroup,
-			message: `GROUP weight: ${res.actualWeight}`
-		});
-	}
+	// update group statistics in latestEvals
+	latestEvals[tabId].evalStats.push({ 
+		title: rootGroup,
+		type: "group",
+		weight: res.actualWeight,
+		sum: res.actualWeightsSum
+	});
 
+	CachedStorage.save();
 	return [res];
 }
 
@@ -474,7 +641,7 @@ function evaluateGroupsCriteria(rootGroup, level, tabId) {
  * 		type (Type of resource - call/get/set)
  * 		accesses (Number of accesses to specified resource)
  */
-function evaluateResourcesCriteria(resource, groupName, level, tabId) {	
+function evaluateResourcesCriteria(resource, groupName, level, tabId) {
 	// all result objects for given resource (set/get/call)
 	var scores = [];
 
@@ -482,7 +649,7 @@ function evaluateResourcesCriteria(resource, groupName, level, tabId) {
 	var resourceObj = fp_levels.wrappers[level].filter((x) => (x.resource == resource))[0];
 	var groupsArray = resourceObj.groups.filter((x) => (x.group == groupName));
 
-	// evaluate every retrieved group object 
+	// evaluate every retrieved group object
 	for (let groupObj of groupsArray) {
 		// initialize new result object
 		var res = {}
@@ -513,25 +680,26 @@ function evaluateResourcesCriteria(resource, groupName, level, tabId) {
 		
 		// compute actualWeight of resource in context of parent group from logs located in fpDb object
 		res.actualWeight = 0;
-		if (fpDb[resource] && fpDb[resource][tabId] && fpDb[resource][tabId][res.type]) {
+		if (fpDb[tabId] && fpDb[tabId][resource] && fpDb[tabId][resource][res.type]) {
+			let record = fpDb[tabId][resource][res.type];
 			// logs for given resource and type exist
 			if (groupObj.arguments) {
 				// if arguments logging is defined, evaluate resource accordingly
 				
 				if (groupObj.arguments == "diff") {
 					// "diff" - accesses depend on number of different arguments
-					res.accesses = Object.keys(fpDb[resource][tabId][res.type].args).length;		
+					res.accesses = Object.keys(record.args).length;		
 				}
 				else if (groupObj.arguments == "same") {
 					// "same" - accesses depend on maximum number of same arguments calls
-					res.accesses = Object.values(fpDb[resource][tabId][res.type].args).reduce((x, y) => x > y ? x : y);
+					res.accesses = Object.values(record.args).reduce((x, y) => x > y ? x : y);
 				}
 				else {
 					// try to interpret arguments as regular expression and take accesses that match this expression
 					try {
 						let re = new RegExp(...groupObj.arguments);
-						res.accesses = Object.keys(fpDb[resource][tabId][res.type].args).reduce(
-							(x, y) => (re.test(y) ? x + fpDb[resource][tabId][res.type].args[y] : x), 0);
+						res.accesses = Object.keys(record.args).reduce(
+							(x, y) => (re.test(y) ? x + record.args[y] : x), 0);
 					} catch {
 						res.accesses = 0;
 					}
@@ -539,7 +707,7 @@ function evaluateResourcesCriteria(resource, groupName, level, tabId) {
 			}
 			else {
 				// arguments logging not defined, simply take total accesses to resource
-				res.accesses = fpDb[resource][tabId][res.type].total
+				res.accesses = record.total
 			}
 
 			// sort criteria by value
@@ -556,14 +724,16 @@ function evaluateResourcesCriteria(resource, groupName, level, tabId) {
 		scores.push(res)
 	}
 
-	// if resource was accessed and gained weight, save it to evalStats
+	// update resource statistics in latestEvals
 	scores.forEach(function (res) {
-		if (res.actualWeight) {
-			latestEvals[tabId].evalStats.push({
-				title: resource,
-				message: `RESOURCE ${res.type} (from ${groupName}) weight: ${res.actualWeight}, accesses: ${res.accesses}`
-			});
-		}
+		latestEvals[tabId].evalStats.push({
+			title: resource,
+			type: "resource",
+			resource: res.type,
+			group: groupName,
+			weight: res.actualWeight,
+			accesses: res.accesses
+		});
 	});
 
 	return scores;
@@ -571,28 +741,31 @@ function evaluateResourcesCriteria(resource, groupName, level, tabId) {
 
 /* 
  * --------------------------------------------------
- * 				EVENT LISTENERS
+ * 				EVENT HANDLERS
  * --------------------------------------------------
  */
 
 /**
- * Event listener that listen for content script messages.
- * Messages contain wrappers logging data that are stored into fpDb object.
+ * Callback function that parses and handles messages recieved by FPD module.
+ * Messages may contain wrappers logging data that are stored into fpDb object.
  * Also listen for popup messages to update FPD state and whitelist.
  *
- * \param callback Function that stores recieved data into fpDb.
+ * \param message Receives full message.
+ * \param sender Sender of the message.
  */
-browser.runtime.onMessage.addListener(function (record, sender) {
-	if (record) {
+async function fpdCommonMessageListener(record, sender) {
+	if (!record) return;
+	await fpdGlobals;
+	try {
 		switch (record.purpose) {
 			case "fp-detection":
 				// check objects existance => if do not exist, create new one
-				fpDb[record.resource] = fpDb[record.resource] || {};
-				fpDb[record.resource][sender.tab.id] = fpDb[record.resource][sender.tab.id] || {};
-				fpDb[record.resource][sender.tab.id][record.type] = fpDb[record.resource][sender.tab.id][record.type] || {};
+				fpDb[sender.tab.id] = fpDb[sender.tab.id] || {};
+				fpDb[sender.tab.id][record.resource] = fpDb[sender.tab.id][record.resource] || {};
+				fpDb[sender.tab.id][record.resource][record.type] = fpDb[sender.tab.id][record.resource][record.type] || {};
 				
 				// object that contains access counters
-				const fpCounterObj = fpDb[record.resource][sender.tab.id][record.type];
+				const fpCounterObj = fpDb[sender.tab.id][record.resource][record.type];
 				const argsStr = record.args.join();
 				fpCounterObj["args"] = fpCounterObj["args"] || {};
 				
@@ -603,12 +776,23 @@ browser.runtime.onMessage.addListener(function (record, sender) {
 				// increase counter for total accesses
 				fpCounterObj["total"] = fpCounterObj["total"] || 0;
 				fpCounterObj["total"] += 1;
+				fpdObservable.update(record.resource, sender.tab.id, record.type, fpCounterObj["total"]);
+
+				// Track callers
+				fpCounterObj["callers"] = fpCounterObj["callers"] || {};
+				if (record.stack !== undefined) {
+					fpCounterObj["callers"][record.stack] = true;
+				}
 				break;
 			case "fpd-state-change":
 				browser.storage.sync.get(["fpDetectionOn"]).then(function(result) {
-					fpDetectionEnabled = result.fpDetectionOn;
+					fpDetectionOn = result.fpDetectionOn;
 				});
 				break;
+			case "fpd-whitelist-check": {
+				// answer to popup, when asking whether is the site whitelisted
+				return Promise.resolve(isFpdWhitelisted(record.url));
+			}
 			case "add-fpd-whitelist":
 				// obtain current hostname and whitelist it
 				var currentHost = record.url;
@@ -627,23 +811,153 @@ browser.runtime.onMessage.addListener(function (record, sender) {
 					fpdWhitelist = result.fpdWhitelist;
 				});
 				break;
+			case "fpd-get-report-data": {
+				// get current FPD level for evaluated tab
+				if (record.tabId) {
+					level = fpdSettings.detection ? fpdSettings.detection : 0;
+					return Promise.resolve({
+						tabObj: availableTabs[record.tabId],
+						groups: {root: fp_levels.groups[level].name, all: fpGroups[level]},
+						fpDb: fpDb[record.tabId],
+						latestEvals: latestEvals[record.tabId],
+						exceptionWrappers: exceptionWrappers
+					});
+				}
+			}
+			case "fpd-create-report":
+				// create FPD report for the tab
+				if (record.tabId) {
+					generateFpdReport(record.tabId);
+				}
+				break;
+			case "fpd-fetch-severity": {
+				// send severity value of the latest evaluation
+				let severity = [];
+				if (record.tabId && isFpdOn(record.tabId) && latestEvals[record.tabId]) {
+					severity = latestEvals[record.tabId].severity;
+				}
+				return Promise.resolve(severity);
+			}
+			case "fpd-get-settings": {
+				// send settings definition and current values
+				return Promise.resolve({
+					def: FPD_DEF_SETTINGS,
+					val: fpdSettings
+				});
+			}
+			case "fpd-set-settings":
+				// update current settings
+				fpdSettings[record.id] = record.value;
+				browser.storage.sync.set({"fpdSettings": fpdSettings});
+				break;
+			case "fpd-load-config":
+				// load current configuration
+				fpdLoadConfiguration();
+				break;
+			case "fpd-clear-storage":
+				// clear browser storage for the origin
+				clearStorageFacilities(record.url);
+				break;
+			case "fpd-fetch-hits": {
+				let {tabId} = record;
+				// filter by tabId;
+				let hits = Object.create(null);
+				if (fpDb[tabId]) {
+					for ([resource, recordObj] of Object.entries(fpDb[tabId])) {
+						let total = 0;
+						for (let stat of Object.values(recordObj)) { // by type
+							total += stat.total;
+						}
+						let group_name = wrapping_groups.wrapper_map[resource];
+						if (group_name) {
+							get_or_create(hits, group_name, 0);
+							hits[group_name] += total;
+						}
+					}
+				}
+				return Promise.resolve(hits);
+			}
+			case "fpd-track-callers": {
+				let tabId = Number(record.tabId);
+				fpd_track_callers_tab = tabId;
+				return browser.tabs.reload(tabId);
+			}
+			case "fpd-track-callers-stop": {
+				fpd_track_callers_tab = undefined;
+			}
 		}
+	} catch (e) {
+		console.error(e, "Error processing", record);
+		throw e;
+	} finally {
+		CachedStorage.save();
 	}
-});
+}
 
 /**
+ * The function that makes decisions about requests blocking. If blocking enabled, also clear browsing data.
  *
- * The listener sends message response which contains information if the current site is whitelisted or not.
+ * \param requestDetails Details about the request.
  * 
- * \param record Receives full message.
- * \param sender Sender of the message.
+ * \returns Object containing key "cancel" with value true if request is blocked, otherwise with value false
  */
-browser.runtime.onMessage.addListener(function (record, sender) {
-	// message came from popup,js, asking whether is this site whitelisted
-	if (record.purpose == "fpd-whitelist-check") {
-		return Promise.resolve(isFpdWhitelisted(record.url));
+function fpdRequestCancel(requestDetails) {
+
+	// chrome fires onBeforeRequest event before tabs.onUpdated => refreshDb won't happen in time
+	// need to refreshDb when main_frame request occur, otherwise also user's requests will be blocked
+	if (requestDetails.type == "main_frame") {
+		refreshDb(requestDetails.tabId);
 	}
-});
+
+	return evaluateFingerprinting(requestDetails.tabId)
+}
+
+/* 
+ * --------------------------------------------------
+ * 				MISCELLANEOUS
+ * --------------------------------------------------
+ */
+
+/**
+ * The function that loads module configuration from sync storage.
+ */
+async function fpdLoadConfiguration() {
+	({fpDetectionOn, fpdWhitelist, fpdSettings} = await browser.storage.sync.get({
+		fpDetectionOn: false,
+		fpdWhitelist: {},
+		fpdSettings: {},
+ 	}));
+}
+
+/**
+ * The function transforming recursive groups definition into indexed fpGroups object.
+ *
+ * \param input Group object from loaded JSON format.
+ * \param groupsLevel Level ID of groups to process.
+ */
+function processGroupsRecursive(input, groupsLevel) {
+	fpGroups[groupsLevel][input.name] = {};
+	fpGroups[groupsLevel][input.name]["description"] = input["description"] || "";
+
+	// criteria missing => set implicit criteria
+	fpGroups[groupsLevel][input.name]["criteria"] = input["criteria"] || [{value:1, weight:1}];
+	fpGroups[groupsLevel][input.name]["items"] = {};
+
+	// retrieve associated resources (wrappers) for input group 
+	for (let resourceObj of fp_levels.wrappers[groupsLevel]) {
+		if (resourceObj.groups.filter((x) => (x.group == input.name)).length > 0) {
+			fpGroups[groupsLevel][input.name]["items"][resourceObj.resource] = resourceObj.type;
+		}
+	}
+
+	// retrieve associated sub-groups for given input group and process them recursively
+	if (input["groups"]) {
+		for (let groupObj of input["groups"]) {
+			fpGroups[groupsLevel][input.name]["items"][groupObj.name] = "group";
+			processGroupsRecursive(groupObj, groupsLevel);
+		}
+	}
+}
 
 /**
  * Check if the hostname or any of it's domains is whitelisted.
@@ -663,34 +977,67 @@ function isFpdWhitelisted(hostname) {
 }
 
 /**
+ * The function that returns FPD setting for given url.
+ *
+ * \param tabId Tab identifier for which FPD setting is needed.
+ * 
+ * \returns Boolean value TRUE if FPD is on, otherwise FALSE.
+ */
+function isFpdOn(tabId) {
+	if (!availableTabs[tabId]) {
+		return false;
+	}
+	let url = getEffectiveDomain(availableTabs[tabId].url);
+	if (fpDetectionOn && !isFpdWhitelisted(url)) {
+		return true;
+	}
+	return false;
+}
+
+/**
  * The function that creates notification and informs user about fingerprinting activity.
  *
  * \param tabId Integer number representing ID of suspicious browser tab.
  */
- function notifyFingerprintBlocking(tabId) {
-	browser.notifications.create({
-		"type": "basic",
-		"iconUrl": browser.runtime.getURL("img/icon-48.png"),
-		"title": "Fingerprinting activity detected!",
-		"message": `Blocking all subsequent requests.\n\n` +
-			`Page: ${availableTabs[tabId].title.slice(0, 30)}\n` +
-			`Host: ${wwwRemove(new URL(availableTabs[tabId].url).hostname)}`
+function notifyFingerprintBlocking(tabId) {
+	let msg;
+	if (fpdSettings.behavior > 0) {
+		msg = browser.i18n.getMessage("fpdBlockingSubsequent");
+	}
+	if (fpdSettings.behavior == 0) {
+		msg = browser.i18n.getMessage("fpdClickNotificationDetails");
+	}
+
+	browser.notifications.create("fpd-" + tabId, {
+		type: "basic",
+		iconUrl: browser.runtime.getURL("img/icon-48.png"),
+		title: browser.i18n.getMessage("fpdNotificationTitle"),
+		message: browser.i18n.getMessage("fpdNotificationMessage",
+			[
+				msg,
+				availableTabs[tabId].title.slice(0, 30),
+				getEffectiveDomain(availableTabs[tabId].url)
+			])
 	});
+	setTimeout(() => {
+		browser.notifications.clear("fpd-" + tabId);
+	}, 6000);
 }
 
 /**
- *  Contains information about tabs current state.
+ * The function that generates a report about fingerprinting evaluation in a separate window.
+ *
+ * \param tabId Integer number representing ID of evaluated browser tab.
  */
-var availableTabs = {};
-
-/// \cond (Exclude this section from the doxygen documentation. If this section is not excluded, it is documented as a separate function.)
-// get state of all existing tabs
-browser.tabs.query({}).then(function(results) {
-    results.forEach(function(tab) {
-        availableTabs[tab.id] = tab;
-    });
-});
-/// \endcond
+function generateFpdReport(tabId) {
+	// open popup window containing FPD report
+	browser.windows.create({
+		url: "/fp_report.html?id=" + tabId,
+		type: "popup",
+		height: 600,
+		width: 800
+	});
+}
 
 /**
  * Clear all stored logs for a tab.
@@ -698,119 +1045,82 @@ browser.tabs.query({}).then(function(results) {
  * \param tabId Integer number representing ID of browser tab.
  */
 function refreshDb(tabId) {
-	for (let resource in fpDb) {
-		if (fpDb[resource].hasOwnProperty(tabId)) {
-			delete fpDb[resource][tabId];
-		}
+	if (fpDb[tabId]) {
+		delete fpDb[tabId];
 	}
 	if (latestEvals[tabId]) {
 		delete latestEvals[tabId];
 	}
+	if (availableTabs[tabId] && availableTabs[tabId].timerId) {
+		clearTimeout(availableTabs[tabId].timerId);
+	}
+	CachedStorage.save();
 }
 
 /**
- * Event listener that listen for update of browser tabs.
+ * The function that periodically starts fingerprinting evaluation without the need for a request. 
+ * Delay is increased exponentially and doubles in every call.
  *
- * \param callback Function that updates availableTabs and refreshes fpDb.
+ * \param tabId Integer number representing ID of browser tab.
+ * \param delay Initial value of a delay in milliseconds.
  */
-browser.tabs.onUpdated.addListener(function (tabId, changeInfo, tab) {
-	availableTabs[tabId] = tab;
-	if (changeInfo.status == "loading") {
-		refreshDb(tabId);
+function periodicEvaluation(tabId, delay) {
+	evaluateFingerprinting(tabId);
+	if (availableTabs[tabId]) {
+		// limit max delay to 90s per tab
+		availableTabs[tabId].timerId = setTimeout(periodicEvaluation, delay, tabId, delay > 90000 ? delay : delay*2);
 	}
-});
+}
 
 /**
- * Event listener that listen for removal of browser tabs.
+ * The function that starts evaluation process and if fingerprinting is detected, it reacts accordingly.
  *
- * \param callback Function that updates availableTabs and refreshes fpDb.
- */
-browser.tabs.onRemoved.addListener(function (tabId) {
-	delete availableTabs[tabId];
-	refreshDb(tabId);
-});
-
-/**
- * Event listener that listen for requests through webRequest API.
- *
- * \param cancelCallback Function that makes decision of blocking requests according to groups evaluation.
- */
-browser.webRequest.onBeforeRequest.addListener(
-	cancelCallback,
-	{urls: ["<all_urls>"]},
-	["blocking"]
-);
-
-/**
- * The function that makes decisions about requests blocking. If blocking enabled, also clear browsing data.
- *
- * \param requestDetails Details about request.
+ * \param tabId Integer number representing ID of evaluated browser tab.
  * 
  * \returns Object containing key "cancel" with value true if request is blocked, otherwise with value false
  */
-function cancelCallback(requestDetails) {
-
-	// chrome fires onBeforeRequest event before tabs.onUpdated => refreshDb won't happen in time
-	// need to refreshDb when main_frame request occur, otherwise also user's requests will be blocked
-	if (requestDetails.type == "main_frame") {
-		refreshDb(requestDetails.tabId);
-	}
-
-	// if FPD enabled for the site and actualWeight of root group is higher than 0 => suspicious activity
-	if (isFpdOn(requestDetails.tabId) && evaluateGroups(requestDetails.tabId)) {
-		// get url of tab asociated with this request
-		var tabUrl = availableTabs[requestDetails.tabId] ? availableTabs[requestDetails.tabId].url : undefined;
-
-		// create notification for user (only once for every tab load)
-		if (!latestEvals[requestDetails.tabId].stopNotifyFlag) {
-			latestEvals[requestDetails.tabId].stopNotifyFlag = true;
-			notifyFingerprintBlocking(requestDetails.tabId);
-		}
+function evaluateFingerprinting(tabId) {
+	// if FPD enabled for the site continue with FP evaluation
+	if (isFpdOn(tabId)) {
 		
-		// clear local and session storage (using content script) for every frame in this tab (required?)
-		if (requestDetails.tabId >= 0) {
-			browser.tabs.sendMessage(requestDetails.tabId, {
-				cleanStorage: true
-			});
+		// start FP evaluation process and store result array
+		var evalResult = evaluateGroups(tabId);
+		
+		// store latest severity value after evaluation of given tab
+		if (evalResult.severity) {
+			latestEvals[tabId].severity = evalResult.severity;
 		}
-	
-		// clear all browsing data for origin of tab url to prevent fingerprint caching
-		if (tabUrl) {
-			try {
-				// "origins" key only supported by Chromium browsers
-				browser.browsingData.remove({
-					"origins": [new URL(tabUrl).origin]
-				}, {
-					"cacheStorage": true,
-					"cookies": true,
-					"fileSystems": true,
-					"indexedDB": true,
-					"localStorage": true,
-					"serviceWorkers": true,
-					"webSQL": true
-				});
-			} 
-			catch (e) {
-				// need to use "hostnames" key for Firefox
-				if (e.message.includes("origins")) {
-					browser.browsingData.remove({
-						"hostnames": extractSubDomains(new URL(tabUrl).hostname).filter((x) => (x.includes(".")))
-					}, {
-						"cookies": true,
-						"indexedDB": true,
-						"localStorage": true,
-						"serviceWorkers": true
+
+		// modify color of browserAction
+		if (evalResult.severity[2]) {
+			browser.browserAction.setBadgeBackgroundColor({color: evalResult.severity[2], tabId: tabId});
+		}
+
+		// if actualWeight of root group is higher than 0 => reactive phase and applying measures
+		if (evalResult.weight) {
+
+			// create notification for user if behavior is "notification" or higher (only once for every tab load)
+			if (fpdSettings.notifications == 1 && !latestEvals[tabId].stopNotifyFlag) {
+				latestEvals[tabId].stopNotifyFlag = true;
+				notifyFingerprintBlocking(tabId);
+			}
+
+			// block request and clear cache data only if "blocking" behavior is set
+			if (fpdSettings.behavior > 0) {
+				
+				// clear storages (using content script) for every frame in this tab
+				if (tabId >= 0) {
+					browser.tabs.sendMessage(tabId, {
+						cleanStorage: true,
+						ignoreWorkaround: fpdSettings.behavior > 1
 					});
 				}
-				else {
-					throw e;
-				}
+
+				return {
+					cancel: true
+				};
 			}
 		}
-
-		return {
-			cancel: true
-		};
 	}
 
 	return {
@@ -819,20 +1129,61 @@ function cancelCallback(requestDetails) {
 }
 
 /**
- * The function that returns FPD setting for given url.
+ * The function that clears all supported browser storage mechanisms for a given origin. 
  *
- * \param tabId Tab identifier for which FPD setting is needed.
- * 
- * \returns Boolean value TRUE if FPD is on, otherwise FALSE.
+ * \param url URL address of the origin.
  */
+function clearStorageFacilities(url) {
+	// clear all browsing data for origin of tab url to prevent fingerprint caching
+	if (url && fpdSettings.behavior > 1) {
+		try {
+			// "origins" key only supported by Chromium browsers
+			browser.browsingData.remove({
+				"origins": [new URL(url).origin]
+			}, {
+				"appcache": true,
+				"cache": true,
+				"cacheStorage": true,
+				"cookies": true,
+				"fileSystems": true,
+				"indexedDB": true,
+				"localStorage": true,
+				"serviceWorkers": true,
+				"webSQL": true
+			});
+		}
+		catch (e) {
+			// need to use "hostnames" key for Firefox
+			if (e.message.includes("origins")) {
+				browser.browsingData.remove({
+					"hostnames": extractSubDomains(new URL(url).hostname).filter((x) => (x.includes(".")))
+				}, {
+					"cache": true,
+					"cookies": true,
+					"indexedDB": true,
+					"localStorage": true,
+					"serviceWorkers": true
+				});
+			}
+			else {
+				throw e;
+			}
+		}
+	}
+}
 
-function isFpdOn(tabId) {
-	if (!availableTabs[tabId]) {
-		return false;
+/**
+ * The function splitting resource string into path and name.
+ * For example: "window.navigator.userAgent" => path: "window.navigator", name: "userAgent"
+ *
+ * \param wrappers text String representing full name of resource.
+ * 
+ * \returns Object consisting of two properties (path, name) for given resource.
+ */
+function split_resource(text) {
+	var index = text.lastIndexOf('.');
+	return {
+		path: text.slice(0, index),
+		name: text.slice(index + 1)
 	}
-	let url = wwwRemove(new URL(availableTabs[tabId].url).hostname);
-	if (fpDetectionEnabled && !isFpdWhitelisted(url)) {
-		return true;
-	}
-	return false;
 }

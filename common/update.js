@@ -21,7 +21,7 @@
 //  along with this program.  If not, see <https://www.gnu.org/licenses/>.
 //
 
-function installUpdate() {
+async function installUpdate() {
 	/**
 	 * 0.3+ storage
 	 *  {
@@ -38,13 +38,13 @@ function installUpdate() {
 	 *    domains: {}, // associative array of levels associated with specific domains (key, the domain => object)
 	 *      {level_id: short string of the level in use
 	 *      }
-	 *	  whitelistedHosts: {} // associative array of hosts that are removed from http protection control (hostname => boolean)
+	 *	  nbsWhitelist: {} // associative array of hosts that are removed from http protection control (hostname => boolean)
 	 *	  requestShieldOn: {} // Boolean, if it's TRUE or undefined, the http request protection is turned on,  if it's FALSE, the protection si turned off
 	 *	  fpDetectionOn: {} // Boolean, if it's TRUE, the fingerprint detection is turned on,  if it's FALSE or undefined, the protection si turned off
 	 *
 	 *
 	 */
-	browser.storage.sync.get(null).then(function (item) {
+		let item = await browser.storage.sync.get(null);
 		if (!item.hasOwnProperty("version") || (item.version < 2.1)) {
 			browser.storage.sync.clear();
 			console.log("All JavaScript Restrictor data cleared! Unfortunately, we do not migrate settings from versions bellow 0.3.");
@@ -199,35 +199,340 @@ function installUpdate() {
 			item.fpDetectionOn = false;
 			item.version = 5;
 		}
-		browser.storage.sync.set(item);
-	});
+		if (item.version < 6) {
+			for (level in item["custom_levels"]) {
+				let l = item["custom_levels"][level];
+				// time_precision
+				if (l.time_precision) {
+					if (l.time_precision_randomize || l.time_precision_precision < 1) {
+						l.time_precision = 3;
+					}
+					else if (l.time_precision_precision == 1) {
+						l.time_precision = 2;
+					}
+					else if (l.time_precision_precision > 1) {
+						l.time_precision = 1;
+					}
+					else {
+						delete l.time_precision;
+					}
+				}
+				else {
+					delete l.time_precision;
+				}
+				delete l.time_precision_precision;
+				delete l.time_precision_randomize;
+				// regular farbling
+				for (farblable of ["htmlcanvaselement", "audiobuffer", "webgl", "plugins", "enumerateDevices", "hardware"]) {
+					if (l[farblable]) {
+						if (l[farblable + "_method"] !== undefined) {
+							l[farblable] = l[farblable + "_method"] + 1;
+						}
+						else {
+							l[farblable] = 2;
+						}
+					}
+					else {
+						delete l[farblable];
+					}
+					delete l[farblable + "_method"];
+				}
+				// xhr
+				if (l.xhr) {
+					if (l.xhr_behaviour_block && !l.xhr_behaviour_ask) {
+						l.xhr = 2;
+					}
+					else {
+						l.xhr = 1;
+					}
+				}
+				else {
+					delete l.xhr;
+				}
+				delete l.xhr_behaviour_block;
+				delete l.xhr_behaviour_ask;
+				// arrays
+				if (l.arrays) {
+					if (l.arrays_mapping) {
+						l.arrays = 2;
+					}
+					else {
+						l.arrays = 1;
+					}
+				}
+				else {
+					delete l.arrays;
+				}
+				delete l.arrays_mapping;
+				//sharred_array
+				if (l.shared_array) {
+					if (l.shared_array_approach_block) {
+						l.shared_array = 2;
+					}
+					else {
+						l.shared_array = 1;
+					}
+				}
+				else {
+					delete l.shared_array;
+				}
+				delete l.shared_array_approach_block;
+				delete l.shared_array_approach_polyfill;
+				// webworker
+				if (l.webworker) {
+					if (l.webworker_approach_polyfill) {
+						l.webworker = 2;
+					}
+					else {
+						l.webworker = 1;
+					}
+				}
+				else {
+					delete l.webworker;
+				}
+				delete l.webworker_approach_polyfill;
+				delete l.webworker_approach_slow;
+				// geolocation
+				if (l.geolocation) {
+					if (l.geolocation_locationObfuscationType == 0) {
+						l.geolocation = 6;
+					}
+					else if (l.geolocation_locationObfuscationType == 2) {
+						l.geolocation = 2;
+					}
+					else if (l.geolocation_locationObfuscationType == 3) {
+						l.geolocation = 3;
+					}
+					else if (l.geolocation_locationObfuscationType == 4) {
+						l.geolocation = 4;
+					}
+					else if (l.geolocation_locationObfuscationType == 5) {
+						l.geolocation = 5;
+					}
+					else if (l.geolocation_locationObfuscationType == -1) {
+						l.geolocation = 1;
+					}
+					else {
+						l.geolocation = 3;
+					}
+				}
+				else {
+					delete l.geolocation;
+				}
+				delete l.geolocation_locationObfuscationType;
+				// others
+				for (wrap of ["physical_environment", "gamepads", "vr", "analytics", "battery", "windowname"]) {
+					if (l[wrap]) {
+						l[wrap] = 1;
+					}
+					else {
+						delete l[wrap];
+					}
+				}
+				delete l.physical_environment_emulateStationaryDevice;
+			}
+			item.version = 6;
+		}
+		if (item.version < 6.1) {
+			// We no longer ship level 1 as its content is not defined well, the tweaks allow the user
+			// to relax the level conditions specifically to each page
+			for (domain in item.domains) {
+				let level = item.domains[domain];
+				// Select the default level if the default level is not 3 (if level 3 is the default, set
+				// level 2)
+				if (level.level_id == "1") {
+					if ([2, 3, "2", "3"].includes(item.__default__)) {
+						level.level_id = "2";
+					}
+					else {
+						level.level_id = String(item.__default__);
+					}
+				}
+			}
+			item.version = 6.1;
+		}
+		if (item.version < 6.2) {
+			if (item.fpDetectionOn) {
+				item.fpdSettings = {
+					behavior: 3
+				};
+			}
+			else {
+				item.fpdSettings = {
+					behavior: 1
+				};
+			}
+			item.fpDetectionOn = true;
+			item.nbsWhitelist = item.whitelistedHosts ? item.whitelistedHosts : {};
+			delete item.whitelistedHosts;
+			item.nbsSettings = {
+				notifications: 1
+			};
+			item.version = 6.2;
+		}
+		if (item.version < 6.3) {
+			if (level_2.windowname === undefined) { // Firefox
+				for (level in item["custom_levels"]) {
+					let l = item["custom_levels"][level];
+					if (!(l.arrays || l.shared_array)) {
+						delete l.windowname;
+					}
+				}
+			}
+			for (level in item["custom_levels"]) {
+				let l = item["custom_levels"][level];
+				l.webworker = 2;
+			}
+			item.version = 6.3;
+		}
+		if (item.version < 6.4) {
+			if (item.nbsSettings) {
+				item.nbsSettings.blocking = 1;
+			}
+			if (item.fpdSettings) {
+				item.fpdSettings.detection = 0;
+			}
+			item.version = 6.4;
+		}
+		if (item.version < 6.5) {
+			for (level in item["custom_levels"]) {
+				let l = item["custom_levels"][level];
+				if (l.time_precision && l.analytics && l.geolocation) {
+					l.coopschedule = 1;
+					l.net = 1;
+					l.nfc = 1;
+					l.useridle = 1;
+					if (l.htmlcanvaselement || l.audiobuffer || l.enumerateDevices) {
+						l.useridle = 2;
+						if (l.htmlcanvaselement === 2 || l.audiobuffer === 2 || l.enumerateDevices === 3) {
+							l.useridle = 3;
+							l.playback = 2;
+						}
+					}
+				}
+			}
+			item.version = 6.5;
+		}
+		if (item.version < 6.6) {
+			if (item.fpdSettings) {
+				switch (item.fpdSettings.behavior) {
+					case 0:
+						item.fpdSettings.notifications = 0;
+						break;
+					case 1:
+						item.fpdSettings.behavior = 0;
+						item.fpdSettings.notifications = 1;
+						break;
+					case 2:
+						item.fpdSettings.behavior = 1;
+						item.fpdSettings.notifications = 1;
+						break;
+					case 3:
+						item.fpdSettings.behavior = 2;
+						item.fpdSettings.notifications = 1;
+				}
+			}
+			item.version = 6.6;
+		}
+		if (item.version < 6.7) {
+			await browser.storage.sync.remove("whitelistedHosts"); // Renamed in 6.2 but not removed
+			item.version = 6.7;
+		}
+		if (item.version < 6.8) {
+			for (level in item["custom_levels"]) {
+				let l = item["custom_levels"][level];
+				if (l.webworker === 2) {
+					let score = 0;
+					for (group of ["time_precision", "net", "geolocation", "physical_environment", "useridle", "coopschedule", "gamepads", "vr", "analytics", "nfc"]) {
+						if (l[group] !== undefined) {
+							score++;
+						}
+					}
+					for (group of ["htmlcanvaselement", "audiobuffer", "webgl", "hardware"]) {
+						if (l[group] === 1) {
+							score--;
+						}
+						else if (l[group] > 1) {
+							score++;
+						}
+					}
+					for (group of ["enumerateDevices", "plugins"]) {
+						if (l[group] === 1 || l[group] === 2) {
+							score--;
+						}
+						else if (l[group] > 2) {
+							score++;
+						}
+					}
+					if (score > 8) { // L0: 0, L1: 10, L2: 4, L3: 16
+						l.webworker = 3;
+					}
+				}
+			}
+			item.version = 6.8;
+		}
+		if (item.version < 7) {
+			for (level in item["custom_levels"]) {
+				let l = item["custom_levels"][level];
+				if (l.audiobuffer === 1 || l.htmlcanvaselement === 1) {
+					l.wasm = 1;
+				}
+			}
+			item.version = 7;
+		}
+
+
+
+		await browser.storage.sync.set(item);
+		// origin of update.js must be recognized (background script vs. options page)
+		if (typeof fpdLoadConfiguration === "function") {
+			fpdLoadConfiguration();
+		}
+		else {
+			browser.runtime.sendMessage({purpose: "fpd-load-config"});
+		}
+		if (typeof nbsLoadConfiguration === "function") {
+			nbsLoadConfiguration();
+		}
+		else {
+			browser.runtime.sendMessage({purpose: "nbs-load-config"})
+		}
 }
 browser.runtime.onInstalled.addListener(installUpdate);
+// fallback - populate storage with valid data (if onInstalled won't fire)
+browser.storage.sync.get(null).then((item) => {
+	checkAndSaveConfig(item, false); // level might not be loaded by this time
+});
 
-function checkAndSaveConfig(conf) {
-	if (!("version" in conf && typeof(conf.version) === "number")) {
-		conf.version = 2.1;
+async function checkAndSaveConfig(conf, check_default = true) {
+	let checkSettingRange = (module, setting, range, defValue) => {
+		if (!(conf[module][setting] in range)) {
+			conf[module][setting] = defValue;
+		}
 	}
-	if (!("requestShieldOn" in conf) || typeof(conf.requestShieldOn) !== "booloean") {
-		conf.requestShieldOn = true;
+	let checkExistAndType = (name, type, defValue) => {
+		if (!(name in conf && typeof(conf[name]) === type)) {
+			conf[name] = defValue;
+		}
 	}
-	if (!("fpDetectionOn" in conf) || typeof(conf.fpDetectionOn) !== "booloean") {
-		conf.fpDetectionOn = false;
-	}
-	if (!("custom_levels" in conf) || typeof(conf.custom_levels) !== "object") {
-		conf.custom_levels = {};
-	}
+	checkExistAndType("version", "number", 2.1);
+	checkExistAndType("requestShieldOn", "boolean", true);
+	checkExistAndType("fpDetectionOn", "boolean", false);
+	checkExistAndType("custom_levels", "object", {});
 	if (!("__default__" in conf) || typeof(conf.__default__) !== "string" ||
-			(!(conf.__default__ in [0,1,2,3]) && !(conf.__default__ in conf.custom_levels))) {
+			(!(conf.__default__ in levels) && check_default)) {
 		conf.__default__ = "2";
 	}
-	if (!("domains" in conf) || typeof(conf.domains) !== "object") {
-		conf.domains = {};
-	}
-	if (!("whitelistedHosts" in conf) || typeof(conf.whitelistedHosts) !== "object") {
-		conf.whitelistedHosts = {};
-	}
-	browser.storage.sync.set(conf);
-	installUpdate();
-	return "OK";
+	checkExistAndType("domains", "object", {});
+	checkExistAndType("nbsWhitelist", "object", {});
+	checkExistAndType("nbsSettings", "object", {});
+	checkSettingRange("nbsSettings", "blocking", [0,1], 1);
+	checkSettingRange("nbsSettings", "notifications", [0,1], 1);
+	checkExistAndType("fpdWhitelist", "object", {});
+	checkExistAndType("fpdSettings", "object", {});
+	checkSettingRange("fpdSettings", "behavior", [0,1,2,3], 1);
+	checkSettingRange("fpdSettings", "notifications", [0,1], 1);
+	checkSettingRange("fpdSettings", "detection", [0,1], 0);
+	await browser.storage.sync.set(conf);
+	await installUpdate();
 }
