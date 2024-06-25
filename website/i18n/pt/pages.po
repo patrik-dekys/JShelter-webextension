@@ -1,7 +1,7 @@
 #
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2024-06-25 11:10+0000\n"
+"PO-Revision-Date: 2024-06-25 12:54+0000\n"
 "Last-Translator: Ana Isabel Carvalho <ana@manufacturaindependente.org>\n"
 "Language-Team: Portuguese <https://hosted.weblate.org/projects/jshelter/"
 "website/pt/>\n"
@@ -612,6 +612,9 @@ msgid ""
 "[JShelter is not there yet](#what-is-the-current-jshelter-status-is-it-ready-"
 "or-is-it-still-a-work-in-progress)."
 msgstr ""
+"Isto acontece de vez em quando. É algo que queremos elimar mas o [JShelter "
+"ainda não está terminado](#what-is-the-current-jshelter-status-is-it-ready-"
+"or-is-it-still-a-work-in-progress)."
 
 #: ../content/pages/faq.md:block 21 (paragraph)
 msgid ""
