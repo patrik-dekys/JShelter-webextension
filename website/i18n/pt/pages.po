@@ -1,7 +1,7 @@
 #
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2024-07-01 14:38+0000\n"
+"PO-Revision-Date: 2024-07-02 15:09+0000\n"
 "Last-Translator: Ana Isabel Carvalho <ana@manufacturaindependente.org>\n"
 "Language-Team: Portuguese <https://hosted.weblate.org/projects/jshelter/"
 "website/pt/>\n"
@@ -817,14 +817,20 @@ msgid ""
 "way that breaks a page. In that case, you might want to tweak your "
 "protection level."
 msgstr ""
+"Por vezes vais querer afinar o EJS. Por exemplo, normalmente não precisas do "
+"áudio embora, por vezes, tenhas de fazer uma chamada online. Outro exemplo, "
+"habitualmente não queres revelar a tua localização mas precisas de usar uma "
+"página com um mapa para te orientares. Ocasionalmente, o EJS pode modificar "
+"uma API de uma forma que a página fica estragada. Nesse caso, podes precisar "
+"de afinar o nível de proteção."
 
 #: ../content/pages/faq.md:block 47 (ordered list)
 msgid "Click the `Detail tweaks of JS Shield for this site` button."
-msgstr ""
+msgstr "Carrega no botão `Afinações pormenorizadas do Escudo JS neste site`."
 
 #: ../content/pages/faq.md:block 48 (paragraph)
 msgid "![Go to tweaking JSS mode](/images/faq/jss_tweak_start.png)"
-msgstr ""
+msgstr "![Vai a afinações ao modo do EJS](/images/faq/jss_tweak_start.png)"
 
 #: ../content/pages/faq.md:block 49 (paragraph)
 msgid ""
@@ -833,26 +839,32 @@ msgid ""
 "to tweak the settings of one of the groups with the most calls. See the "
 "highlighted column:"
 msgstr ""
+"A secção do EJS vai expandir. Os grupos de proteção aplicados estão "
+"ordenados pelo número de chamadas à API em cada grupo. Tipicamente, vais "
+"querer afinar as definições de um dos grupos com mais chamadas. Vê a coluna "
+"destacada:"
 
 #: ../content/pages/faq.md:block 50 (paragraph)
 msgid "![Tweaking JSS mode](/images/faq/jss_tweak_sorting.png)"
-msgstr ""
+msgstr "![Afinar o modo EJS](/images/faq/jss_tweak_sorting.png)"
 
 #: ../content/pages/faq.md:block 51 (ordered list)
 msgid "Before you tweak any wrapping group, see the description."
-msgstr ""
+msgstr "Antes de afinares qualquer um dos grupos de embrulho, vê a descrição."
 
 #: ../content/pages/faq.md:block 51 (ordered list)
 msgid "Tweak the protection according to your needs."
-msgstr ""
+msgstr "Afinar a proteção de acordo com as tuas necessidades."
 
 #: ../content/pages/faq.md:block 52 (paragraph)
 msgid "![Tweaking JSS mode](/images/faq/jss_tweaking.png)"
-msgstr ""
+msgstr "![Afinar o modo EJS](/images/faq/jss_tweaking.png)"
 
 #: ../content/pages/faq.md:block 53 (header)
 msgid "How can I fix videos if they fail to play or retrieve data in time?"
 msgstr ""
+"Como posso consertar vídeos se falharem a reproduzir ou a recuperar dados a "
+"tempo?"
 
 #: ../content/pages/faq.md:block 54 (paragraph)
 msgid ""
@@ -866,6 +878,16 @@ msgid ""
 "replace Workers with synchronous code. However, so far, we offer only "
 "policies that either disable Workers or make them inoperable."
 msgstr ""
+"O JShelter re-implementa mais de 100 APIs JavaScript. Contudo, as páginas "
+"podem usar vários métodos para aceder à mesma API. Infelizmente, os "
+"navegadores não permitem remendar todas as possibilidades, de forma "
+"consistente, numa única chamada. Os Web Workers são uma das possibilidades "
+"para aceder às APIs (ver outras [ameaças](#what-are-web-workers-and-what-are-"
+"the-threats-that-i-face)). O nosso objetivo final é remendar APIs de forma "
+"consistente. No entanto, remendar Web Workers é complicado e ainda não "
+"encontramos forma de remendar Workers de forma contínua. O nosso objetivo "
+"final é substituir os Workers com código síncrono. Porém, até agora, só "
+"oferecemos medidas que desativam os Workers ou que os tornam inoperacionais."
 
 #: ../content/pages/faq.md:block 55 (paragraph)
 msgid ""
@@ -876,6 +898,13 @@ msgid ""
 "benign purposes. The page also cannot detect breakage to limit the "
 "fingerprintability of the browsers."
 msgstr ""
+"Estamos a [trabalhar](https://pagure.io/JShelter/webextension/issue/43) em "
+"[melhoramentos](https://pagure.io/JShelter/webextension/issue/80). "
+"Atualmente, remendamos Web Workers no nível `Recomendado`(política "
+"de`Eliminação`). Todavia, este método interfere no bom funcionamento dos Web "
+"Workers e eles deixam de poder ser usados para fins benignos. A página "
+"também deixa de poder detetar estragos para limitar a identificação da "
+"impressão digital dos navegadores."
 
 #: ../content/pages/faq.md:block 56 (paragraph)
 msgid ""
@@ -888,6 +917,15 @@ msgid ""
 "you can make the page work at the cost of increased fingerprintability. Use "
 "FPD to evaluate that threat."
 msgstr ""
+"Utilizadores do JShelter indicaram que os servidores de streaming de vídeo "
+"são frequentamente afetados. Encontramos páginas que detetam se o navegador "
+"tem suporte de Web Workers e fornecem polyfills quando detetam que não há "
+"suporte. A opção de `Apagar` Web Workers é ideal para estes servidores. A "
+"página pode facilmente detetar a falta de suporte dos Web Workers. Imagina "
+"que a página oferece alternativas como os polyfills. As alternativas não tem "
+"a mesma capacidade dos Web Workers, neste caso podes fazer com que a página "
+"funcione em troca de uma maior facilidade na deteção da tua impressão "
+"digital. Usa o DID para avaliar esta ameaça."
 
 #: ../content/pages/faq.md:block 57 (paragraph)
 msgid ""
@@ -899,10 +937,17 @@ msgid ""
 "Videos and other functionality requiring Web Workers should work. To change "
 "the policy, follow these steps:"
 msgstr ""
+"Se confias que o operador do servidor e os seus associados não farão mau uso "
+"dos Web Workers para aceder as APIs originais e [outras fontes](#what-are-"
+"web-workers-and-what-are-the-threats-that-i-face), ou se não te imporares, "
+"muda a opção dos `Web Workers` de `Apagar`para `Baixo`(em Chrome) ou "
+"desactiva-a completamente ([em Firefox](https://pagure.io/JShelter/"
+"webextension/issue/80)). Vídeos e outras funcionalidades que requerem Web "
+"Workers deverão funcionar. Para mudar a opção segue estes passos:"
 
 #: ../content/pages/faq.md:block 58 (ordered list)
 msgid "Navigate to a page with a video you want to watch."
-msgstr ""
+msgstr "Navega até à página com o vídeo que queres ver."
 
 #: ../content/pages/faq.md:block 58 (ordered list)
 msgid ""
@@ -911,46 +956,59 @@ msgid ""
 "see-a-jshelter-badge-icon-next-to-my-navigation-bar-i-want-to-interact-with-"
 "the-extension-easily-and-avoid-going-through-settings))."
 msgstr ""
+"Carrega no ícone do JShelter (normalmente está na barra de ferramentas, "
+"junto à barra de navegação; se não conseguires localizar o ícones vê [esta "
+"pergunta](#can-i-see-a-jshelter-badge-icon-next-to-my-navigation-bar-i-want-"
+"to-interact-with-the-extension-easily-and-avoid-going-through-settings))."
 
 #: ../content/pages/faq.md:block 58 (ordered list)
 msgid "Click on the `Modify` button."
-msgstr ""
+msgstr "Carrega no botão de `Modificar`."
 
 #: ../content/pages/faq.md:block 58 (ordered list)
 msgid "Click on the `Detail tweaks of JS shield for this site` button."
-msgstr ""
+msgstr "Carregar no botão `Afinações pormenorizadas do Escudo JS neste site`."
 
 #: ../content/pages/faq.md:block 58 (ordered list)
 msgid ""
 "Click and drag the `WebWorker` slider to the left until `Remove` is replaced "
 "by the `Low` value (Chromium-based browser) or `Unprotected` (Firefox)."
 msgstr ""
+"Carrega e arrasta o slider dos `Web Workers` para a esquerda até veres que o "
+"valor `Apagar` é substituído por `Baixo` (em browsers baseados no Chromium) "
+"ou `Desprotegido`(Firefox)."
 
 #: ../content/pages/faq.md:block 58 (ordered list)
 msgid "Click on the `Refresh page` button at the top."
-msgstr ""
+msgstr "Carregar no botão `Atualizar página`, no topo."
 
 #: ../content/pages/faq.md:block 58 (ordered list)
 msgid "Watch the video."
-msgstr ""
+msgstr "Vê o vídeo."
 
 #: ../content/pages/faq.md:block 59 (header)
 msgid ""
 "I want to use a website that uses Web Workers, but it is broken. How can I "
 "fix the site?"
 msgstr ""
+"Quero usar um website que usa Web Workers mas que não está a funcionar. Como "
+"posso corrigir o problema?"
 
 #: ../content/pages/faq.md:block 60 (paragraph)
 msgid ""
 "First, see the explanation of [Web Workers](#what-are-web-workers-and-what-"
 "are-the-threats-that-i-face)."
 msgstr ""
+"Primeiro, vê a explicação sobre [Web Workers](#what-are-web-workers-and-what-"
+"are-the-threats-that-i-face)."
 
 #: ../content/pages/faq.md:block 61 (paragraph)
 msgid ""
 "See the [answer to the video question](#how-can-i-fix-videos-if-they-fail-to-"
 "play-or-retrieve-data-in-time)."
 msgstr ""
+"Lê a [resposta à pergunta sobre vídeo](#how-can-i-fix-videos-if-they-fail-to-"
+"play-or-retrieve-data-in-time)."
 
 #: ../content/pages/faq.md:block 62 (paragraph)
 msgid ""
@@ -959,16 +1017,22 @@ msgid ""
 "tracker](https://pagure.io/JShelter/webextension/issues) or send us [e-mail]"
 "(mailto:jshelter@gnu.org)."
 msgstr ""
+"Se encontrares um website que precisa de ter a proteção contra Web Workers "
+"em nível `Restrito`e não funciona com `Apagar`ou vice-versa, avisa-nos disso "
+"através do [issue tracker](https://pagure.io/JShelter/webextension/issues) "
+"ou por [e-mail](mailto:jshelter@gnu.org)."
 
 #: ../content/pages/faq.md:block 63 (header)
 msgid "User interface issues"
-msgstr ""
+msgstr "Problemas do interface de utilizador"
 
 #: ../content/pages/faq.md:block 64 (header)
 msgid ""
 "Can I see a JShelter (badge) icon next to my navigation bar? I want to "
 "interact with the extension easily and avoid going through settings."
 msgstr ""
+"Consigo ver um ícone do JShelter perto da minha barra de navegação? Quero "
+"interagir com a extensão e evitar editar as definições."
 
 #: ../content/pages/faq.md:block 65 (paragraph)
 msgid ""
@@ -976,20 +1040,28 @@ msgid ""
 "However, browsers tend to hide the icon. If you cannot see a JShelter icon "
 "to the right of the bar where you enter URLs. Try to:"
 msgstr ""
+"O JShelter tem um ícone na barra de ferramentas que te permite abrir uma "
+"janela popup. Contudo os browsers tem tendência a esconder o ícone. Se não "
+"conseguires ver o ícone do JShelter à direita da barra onde escrever URLs "
+"experimenta:"
 
 #: ../content/pages/faq.md:block 66 (ordered list)
 msgid "Click on the extension icon (typically looks like a puzzle tile)."
 msgstr ""
+"Carregar no ícone das extensões (normalmente é um desenho de uma peça de "
+"puzzle)."
 
 #: ../content/pages/faq.md:block 66 (ordered list)
 msgid "Pin JShelter to the toolbar."
-msgstr ""
+msgstr "Afixa o JShelter na barra de ferramentas."
 
 #: ../content/pages/faq.md:block 67 (paragraph)
 msgid ""
 "The figure below shows how to accomplish these two steps in Firefox and a "
 "Chromium-based browser."
 msgstr ""
+"A imagem abaixo mostra como executar estes dois passos em Firefox e browsers "
+"baseados no Chromium."
 
 #: ../content/pages/faq.md:block 68 (paragraph)
 msgid ""
@@ -997,38 +1069,48 @@ msgid ""
 "png) ![Pin JShelter to a Chromium-based browser toolbar]({attach}/images/faq/"
 "chromium_pintoolbar.png)"
 msgstr ""
+"![Afixa o JShelter na barra de ferramentas do Firefox]({attach}/images/faq/"
+"firefox_pintoolbar.png) ![Afixa o JShelter na barra de ferramentas em "
+"browsers baseado no Chromium]({attach}/images/faq/chromium_pintoolbar.png)"
 
 #: ../content/pages/faq.md:block 69 (header)
 msgid ""
 "A site opened a popup window, I want to tweak settings for that window, but "
 "I do not see a badge JShelter icon there. How can I tweak JShelter settings?"
 msgstr ""
+"O site abrir uma janela popup. Quero mudar as definições para essa janela "
+"mas não vejo o ícone do JShelter lá. Como como afinar as definições do "
+"JShelter nesta situação?"
 
 #: ../content/pages/faq.md:block 70 (paragraph)
 msgid "If you are using Firefox:"
-msgstr ""
+msgstr "Se estiveres a usar Firefox:"
 
 #: ../content/pages/faq.md:block 71 (ordered list)
 msgid "Open `about:config`, click to `Accept the Risk and Continue`,"
 msgstr ""
+"Abre a página `about:config`, carrega na opção `Aceitar o Risco e Continuar`,"
 
 #: ../content/pages/faq.md:block 71 (ordered list)
 msgid "set `browser.link.open_newwindow` to `3`,"
-msgstr ""
+msgstr "altera a opção `browser.link.open_newwindow` para `3`,"
 
 #: ../content/pages/faq.md:block 71 (ordered list)
 msgid "set `browser.link.open_newwindow.restriction` to `0`."
-msgstr ""
+msgstr "altera a opção `browser.link.open_newwindow.restriction` para `0`."
 
 #: ../content/pages/faq.md:block 72 (paragraph)
 msgid ""
 "This will force all popup windows to open in a new tab, meaning the JShelter "
 "settings could be adjusted easily everywhere."
 msgstr ""
+"Estas definições vão obrigar as janelas popup a abrir como tabs novas e, "
+"assim, torna-se mais simples configurar as definições do JShelter em "
+"qualquer páginas."
 
 #: ../content/pages/faq.md:block 73 (header)
 msgid "Why do I see so many notifications from JShelter?"
-msgstr ""
+msgstr "Porque é que vejo tantas notificações do JShelter?"
 
 #: ../content/pages/faq.md:block 74 (paragraph)
 msgid ""
@@ -1037,22 +1119,31 @@ msgid ""
 "JShelter behavior and its possible changes to the page's ability to make "
 "network requests that often break the page's behavior."
 msgstr ""
+"De forma geral, devias ver apenas algumas notificações do JShelter. Por "
+"omissão, as definições estão configuradas para dar ao utilizador informação "
+"vital sobre o comportamento do JShelter e as suas alterações à capacidade da "
+"página para efetuar pedidos de rede que frequentemente estragam o "
+"funcionamento da página."
 
 #: ../content/pages/faq.md:block 75 (paragraph)
 msgid ""
 "We suggest installing a tracker blocker like uBlock Origin. The blocker will "
 "eliminate the most common security and privacy threats."
 msgstr ""
+"Sugerimos instalar um bloqueador de anúncios como o uBlock Origin. O "
+"bloqueador vai conter as ameças mais comuns à segurança e privacidade."
 
 #: ../content/pages/faq.md:block 76 (paragraph)
 msgid ""
 "Also, see [the question on NBS notifications](#i-am-seeing-too-many-nbs-"
 "notifications)."
 msgstr ""
+"Vê também [a pergunta sobre notificações da BPR](#i-am-seeing-too-many-nbs-"
+"notifications)."
 
 #: ../content/pages/faq.md:block 77 (header)
 msgid "I am seeing too many NBS notifications"
-msgstr ""
+msgstr "Estou a ver demasiadas notificações da BPR"
 
 #: ../content/pages/faq.md:block 78 (paragraph)
 msgid ""
@@ -1063,6 +1154,13 @@ msgid ""
 "DNS-blocking resolver returns `127.0.0.1` and `::1`. Please reconfigure the "
 "resolver to return `0.0.0.0` or `::`."
 msgstr ""
+"A BPR protege de ataques que acontecem muito raramente. O utilizadores do "
+"JShelter queixam-se frequentemente de ver demasiadas notificações quando "
+"usam formas de bloqueio baseadas no DNS. Os mecanismo de utrapassar o "
+"bloqueio via DNS pre-definem um endereço de IP falso, normalmente `0.0.0.0` "
+"ou `127.0.0.1` (IPv4) e `::` ou `::1` (IPv6). Se o teu mecanismo de "
+"utrapassar o bloqueio via DNS devolve `127.0.0.1` e `::1` por favor "
+"configura-o para devolver `0.0.0.0` ou `::`."
 
 #: ../content/pages/faq.md:block 79 (ordered list)
 msgid ""
@@ -1073,6 +1171,13 @@ msgid ""
 "machine. Note that Linux hosts try to establish a connection to a localhost "
 "port on all these addresses."
 msgstr ""
+"Dependendo do teu sistema operativo vais usar poucos recursos. Por exemplo, "
+"as máquinas que correm Windows não criam um stream PCT quando um website se "
+"liga a `0.0.0.0` ou `::`, pelo contrário criam um stream PCT quando um "
+"website se liga a quando se ligam a `127.0.0.1` e `::1`. Assim uma página "
+"web remota pode aceder a um wervidor web se estiver a correr localmente na "
+"máquina. Nota que a maioria dos servidores Linux tentam estabelecer uma "
+"ligação à porta do localhost em todos estes endereços."
 
 #: ../content/pages/faq.md:block 79 (ordered list)
 msgid ""
@@ -1081,46 +1186,61 @@ msgid ""
 "no way to differentiate between such DNS blocker and an attack like the one "
 "in the [blog](/localportscanning/)."
 msgstr ""
+"Se o teu mecanismo de filtragem de DNS devolve `0.0.0.0` ou `::`, vai passar "
+"ao JShelter um relatório de intenções. Se devolver `127.0.0.1` ou `::1`, o "
+"JShelter não tem forma de diferenciar o bloqueio de DNS e um ataque como o "
+"que está detalhado no [blog](/localportscanning/)."
 
 #: ../content/pages/faq.md:block 80 (header)
 msgid "Browser fingerprinting"
-msgstr ""
+msgstr "Detetor de impressões digitais no browser"
 
 #: ../content/pages/faq.md:block 81 (header)
 msgid "What is the little lies approach to protect from fingerprinters?"
 msgstr ""
+"Qual é a abordagem das pequenas mentiras para proteção contra "
+"identificadores de impressões digitais?"
 
 #: ../content/pages/faq.md:block 82 (paragraph)
 msgid "Please see [the blog post](/farbling/)."
-msgstr ""
+msgstr "Por favor consulta [este artigo do blog](/farbling/)."
 
 #: ../content/pages/faq.md:block 83 (header)
 msgid ""
 "What is the difference between the little lies and white lies approach to "
 "protect from fingerprinters and farbling?"
 msgstr ""
+"Qual é a diferença entre as abordagens das pequenas mentiras e mentiras "
+"brancas na proteção contra identificadores de impressões digitais e farbling?"
 
 #: ../content/pages/faq.md:block 84 (paragraph)
 msgid ""
 "None. All refer to the same technique [that is explained in another question]"
 "(#what-is-the-little-lies-approach-to-protect-from-fingerprinters)."
 msgstr ""
+"Nenhuma. Ambas se referem à mesma técnica [que está explicada em detalhe "
+"nesta pergunta](#what-is-the-little-lies-approach-to-protect-from-"
+"fingerprinters)."
 
 #: ../content/pages/faq.md:block 85 (header)
 msgid "What JShelter configuration should I pick?"
-msgstr ""
+msgstr "Que configuração de JShelter devia escolher?"
 
 #: ../content/pages/faq.md:block 86 (paragraph)
 msgid ""
 "First, see our [blog post](/fingerprinting/). Consult also other [blog posts]"
 "(/blog/) and other questions in this FAQ."
 msgstr ""
+"Primeiro, lê [este artigo do blog](/fingerprinting/). Consulta outros ["
+"artigos do blog](/blog/) e outras perguntas nesta secção."
 
 #: ../content/pages/faq.md:block 87 (ordered list)
 msgid ""
 "If you want to have the same fingerprint as many users, We suggest going for "
 "Tor Browser (do not install JShelter in Tor Browser)."
 msgstr ""
+"Se quiseres ter a mesma impressão digital que muitos outros utilizadores "
+"sugerimos usar o browser Tor (não instales o JShelter no Tor)."
 
 #: ../content/pages/faq.md:block 87 (ordered list)
 msgid ""
@@ -1129,24 +1249,32 @@ msgid ""
 "data at the cost of having the same fingerprint on different sites, go for "
 "the `Strict` JShelter level."
 msgstr ""
+"Se quiseres que seja difícil cruzar a tua impressão digital entre sites "
+"diferentes opta pelo nível `Recomendado`, no JShelter. Se quiseres melhor "
+"proteção de dados sacrificando a identificação da impressão digital entre "
+"sites diferentes, opta pelo nível `Restrito`."
 
 #: ../content/pages/faq.md:block 87 (ordered list)
 msgid "Keep NBS active."
-msgstr ""
+msgstr "Mantém a BPR ligada."
 
 #: ../content/pages/faq.md:block 87 (ordered list)
 msgid "If you want to detect and prevent fingerprinting attempts, use FPD."
 msgstr ""
+"Se quiseres detetar e evitar tentativas de identificação da impressão "
+"digital usa DID."
 
 #: ../content/pages/faq.md:block 88 (header)
 msgid ""
 "I have a unique fingerprint? Some properties wrapped by JShelter return "
 "random values."
 msgstr ""
+"Tenho uma impressão digital única? Algumas das propriedades protegidas pelo "
+"JShelter devolvem valores aleatórios."
 
 #: ../content/pages/faq.md:block 89 (paragraph)
 msgid "First, see our [blog post](/fingerprinting/)."
-msgstr ""
+msgstr "Primeiro, consulta o nosso [artigo do blog](/fingerprinting/)."
 
 #: ../content/pages/faq.md:block 90 (paragraph)
 msgid ""
@@ -1156,6 +1284,11 @@ msgid ""
 "properties contain random strings that uniquely identify your browser "
 "session."
 msgstr ""
+"No nível `Recomendado`o JShelter modifica de facto algumas propriedades como "
+"sequências de WebGL (`renderer`, `vendor`) para sequências aleatórias. Mas o "
+"JShelter não modifica identificadores aleatórios de microfones e câmaras. "
+"Todas estas propriedades contêm sequências aleatórias que identificam de "
+"forma única a tua sessão no browser."
 
 #: ../content/pages/faq.md:block 91 (paragraph)
 msgid ""
@@ -1165,12 +1298,20 @@ msgid ""
 "the random strings, use `Strict` protection (but see [other FAQ entries]"
 "(#browser-fingerprinting))."
 msgstr ""
+"O JShelter passa mentiras diferentes em domínios diferentes, assim torna-se "
+"difícil o cruzamento entre domínios. Ainda assim convém lembrar que um único "
+"domínio pode ligar todas as tuas atividades durante uma sessão no browser. "
+"Se não quiseres que o JShelter gere sequências aleatórias usa o nível de "
+"proteção `Restrito`(mas vê [outras perguntas nesta secção](#browser-"
+"fingerprinting))."
 
 #: ../content/pages/faq.md:block 92 (paragraph)
 msgid ""
 "We are [considering](https://pagure.io/JShelter/webextension/issue/68) "
 "adding better control for the little lies approach."
 msgstr ""
+"Estamos a [considerar](https://pagure.io/JShelter/webextension/issue/68) uma "
+"forma de controlar melhor o método das pequenas mentiras."
 
 #: ../content/pages/faq.md:block 93 (paragraph)
 msgid ""
@@ -1182,10 +1323,17 @@ msgid ""
 "fingerprinter might reveal the inconsistencies anyway, we do not actively "
 "work on the issue."
 msgstr ""
+"Também estamos a [considerar](https://pagure.io/JShelter/webextension/issue/"
+"69) substituir as sequências aleatórias da API da Web GL com sequências "
+"reais. Contudo falta-nos esta base de dados. Ao mesmo tempo, preocupa-nos a "
+"introdução de inconsistências se aplicar combinações inválidas de sequências "
+"reais. Como criar uma base de dados de sequências reais tomaria muito tempo "
+"e, mesmo assim, um identificador de impressões digitais poderia reconhecer "
+"inconsistências, decidimos não trabalhar ativamente neste issue."
 
 #: ../content/pages/faq.md:block 94 (header)
 msgid "Is browser fingerprinting a real threat?"
-msgstr ""
+msgstr "A identificação das impressões digitais no browser é uma ameaça real?"
 
 #: ../content/pages/faq.md:block 95 (paragraph)
 msgid ""
@@ -1197,12 +1345,23 @@ msgid ""
 "actively scanning a device for specific characteristics, e.g., installed "
 "fonts or screen resolution, use such an identifier to re-identify a device."
 msgstr ""
+"Mais de 100 empresas de anúncios revelam no [modelo para a transparência e "
+"consentimento adtech](https://www.fit.vutbr.cz/~polcak/tcf/tcf2.html) em que "
+"admitem procurar ativamente detetar caraterísticas dos aparelhos com o "
+"objetivo de os identificar: os aparelhos podem ser identificados com base na "
+"recolha da combinação única das suas caraterísticas. Os distribuidores podem "
+"criar um perfil a partir dos dados recolhidos que permitem a deteção de um "
+"aparelho com base na combinação única das suas caraterísticas, por exemplo, "
+"fontes instaladas e resolução do ecrã, e este perfil é usado para voltar a "
+"reconhecer um aparelho."
 
 #: ../content/pages/faq.md:block 96 (paragraph)
 msgid ""
 "![TCF participants actively scanning devices to create a fingerprint]"
 "(https://www.fit.vutbr.cz/~polcak/tcf/graphs/v2sf2.svg)"
 msgstr ""
+"![Participantes na MTC a fazer identificação atica de aparelhos para criar "
+"impressões digitais](https://www.fit.vutbr.cz/~polcak/tcf/graphs/v2sf2.svg)"
 
 #: ../content/pages/faq.md:block 97 (paragraph)
 msgid ""
@@ -1211,10 +1370,16 @@ msgid ""
 "github.io/FP-Inspector/) or [The Elephant in the Background](https://fpmon."
 "github.io/fingerprinting-monitor/files/FPMON.pdf)."
 msgstr ""
+"Consulta os papers [Browser Fingerprinting: A survey](https://arxiv.org/pdf/"
+"1905.01051.pdf), [Fingerprinting the Fingerprinters](https://uiowa-irl.github"
+".io/FP-Inspector/) ou [The Elephant in the Background](https://fpmon.github."
+"io/fingerprinting-monitor/files/FPMON.pdf)."
 
 #: ../content/pages/faq.md:block 98 (header)
 msgid "Does FPD collect a list of pages/origins that fingerprinted me?"
 msgstr ""
+"O DID recolhe uma lista de páginas/origens que identificaram a minha "
+"impressão digital?"
 
 #: ../content/pages/faq.md:block 99 (paragraph)
 msgid ""
@@ -1222,6 +1387,9 @@ msgid ""
 "detection that is not dependent on previous interactions between the browser "
 "and the site."
 msgstr ""
+"Não, o DID não recolhe qualquer informação. Cada página carregada inicia uma "
+"nova deteção que não está dependente de interações anteriores entre o "
+"browser e o site."
 
 #: ../content/pages/faq.md:block 100 (header)
 msgid ""
@@ -1230,9 +1398,9 @@ msgid ""
 "JSS level or applying the blocking of HTTP requests initiated by the domain?"
 msgstr ""
 "Quando o DID deteta que uma origem me está a tentar identificar a minha "
-"pegada, isso significa que vai ativar uma proteção mais forte, por exemplo "
-"mudar o EJS para o nível `Restrito` ou aplicar o bloqueio de pedidos HTTP "
-"iniciados pelo domínio?"
+"impressão difital, isso significa que vai ativar uma proteção mais forte, "
+"por exemplo mudar o EJS para o nível `Restrito` ou aplicar o bloqueio de "
+"pedidos HTTP iniciados pelo domínio?"
 
 #: ../content/pages/faq.md:block 101 (paragraph)
 msgid "No."
@@ -1245,9 +1413,9 @@ msgid ""
 "recommend using `Strict` level as an anti-fingerprinting mechanism."
 msgstr ""
 "Em primeiro, o nível `Restrito` do EJS não corresponde a uma proteção mais "
-"forte da pegada digital. Na verdade, o que faz é tornar a pegada existente "
-"estável. Não recomendamos usar o nível `Restrito` como proteção anti-pegada "
-"digital."
+"forte da impressão digital. Na verdade, o que faz é tornar a impressão "
+"digital existente estável. Não recomendamos usar o nível `Restrito` como "
+"proteção anti-impressão digital."
 
 #: ../content/pages/faq.md:block 103 (paragraph)
 msgid ""
@@ -1255,15 +1423,16 @@ msgid ""
 "fingerprints you, it does not mean that all pages are going to fingerprint "
 "you."
 msgstr ""
-"Em segundo, a pegada digital é bastante comum em páginas de login. Se uma "
-"página guarda a tua pegada isso não significa que todas vão fazer o mesmo."
+"Em segundo, a impressão digital é bastante comum em páginas de login. Se uma "
+"página guarda a tua impressão isso não significa que todas irão fazer o "
+"mesmo."
 
 #: ../content/pages/faq.md:block 104 (paragraph)
 msgid ""
 "Thirdly, the fingerprinting script may be loaded into the page irregularly. "
 "We want to prevent blocking the site when no fingerprinting is detected."
 msgstr ""
-"Em terceiro, o script de recolha da pegada digital pode ser carregado na "
+"Em terceiro, o script de deteção da impressáo digital pode ser carregado na "
 "página de forma irregular. Queremos evitar o bloqueio de um site quando não "
 "é detetada esta recolha."
 
@@ -1272,7 +1441,7 @@ msgid ""
 "If you want to switch to a different level for the website, you can do so "
 "manually. We do not recommend such action."
 msgstr ""
-"Se quiseres mudar para um nível diferente num website podes fazê-lo "
+"Se quiseres mudar para um nível diferente, num website, podes fazê-lo "
 "manualmente. Contudo, não recomendamos esta prática."
 
 #: ../content/pages/faq.md:block 106 (header)
@@ -1280,8 +1449,8 @@ msgid ""
 "My bank (or another trusted site) fingerprinted me during a login attempt. "
 "Should I worry?"
 msgstr ""
-"O meu banco (ou outro site de confiança) está a recolher a minha pegada "
-"digital durante uma tentativa de login. Deveria ficar preocupado?"
+"O meu banco (ou outro site de confiança) está a recolher a minha impressão "
+"digital durante uma tentativa de login. Deveria estar preocupado?"
 
 #: ../content/pages/faq.md:block 107 (paragraph)
 msgid ""
@@ -1291,11 +1460,11 @@ msgid ""
 "you do not turn off JavaScript Shield and its anti-fingerprinting "
 "protections."
 msgstr ""
-"A recolha da pegada digital no browser faz parte da autenticação multi-fator "
-"(MFA ou 2FA). O fornecedor tenta proteger a tua conta. Não deves ficar "
+"A recolha da impressão digital no browser faz parte da autenticação multi-"
+"fator (MFA ou 2FA). O fornecedor tenta proteger a tua conta. Não deves ficar "
 "preocupada, no entanto podes ser forçada a desligar o DID nesse site. "
 "Contudo, sugerimos que não desligues o Escudo Javascript e as suas proteções "
-"anti-recolha de pegada digital."
+"contra a deteção da impressão digital."
 
 #: ../content/pages/faq.md:block 108 (paragraph)
 msgid ""
@@ -1314,14 +1483,14 @@ msgstr ""
 "europa.eu/justice/article-29/documentation/opinion-recommendation/files/2014/"
 "wp224_en.pdf) (use case 7.5) que a garantia de segurança do utilizador pode "
 "ser vista como absolutamente necessária para fornecer um serviço online. "
-"Assim, parece provável que a recolha das pegadas digitais no browser, por "
+"Assim, parece provável que a recolha das impressões digitais no browser, por "
 "motivos de segurança, seja considerada uma exceção da privacidade e por isso "
 "não seja necessário o consentimento do utilizador. De acordo com as "
-"circunstâncias, a pegada digital pode ser um dado pessoal. O RGPD também se "
-"pode aplicar. O RGPD enumera a segurança como um possível interesse legítimo "
-"de um responsável pelo tratamento de dados, ver recital 49. No entanto, "
-"saber se toda a recolha de pegadas digitais é pertinente é uma questão em "
-"aberto."
+"circunstâncias, a impressão digital pode ser considerada um dado pessoal. O "
+"RGPD também se pode aplicar aqui. O RGPD enumera a segurança como um "
+"possível interesse legítimo de um responsável pelo tratamento de dados, ver "
+"recital 49. No entanto, saber se toda a deteção de impressões digitais é "
+"pertinente é uma questão em aberto."
 
 #: ../content/pages/faq.md:block 109 (paragraph)
 msgid ""
@@ -1334,12 +1503,12 @@ msgid ""
 msgstr ""
 "Compreendemos que nem todas as nossas utlizadoras queiram fornecer "
 "informação sobre os seus aparelhos. Por conseguinte sugeriumos ter o Escudo "
-"Javascript ativo em sites com recolha de pegada digital. É uma decisão tua "
-"se queres fornecer o mínimo de informação necessária (nível `Restrito`), se "
-"queres ter uma pegada digital diferente em cada visita (nível `Recomendado`, "
-"não esqueças que estás a fornecer os teus dados de login e por isso as tuas "
-"ações são passíveis de identificação), ou se queres criar o teu próprio "
-"nível."
+"Javascript ativo em sites com deteção de impressão digital. Fica ao teu "
+"critério se queres fornecer o mínimo de informação necessária (nível "
+"`Restrito`), se queres ter uma impressão digital diferente em cada visita ("
+"nível `Recomendado`, não esqueças que estás a fornecer os teus dados de "
+"login e por isso as tuas ações são passíveis de identificação), ou se queres "
+"criar o teu próprio nível."
 
 #: ../content/pages/faq.md:block 110 (header)
 msgid "Do you protect against font enumeration fingerprinting?"
