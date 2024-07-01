@@ -1,7 +1,7 @@
 #
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2024-07-01 14:25+0000\n"
+"PO-Revision-Date: 2024-07-01 14:28+0000\n"
 "Last-Translator: Ana Isabel Carvalho <ana@manufacturaindependente.org>\n"
 "Language-Team: Portuguese <https://hosted.weblate.org/projects/jshelter/"
 "website/pt/>\n"
@@ -761,11 +761,11 @@ msgstr ""
 
 #: ../content/pages/faq.md:block 39 (paragraph)
 msgid "![Turn JSS off](/images/faq/jss_off.png)"
-msgstr ""
+msgstr "![Desligar o EJS](/images/faq/jss_off.png)"
 
 #: ../content/pages/faq.md:block 41 (paragraph)
 msgid "Advanced users can change JSS level:"
-msgstr ""
+msgstr "Utilizadores experientes podem mudar o nível do EJS:"
 
 #: ../content/pages/faq.md:block 42 (ordered list)
 msgid ""
@@ -773,6 +773,9 @@ msgid ""
 "does not try to fingerprint you, you might want to disable all "
 "fingerprinting protection."
 msgstr ""
+"Falsificar resultados da chamada da API ocupa alguns recursos. Se vires que "
+"a página não está a tentar recolher a tua impressão digital, podes querer "
+"desativar toda a proteção contra esta recolha."
 
 #: ../content/pages/faq.md:block 42 (ordered list)
 msgid "Click the `Modify` button next to the JavaScript Shield label."
