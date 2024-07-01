@@ -1,7 +1,7 @@
 #
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2024-07-01 14:28+0000\n"
+"PO-Revision-Date: 2024-07-01 14:38+0000\n"
 "Last-Translator: Ana Isabel Carvalho <ana@manufacturaindependente.org>\n"
 "Language-Team: Portuguese <https://hosted.weblate.org/projects/jshelter/"
 "website/pt/>\n"
@@ -779,7 +779,7 @@ msgstr ""
 
 #: ../content/pages/faq.md:block 42 (ordered list)
 msgid "Click the `Modify` button next to the JavaScript Shield label."
-msgstr ""
+msgstr "Carrega no botão `Modificar`, próximo do texto Escudo JavaScript."
 
 #: ../content/pages/faq.md:block 42 (ordered list)
 msgid ""
@@ -787,19 +787,26 @@ msgid ""
 "related [wrappers](#what-is-a-wrapper), but all fingerprinting protection "
 "will be disabled."
 msgstr ""
+"Seleciona `Desligar o nível de proteção de recolha de impressões digitais`. "
+"Isto vai manter ativos os [embrulhos](#what-is-a-wrapper) relacionados com "
+"segurança, mas toda a proteção de recolha de impressões digitais estará "
+"desativada."
 
 #: ../content/pages/faq.md:block 43 (paragraph)
 msgid "![Turn JSS fingerprinting protection off](/images/faq/jss_low.png)"
 msgstr ""
+"![Desligar proteção de recolha de impressões digitais do EJS](/images/faq/"
+"jss_low.png)"
 
 #: ../content/pages/faq.md:block 44 (paragraph)
 msgid ""
 "You can create your own JSS protection levels on the `Global settings` page."
 msgstr ""
+"Podes criar níveis de proteção EJS teus na página de `Definições gerais`."
 
 #: ../content/pages/faq.md:block 45 (header)
 msgid "Tweak JSS for this domain"
-msgstr ""
+msgstr "Afinar o EJS para este domínio"
 
 #: ../content/pages/faq.md:block 46 (paragraph)
 msgid ""
