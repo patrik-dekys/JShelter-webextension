@@ -1,7 +1,7 @@
 #
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2024-07-02 15:09+0000\n"
+"PO-Revision-Date: 2024-07-03 16:09+0000\n"
 "Last-Translator: Ana Isabel Carvalho <ana@manufacturaindependente.org>\n"
 "Language-Team: Portuguese <https://hosted.weblate.org/projects/jshelter/"
 "website/pt/>\n"
@@ -1513,6 +1513,8 @@ msgstr ""
 #: ../content/pages/faq.md:block 110 (header)
 msgid "Do you protect against font enumeration fingerprinting?"
 msgstr ""
+"O JShelter protege contra a deteção de impressão digital a partir da análise "
+"das fontes instaladas?"
 
 #: ../content/pages/faq.md:block 111 (paragraph)
 msgid ""
@@ -1520,6 +1522,10 @@ msgid ""
 "If you are concerned about font enumeration, you can track the relevant "
 "JShelter [issue](https://pagure.io/JShelter/webextension/issue/60)."
 msgstr ""
+"Não. Neste momento não temos um método fiável para falsificar as fontes "
+"instaladas. Se estás preocupada com a análise das fontes instaladas podes [o "
+"issue](https://pagure.io/JShelter/webextension/issue/60) do JShelter sobre "
+"este tema."
 
 #: ../content/pages/faq.md:block 112 (paragraph)
 msgid ""
@@ -1529,20 +1535,30 @@ msgid ""
 "resistfingerprinting-should-i-continue-should-i-turn-firefox-fingerprinting-"
 "protection-on)."
 msgstr ""
+"Se estás a usar Firefox e queres ter as tuas fontes ocultas de forma "
+"consistente, liga a opção resistFingerprinting. No entanto considera a ["
+"interação entre o JShelter e a opção resistFingerprinting](#i-am-using-"
+"firefox-fingerprinting-protection-resistfingerprinting-should-i-continue-"
+"should-i-turn-firefox-fingerprinting-protection-on)."
 
 #: ../content/pages/faq.md:block 113 (header)
 msgid "Does JShelter completely prevent browser fingerprinting?"
 msgstr ""
+"O JShelter protege integralmente a deteção de impressão digital no browser?"
 
 #: ../content/pages/faq.md:block 114 (paragraph)
 msgid ""
 "No. See the [threat model](/threatmodel/). As explained there, JShelter "
 "applies reasonable precautions but:"
 msgstr ""
+"Não. Vê o [modelo de ameça](/threatmodel/). Tal como lá está explicado, o "
+"JShelter cria proteções suficientes mas:"
 
 #: ../content/pages/faq.md:block 115 (ordered list)
 msgid "There is no clear boundary between fingerprinting and benign behavior."
 msgstr ""
+"Não existe um limite definido entre a deteção da impressão digital e as "
+"intenções benignas."
 
 #: ../content/pages/faq.md:block 115 (ordered list)
 msgid ""
@@ -1550,30 +1566,41 @@ msgid ""
 "undetectable and reasonable countermeasures, expect that a focused and "
 "motivated attacker will be able to detect JShelter users."
 msgstr ""
+"Um detetor de impressões digitais pode usar ataques direcionados. Enquanto "
+"nós tentamos usar contra-medidas suficientes e indetetáveis é de esperar que "
+"um atacante, focado e motivado, será capaz de detetar utilizadores do "
+"JShelter."
 
 #: ../content/pages/faq.md:block 115 (ordered list)
 msgid ""
 "We expect that users will run FPD and JSS in parallel. As both protect from "
 "fingerprinting differently, they complement each other."
 msgstr ""
+"Esperamos que os utlizadores usem o DID e o EJS em paralelo. Como ambos "
+"protegem contra a deteção da impressão digital de forma diferente, "
+"complementam-se."
 
 #: ../content/pages/faq.md:block 116 (paragraph)
 msgid ""
 "Also, read [the other questions in the browser fingerprinting section]"
 "(#browser-fingerprinting)."
 msgstr ""
+"Lê também [as outras perguntas na secção sobre deteção de impressão digital "
+"no browser](#browser-fingerprinting)."
 
 #: ../content/pages/faq.md:block 117 (header)
 msgid "Other protections by JShelter"
-msgstr ""
+msgstr "Outras proteções do JShelter"
 
 #: ../content/pages/faq.md:block 118 (header)
 msgid "What are Web Workers, and what are the threats that I face?"
-msgstr ""
+msgstr "O que são Web Workers, e quais são as ameaças que colocam?"
 
 #: ../content/pages/faq.md:block 119 (paragraph)
 msgid "In essence, Web Workers are a threat to JShelter users for two reasons:"
 msgstr ""
+"De forma resumida, os Web Workers são uma ameaça para os utilizadores do "
+"JShelter por dois motivos:"
 
 #: ../content/pages/faq.md:block 120 (ordered list)
 msgid ""
@@ -1582,12 +1609,18 @@ msgid ""
 "not apply WebWorker protection, you risk that Web Workers can remove other "
 "protections."
 msgstr ""
+"Permitem o acesso a algumas das APIs modificadas. Não há uma forma simples "
+"que o JShelter possa usar para aplicar modificações aos Web Workers. Por "
+"isso, se não usares proteção contra Web Workers arriscas a que os Web "
+"Workers possam anular outras proteções."
 
 #: ../content/pages/faq.md:block 120 (ordered list)
 msgid ""
 "They increase the capabilities of attackers. For example, malicious actors "
 "can install long-lived proxies to the browser."
 msgstr ""
+"Aumentam as capacidades dos atacantes. Por exemplo, agentes maliciosos podem "
+"instalar proxies de longa duração no browser."
 
 #: ../content/pages/faq.md:block 121 (paragraph)
 msgid ""
@@ -1601,10 +1634,19 @@ msgid ""
 "and other [works](http://www.diva-portal.se/smash/get/diva2:1218197/"
 "FULLTEXT01.pdf)."
 msgstr ""
+"Para mais detalhes, consulta a [documentação dos Web "
+"Workers](https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API/"
+"Using_web_workers), a [explicação sobre o uso dos Web Workers como Man-In-"
+"The-Middle proxy](https://betterprogramming.pub/man-in-the-middle-attacks-"
+"via-javascript-service-workers-52647ac929a2), papers como [Assessing the "
+"threat of web worker distributed attacks](https://www.researchgate.net/"
+"publication/313953354_Assessing_the_threat_of_web_worker_distributed_attacks)"
+", e outras [publicações](http://www.diva-portal.se/smash/get/diva2:1218197/"
+"FULLTEXT01.pdf)."
 
 #: ../content/pages/faq.md:block 122 (header)
 msgid "What is Network Boundary Shield (NBS)?"
-msgstr ""
+msgstr "O que é a Barreira de Proteção de Rede (BPR)?"
 
 #: ../content/pages/faq.md:block 123 (paragraph)
 msgid ""
@@ -1615,12 +1657,19 @@ msgid ""
 "[dedicated page](/nbs/) and our [blog post](/localportscanning/) for more "
 "information."
 msgstr ""
+"O teu browser pode receber instruções do criador da página visitada (ou de "
+"agentes maliciosos que conseguiram acrescentar o seu código à página) para "
+"agir como um intermediário que cria ligações a outros aparelhos na rede. A "
+"BPR deteta e evita este tipo de ataques. Para mais informação há uma [página "
+"dedicada](/nbs/) e um [artigo no blog](/localportscanning/)."
 
 #: ../content/pages/faq.md:block 124 (header)
 msgid ""
 "My device has a lot of sensors. Are these accessible by web pages? Does "
 "JShelter help me?"
 msgstr ""
+"O meu aparelho tem muitos sensores. Eles estão acessíveis para as páginas "
+"web? O JShelter protege-me?"
 
 #: ../content/pages/faq.md:block 125 (paragraph)
 msgid ""
@@ -1628,10 +1677,14 @@ msgid ""
 "leading to various attacks that include revealing hidden information, and "
 "fingerprinting. JShelter [deals with sensors](/sensorapi/)."
 msgstr ""
+"Dependendo do teu browser e das definições, as páginas web podem ler "
+"sensores o que conduz a vários ataques, incluindo a revelação de informação "
+"escondida e a deteção da impressão digital. O JShelter [lida com sensores](/"
+"sensorapi/)."
 
 #: ../content/pages/faq.md:block 126 (header)
 msgid "Does JShelter help me against attacks exploiting hardware faults?"
-msgstr ""
+msgstr "O JShelter protege-me de ataques que exploram falhas de hardware?"
 
 #: ../content/pages/faq.md:block 127 (paragraph)
 msgid ""
@@ -1643,10 +1696,18 @@ msgid ""
 "jucs_21_09_1210_1233_polcak.pdf) of your device quickly. See [our paper]"
 "(#what-is-the-proper-way-to-cite-jshelter-in-a-paper) for more details."
 msgstr ""
+"Sim, o JShelter modifica todos os timestamps o que limita a precisão das "
+"medições de tempo. O JShelter arredonda os timestamps e adiciona números "
+"aleatórios de milisegundos ao valor arredondado, mantendo assim a "
+"consistência dos timestamps. Estas modificações também retiram a "
+"possibilidade de rapidamente [detetar desfasamentos no relógio](https://www."
+"jucs.org/jucs_21_9/clock_skew_based_computer/jucs_21_09_1210_1233_polcak.pdf)"
+" no teu aparelho. Consulta [o nosso paper](#what-is-the-proper-way-to-cite-"
+"jshelter-in-a-paper) para mais detalhes."
 
 #: ../content/pages/faq.md:block 128 (header)
 msgid "Does JShelter protect my IP address?"
-msgstr ""
+msgstr "O JShelter protege o meu endereço IP?"
 
 #: ../content/pages/faq.md:block 129 (paragraph)
 msgid ""
