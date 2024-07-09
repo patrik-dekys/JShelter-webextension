@@ -1,7 +1,7 @@
 #
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2024-07-09 14:21+0000\n"
+"PO-Revision-Date: 2024-07-09 14:29+0000\n"
 "Last-Translator: Ana Isabel Carvalho <ana@manufacturaindependente.org>\n"
 "Language-Team: Portuguese <https://hosted.weblate.org/projects/jshelter/"
 "website/pt/>\n"
@@ -27,56 +27,62 @@ msgstr ""
 
 #: ../content/pages/build.md:block 3 (ordered list)
 msgid "Download the desired branch, e.g. as zip archive."
-msgstr ""
+msgstr "Faz download de um branch à tua escolha, por exemplo, como arquivo zip."
 
 #: ../content/pages/build.md:block 3 (ordered list)
 msgid "Unpack the zip archive."
-msgstr ""
+msgstr "Descompacta o arquivo zip."
 
 #: ../content/pages/build.md:block 3 (ordered list)
 msgid "Run `make`."
-msgstr ""
+msgstr "Corre o comando `make`."
 
 #: ../content/pages/build.md:block 3 (ordered list)
 msgid ""
 "You will need common software, such as `zip`, `wget`, `bash`, `awk`, `sed`."
-msgstr ""
+msgstr "Vais precisar de software como `zip`, `wget`, `bash`, `awk`, `sed`."
 
 #: ../content/pages/build.md:block 3 (ordered list)
 msgid ""
 "Note that running `make` removes all `console.debug` calls. If you want to "
 "keep such calls, run `make debug`."
 msgstr ""
+"Atenção, ao correr `make` são ignoradas as chamadas do `console.debug`. Se "
+"as quiseres ter ativas corre antes `make debug`."
 
 #: ../content/pages/build.md:block 3 (ordered list)
 msgid "Import the extension to the browser."
-msgstr ""
+msgstr "Importa a extensão para o browser."
 
 #: ../content/pages/build.md:block 3 (ordered list)
 msgid ""
 "[Firefox](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/"
 "WebExtensions/Your_first_WebExtension#installing)"
 msgstr ""
+"[Firefox](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/"
+"WebExtensions/Your_first_WebExtension#installing)"
 
 #: ../content/pages/build.md:block 3 (ordered list)
 msgid "Open `about:debugging`."
-msgstr ""
+msgstr "Abre a página `about:debugging`."
 
 #: ../content/pages/build.md:block 3 (ordered list)
 msgid "Click the *This Firefox* option"
-msgstr ""
+msgstr "Clica na opção *This Firefox*"
 
 #: ../content/pages/build.md:block 3 (ordered list)
 msgid "Click the *Load Temporary Add-on* button"
-msgstr ""
+msgstr "Clica no botão *Load Temporary Add-on*"
 
 #: ../content/pages/build.md:block 3 (ordered list)
 msgid "Select the file `jshelter_firefox.zip` created by `make`."
 msgstr ""
+"Seleciona o ficheiro `jshelter_firefox.zip` que foi criado quando correste o "
+"`make`."
 
 #: ../content/pages/build.md:block 3 (ordered list)
 msgid "Chromium-based browsers:"
-msgstr ""
+msgstr "Browsers baseados em Chromium"
 
 #: ../content/pages/build.md:block 3 (ordered list)
 msgid "Open `chrome://extensions`."
