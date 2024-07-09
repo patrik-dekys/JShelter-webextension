@@ -1,7 +1,7 @@
 #
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2024-07-09 14:29+0000\n"
+"PO-Revision-Date: 2024-07-10 15:09+0000\n"
 "Last-Translator: Ana Isabel Carvalho <ana@manufacturaindependente.org>\n"
 "Language-Team: Portuguese <https://hosted.weblate.org/projects/jshelter/"
 "website/pt/>\n"
@@ -82,11 +82,11 @@ msgstr ""
 
 #: ../content/pages/build.md:block 3 (ordered list)
 msgid "Chromium-based browsers:"
-msgstr "Browsers baseados em Chromium"
+msgstr "Browsers baseados em Chromium:"
 
 #: ../content/pages/build.md:block 3 (ordered list)
 msgid "Open `chrome://extensions`."
-msgstr ""
+msgstr "Abre a página `chrome://extensions`."
 
 #: ../content/pages/build.md:block 3 (ordered list)
 msgid "Enable developper mode."
