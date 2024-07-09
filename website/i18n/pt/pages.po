@@ -1,7 +1,7 @@
 #
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2024-07-09 10:09+0000\n"
+"PO-Revision-Date: 2024-07-09 14:15+0000\n"
 "Last-Translator: Ana Isabel Carvalho <ana@manufacturaindependente.org>\n"
 "Language-Team: Portuguese <https://hosted.weblate.org/projects/jshelter/"
 "website/pt/>\n"
@@ -2366,10 +2366,17 @@ msgid ""
 "change domain names (for example, see [our blog](/localportscanning/)). So "
 "we keep the NBS in Chromium-based browsers, even though it is not perfect."
 msgstr ""
+"Atenção, é possível que um atacante tente mudar o domínio em cada pedido. "
+"Para fazer isso pode usar, por exemplo, uma sequência assim a.attacker.com, "
+"b.a.attacker.com, c.b.a.attacker.com. Como vês, é relativamente simples "
+"ultrapassar a proteção da BPR. Na prática, sabemos que os atacantes não "
+"mudam os nomes dos domínios (podes ver um exemplo no [nosso blog](/"
+"localportscanning/)). Apesar de não ser a solução ideal mantemos a BPR nos "
+"browser baseados em Chromium."
 
 #: ../content/pages/faq.md:block 181 (header)
 msgid "Do you support Firefox for Android?"
-msgstr ""
+msgstr "Há suporte de Firefox em Android?"
 
 #: ../content/pages/faq.md:block 182 (paragraph)
 msgid ""
@@ -2378,11 +2385,15 @@ msgid ""
 "volunteer that tracks the status of JShelter in Firefox for Android is "
 "welcomed."
 msgstr ""
+"Fizemos testes ao JShelter em Firefox para Android, e vimos que funcionava. "
+"De momento não temos capacidade para manter testes regulares. Se quiseres "
+"juntar-te e seguir o estado do JShelter em Firefox para Android és bem-vinda!"
 
 #: ../content/pages/faq.md:block 183 (header)
 msgid ""
 "I cannot see JShelter listed in the addons supported by Firefox for Android."
 msgstr ""
+"Não vejo o JShelter na lista de addons suportador pelo Firefox para Android."
 
 #: ../content/pages/faq.md:block 184 (paragraph)
 msgid ""
@@ -2392,6 +2403,11 @@ msgid ""
 "some great extensions there like uBlock Origin, NoScript, and DarkReader, "
 "but JShelter was not one of them."
 msgstr ""
+"Não porquê mas a Mozilla optou por mostrar [apenas um pequeno número de "
+"extensões selecionadas](https://support.mozilla.org/en-US/kb/find-and-"
+"install-add-ons-firefox-android) na versão mobile do Firefox. A lista tem "
+"extensões ótimas como o uBlock Origin, o NoScript, e o DarkReader, mas o "
+"JShelter não foi incluído nesta lista."
 
 #: ../content/pages/faq.md:block 185 (paragraph)
 msgid ""
@@ -2399,20 +2415,25 @@ msgid ""
 "with JShelter](https://www.androidpolice.com/install-add-on-extension-"
 "mozilla-firefox-android/)."
 msgstr ""
+"Se criares uma [coleção em que inclua o JShelter](https://www.androidpolice."
+"com/install-add-on-extension-mozilla-firefox-android/) consegues ultrapassar "
+"as limitações atuais."
 
 #: ../content/pages/faq.md:block 186 (paragraph)
 msgid ""
 "A change in the policy of the default extensions listed by Addons Mozilla."
 "org is out of our control."
 msgstr ""
+"Alterar a lista de Addons selecionados da Mozilla.org está fora do nosso "
+"controlo."
 
 #: ../content/pages/faq.md:block 187 (header)
 msgid "Other questions"
-msgstr ""
+msgstr "Outra perguntas"
 
 #: ../content/pages/faq.md:block 188 (header)
 msgid "What is a wrapper?"
-msgstr ""
+msgstr "O que é um wrapper?"
 
 #: ../content/pages/faq.md:block 189 (paragraph)
 msgid ""
@@ -2425,10 +2446,18 @@ msgid ""
 "to-modify-the-javascript-environment-reliably-are-you-aware-of-the-firefox-"
 "bug-1267027)."
 msgstr ""
+"Um wrapper é um pequeno bloco de código a que o JShelter acrescenta às APIs "
+"disponibilizadas pelo browser. Este bloco código lê o valor original e "
+"modifica-o antes que seja passado para responder a um pedido. Os scripts de "
+"uma página não podem ultrapassar os wrappers e ter acesso aos valores "
+"originais da API. Contudo faz sentido consultar também a [pergunta sobre "
+"modificações fiáveis ao ambiente Javascript](#i-saw-several-extensions-that-"
+"claim-that-it-is-not-possible-to-modify-the-javascript-environment-reliably-"
+"are-you-aware-of-the-firefox-bug-1267027)."
 
 #: ../content/pages/faq.md:block 190 (header)
 msgid "What is WebAssembly speed-up?"
-msgstr ""
+msgstr "Em que consiste um aceleramento da WebAssembly?"
 
 #: ../content/pages/faq.md:block 191 (paragraph)
 msgid ""
@@ -2436,6 +2465,10 @@ msgid ""
 "[wrappers](#what-is-a-wrapper) were reimplemented in WebAssembly with the "
 "focus on providing the same results as the original JavaScript-only wrappers."
 msgstr ""
+"Em 2023 melhoramos a performance de algum do código do JShelter. Alguns dos "
+"[wrappers](#what-is-a-wrapper) foram reimplementados em WebAssembly mantendo "
+"o mesmo objetivo que a implementação original, que usa exclusivamente "
+"JavaScript."
 
 #: ../content/pages/faq.md:block 192 (paragraph)
 msgid ""
@@ -2444,14 +2477,19 @@ msgid ""
 "keep WebAssembly wrappers activated. However, you can turn off WebAssembly "
 "speed-up and return to JavaScript-only wrappers."
 msgstr ""
+"Os wrappers WebAssembly estão ativos por omissão, podendo falhar "
+"excecionalmente em Chrome, se atacados por um bug que impede o seu "
+"funcionamento em algumas páginas. A nossa sugestão é que mantenhas o "
+"wrappers WebAssembly sempre ativos. No entanto, tens a opção de desativá-los "
+"e usar os wrappers baseados exclusivamente em JavaScript."
 
 #: ../content/pages/faq.md:block 193 (header)
 msgid "I am a web developer, can JShelter help me?"
-msgstr ""
+msgstr "Sou um programador web, o JShelter pode ajudar-me?"
 
 #: ../content/pages/faq.md:block 194 (paragraph)
 msgid "Possibly yes."
-msgstr ""
+msgstr "Provavelmente."
 
 #: ../content/pages/faq.md:block 195 (paragraph)
 msgid ""
@@ -2459,6 +2497,10 @@ msgid ""
 "that your page calls. Of course, FPD focuses on APIs that are often misused "
 "during browser fingerprinting, so that you learn only some APIs."
 msgstr ""
+"Podes usar o [DID e o seu relatório](/fpd/) para aprender quais as APIs que "
+"a tua página está a requisitar. A lista não é compreensiva uma vez que o DID "
+"foca apenas as APIs que são passíveis de usar incorretamente durante a "
+"recolha de impressões digitais."
 
 #: ../content/pages/faq.md:block 196 (paragraph)
 msgid ""
@@ -2466,30 +2508,40 @@ msgid ""
 "workers, or access to sensor API to test that your page handles such "
 "browsers."
 msgstr ""
+"Podes criar níveis para o EJS que apagam funcionalidades como a "
+"geolocalização, workers, ou o acesso à API de sensores para testar se a tua "
+"página é compatível com os browsers."
 
 #: ../content/pages/faq.md:block 197 (header)
 msgid ""
 "I am a data protection officer or I work for a data protection agency. Can "
 "JShelter help me?"
 msgstr ""
+"Sou um DPO (Responsável de Proteção de Dados) ou trabalho numa entidade de "
+"proteção de dados. O JShelter pode ajudar-me?"
 
 #: ../content/pages/faq.md:block 198 (paragraph)
 msgid "Yes. Change JShelter configuration to passive mode:"
-msgstr ""
+msgstr "Sim. Muda as definições do JShelter para o modo passivo:"
 
 #: ../content/pages/faq.md:block 199 (ordered list)
 msgid "*Turn JavaScript Shield off*,"
-msgstr ""
+msgstr "*desligar Escudo JavaScript*,"
 
 #: ../content/pages/faq.md:block 199 (ordered list)
 msgid "disable blocking behaviour of [NBS](/nbs/) but keep the notifications,"
 msgstr ""
+"desativa a opção de bloqueio na [BPR](/nbs/) mas mantém as notificações "
+"ativas,"
 
 #: ../content/pages/faq.md:block 199 (ordered list)
 msgid ""
 "set [FPD](/fpd/) to passive, keep the notifications on, and depending on "
 "your use case, set the detection mode to *default* or *strict*."
 msgstr ""
+"configura o [DID](/fpd/) para modo passivo, mantém as notificações ativas e, "
+"dependendo do teu caso de estudo, altera o modo de deteção para *default* or "
+"*restrito*."
 
 #: ../content/pages/faq.md:block 200 (paragraph)
 msgid ""
@@ -2497,15 +2549,20 @@ msgid ""
 "report](/fpd/) to the information in the privacy policy of the tested "
 "website."
 msgstr ""
+"Compara as informações disponibilizadas nas notificações da BPR e do DID e "
+"no [relatório do DID](/fpd/) com a Política de Privacidade do site que estás "
+"a testar."
 
 #: ../content/pages/faq.md:block 201 (paragraph)
 msgid ""
 "[Let us know](mailto:jshelter@gnu.org) about any question or experience."
 msgstr ""
+"[Entra em contacto connosco](mailto:jshelter@gnu.org) se tiveres dúvidas ou "
+"quiseres partilhar a tua experiência."
 
 #: ../content/pages/faq.md:block 202 (header)
 msgid "What is the proper way to cite JShelter in a paper?"
-msgstr ""
+msgstr "Como posso citar o JShelter num paper?"
 
 #: ../content/pages/faq.md:block 203 (paragraph)
 msgid ""
@@ -2515,6 +2572,11 @@ msgid ""
 "- Science and Technology Publications, 2023, pp. 287-294. ISBN "
 "978-989-758-666-8.*"
 msgstr ""
+"Usa a seguinte referência: *POLČÁK Libor, SALOŇ Marek, MAONE Giorgio, "
+"HRANICKÝ Radek e McMAHON Michael. JShelter: Give Me My Browser Back. Em: "
+"Proceedings of the 20th International Conference on Security and "
+"Cryptography. Rome: SciTePress - Science and Technology Publications, 2023, "
+"pp. 287-294. ISBN 978-989-758-666-8.*"
 
 #: ../content/pages/faq.md:block 205 (paragraph)
 msgid ""
@@ -2522,6 +2584,10 @@ msgid ""
 "abs/2204.01392). Please cite the published version if possible. We are "
 "working on other publications. We will update this answer in the future."
 msgstr ""
+"Este paper tem uma versão alargada em [ArXiv paper](https://arxiv.org/abs/"
+"2204.01392). Sempre que possível, incluí na referência a versão que usaste. "
+"Estamos a trabalhar noutras publicações, quando estiverem terminadas vamos "
+"atualizar esta resposta."
 
 #: ../content/pages/fpd.md:block 1 (paragraph)
 msgid "Title: Fingerprint Detector"
@@ -6168,6 +6234,9 @@ msgid ""
 "An anti-malware Web browser extension to mitigate potential threats from "
 "JavaScript, including fingerprinting, tracking, and data collection!"
 msgstr ""
+"Uma extensão de browser anti-malware para te proteger dos JavaScripts de "
+"risco, da deteção de impressões digitais, rastreio e recolha de dados "
+"pessoais!"
 
 #: ../content/pages/home-tmp.md:block 4 (paragraph)
 msgid ""
@@ -6180,18 +6249,26 @@ msgid ""
 "restrictor/ \"https://addons.opera.com/extensions/details/javascript-"
 "restrictor/\")"
 msgstr ""
+"[Instalar em Firefox](https://addons.mozilla.org/firefox/addon/"
+"javascript-restrictor/ \"https://addons.mozilla.org/firefox/addon/"
+"javascript-restrictor/\") [Instalar em Chrome](https://chrome.google.com/"
+"webstore/detail/javascript-restrictor/ammoloihpcbognfddfjcljgembpibcmb "
+"\"https://chrome.google.com/webstore/detail/javascript-restrictor/"
+"ammoloihpcbognfddfjcljgembpibcmb\") [Instalar em Opera](https://addons.opera."
+"com/extensions/details/javascript-restrictor/ \"https://addons.opera.com/"
+"extensions/details/javascript-restrictor/\")"
 
 #: ../content/pages/home-tmp.md:block 5 (paragraph)
 msgid "Visit the [Install page](/install \"/install\") for other options"
-msgstr ""
+msgstr "[Ver todas as opções de instalação](/install \"/install\")"
 
 #: ../content/pages/home-tmp.md:block 6 (header)
 msgid "About"
-msgstr ""
+msgstr "Sobre"
 
 #: ../content/pages/home-tmp.md:block 7 (header)
 msgid "What is JShelter?"
-msgstr ""
+msgstr "O que é o JShelter?"
 
 #: ../content/pages/home-tmp.md:block 8 (paragraph)
 msgid ""
@@ -6203,10 +6280,20 @@ msgid ""
 "security of your web browsing. For more details, see JShelter [threat model]"
 "(/threatmodel/ \"/threatmodel/\")."
 msgstr ""
+"O JShelter é uma extensão de browser que te dá controlo sobre o que o teu "
+"browser está a fazer. Qualquer página web que use Javascript (e praticamente "
+"todas usam) pode aceder à informação que está guardada no teu browser e não "
+"tens uma forma simples de poder controlar o que acontece. Usando esta "
+"técnica, websites maliciosos conseguem criar uma impressão digital tua que "
+"lhes permite identificar-te e monitorizar a tua actividade online. O "
+"JShelter protege-te destas técnicas de identificação ao melhorar a "
+"privacidade e segurança do teu browser. Para mais detalhes sobre como "
+"funciona consulta o [modelo de ameaças](/threatmodel/ \"/threatmodel/\") do "
+"JShelter."
 
 #: ../content/pages/home-tmp.md:block 9 (header)
 msgid "How does it work?"
-msgstr ""
+msgstr "Como funciona?"
 
 #: ../content/pages/home-tmp.md:block 10 (paragraph)
 msgid ""
@@ -6218,16 +6305,28 @@ msgid ""
 "the city area. This layer can also aid as a countermeasure against attacks "
 "targeting the browser, operating system or hardware."
 msgstr ""
+"Tal como uma firewall controla as ligações do teu computador à rede, o "
+"JShlter controla as APIs do browser, restringindo a informação que elas "
+"recolhem e que enviam aos websites. O JShelter acrescenta uma camada de "
+"segurança que permite à utilizadora escolher, em cada site, quais acções "
+"devem ser proibidas e quais podem ser permitidas segundo certas restrições. "
+"Por exemplo, permitir o acesso a uma geolocalização pouco precisa, onde se "
+"indica apenas a cidade e não a morada completa. Esta camada de protecção "
+"também atua como medida preventiva contra ataques ao browser, sistema "
+"operativo ou equipamento."
 
 #: ../content/pages/home-tmp.md:block 11 (header)
 msgid "How can I get started?"
-msgstr ""
+msgstr "Por onde posso começar?"
 
 #: ../content/pages/home-tmp.md:block 12 (paragraph)
 msgid ""
 "First, install the extension using the button above or checking the various "
 "[installation options](/install/ \"/install/\")."
 msgstr ""
+"Primeiro instala a extensão. Podes usar o botão que está mais acima ou a ["
+"página de instalação](/install/ \"/install/\"), onde estão listadas todas as "
+"opções disponíveis."
 
 #: ../content/pages/home-tmp.md:block 13 (paragraph)
 msgid ""
@@ -6235,6 +6334,9 @@ msgid ""
 "permissions/ \"/permissions/\") and the different protection [levels](/"
 "levels/ \"/levels/\")."
 msgstr ""
+"Depois disso, consulta as [FAQ](/faq/ \"/faq/\")(Perguntas e Respostas "
+"Frequentes), as [permissões necessárias](/permissions/ \"/permissions/\") e "
+"os diferentes [níveis](/levels/ \"/levels/\") de proteção."
 
 #: ../content/pages/home-tmp.md:block 14 (paragraph)
 msgid ""
@@ -6242,22 +6344,28 @@ msgid ""
 "[JShelter blog](/blog/ \"/blog/\") and [paper](https://arxiv.org/"
 "abs/2204.01392 \"https://arxiv.org/abs/2204.01392\")."
 msgstr ""
+"Se quiseres saber mais sobre os desenvolvimentos do JShelter e em que "
+"estamos a trabalhar podes ver o [blog](/blog/ \"/blog/\") e ler o "
+"]paper](https://arxiv.org/abs/2204.01392 \"https://arxiv.org/abs/2204.01392\""
+")."
 
 #: ../content/pages/home-tmp.md:block 15 (header)
 msgid "Who's behind this project?"
-msgstr ""
+msgstr "Quem está por detrás deste projecto?"
 
 #: ../content/pages/home-tmp.md:block 16 (paragraph)
 msgid "See the [credits page](/credits/ \"/credits/\")."
 msgstr ""
+"Há uma lista detalhada dos autores envolvidos na [página de créditos](/"
+"credits/ \"/credits/\")."
 
 #: ../content/pages/home-tmp.md:block 17 (header)
 msgid "Contribute"
-msgstr ""
+msgstr "Contribui"
 
 #: ../content/pages/home-tmp.md:block 18 (header)
 msgid "I found a bug!"
-msgstr ""
+msgstr "Encontrei um bug!"
 
 #: ../content/pages/home-tmp.md:block 19 (paragraph)
 msgid ""
@@ -6266,10 +6374,15 @@ msgid ""
 "webextension/issues\") is the place for posting those. We especially "
 "appreciate feedback, so feel free to use the issue tracker for chiming in."
 msgstr ""
+"Temos um sítio para colocar dúvidas e registar bugs. Encontraste um? Deixa-"
+"nos mais detalhes no [issue tracker](https://pagure.io/JShelter/webextension/"
+"issues \"https://pagure.io/JShelter/webextension/issues\") do JShelter. "
+"Sugestões e testemunhos sobre a tua experiência com o JShelter são valiosos, "
+"deixa-os no issue tracker também."
 
 #: ../content/pages/home-tmp.md:block 20 (header)
 msgid "How can I help?"
-msgstr ""
+msgstr "Como posso ajudar?"
 
 #: ../content/pages/home-tmp.md:block 21 (paragraph)
 msgid ""
@@ -6279,13 +6392,20 @@ msgid ""
 "project itself, post your ideas on the issue tracker or just go ahead and "
 "make a pull request."
 msgstr ""
+"Usar o JShelter e colocar no [issue tracker](https://pagure.io/JShelter/"
+"webextension/issues \"https://pagure.io/JShelter/webextension/issues\") o "
+"registo dos problemas que encontrares é uma ajuda enorme. Se quiseres "
+"contribuir para o código do projecto publica as tuas ideias no issue tracker "
+"ou avança para a implementação e envia-nos um pull request."
 
 #: ../content/pages/home-tmp.md:block 22 (header)
 msgid "What is the license?"
-msgstr ""
+msgstr "Qual é a licença?"
 
 #: ../content/pages/home-tmp.md:block 23 (paragraph)
 msgid ""
 "JShelter is copylefted software, available under the [GNU General Public "
 "License](/license/ \"/license/\")."
 msgstr ""
+"O JShelter é software copyleft, disponível segundo a [Licença Pública Geral "
+"GNU](/license/ \"/license/\")."
