@@ -1,7 +1,7 @@
 #
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2024-07-09 14:15+0000\n"
+"PO-Revision-Date: 2024-07-09 14:19+0000\n"
 "Last-Translator: Ana Isabel Carvalho <ana@manufacturaindependente.org>\n"
 "Language-Team: Portuguese <https://hosted.weblate.org/projects/jshelter/"
 "website/pt/>\n"
@@ -2665,29 +2665,35 @@ msgstr ""
 
 #: ../content/pages/install.md:block 1 (paragraph)
 msgid "Title: Installing"
-msgstr ""
+msgstr "Title: Instalação"
 
 #: ../content/pages/install.md:block 2 (paragraph)
 msgid ""
 "JShelter can be installed directly through each browser's extension "
 "repository:"
 msgstr ""
+"O JShelter pode ser instalado diretamente do repositório de extensões de "
+"cada browser:"
 
 #: ../content/pages/install.md:block 3 (unordered list)
 msgid ""
 "[Firefox](https://addons.mozilla.org/firefox/addon/javascript-restrictor/)"
 msgstr ""
+"[Firefox](https://addons.mozilla.org/firefox/addon/javascript-restrictor/)"
 
 #: ../content/pages/install.md:block 3 (unordered list)
 msgid ""
 "[Chrome](https://chrome.google.com/webstore/detail/javascript-restrictor/"
 "ammoloihpcbognfddfjcljgembpibcmb)"
 msgstr ""
+"[Chrome](https://chrome.google.com/webstore/detail/javascript-restrictor/"
+"ammoloihpcbognfddfjcljgembpibcmb)"
 
 #: ../content/pages/install.md:block 3 (unordered list)
 msgid ""
 "[Opera](https://addons.opera.com/extensions/details/javascript-restrictor/)"
 msgstr ""
+"[Opera](https://addons.opera.com/extensions/details/javascript-restrictor/)"
 
 #: ../content/pages/install.md:block 4 (paragraph)
 msgid ""
