@@ -1,7 +1,7 @@
 #
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2024-07-09 14:19+0000\n"
+"PO-Revision-Date: 2024-07-09 14:21+0000\n"
 "Last-Translator: Ana Isabel Carvalho <ana@manufacturaindependente.org>\n"
 "Language-Team: Portuguese <https://hosted.weblate.org/projects/jshelter/"
 "website/pt/>\n"
@@ -13,11 +13,11 @@ msgstr ""
 
 #: ../content/pages/build.md:block 1 (paragraph)
 msgid "Title: Building from scratch"
-msgstr ""
+msgstr "Title: Construir de raiz"
 
 #: ../content/pages/build.md:block 2 (header)
 msgid "GNU/Linux and Mac OS"
-msgstr ""
+msgstr "GNU/Linux e Mac OS"
 
 #: ../content/pages/build.md:block 3 (ordered list)
 msgid ""
@@ -2700,6 +2700,8 @@ msgid ""
 "To compile the extension from the source code, see the [building from "
 "scratch](/build/) documentation."
 msgstr ""
+"Para compilar a extensão a partir do código fonte consulta a secção da "
+"documentação sobre [correr de raiz](/build/)."
 
 #: ../content/pages/integration_tests.md:block 1 (paragraph)
 msgid "Title: Instructions on how to run integration tests"
