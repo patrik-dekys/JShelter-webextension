@@ -837,5 +837,27 @@
     "jssgroupGeolocationTownDescription": {
         "message": "Użyj dokładności co do kilometrów.",
         "description": "Explains the protection to the user"
+    },
+    "jssgroupInstalledBrowserPluginsLittleLiesDescription": {
+        "message": "Edytuj aktualne wtyczki i dodaj dwie fałszywe wtyczki."
+    },
+    "jssgroupCoopscheduleConfuseDescription": {
+        "message": "Modyfikuj dostępne informacje w celu zmylenia adwersarzy."
+    },
+    "doNotModifyThisConfiguration": {
+        "message": "UWAGA! Nie modyfikuj tej konfiguracji chyba że ty wiesz co robisz.",
+        "description": "Displayed in expert settings"
+    },
+    "JShelterFullConfiguration": {
+        "message": "Pełna konfiguracja JShelter w tekście",
+        "description": "Displayed in expert settings, label for the full extension configuration in textarea"
+    },
+    "ExpertResetConfiguration": {
+        "message": "Zresetuj konfiguracje (skasuje wszystkie niestandardowe zmiany)",
+        "description": "Displayed in expert settings, button that reset to the configuration that we ship (factory reset)"
+    },
+    "NBSDetectedTitle": {
+        "message": "Ochrona Sieci wykryto podejrzane żądania!",
+        "description": "Title of the notifications that is displayed when NBS detects a suspicious requests but does not block them because blocking is disabled"
     }
 }
