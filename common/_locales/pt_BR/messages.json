@@ -46,5 +46,95 @@
     "settingsForDomain": {
         "message": "Configurações do domínio",
         "description": "The text in the popup that introduces the context of the information in the popup"
+    },
+    "fingerprintDetector": {
+        "message": "Detector de impressão digital"
+    },
+    "FPDgloballyOff": {
+        "message": "Detector de impressão digital está globalmente desativado"
+    },
+    "globalSettings": {
+        "message": "Configurações gerais"
+    },
+    "javascriptShield": {
+        "message": "Proteção JavaScript"
+    },
+    "networkBoundaryShield": {
+        "message": "Barreira de Proteção de Rede"
+    },
+    "NBSgloballyOff": {
+        "message": "Barreira de Proteção de Rede está globalmente desativada"
+    },
+    "nameDescriptionSeparator": {
+        "message": " — "
+    },
+    "detailTweaksOfJSShieldForThisSite": {
+        "message": "Ajustes detalhados do JS Shield para este site"
+    },
+    "wrappers": {
+        "message": "Grupos de APIs"
+    },
+    "numberOfCalls": {
+        "message": "Número de chamadas"
+    },
+    "FingerprintQualityLabel": {
+        "message": "⤷ O número de APIs usadas indevidamente para impressão digital chamadas pela página: "
+    },
+    "popupDefaultLevelHelpText": {
+        "message": "Defina o nível padrão global como o nível de proteção JavaScript para essa página."
+    },
+    "defaultLevelSelection###placeholders###levelName": {
+        "message": "$1"
+    },
+    "defaultLevelSelection": {
+        "message": "Nível padrão ($levelName$)"
+    },
+    "ShieldOffSlider": {
+        "message": "DESLIGADO"
+    },
+    "ShieldOnSlider": {
+        "message": "LIGADO"
+    },
+    "jssgroupPoor": {
+        "message": "Fraco"
+    },
+    "jssgroupLittleLies": {
+        "message": "Pequenas mensagens"
+    },
+    "jssgroupStrict": {
+        "message": "Estrito"
+    },
+    "jssgroupConfuse": {
+        "message": "Confuso"
+    },
+    "jssgroupFake": {
+        "message": "Falso"
+    },
+    "jssgroupAddFake": {
+        "message": "Adicionar falso"
+    },
+    "jssgroupAsk": {
+        "message": "Perguntar"
+    },
+    "jssgroupBlock": {
+        "message": "Bloquear"
+    },
+    "jssgroupRemove": {
+        "message": "Remover"
+    },
+    "jssgroupTimePrecision": {
+        "message": "Precisão de tempo"
+    },
+    "jssgroupTimePrecisionDescription": {
+        "message": "Impedir ataques e técnicas de impressão digital que dependam da medição precisa de tempo (ou dificultá-los)."
+    },
+    "jssgroupTimePrecisionDescription2###placeholders###apis": {
+        "message": "(Data, desempenho, eventos, API do Gamepad e API de VR da Web)"
+    },
+    "jssgroupTimePrecisionDescription2###placeholders###jssgroupPhysicalLocationGeolocation": {
+        "message": "$1"
+    },
+    "jssgroupTimePrecisionDescription2": {
+        "message": "Limite a precisão dos marcadores de tempo com alta resolução $apis$. Os marcadores de data e hora fornecidos pela API de geolocalização também serão agrupados se você ativar a proteção “$jssgroupPhysicalLocationGeolocation$”."
     }
 }
