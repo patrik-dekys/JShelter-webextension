@@ -29,6 +29,7 @@
         "nscl/content/patchWindow.js",
         "lib/sha256.js",
         "helpers.js",
+        "fp_code_builders.js",
         "document_start.js"
       ],
       "run_at": "document_start"
