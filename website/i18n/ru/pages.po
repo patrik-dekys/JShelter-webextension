@@ -1,84 +1,102 @@
 #
 msgid ""
-msgstr "Content-Type: text/plain; charset=UTF-8\n"
+msgstr ""
+"PO-Revision-Date: 2025-01-22 09:26+0000\n"
+"Last-Translator: gfbdrgng <hnaofegnp@hldrive.com>\n"
+"Language-Team: Russian <https://hosted.weblate.org/projects/jshelter/website/"
+"ru/>\n"
+"Language: ru\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"X-Generator: Weblate 5.10-dev\n"
+"Content-Transfer-Encoding: 8bit\n"
 
 #: ../content/pages/build.md:block 1 (paragraph)
 msgid "Title: Building from scratch"
-msgstr ""
+msgstr "Название: Строительство с нуля"
 
 #: ../content/pages/build.md:block 2 (header)
 msgid "GNU/Linux and Mac OS"
-msgstr ""
+msgstr "GNU/Linux и Mac OS"
 
 #: ../content/pages/build.md:block 3 (ordered list)
 msgid ""
 "Go to the project repository: <https://pagure.io/JShelter/webextension>."
 msgstr ""
+"Перейдите в репозиторий проекта: <https://pagure.io/JShelter/webextension>."
 
 #: ../content/pages/build.md:block 3 (ordered list)
 msgid "Download the desired branch, e.g. as zip archive."
-msgstr ""
+msgstr "Загрузите нужную ветку, например, в виде zip-архива."
 
 #: ../content/pages/build.md:block 3 (ordered list)
 msgid "Unpack the zip archive."
-msgstr ""
+msgstr "Распакуйте zip-архив."
 
 #: ../content/pages/build.md:block 3 (ordered list)
 msgid "Run `make`."
-msgstr ""
+msgstr "Запустите `make`."
 
 #: ../content/pages/build.md:block 3 (ordered list)
 msgid ""
 "You will need common software, such as `zip`, `wget`, `bash`, `awk`, `sed`."
 msgstr ""
+"Вам понадобится обычное программное обеспечение, такое как `zip`, `wget`, "
+"`bash`, `awk`, ``sed`."
 
 #: ../content/pages/build.md:block 3 (ordered list)
 msgid ""
 "Note that running `make` removes all `console.debug` calls. If you want to "
 "keep such calls, run `make debug`."
 msgstr ""
+"Обратите внимание, что запуск `make` удаляет все вызовы `console.debug`. "
+"Если вы хотите сохранить такие вызовы, запустите `make debug`."
 
 #: ../content/pages/build.md:block 3 (ordered list)
 msgid "Import the extension to the browser."
-msgstr ""
+msgstr "Импортируйте расширение в браузер."
 
 #: ../content/pages/build.md:block 3 (ordered list)
+#, fuzzy
 msgid ""
 "[Firefox](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/"
 "WebExtensions/Your_first_WebExtension#installing)"
 msgstr ""
+"[Firefox](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/"
+"WebExtensions/Your_first_WebExtension#installing)"
 
 #: ../content/pages/build.md:block 3 (ordered list)
 msgid "Open `about:debugging`."
-msgstr ""
+msgstr "Откройте `about:debugging`."
 
 #: ../content/pages/build.md:block 3 (ordered list)
 msgid "Click the *This Firefox* option"
-msgstr ""
+msgstr "Выберите опцию *Этот Firefox*"
 
 #: ../content/pages/build.md:block 3 (ordered list)
 msgid "Click the *Load Temporary Add-on* button"
-msgstr ""
+msgstr "Нажмите кнопку *Загрузить временное дополнение*"
 
 #: ../content/pages/build.md:block 3 (ordered list)
 msgid "Select the file `jshelter_firefox.zip` created by `make`."
-msgstr ""
+msgstr "Выберите файл `jshelter_firefox.zip`, созданный командой `make`."
 
 #: ../content/pages/build.md:block 3 (ordered list)
 msgid "Chromium-based browsers:"
-msgstr ""
+msgstr "Браузеры на основе хрома:"
 
 #: ../content/pages/build.md:block 3 (ordered list)
 msgid "Open `chrome://extensions`."
-msgstr ""
+msgstr "Открыть `chrome://extensions`."
 
 #: ../content/pages/build.md:block 3 (ordered list)
 msgid "Enable developper mode."
-msgstr ""
+msgstr "Включить режим разработчика."
 
 #: ../content/pages/build.md:block 3 (ordered list)
 msgid "Click `Load unpacked`."
-msgstr ""
+msgstr "Нажмите `Загрузить распакованное`."
 
 #: ../content/pages/build.md:block 3 (ordered list)
 msgid "Import the `jshelter_chrome/` directory created by `make`."
