@@ -1,7 +1,7 @@
 #
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2024-09-19 12:40+0000\n"
+"PO-Revision-Date: 2025-01-22 09:26+0000\n"
 "Last-Translator: gfbdrgng <hnaofegnp@hldrive.com>\n"
 "Language-Team: Russian <https://hosted.weblate.org/projects/jshelter/"
 "website-wrappers/ru/>\n"
@@ -10,7 +10,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Generator: Weblate 5.8-dev\n"
+"X-Generator: Weblate 5.10-dev\n"
 
 #: ../content/wrappers/ajax.md:block 1 (paragraph)
 msgid "Title: Ajax Filename: ../common/wrappingS-AJAX.js"
@@ -22,10 +22,13 @@ msgid ""
 "provide a wrapper that either blocks all XHR requests or lets the user "
 "decide."
 msgstr ""
+"XHR может быть использован для утечки данных из браузера на сервер. Мы "
+"предлагаем обертку, которая либо блокирует все запросы XHR, либо позволяет "
+"пользователю самому решать."
 
 #: ../content/wrappers/ajax.md:block 3 (paragraph)
 msgid "**Known bug**: There are two flaws in the current implementation:"
-msgstr ""
+msgstr "**Известная ошибка**: В текущей реализации есть два недостатка:"
 
 #: ../content/wrappers/ajax.md:block 4 (unordered list)
 msgid ""
@@ -33,22 +36,31 @@ msgid ""
 "replace XHR and consequently evade the wrapper. This can be mitigating by "
 "monitoring the requests using Web Request API."
 msgstr ""
+"Существует множество способов (см., например, https://github.com/cure53/"
+"HTTPLeaks) заменить XHR и, следовательно, обойти обертку. Это можно "
+"предотвратить, отслеживая запросы с помощью Web Request API."
 
 #: ../content/wrappers/ajax.md:block 4 (unordered list)
 msgid ""
 "The confirm method puts a lot of responsibility on the user who needs to "
 "have a good knowledge about the requests on each visited page."
 msgstr ""
+"Метод подтверждения возлагает большую ответственность на пользователя, "
+"который должен хорошо разбираться в запросах на каждой посещаемой странице."
 
 #: ../content/wrappers/ajax.md:block 5 (paragraph)
 msgid ""
 "**Note**: We expect to remove the wrapper once we release JShelter with "
 "Fingerprint Detector (FPD). FPD should solve both issues above."
 msgstr ""
+"**Примечание**: Мы планируем удалить обертку, как только выпустим JShelter с "
+"детектором отпечатков пальцев (FPD). FPD должен решить обе вышеуказанные "
+"проблемы."
 
 #: ../content/wrappers/battery-cr.md:block 1 (paragraph)
 msgid "Title: Battery level Filename: ../common/wrappingS-BATTERY-CR.js"
 msgstr ""
+"Название: Уровень заряда батареи Filename: ../common/wrappingS-BATTERY-CR.js"
 
 #: ../content/wrappers/battery-cr.md:block 2 (paragraph)
 msgid ""
@@ -57,10 +69,14 @@ msgid ""
 "Firefox, but is still supported in browsers derived from Chromium. The "
 "wrapper mimics Firefox behaviour."
 msgstr ""
+"Функция `navigator.getBattery()` сообщает о состоянии батареи и может быть "
+"использована для кратковременного снятия отпечатков пальцев. Этот API был "
+"удален из Firefox, но все еще поддерживается в браузерах, созданных на "
+"основе Chromium. Обертка имитирует поведение Firefox."
 
 #: ../content/wrappers/battery-cr.md:block 3 (paragraph)
 msgid "\\see <https://lukaszolejnik.com/battery>"
-msgstr ""
+msgstr "\\Смотрите <https://lukaszolejnik.com/battery>"
 
 #: ../content/wrappers/battery-cr.md:block 4 (paragraph)
 msgid ""
@@ -68,10 +84,14 @@ msgid ""
 "browser becomes more easily fingerprintable. This can be fixed by properly "
 "wrapping `BatteryManager.prototype` getters and setters."
 msgstr ""
+"**Известная ошибка**: Поскольку мы имитируем поведение Firefox, браузер, "
+"созданный на основе Chromium, становится более легко отпечатываемым. Это "
+"можно исправить, правильно обернув геттеры и сеттеры "
+"`BatteryManager.prototype`."
 
 #: ../content/wrappers/be.md:block 1 (paragraph)
 msgid "Title: Beacon API Filename: ../common/wrappingS-BE.js"
-msgstr ""
+msgstr "Название: Beacon API Filename: ../common/wrappingS-BE.js"
 
 #: ../content/wrappers/be.md:block 2 (paragraph)
 msgid ""
@@ -82,18 +102,28 @@ msgid ""
 "and [sendBeacon](https://developer.mozilla.org/en-"
 "US/docs/Web/API/Navigator/sendBeacon)."
 msgstr ""
+"Метод `navigator.sendBeacon()` асинхронно отправляет небольшой объем данных "
+"по HTTP на веб-сервер. Он предназначен для отправки аналитических данных на "
+"веб-сервер. Более подробную информацию можно найти в документах MDN по "
+"[Beacon API](https://developer.mozilla.org/en-US/docs/Web/API/Beacon_API) и "
+"[sendBeacon](https://developer.mozilla.org/en-US/docs/Web/API/Navigator/"
+"sendBeacon)."
 
 #: ../content/wrappers/be.md:block 3 (paragraph)
 msgid ""
 "`navigator.sendBeacon` is the only method currently defined for the Beacon "
 "API."
 msgstr ""
+"`navigator.sendBeacon` - это единственный метод, который в настоящее время "
+"определен для Beacon API."
 
 #: ../content/wrappers/coop-scheduling.md:block 1 (paragraph)
 msgid ""
 "Title: Cooperative Scheduling Filename: ../common/wrappingS-COOP-"
 "SCHEDULING.js"
 msgstr ""
+"Название: Cooperative Scheduling Filename: ../common/wrappingS-COOP-"
+"SCHEDULING.js"
 
 #: ../content/wrappers/coop-scheduling.md:block 2 (paragraph)
 msgid ""
@@ -102,6 +132,10 @@ msgid ""
 "the same event loop, such as input processing, animations and frame "
 "compositing."
 msgstr ""
+"API `window.requestIdleCallback()` позволяет планировать фоновые задачи "
+"таким образом, чтобы они не вызывали задержек у других высокоприоритетных "
+"задач, работающих в одном цикле событий, таких как обработка ввода, анимация "
+"и компоновка кадров."
 
 #: ../content/wrappers/coop-scheduling.md:block 3 (paragraph)
 msgid ""
@@ -109,16 +143,21 @@ msgid ""
 "as it leaks information on currently scheduled tasks, vsync deadlines, user-"
 "interaction and so on."
 msgstr ""
+"Но API передает информацию о других задачах, запущенных в браузере, а также "
+"информацию о текущих запланированных задачах, сроках выполнения vsync, "
+"взаимодействии с пользователем и т. д."
 
 #: ../content/wrappers/coop-scheduling.md:block 4 (paragraph)
 msgid "JShelter modifies the return call to:"
-msgstr ""
+msgstr "JShelter изменяет обратный вызов на:"
 
 #: ../content/wrappers/coop-scheduling.md:block 5 (ordered list)
 msgid ""
 "Never leak the information that the call was triggered by an expired "
 "timeout."
 msgstr ""
+"Никогда не передавайте информацию о том, что вызов был вызван истечением "
+"таймаута."
 
 #: ../content/wrappers/coop-scheduling.md:block 5 (ordered list)
 msgid ""
@@ -126,6 +165,9 @@ msgid ""
 "`Date.now()` wrapper. Returns up to 50% more time compared to the original "
 "value."
 msgstr ""
+"Подделывает информацию об оставшемся времени в синхронизации с оберткой "
+"`Date.now()`. Возвращает до 50 % больше времени по сравнению с исходным "
+"значением."
 
 #: ../content/wrappers/dm.md:block 1 (paragraph)
 msgid "Title: Device memory Filename: ../common/wrappingS-DM.js"
