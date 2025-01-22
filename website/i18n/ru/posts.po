@@ -1,6 +1,16 @@
 #
 msgid ""
-msgstr "Content-Type: text/plain; charset=utf-8\n"
+msgstr ""
+"PO-Revision-Date: 2025-01-22 09:26+0000\n"
+"Last-Translator: gfbdrgng <hnaofegnp@hldrive.com>\n"
+"Language-Team: Russian <https://hosted.weblate.org/projects/jshelter/"
+"website-posts/ru/>\n"
+"Language: ru\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"X-Generator: Weblate 5.10-dev\n"
+"Content-Transfer-Encoding: 8bit\n"
 
 #: ../content/posts/cooperation.md:block 1 (header)
 msgid ""
@@ -8,6 +18,10 @@ msgid ""
 "date: 2022-03-17 15:00\n"
 "Series: JShelter background"
 msgstr ""
+"Название: Сотрудничество с проектом JShelter, ребрендинг и последние "
+"возможности\n"
+"дата: 2022-03-17 15:00\n"
+"Серия: Справочная информация о JShelter"
 
 #: ../content/posts/cooperation.md:block 2 (paragraph)
 msgid ""
@@ -19,16 +33,25 @@ msgid ""
 "(formerly known as JavaScript Shield project) run by Free Software "
 "Foundation](https://nlnet.nl/project/JavascriptShield/)."
 msgstr ""
+"Этот проект начался как JavaScript Restrictor в "
+"[Brno University of Technology](https://www.fit.vut.cz). Как сообщалось в "
+"[предыдущем сообщении](/support), мы получили финансирование от NLNet "
+"[NGI0 PET Fund](https://nlnet.nl/project/JSRestrictor/). Кроме того, NLNet "
+"позволил нам сотрудничать с другим проектом NGI0 PET Fund - [проектом "
+"JShelter (ранее известным как JavaScript Shield project) под управлением "
+"Free Software Foundation](https://nlnet.nl/project/JavascriptShield/)."
 
 #: ../content/posts/cooperation.md:block 3 (paragraph)
 msgid ""
 "What did the cooperation bring to the users? More experience, more "
 "developers, new ideas. Let us go through the list."
 msgstr ""
+"Что дало сотрудничество пользователям? Больше опыта, больше разработчиков, "
+"новые идеи. Давайте пройдемся по списку."
 
 #: ../content/posts/cooperation.md:block 4 (header)
 msgid "1. Open development"
-msgstr ""
+msgstr "1. Открытая разработка"
 
 #: ../content/posts/cooperation.md:block 5 (paragraph)
 msgid ""
@@ -37,10 +60,13 @@ msgid ""
 "held weekly meetings with the minutes available in the mailing list "
 "archives."
 msgstr ""
+"Мы создали [список рассылки](https://lists.nongnu.org/archive/html/js-shield/"
+"), где обсуждали основные вопросы разработки расширения. Мы проводили "
+"еженедельные встречи, протоколы которых можно найти в архиве списка рассылки."
 
 #: ../content/posts/cooperation.md:block 6 (header)
 msgid "2. Integration of NoScript Common Library"
-msgstr ""
+msgstr "2. Интеграция общей библиотеки NoScript"
 
 #: ../content/posts/cooperation.md:block 7 (paragraph)
 msgid ""
@@ -49,12 +75,19 @@ msgid ""
 "(NSCL). The library aims at simplifying the development of privacy and "
 "security-oriented web extensions with cross-browser support."
 msgstr ""
+"Джорджио Маоне, разработчик NoScript Suite, является частью проекта "
+"JShelter. Его последние усилия были направлены на разработку библиотеки "
+"NoScript Common Library (NSCL). Библиотека направлена на упрощение "
+"разработки веб-расширений, ориентированных на конфиденциальность и "
+"безопасность, с поддержкой кросс-браузерности."
 
 #: ../content/posts/cooperation.md:block 8 (paragraph)
 msgid ""
 "Giorgio refactored the defence mechanism code injection and cross-browser "
 "support. Both now depend on NSCL."
 msgstr ""
+"Джорджио рефакторизовал защитный механизм инъекции кода и поддержку кросс-"
+"браузерности. Обе эти функции теперь зависят от NSCL."
 
 #: ../content/posts/cooperation.md:block 9 (paragraph)
 msgid ""
@@ -65,6 +98,13 @@ msgid ""
 " did not allow to insert (full) defenses for pages relying on [CSP "
 "headers](https://content-security-policy.com/)."
 msgstr ""
+"Улучшенная инъекция кода решила несколько долгосрочных проблем предыдущего "
+"механизма, таких как (1) неуверенность в том, что защита будет вставлена "
+"вовремя, до того как скрипты страницы получат доступ к окружению, и (2) "
+"уязвимость к [ошибке Firefox](https://bugzilla.mozilla.org/"
+"show_bug.cgi?id=1267027), которая не позволяла вставить (полную) защиту для "
+"страниц, полагающихся на [заголовки CSP](https://content-security-policy.com/"
+")."
 
 #: ../content/posts/cooperation.md:block 10 (paragraph)
 msgid ""
@@ -72,10 +112,13 @@ msgid ""
 "easier. Should there be a change like the switch to Manifest3, we will "
 "benefit from the effort put into NSCL."
 msgstr ""
+"Улучшенная поддержка кросс-браузерности должна облегчить жизнь разработчиков "
+"в будущем. Если произойдут изменения, например, переход на Manifest3, мы "
+"выиграем от усилий, приложенных к NSCL."
 
 #: ../content/posts/cooperation.md:block 11 (header)
 msgid "3. Development of a new site"
-msgstr ""
+msgstr "3. Разработка нового сайта"
 
 #: ../content/posts/cooperation.md:block 12 (paragraph)
 msgid ""
@@ -86,10 +129,16 @@ msgid ""
 "directly from the comments in the source code. We do not have automatic "
 "updates, yet. But we are working on that."
 msgstr ""
+"[Manufactura Independente](https://manufacturaindependente.org/), еще один "
+"участник JShelter, создал новый сайт для расширения, см. <https://"
+"jshelter.org/>. Помимо отполированной структуры и внешнего вида, новый сайт "
+"позволяет генерировать документацию для обёрток Javascript Shield "
+"непосредственно из комментариев в исходном коде. Пока что у нас нет "
+"автоматического обновления. Но мы работаем над этим."
 
 #: ../content/posts/cooperation.md:block 13 (header)
 msgid "4. Improved user interface"
-msgstr ""
+msgstr "4. Улучшенный пользовательский интерфейс"
 
 #: ../content/posts/cooperation.md:block 14 (paragraph)
 msgid ""
@@ -100,6 +149,12 @@ msgid ""
 "example, allow Geolocation API for maps or allow Media Devices on a video "
 "call application."
 msgstr ""
+"Первоначальный метод назначения уровней защиты JavaScript Shield для каждого "
+"домена хорошо поддается объяснению и должен быть понятен пользователям. "
+"Однако по мере роста числа защищенных API стало ясно, что нам необходимо "
+"точно настроить защиту для каждой страницы для опытных пользователей. "
+"Например, разрешить Geolocation API для карт или разрешить Media Devices в "
+"приложении для видеозвонков."
 
 #: ../content/posts/cooperation.md:block 15 (paragraph)
 msgid ""
@@ -109,6 +164,12 @@ msgid ""
 "extension that adds new wrappers tries to guess how to modify user-defined "
 "levels to ease this task. But these modifications are not perfect."
 msgstr ""
+"Пользователю часто приходилось создавать новый уровень для каждого "
+"провинившегося домена. Со временем количество уровней становится непомерно "
+"большим, и пользователю необходимо поддерживать их в синхронизации с "
+"добавлением новых API. Каждая версия расширения, добавляющая новые обертки, "
+"пытается догадаться, как модифицировать пользовательские уровни, чтобы "
+"облегчить эту задачу. Но эти модификации не идеальны."
 
 #: ../content/posts/cooperation.md:block 16 (paragraph)
 msgid ""
@@ -116,10 +177,14 @@ msgid ""
 "Shield protection for each domain. The new UI is a result of the effort of "
 "most of the developers of the extension."
 msgstr ""
+"В версии 0.7 обновлен пользовательский интерфейс и бекенд, что позволяет "
+"точно настроить защиту JavaScript Shield для каждого домена. Новый "
+"пользовательский интерфейс - результат усилий большинства разработчиков "
+"расширения."
 
 #: ../content/posts/cooperation.md:block 17 (paragraph)
 msgid "![visited page]({attach}/images/cooperation/fine-tuning.png)"
-msgstr ""
+msgstr "![Посещенная страница]({attach}/images/cooperation/fine-tuning.png)"
 
 #: ../content/posts/cooperation.md:block 18 (paragraph)
 msgid ""
@@ -129,6 +194,11 @@ msgid ""
 "about the fingerprinting activities. Marek Saloň is the main author of the "
 "Fingerprint Detector."
 msgstr ""
+"В 0.6 появился детектор отпечатков пальцев, который был улучшен в 0.8. "
+"Всплывающее окно показывает количество потенциально подозрительных звонков и "
+"вероятность поведения по отпечаткам пальцев. Отчет об отпечатках пальцев "
+"содержит пояснения о действиях по отпечаткам пальцев. Марек Салонь является "
+"основным автором детектора отпечатков пальцев."
 
 #: ../content/posts/cooperation.md:block 19 (paragraph)
 msgid ""
