@@ -1,7 +1,7 @@
 #
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2025-01-22 09:26+0000\n"
+"PO-Revision-Date: 2025-01-22 23:45+0000\n"
 "Last-Translator: gfbdrgng <hnaofegnp@hldrive.com>\n"
 "Language-Team: Russian <https://hosted.weblate.org/projects/jshelter/"
 "website-wrappers/ru/>\n"
@@ -171,7 +171,7 @@ msgstr ""
 
 #: ../content/wrappers/dm.md:block 1 (paragraph)
 msgid "Title: Device memory Filename: ../common/wrappingS-DM.js"
-msgstr ""
+msgstr "Название: Память устройства Имя файла: ../common/wrappingS-DM.js"
 
 #: ../content/wrappers/dm.md:block 2 (paragraph)
 msgid ""
@@ -179,28 +179,34 @@ msgid ""
 "[navigator.deviceMemory](https://developer.mozilla.org/en-"
 "US/docs/Web/API/Navigator/deviceMemory)."
 msgstr ""
+"Этот файл содержит обертку для [navigator.deviceMemory](https://"
+"developer.mozilla.org/en-US/docs/Web/API/Navigator/deviceMemory)."
 
 #: ../content/wrappers/dm.md:block 3 (paragraph)
 msgid ""
 "The goal is to prevent fingerprinting by modifying the return value of the "
 "`navigator.deviceMemory` parameter."
 msgstr ""
+"Цель - предотвратить отпечатки пальцев, изменив возвращаемое значение "
+"параметра `navigator.deviceMemory`."
 
 #: ../content/wrappers/dm.md:block 4 (paragraph)
 msgid "This wrapper operates with three levels of protection:"
-msgstr ""
+msgstr "Эта обертка работает с тремя уровнями защиты:"
 
 #: ../content/wrappers/dm.md:block 5 (unordered list)
 msgid "(0) - return random valid value from range [0.25 - real value]"
 msgstr ""
+"(0) - возврат случайного действительного значения из диапазона "
+"[0,25 - реальное значение]"
 
 #: ../content/wrappers/dm.md:block 5 (unordered list)
 msgid "(1) - return random valid value from range [0.25 - 8]"
-msgstr ""
+msgstr "(1) - возвращает случайное допустимое значение из диапазона [0,25 - 8]"
 
 #: ../content/wrappers/dm.md:block 5 (unordered list)
 msgid "(2) - return 4"
-msgstr ""
+msgstr "(2) - возврат 4"
 
 #: ../content/wrappers/dm.md:block 6 (paragraph)
 msgid ""
@@ -209,10 +215,14 @@ msgid ""
 "[here](https://github.com/brave/brave-"
 "core/blob/master/chromium_src/third_party/blink/renderer/core/frame/navigator_device_memory.cc)."
 msgstr ""
+"Эти подходы вдохновлены алгоритмами, созданными компанией [Brave Software]"
+"(https://brave.com), доступными [здесь](https://github.com/brave/brave-core/"
+"blob/master/chromium_src/third_party/blink/renderer/core/frame/"
+"navigator_device_memory.cc)."
 
 #: ../content/wrappers/dom.md:block 1 (paragraph)
 msgid "Title: DOM API Filename: ../common/wrappingS-DOM.js"
-msgstr ""
+msgstr "Название: DOM API Filename: ../common/wrappingS-DOM.js"
 
 #: ../content/wrappers/dom.md:block 2 (paragraph)
 msgid ""
