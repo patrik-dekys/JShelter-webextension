@@ -1,16 +1,16 @@
 #
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2025-01-22 09:26+0000\n"
+"PO-Revision-Date: 2025-01-22 23:45+0000\n"
 "Last-Translator: gfbdrgng <hnaofegnp@hldrive.com>\n"
 "Language-Team: Russian <https://hosted.weblate.org/projects/jshelter/website/"
 "ru/>\n"
 "Language: ru\n"
 "Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
 "X-Generator: Weblate 5.10-dev\n"
-"Content-Transfer-Encoding: 8bit\n"
 
 #: ../content/pages/build.md:block 1 (paragraph)
 msgid "Title: Building from scratch"
@@ -58,7 +58,6 @@ msgid "Import the extension to the browser."
 msgstr "Импортируйте расширение в браузер."
 
 #: ../content/pages/build.md:block 3 (ordered list)
-#, fuzzy
 msgid ""
 "[Firefox](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/"
 "WebExtensions/Your_first_WebExtension#installing)"
@@ -100,51 +99,61 @@ msgstr "Нажмите `Загрузить распакованное`."
 
 #: ../content/pages/build.md:block 3 (ordered list)
 msgid "Import the `jshelter_chrome/` directory created by `make`."
-msgstr ""
+msgstr "Импортируйте каталог `jshelter_chrome/`, созданный командой `make`."
 
 #: ../content/pages/build.md:block 4 (header)
 msgid "Windows"
-msgstr ""
+msgstr "Windows"
 
 #: ../content/pages/build.md:block 5 (ordered list)
 msgid ""
 "Install Windows Subsystem for Linux (WSL): <https://docs.microsoft.com/en-us/"
 "windows/wsl/install-win10>."
 msgstr ""
+"Установите подсистему Windows для Linux (WSL): <https://docs.microsoft.com/"
+"en-us/windows/wsl/install-win10>."
 
 #: ../content/pages/build.md:block 5 (ordered list)
 msgid "Open the JShelter project folder in WSL, run `make`."
-msgstr ""
+msgstr "Откройте папку проекта JShelter в WSL, запустите `make`."
 
 #: ../content/pages/build.md:block 5 (ordered list)
 msgid "Make sure that `zip` and all other necessary tools are installed."
 msgstr ""
+"Убедитесь, что `zip` и все остальные необходимые инструменты установлены."
 
 #: ../content/pages/build.md:block 5 (ordered list)
 msgid ""
 "Note that EOL in `fix_manifest.sh` must be set to `LF` (you can use the tool "
 "`dos2unix` in WSL to convert `CR LF` to `LF`)."
 msgstr ""
+"Обратите внимание, что EOL в `fix_manifest.sh` должен быть установлен в `LF` "
+"(вы можете использовать инструмент `dos2unix` в WSL для преобразования `CR "
+"LF` в `LF`)."
 
 #: ../content/pages/build.md:block 5 (ordered list)
 msgid ""
 "On Windows, import the extension to the browser according to the "
 "instructions for Linux (above)."
 msgstr ""
+"В Windows импортируйте расширение в браузер в соответствии с инструкциями "
+"для Linux (см. выше)."
 
 #: ../content/pages/coding-style.md:block 1 (paragraph)
 msgid "Title: Coding style"
-msgstr ""
+msgstr "Название: Стиль кодирования"
 
 #: ../content/pages/coding-style.md:block 2 (header)
 msgid "General guidelines"
-msgstr ""
+msgstr "Общие рекомендации"
 
 #: ../content/pages/coding-style.md:block 3 (unordered list)
 msgid ""
 "Use **tabulators** for indentation, and avoid spaces/tabs at the end of the "
 "line."
 msgstr ""
+"Используйте **табуляторы** для отступов и избегайте пробелов/табуляторов в "
+"конце строки."
 
 #: ../content/pages/coding-style.md:block 3 (unordered list)
 msgid ""
@@ -1975,6 +1984,8 @@ msgid ""
 "![FPD report shows the reasoning to claim that a page is fingerprinting the "
 "browser]({attach}/images/cooperation/fpd-report.png)"
 msgstr ""
+"![Отчет FPD показывает основания для утверждения, что страница снимает "
+"отпечатки пальцев с браузера]({attach}/images/cooperation/fpd-report.png)"
 
 #: ../content/pages/home.md:block 1 (paragraph)
 msgid "Title: Home Template: home save_as: index.html URL:"
