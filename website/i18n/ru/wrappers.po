@@ -1,7 +1,7 @@
 #
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2025-01-23 03:45+0000\n"
+"PO-Revision-Date: 2025-01-23 06:47+0000\n"
 "Last-Translator: gfbdrgng <hnaofegnp@hldrive.com>\n"
 "Language-Team: Russian <https://hosted.weblate.org/projects/jshelter/"
 "website-wrappers/ru/>\n"
@@ -380,10 +380,13 @@ msgid ""
 "https://www.fit.vut.cz/study/thesis/22374/?year=0&sup=Pol%C4%8D%C3%A1k, "
 "especially Sect. 5.1"
 msgstr ""
+"\\ см. https://www.fit.vut.cz/study/thesis/22374/"
+"?year=0&sup=Pol%C4%8D%C3%A1k, особенно раздел 5.1"
 
 #: ../content/wrappers/eme.md:block 1 (paragraph)
 msgid "Title: Encrypted Media Extensions Filename: ../common/wrappingS-EME.js"
 msgstr ""
+"Название: Encrypted Media Extensions Filename: ../common/wrappingS-EME.js"
 
 #: ../content/wrappers/eme.md:block 2 (paragraph)
 msgid ""
@@ -391,14 +394,20 @@ msgid ""
 "`MediaKeySystemAccess` object that allows to query supported encryption "
 "mechanisms and other information about the system."
 msgstr ""
+"`Navigator.requestMediaKeySystemAccess()` предоставляет доступ к объекту "
+"`MediaKeySystemAccess`, который позволяет запрашивать поддерживаемые "
+"механизмы шифрования и другую информацию о системе."
 
 #: ../content/wrappers/eme.md:block 3 (paragraph)
 msgid ""
 "For example, visit https://www.fit.vutbr.cz/~polcak/jsr/hdcp/ and try a "
 "different browser or computer."
 msgstr ""
+"Например, посетите сайт https://www.fit.vutbr.cz/~polcak/jsr/hdcp/ и "
+"попробуйте использовать другой браузер или компьютер."
 
 #: ../content/wrappers/eme.md:block 4 (paragraph)
+#, fuzzy
 msgid ""
 "\\see https://w3c.github.io/encrypted-media/ \\see "
 "https://developer.mozilla.org/en-"
@@ -407,24 +416,31 @@ msgid ""
 "https://developer.mozilla.org/en-"
 "US/docs/Web/API/MediaKeySystemAccess/getConfiguration"
 msgstr ""
+"\\see https://w3c.github.io/encrypted-media/ \\see https://"
+"developer.mozilla.org/en-US/docs/Web/API/Navigator/"
+"requestMediaKeySystemAccess \\see https://developer.mozilla.org/en-US/docs/"
+"Web/API/MediaKeySystemAccess \\see https://developer.mozilla.org/en-US/docs/"
+"Web/API/MediaKeySystemAccess/getConfiguration"
 
 #: ../content/wrappers/eme.md:block 5 (paragraph)
 msgid "We provide two modes of protection:"
-msgstr ""
+msgstr "Мы предоставляем два режима защиты:"
 
 #: ../content/wrappers/eme.md:block 6 (ordered list)
 msgid "Strict approach prevents accessing the API."
-msgstr ""
+msgstr "Строгий подход не позволяет получить доступ к API."
 
 #: ../content/wrappers/eme.md:block 6 (ordered list)
 msgid ""
 "Farbling approach changes the output to a non-existing key system with 12.5%"
 " probability."
 msgstr ""
+"Подход Фарблинга меняет выход на несуществующую ключевую систему с "
+"вероятностью 12,5%."
 
 #: ../content/wrappers/geo.md:block 1 (paragraph)
 msgid "Title: Geolocation Filename: ../common/wrappingS-GEO.js"
-msgstr ""
+msgstr "Название: Геолокация Filename: ../common/wrappingS-GEO.js"
 
 #: ../content/wrappers/geo.md:block 2 (paragraph)
 msgid ""
@@ -434,6 +450,11 @@ msgid ""
 "http://www.jucs.org/jucs_21_9/clock_skew_based_computer, "
 "https://lirias.kuleuven.be/retrieve/389086)."
 msgstr ""
+"Цель - предотвратить утечку информации о текущем положении пользователя. "
+"Geolocation API также предоставляет доступ к высокоточным временным меткам, "
+"которые могут быть использованы для различных веб-атак (см., например, "
+"http://www.jucs.org/jucs_21_9/clock_skew_based_computer, https://"
+"lirias.kuleuven.be/retrieve/389086)."
 
 #: ../content/wrappers/geo.md:block 3 (paragraph)
 msgid ""
@@ -441,10 +462,13 @@ msgid ""
 "location facilities, these wrappers aim on improving the control of the "
 "precision of the geolocation."
 msgstr ""
+"Несмотря на то, что пользователю необходимо специально разрешать доступ к "
+"средствам определения местоположения, эти обертки направлены на улучшение "
+"контроля точности геолокации."
 
 #: ../content/wrappers/geo.md:block 4 (paragraph)
 msgid "The wrappers support the following controls:"
-msgstr ""
+msgstr "Обертки поддерживают следующие элементы управления:"
 
 #: ../content/wrappers/geo.md:block 5 (unordered list)
 msgid ""
@@ -452,6 +476,8 @@ msgid ""
 "modifies the time precision in conformance with the Date and Performance "
 "wrappers."
 msgstr ""
+"Точные данные: расширение обеспечивает точное геолокационное положение, но "
+"изменяет точность времени в соответствии с обертками Date и Performance."
 
 #: ../content/wrappers/geo.md:block 5 (unordered list)
 msgid ""
@@ -460,10 +486,14 @@ msgid ""
 "additionally, allows to limit the precision of the current position to "
 "hundered of meters, kilometers, tens, or hundereds of kilometers."
 msgstr ""
+"Измененная позиция: расширение изменяет точность временных меток в "
+"соответствии с обертками Date и Performance, а также позволяет ограничить "
+"точность текущей позиции до сотен метров, километров, десятков или сотен "
+"километров."
 
 #: ../content/wrappers/geo.md:block 6 (paragraph)
 msgid "When modifying position:"
-msgstr ""
+msgstr "При изменении положения:"
 
 #: ../content/wrappers/geo.md:block 7 (unordered list)
 msgid ""
@@ -471,14 +501,17 @@ msgid ""
 "same position without page load and typically return another position after "
 "page reload."
 msgstr ""
+"Повторные вызовы `navigator.geolocation.getCurrentPosition()` возвращают "
+"одну и ту же позицию без загрузки страницы и, как правило, возвращают другую "
+"позицию после перезагрузки страницы."
 
 #: ../content/wrappers/geo.md:block 7 (unordered list)
 msgid "`navigator.geolocation.watchPosition()` does not change position."
-msgstr ""
+msgstr "`navigator.geolocation.watchPosition()` не меняет позицию."
 
 #: ../content/wrappers/gp.md:block 1 (paragraph)
 msgid "Title: Gamepad Filename: ../common/wrappingS-GP.js"
-msgstr ""
+msgstr "Название: Геймпад Filename: ../common/wrappingS-GP.js"
 
 #: ../content/wrappers/gp.md:block 2 (paragraph)
 msgid ""
@@ -486,6 +519,9 @@ msgid ""
 "connected to the computer if the feature is not blocked by the Feature-"
 "Policy."
 msgstr ""
+"navigator.getGamepads() позволяет любому сценарию страницы узнать о "
+"подключенных к компьютеру геймпадах, если эта функция не заблокирована "
+"Feature-Policy."
 
 #: ../content/wrappers/gp.md:block 3 (paragraph)
 msgid ""
@@ -495,6 +531,12 @@ msgid ""
 " provides additional information on the HW, it is likely that users with a "
 "gamepad connected are easily fingerprintable."
 msgstr ""
+"В статье \"Fingerprinting the Fingerprinters\" (см. ссылку ниже) отмечается, "
+"что интерфейс используется в дикой природе для отпечатков пальцев "
+"пользователей. Поскольку, скорее всего, только у меньшинства пользователей "
+"подключен геймпад, а API предоставляет дополнительную информацию о HW, "
+"вероятно, что пользователи с подключенным геймпадом легко поддаются "
+"дактилоскопии."
 
 #: ../content/wrappers/gp.md:block 4 (paragraph)
 msgid ""
@@ -502,6 +544,9 @@ msgid ""
 "connected, we provide only a single mitigation - the wrapped APIs return an "
 "empty list."
 msgstr ""
+"Поскольку мы ожидаем, что у большинства пользователей нет подключенного "
+"геймпада, мы предоставляем только одно смягчение - обернутые API возвращают "
+"пустой список."
 
 #: ../content/wrappers/gp.md:block 5 (paragraph)
 msgid ""
@@ -511,6 +556,11 @@ msgid ""
 "adversary can learn that a gamepad was (dis)connected but there was no "
 "change in the result of the `navigator.getGamepads()` API."
 msgstr ""
+"**Известная ошибка**: В стандарте предусмотрено событие `gamepadconnected` и "
+"`gamepaddisconnected`, которое срабатывает как минимум на оконном объекте. "
+"Мы не смягчаем это событие, и, следовательно, злоумышленник может узнать, "
+"что геймпад был (отключен) подключен, но результат работы API "
+"`navigator.getGamepads()` не изменился."
 
 #: ../content/wrappers/gp.md:block 6 (paragraph)
 msgid ""
@@ -518,6 +568,10 @@ msgid ""
 "the gamepad. As we allow wrapping of several ways to obtain timestamps, we "
 "need to provide the same precision for the Gamepad object."
 msgstr ""
+"Объект, представляющий геймпад, содержит временную метку последнего "
+"изменения геймпада. Поскольку мы позволяем использовать несколько способов "
+"получения временных меток, нам необходимо обеспечить такую же точность для "
+"объекта геймпада."
 
 #: ../content/wrappers/gp.md:block 7 (paragraph)
 msgid ""
@@ -528,33 +582,48 @@ msgid ""
 "IEEE Symposium on Security and Privacy (SP), San Francisco, CA, US, 2021 pp."
 " 283-301"
 msgstr ""
+"\\see У. Икбал, С. Энглехардт и З. Шафик, "
+"[[Отпечатки пальцев: Обучение обнаружению отпечатков браузеров](https://"
+"github.com/uiowa-irl/FP-Inspector/blob/master/Data/"
+"potential_fingerprinting_APIs.md) в 2021 г. Симпозиум IEEE по безопасности и "
+"конфиденциальности (SP), Сан-Франциско, Калифорния, США, 2021 г. стр. 283-301"
 
 #: ../content/wrappers/h-c.md:block 1 (paragraph)
 msgid "Title: HTML Canvas Filename: ../common/wrappingS-H-C.js"
-msgstr ""
+msgstr "Название: HTML Canvas Имя файла: ../common/wrappingS-H-C.js"
 
 #: ../content/wrappers/h-c.md:block 2 (paragraph)
 msgid ""
 "This file contains wrappers for calls related to the Canvas API, about which"
 " you can read more at MDN:"
 msgstr ""
+"Этот файл содержит обертки для вызовов, связанных с API Canvas, о которых вы "
+"можете прочитать на MDN:"
 
 #: ../content/wrappers/h-c.md:block 3 (unordered list)
+#, fuzzy
 msgid ""
 "[Canvas API](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API)"
 msgstr ""
+"[Canvas API](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API)"
 
 #: ../content/wrappers/h-c.md:block 3 (unordered list)
+#, fuzzy
 msgid ""
 "[CanvasRenderingContext2D](https://developer.mozilla.org/en-"
 "US/docs/Web/API/CanvasRenderingContext2D)"
 msgstr ""
+"[CanvasRenderingContext2D](https://developer.mozilla.org/en-US/docs/Web/API/"
+"CanvasRenderingContext2D)"
 
 #: ../content/wrappers/h-c.md:block 3 (unordered list)
+#, fuzzy
 msgid ""
 "[OffscreenCanvas](https://developer.mozilla.org/en-"
 "US/docs/Web/API/OffscreenCanvas)"
 msgstr ""
+"[OffscreenCanvas](https://developer.mozilla.org/en-US/docs/Web/API/"
+"OffscreenCanvas)"
 
 #: ../content/wrappers/h-c.md:block 4 (paragraph)
 msgid ""
@@ -562,6 +631,9 @@ msgid ""
 "read from the canvas. So the visual content of wrapped canvases as displayed"
 " on the screen is the same as intended."
 msgstr ""
+"Цель - предотвратить отпечатки пальцев, изменив значения, которые можно "
+"считать с холста. Таким образом, визуальное содержимое обернутых холстов, "
+"отображаемое на экране, совпадает с тем, что было задумано."
 
 #: ../content/wrappers/h-c.md:block 5 (paragraph)
 msgid ""
@@ -572,6 +644,13 @@ msgid ""
 "[here](https://github.com/brave/brave-"
 "core/blob/master/chromium_src/third_party/blink/renderer/core/execution_context/execution_context.cc)."
 msgstr ""
+"Модифицированное содержимое может быть либо пустым изображением, либо "
+"поддельным изображением, которое модифицируется в соответствии с ключами "
+"сессии и домена, чтобы отличаться от оригинала, хотя и быть очень похожим ("
+"т. е. подход, вдохновленный алгоритмами, созданными [Brave Software]"
+"(https://brave.com), доступными [здесь](https://github.com/brave/brave-core/"
+"blob/master/chromium_src/third_party/blink/renderer/core/execution_context/"
+"execution_context.cc)."
 
 #: ../content/wrappers/h-c.md:block 6 (paragraph)
 msgid ""
@@ -581,6 +660,11 @@ msgid ""
 "example, Nevertheless, the aim of the wrappers is to limit the "
 "finerprintability."
 msgstr ""
+"Заметим, что оба подхода обнаруживаются с помощью дактилоскопического "
+"принтера, который проверяет, совпадает ли заранее определенное изображение, "
+"вставленное на холст, с прочитанным, пример см. в [здесь] (https://"
+"arkenfox.github.io/TZP/tests/canvasnoise.html). Тем не менее, цель оберток - "
+"ограничить возможность тонкой печати."
 
 #: ../content/wrappers/h-c.md:block 7 (paragraph)
 msgid ""
@@ -592,10 +676,17 @@ msgid ""
 " that is not obviously spoofed to a naked eye. Otherwise, use the clearing "
 "approach."
 msgstr ""
+"Также следует учесть, что целеустремленный дактилоскопист может обнаружить "
+"модификации и, как следствие, раскрыть исходное изображение. Этого можно "
+"избежать с помощью подхода, который полностью очищает данные, хранящиеся в "
+"холсте. Используйте модификации на основе сеансовых и доменных ключей, если "
+"вам нужно получить изображение, похожее на оригинал, или если вы хотите "
+"создать поддельное изображение, которое не будет очевидно невооруженным "
+"глазом. В противном случае используйте подход с очисткой."
 
 #: ../content/wrappers/hrt.md:block 1 (paragraph)
 msgid "Title: HTML Performance Filename: ../common/wrappingS-HRT.js"
-msgstr ""
+msgstr "Название: HTML Производительность Имя файла: ../common/wrappingS-HRT.js"
 
 #: ../content/wrappers/hrt.md:block 2 (paragraph)
 msgid ""
@@ -603,6 +694,9 @@ msgid ""
 "attacks, and other time related attacks. The goal is to limit the precision "
 "of the time returned by the Performance API."
 msgstr ""
+"Эта обертка направлена на предотвращение микроархитектурных атак, атак с "
+"перекосом часов и других атак, связанных с временем. Цель состоит в том, "
+"чтобы ограничить точность времени, возвращаемого API Производительности."
 
 #: ../content/wrappers/hrt.md:block 3 (paragraph)
 msgid ""
@@ -610,6 +704,8 @@ msgid ""
 "https://www.fit.vut.cz/study/thesis/22308/?year=0&sup=Pol%C4%8D%C3%A1k, "
 "especially Sect. 7.2."
 msgstr ""
+"\\ см. https://www.fit.vut.cz/study/thesis/22308/"
+"?year=0&sup=Pol%C4%8D%C3%A1k, особенно раздел 7.2."
 
 #: ../content/wrappers/hrt.md:block 4 (paragraph)
 msgid ""
@@ -618,10 +714,13 @@ msgid ""
 "http://dx.doi.org/10.1145/2810103.2813632. "
 "https://lirias.kuleuven.be/retrieve/389086"
 msgstr ""
+"\\Смотреть Том Ван Гетем, Воутер Йосен, Ник Никифоракис. Часы все еще тикают:"
+" Атаки на время в современном вебе. CCS'15. DOI: http://dx.doi.org/10.1145/"
+"2810103.2813632. https://lirias.kuleuven.be/retrieve/389086"
 
 #: ../content/wrappers/html5.md:block 1 (paragraph)
 msgid "Title: HTML multimedia Filename: ../common/wrappingS-HTML5.js"
-msgstr ""
+msgstr "Название: HTML-мультимедиа Имя файла: ../common/wrappingS-HTML5.js"
 
 #: ../content/wrappers/html5.md:block 2 (paragraph)
 msgid ""
@@ -629,37 +728,44 @@ msgid ""
 "see for example the [FPMon paper](https://fpmon.github.io/fingerprinting-"
 "monitor/files/FPMON.pdf)."
 msgstr ""
+"Поддерживаемые кодеки (типы мультимедийных носителей) могут быть неправильно "
+"определены для отпечатков пальцев, см., например, [FPMon paper](https://"
+"fpmon.github.io/fingerprinting-monitor/files/FPMON.pdf)."
 
 #: ../content/wrappers/html5.md:block 3 (paragraph)
 msgid "JShelter provides two modes of protection:"
-msgstr ""
+msgstr "JShelter обеспечивает два режима защиты:"
 
 #: ../content/wrappers/html5.md:block 4 (ordered list)
 msgid "Strict approach returns all media types as not supported."
-msgstr ""
+msgstr "Строгий подход возвращает все типы носителей как неподдерживаемые."
 
 #: ../content/wrappers/html5.md:block 4 (ordered list)
 msgid "Modifies the output of probably/maybe supported codecs."
-msgstr ""
+msgstr "Изменяет вывод вероятно/возможно поддерживаемых кодеков."
 
 #: ../content/wrappers/html-ls.md:block 1 (paragraph)
 msgid "Title: HTML Workers Filename: ../common/wrappingS-HTML-LS.js"
-msgstr ""
+msgstr "Название: HTML Рабочие файлы Filename: ../common/wrappingS-HTML-LS.js"
 
 #: ../content/wrappers/html-ls.md:block 2 (paragraph)
 msgid ""
 "This wrapper aims on prevention of microarchitectural attacks. This code was"
 " originally a part of [ChromeZero](https://github.com/IAIK/ChromeZero)."
 msgstr ""
+"Эта обертка направлена на предотвращение микроархитектурных атак. Изначально "
+"этот код был частью [ChromeZero](https://github.com/IAIK/ChromeZero)."
 
 #: ../content/wrappers/html-ls.md:block 4 (unordered list)
 msgid "Polyfill: Completely eliminates the paralelism."
-msgstr ""
+msgstr "Полифилл: Полностью исключает паралелизм."
 
 #: ../content/wrappers/html-ls.md:block 4 (unordered list)
 msgid ""
 "Randomly slow messages: Add noise to the `postMessage` method execution."
 msgstr ""
+"Случайное замедление сообщений: Добавьте шум в выполнение метода "
+"`postMessage`."
 
 #: ../content/wrappers/html-ls.md:block 5 (paragraph)
 msgid ""
@@ -667,26 +773,35 @@ msgid ""
 "Practical Keystroke Timing Attacks in Sandboxed JavaScript. In:. August "
 "2017, s. 191–209. ISBN 978-3-319-66398-2."
 msgstr ""
+"\\see Lipp, M., Грусс, Д., Шварц, М., Биднер, Д., Морис, К. и др. "
+"Практические атаки на время нажатия клавиш в \"песочнице\" JavaScript. В "
+"сборнике:. Август 2017, с. 191-209. ISBN 978-3-319-66398-2."
 
 #: ../content/wrappers/html-ls.md:block 7 (paragraph)
+#, fuzzy
 msgid ""
 "\\see "
 "<https://www.fit.vut.cz/study/thesis/22374/?year=0&sup=Pol%C4%8D%C3%A1k>"
 msgstr ""
+"\\see <https://www.fit.vut.cz/study/thesis/22374/"
+"?year=0&sup=Pol%C4%8D%C3%A1k>"
 
 #: ../content/wrappers/html.md:block 1 (paragraph)
 msgid "Title: HTML window name Filename: ../common/wrappingS-HTML.js"
-msgstr ""
+msgstr "Заголовок: Имя окна HTML Имя файла: ../common/wrappingS-HTML.js"
 
 #: ../content/wrappers/html.md:block 2 (paragraph)
 msgid ""
 "`window.name` provides a simple cross-origin tracking method of the same "
 "tab:"
 msgstr ""
+"`window.name` обеспечивает простой метод кросс-оригинального отслеживания "
+"одной и той же вкладки:"
 
 #: ../content/wrappers/html.md:block 4 (paragraph)
 msgid "Go to completely different web site and window.name stays the same."
 msgstr ""
+"Перейдите на совершенно другой веб-сайт, а window.name останется прежним."
 
 #: ../content/wrappers/html.md:block 5 (paragraph)
 msgid ""
@@ -694,6 +809,9 @@ msgid ""
 " library build on top of `window.name`: "
 "https://www.thomasfrank.se/sessionvars.html."
 msgstr ""
+"\\see https://2019.www.torproject.org/projects/torbrowser/design/ "
+"предоставляет библиотеку, построенную на основе `window.name`: https://"
+"www.thomasfrank.se/sessionvars.html."
 
 #: ../content/wrappers/html.md:block 6 (paragraph)
 msgid ""
@@ -701,16 +819,22 @@ msgid ""
 "not be ncessary for Firefox 86 or newer "
 "https://bugzilla.mozilla.org/show_bug.cgi?id=444222."
 msgstr ""
+"\\См. https://html.spec.whatwg.org/#history-traversal; эта функция не должна "
+"быть необходимой для Firefox 86 или более новых версий https://"
+"bugzilla.mozilla.org/show_bug.cgi?id=444222."
 
 #: ../content/wrappers/idle.md:block 1 (paragraph)
 msgid "Title: Idle detection Filename: ../common/wrappingS-IDLE.js"
-msgstr ""
+msgstr "Название: Обнаружение простоя Filename: ../common/wrappingS-IDLE.js"
 
 #: ../content/wrappers/idle.md:block 2 (paragraph)
+#, fuzzy
 msgid ""
 "\\see https://web.dev/idle-detection/ \\see "
 "https://developer.mozilla.org/en-US/docs/Web/API/IdleDetector"
 msgstr ""
+"\\see https://web.dev/idle-detection/ \\see https://developer.mozilla.org/"
+"en-US/docs/Web/API/IdleDetector"
 
 #: ../content/wrappers/idle.md:block 3 (paragraph)
 msgid ""
@@ -720,16 +844,24 @@ msgid ""
 "granted permissions), or just always report user activity and unlocked "
 "screen."
 msgstr ""
+"API Idle Detection может обнаруживать неактивных пользователей и "
+"заблокированные экраны. JShelter либо удаляет API (IdleDetector), либо "
+"отключает запросы разрешений и возвращает активность пользователя и "
+"разблокированный экран (для ранее предоставленных разрешений), либо просто "
+"всегда сообщает об активности пользователя и разблокированном экране."
 
 #: ../content/wrappers/idle.md:block 4 (paragraph)
 msgid ""
 "**Known bug**: JShelter does not block events, so the page is notified that "
 "something changed but it cannot read what changed."
 msgstr ""
+"**Известная ошибка**: JShelter не блокирует события, поэтому страница "
+"получает уведомление о том, что что-то изменилось, но не может прочитать, "
+"что именно."
 
 #: ../content/wrappers/mcs.md:block 1 (paragraph)
 msgid "Title: Media devices Filename: ../common/wrappingS-MCS.js"
-msgstr ""
+msgstr "Название: Медиаустройства Filename: ../common/wrappingS-MCS.js"
 
 #: ../content/wrappers/mcs.md:block 2 (paragraph)
 msgid ""
@@ -737,6 +869,8 @@ msgid ""
 "https://developer.mozilla.org/en-"
 "US/docs/Web/API/MediaDevices/enumerateDevices"
 msgstr ""
+"Этот файл содержит обертку для MediaDevices.enumerateDevices https://"
+"developer.mozilla.org/en-US/docs/Web/API/MediaDevices/enumerateDevices"
 
 #: ../content/wrappers/mcs.md:block 3 (paragraph)
 msgid ""
