@@ -1,7 +1,7 @@
 #
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2025-01-23 03:45+0000\n"
+"PO-Revision-Date: 2025-01-23 06:47+0000\n"
 "Last-Translator: gfbdrgng <hnaofegnp@hldrive.com>\n"
 "Language-Team: Russian <https://hosted.weblate.org/projects/jshelter/website/"
 "ru/>\n"
@@ -288,11 +288,11 @@ msgstr "Название: Кредиты"
 
 #: ../content/pages/credits.md:block 2 (paragraph)
 msgid "[TOC]"
-msgstr ""
+msgstr "[КАТАЛОГ]"
 
 #: ../content/pages/credits.md:block 3 (header)
 msgid "Developers"
-msgstr ""
+msgstr "Разработчики"
 
 #: ../content/pages/credits.md:block 4 (paragraph)
 msgid ""
@@ -306,6 +306,15 @@ msgid ""
 "and Technology under grant agreement No 825310. He supervised/supervises "
 "diploma theses that improve the web extension."
 msgstr ""
+"**[Libor Polčák](https://www.fit.vutbr.cz/~polcak)** стоит за идеей "
+"реализовать веб-расширение, которое работает как брандмауэр для API "
+"JavaScript. He является текущим ведущим сопровождающим JShelter. He получил "
+"поддержку для этого проекта через <a href="
+"\"https://nlnet.nl/project/JSRestrictor/\">JavaScript Restrictor</a> проект "
+"NGI0 PET Fund, фонд, основанный NLnet при финансовой поддержке программы "
+"Европейской комиссии Следующий Поколение Интернет, под эгидой DG "
+"Communications Networks, Content and Technology по грантовому соглашению № "
+"825310. He супервизор/куратор дипломных работ по улучшению веб-расширения."
 
 #: ../content/pages/credits.md:block 5 (paragraph)
 msgid ""
@@ -314,6 +323,10 @@ msgid ""
 "he is working on cross-browser support, improvements on code injection and "
 "the compatibility between the global JS environment, Workers, and iframes."
 msgstr ""
+"**Джорджио Маоне** работает над расширением в рамках проекта "
+"[JS Shield project](https://nlnet.nl/project/JavascriptShield/). Среди "
+"прочего, он работает над поддержкой кроссбраузерности, улучшением инъекции "
+"кода и совместимости между глобальным окружением JS, Workers и iframe."
 
 #: ../content/pages/credits.md:block 6 (paragraph)
 msgid ""
@@ -321,6 +334,10 @@ msgid ""
 "com/cervinka-zbynek/masters-thesis) of the extension as a part of his "
 "[master's thesis](https://www.fit.vut.cz/study/thesis/21274/) (in Czech)."
 msgstr ""
+"**Збынек Червинка** разработал [proof-of-concept версию](https://github.com/"
+"cervinka-zbynek/masters-thesis) расширения в рамках своей "
+"[магистерской диссертации](https://www.fit.vut.cz/study/thesis/21274/) (на "
+"чешском языке)."
 
 #: ../content/pages/credits.md:block 7 (paragraph)
 msgid ""
@@ -329,6 +346,11 @@ msgid ""
 "part of his [master's thesis](https://www.fit.vut.cz/study/thesis/21824/). "
 "He also ported the extension to Chrome and Opera."
 msgstr ""
+"**Мартин Тимко** разработал первые публичные версии вплоть до [0.2.1]"
+"(https://pagure.io/JShelter/webextension/archive/0.2.1/"
+"webextension-0.2.1.zip) в рамках своей [магистерской диссертации](https://"
+"www.fit.vut.cz/study/thesis/21824/). Он также портировал расширение в Chrome "
+"и Opera."
 
 #: ../content/pages/credits.md:block 8 (paragraph)
 msgid ""
@@ -337,12 +359,18 @@ msgid ""
 "project for some time afterwards. He also fixed some bugs found during the "
 "testing."
 msgstr ""
+"**Мартин Беднарж** разработал тестовые наборы в рамках своей "
+"[магистерской диссертации] (https://www.fit.vut.cz/study/thesis/22376/) и "
+"продолжал работать над проектом в течение некоторого времени после этого. Он "
+"также исправил некоторые ошибки, обнаруженные в ходе тестирования."
 
 #: ../content/pages/credits.md:block 9 (paragraph)
 msgid ""
 "**Pavel Pohner** developed the Network Boundary Scanner as a part of his "
 "[master's thesis](https://www.fit.vut.cz/study/thesis/22377/)."
 msgstr ""
+"**Павел Похнер** разработал сканер сетевых границ в рамках своей "
+"[магистерской диссертации](https://www.fit.vut.cz/study/thesis/22377/)."
 
 #: ../content/pages/credits.md:block 10 (paragraph)
 msgid ""
@@ -350,6 +378,10 @@ msgid ""
 "IAIK/ChromeZero) as a part of his [bachelor thesis](https://www.fit.vut.cz/"
 "study/thesis/22374/). He also provided several small fixes to the code base."
 msgstr ""
+"**Патер Хорняк** перенес функциональность из [Chrome Zero](https://"
+"github.com/IAIK/ChromeZero) в рамках своей [бакалаврской работы](https://"
+"www.fit.vut.cz/study/thesis/22374/). Он также внес несколько небольших "
+"исправлений в кодовую базу."
 
 #: ../content/pages/credits.md:block 11 (paragraph)
 msgid ""
@@ -357,6 +389,9 @@ msgid ""
 "Brave browser as a part of his [master's thesis](https://www.fit.vut.cz/"
 "study/thesis/23310/)."
 msgstr ""
+"**Матуш Шванкар** перенес меры по борьбе с отпечатками пальцев Farbling из "
+"браузера Brave в рамках своей [магистерской диссертации] (https://"
+"www.fit.vut.cz/study/thesis/23310/)."
 
 #: ../content/pages/credits.md:block 12 (paragraph)
 msgid ""
@@ -364,26 +399,33 @@ msgid ""
 "thesis](https://www.fit.vut.cz/study/thesis/23645/) and later improved the "
 "detector."
 msgstr ""
+"**Марек Салонь** создал детектор отпечатков пальцев в рамках своей "
+"[магистерской диссертации](https://www.fit.vut.cz/study/thesis/23645/) и "
+"позже усовершенствовал его."
 
 #: ../content/pages/credits.md:block 13 (paragraph)
 msgid "**Radek Hranický** created sensor API wrappers."
-msgstr ""
+msgstr "**Радек Храницкий** создал обёртки для API сенсоров."
 
 #: ../content/pages/credits.md:block 14 (paragraph)
 msgid ""
 "**Martin Zmitko** improved performance of the extension as a part of his "
 "bachelor thesis. He fixed some bugs during the process."
 msgstr ""
+"**Мартин Змитко** улучшил производительность расширения в рамках своей "
+"бакалаврской работы. В процессе работы он исправил несколько ошибок."
 
 #: ../content/pages/credits.md:block 15 (paragraph)
 msgid ""
 "We thank all other minor contributors of the project that are not listed in "
 "this section."
 msgstr ""
+"Мы благодарим всех остальных мелких соавторов проекта, которые не указаны в "
+"этом разделе."
 
 #: ../content/pages/credits.md:block 16 (header)
 msgid "Key ideas"
-msgstr ""
+msgstr "Ключевые идеи"
 
 #: ../content/pages/credits.md:block 17 (paragraph)
 msgid ""
@@ -394,6 +436,12 @@ msgid ""
 "provided basically the same approach to restrict APIs as was at the time "
 "developed by Zbyněk Červinka."
 msgstr ""
+"На разработку этого расширения повлияла статья "
+"[JavaScript Zero: Real JavaScript and Zero Side-Channel Attacks] (https://"
+"graz.pure.elsevier.com/de/publications/javascript-zero-real-javascript-and-"
+"zero-side-channel-attacks). Она появилась во время работы Збынека Червинки и "
+"предлагала в основном тот же подход к ограничению API, который в то время "
+"разрабатывал Збынек Червинка."
 
 #: ../content/pages/credits.md:block 18 (paragraph)
 msgid ""
@@ -401,32 +449,39 @@ msgid ""
 "resources/files/report-attacking-internal-network-en_0.pdf) was a key "
 "inspiration for the development of the Network Boundary Shield."
 msgstr ""
+"Отчет [Force Point report] (https://www.forcepoint.com/sites/default/files/"
+"resources/files/report-attacking-internal-network-en_0.pdf) стал ключевым "
+"источником вдохновения для разработки Network Boundary Shield."
 
 #: ../content/pages/credits.md:block 19 (paragraph)
 msgid ""
 "Some of the fingerprinting counter-measures are inspired by [Farbling of the "
 "Brave browser](blogarticles/farbling.md)."
 msgstr ""
+"Некоторые меры борьбы с отпечатками пальцев вдохновлены "
+"[Farbling of the Brave browser] (blogarticles/farbling.md)."
 
 #: ../content/pages/credits.md:block 20 (header)
 msgid "Borrowed code"
-msgstr ""
+msgstr "Заемный код"
 
 #: ../content/pages/credits.md:block 21 (paragraph)
 msgid "We borrowed code from other free software projects:"
 msgstr ""
+"Мы заимствовали код из других проектов свободного программного обеспечения:"
 
 #: ../content/pages/credits.md:block 22 (unordered list)
+#, fuzzy
 msgid "[Chrome Zero](https://github.com/IAIK/ChromeZero)"
-msgstr ""
+msgstr "[Chrome Zero](https://github.com/IAIK/ChromeZero)"
 
 #: ../content/pages/credits.md:block 22 (unordered list)
 msgid "[Brave Farbling](https://github.com/brave/brave-browser/issues/8787)"
-msgstr ""
+msgstr "[Храбрый Фарблинг](https://github.com/brave/brave-browser/issues/8787)"
 
 #: ../content/pages/credits.md:block 22 (unordered list)
 msgid "[NoScript Common Library](https://github.com/hackademix/nscl/)"
-msgstr ""
+msgstr "[NoScript Общая библиотека](https://github.com/hackademix/nscl/)"
 
 #: ../content/pages/credits.md:block 22 (unordered list)
 msgid ""
@@ -434,28 +489,33 @@ msgid ""
 "master/typedarray.js), Copyright (c) 2010, Linden Research, Inc., Copyright "
 "(c) 2014, Joshua Bell"
 msgstr ""
+"[ Типизированный полифилл массива](https://github.com/inexorabletash/"
+"polyfill/blob/master/typedarray.js), Авторское право (c) 2010, Linden "
+"Research, Inc., Авторское право (c) 2014, Джошуа Белл"
 
 #: ../content/pages/credits.md:block 22 (unordered list)
 msgid ""
 "[PRNG Alea](https://github.com/nquinlan/better-random-numbers-for-javascript-"
 "mirror) by (C) 2010 Johannes Baagøe"
 msgstr ""
+"[ PRNG Alea] (https://github.com/nquinlan/better-random-numbers-for-"
+"javascript-mirror) автор (C) 2010 Иоханнес Баагёэ"
 
 #: ../content/pages/credits.md:block 22 (unordered list)
 msgid "[JS-sha256](https://github.com/emn178/js-sha256) by (C) Chen, Yi-Cyuan"
-msgstr ""
+msgstr "[JS-sha256](https://github.com/emn178/js-sha256) автор (C) Чен, И-Цюань"
 
 #: ../content/pages/faq.md:block 1 (paragraph)
 msgid "Title: Frequently Asked Questions"
-msgstr ""
+msgstr "Название: Часто задаваемые вопросы"
 
 #: ../content/pages/faq.md:block 3 (header)
 msgid "Project information"
-msgstr ""
+msgstr "Информация о проектах"
 
 #: ../content/pages/faq.md:block 4 (header)
 msgid "How can I get active and participate?"
-msgstr ""
+msgstr "Как я могу проявить активность и принять участие?"
 
 #: ../content/pages/faq.md:block 5 (paragraph)
 msgid ""
@@ -470,10 +530,22 @@ msgid ""
 "account. Join our [mailing list](https://lists.nongnu.org/archive/html/js-"
 "shield/) to follow updates and join in our discussions."
 msgstr ""
+"Начните использовать JShelter и расскажите об этом своим друзьям. Вы можете "
+"создать проблему на нашем [баг-трекере](https://pagure.io/JShelter/"
+"webextension/issues) ([альтернатива](https://github.com/polcak/jsrestrictor/"
+"issues)) или взять проблему и начать работать над JShelter. Вы можете "
+"следить за разработкой в нашем [репозитории](https://pagure.io/JShelter/"
+"webextension) ([альтернатива](https://github.com/polcak/jsrestrictor)). "
+"Пожалуйста, сообщите нам об этом до начала реализации, лучше всего прямо в "
+"выпуске. Вы можете связаться с нами по [e-mail](mailto:jshelter@gnu.org), "
+"чтобы сообщить о проблемах в частном порядке, или если у вас нет аккаунта в "
+"forge. Присоединяйтесь к нашему [списку рассылки](https://lists.nongnu.org/"
+"archive/html/js-shield/), чтобы следить за обновлениями и участвовать в "
+"обсуждениях."
 
 #: ../content/pages/faq.md:block 6 (header)
 msgid "Can I translate the extension to a new language?"
-msgstr ""
+msgstr "Можно ли перевести расширение на другой язык?"
 
 #: ../content/pages/faq.md:block 7 (paragraph)
 msgid ""
@@ -486,12 +558,23 @@ msgid ""
 "meaning, let us know in an [issue](https://pagure.io/JShelter/webextension/"
 "issues) or send us [e-mail](mailto:jshelter@gnu.org)."
 msgstr ""
+"Да. Пожалуйста, смотрите [инструкции](/i18n/), перейдите на [Weblate]"
+"(https://hosted.weblate.org/projects/jshelter/) или переведите расширение в "
+"JSON-файлах. Если вы хотите начать переводить новый язык, сообщите нам об "
+"этом. Например, вы можете открыть проблему в [issue tracker](https://"
+"pagure.io/JShelter/webextension/issues) или отправить нам [e-mail]"
+"(mailto:jshelter@gnu.org). Если вы сомневаетесь, как перевести строку, или "
+"не понимаете ее значения, сообщите нам об этом в [issue](https://pagure.io/"
+"JShelter/webextension/issues) или отправьте нам [e-mail]"
+"(mailto:jshelter@gnu.org)."
 
 #: ../content/pages/faq.md:block 8 (header)
 msgid ""
 "What is the current JShelter status? Is it ready, or is it still a work in "
 "progress?"
 msgstr ""
+"Каков текущий статус JShelter? Готов ли он или все еще находится в процессе "
+"разработки?"
 
 #: ../content/pages/faq.md:block 9 (paragraph)
 msgid ""
@@ -499,6 +582,9 @@ msgid ""
 "that JShelter in the current state fulfills the goal of giving you control "
 "over your browser and the APIs available for the web page."
 msgstr ""
+"Мы считаем, что JShelter готов к использованию в повседневной работе. Мы "
+"считаем, что JShelter в текущем состоянии выполняет задачу по предоставлению "
+"вам контроля над браузером и API, доступными для веб-страниц."
 
 #: ../content/pages/faq.md:block 10 (paragraph)
 msgid ""
@@ -510,6 +596,13 @@ msgid ""
 "other tools](#interactions-between-jshelter-and-other-similar-tools) for "
 "possible caveats."
 msgstr ""
+"Мы считаем, что уровень `Рекомендовано` изменяет ваш отпечаток пальца, "
+"поэтому типичные скрипты отпечатков пальцев не смогут соотнести ваши кросс-"
+"оригинальные действия и действия на одном и том же источнике во время разных "
+"сессий браузера. Возможные предостережения см. в [модели угроз](/threatmodel/"
+"), в вопросах раздела [отпечатки браузеров](#browser-fingerprinting) и в "
+"[разделе о взаимодействии с другими инструментами](#interactions-between-"
+"jshelter-and-other-similar-tools)."
 
 #: ../content/pages/faq.md:block 11 (paragraph)
 msgid ""
@@ -517,35 +610,42 @@ msgid ""
 "level and test again to see that it considerably lowers the information "
 "about your computer:"
 msgstr ""
+"Проверьте свой браузер на распространенных тестах отпечатков пальцев. Затем "
+"используйте уровень `Строгий` и снова протестируйте, чтобы убедиться, что он "
+"значительно уменьшает информацию о вашем компьютере:"
 
 #: ../content/pages/faq.md:block 12 (unordered list)
 msgid "[EFF Cover your tracks](https://coveryourtracks.eff.org/)"
-msgstr ""
+msgstr "[EFF Заметать следы](https://coveryourtracks.eff.org/)"
 
 #: ../content/pages/faq.md:block 12 (unordered list)
 msgid "[Am I unique?](https://amiunique.org/)"
-msgstr ""
+msgstr "[Я уникален?](https://amiunique.org/)"
 
 #: ../content/pages/faq.md:block 12 (unordered list)
 msgid "[Audio and font fingerprinting](https://audiofingerprint.openwpm.com/)"
 msgstr ""
+"[Аудио- и шрифтовая дактилоскопия] (https://audiofingerprint.openwpm.com/)"
 
 #: ../content/pages/faq.md:block 12 (unordered list)
 msgid "[Device info](https://www.deviceinfo.me/)"
-msgstr ""
+msgstr "[Информация об устройстве](https://www.deviceinfo.me/)"
 
 #: ../content/pages/faq.md:block 12 (unordered list)
+#, fuzzy
 msgid "[Bromite](https://www.bromite.org/detect)"
-msgstr ""
+msgstr "[Bromite](https://www.bromite.org/detect)"
 
 #: ../content/pages/faq.md:block 12 (unordered list)
 msgid "[Browser leaks](https://browserleaks.com/)"
-msgstr ""
+msgstr "[Утечки из браузеров](https://browserleaks.com/)"
 
 #: ../content/pages/faq.md:block 12 (unordered list)
 msgid ""
 "[JShelter test page](https://polcak.github.io/jsrestrictor/test/test.html)"
 msgstr ""
+"[Тестовая страница JShelter](https://polcak.github.io/jsrestrictor/test/"
+"test.html)"
 
 #: ../content/pages/faq.md:block 13 (paragraph)
 msgid ""
@@ -558,6 +658,15 @@ msgid ""
 "considerably safer. At the same time, it will make JShelter break fewer "
 "sites."
 msgstr ""
+"В то же время нам известно о нескольких [ошибках и проблемах] JShelter "
+"(https://pagure.io/JShelter/webextension/issues/). Мы работаем над тем, "
+"чтобы сделать JShelter свободным от ошибок. Мы не хотим ломать "
+"доброкачественные страницы. Исправление некоторых проблем требует времени. "
+"Другие проблемы требуют балансировки между несколькими вариантами. JShelter "
+"предназначен для использования с (рекламными) блокировщиками, такими как "
+"[uBlock Origin](https://github.com/gorhill/uBlock#ublock-origin). "
+"Использование блокировщика сделает вашу работу в Интернете значительно "
+"безопаснее. В то же время JShelter будет ломать меньше сайтов."
 
 #: ../content/pages/faq.md:block 14 (paragraph)
 msgid ""
@@ -568,20 +677,29 @@ msgid ""
 "JShelter occasionally, consider returning once we release version 1.0. "
 "Otherwise, try [other options](/fingerprinting/)."
 msgstr ""
+"Сейчас JShelter требует от вас большего взаимодействия, чем нам хотелось бы. "
+"Некоторая защита нуждается в улучшении. Некоторые функции необходимо "
+"включить. Когда мы достигнем состояния, в котором мы исправим ошибки и "
+"сделаем JShelter простым в управлении, мы выпустим версию 1.0. Если вы не "
+"хотите периодически настраивать JShelter, подумайте о возвращении, когда мы "
+"выпустим версию 1.0. В противном случае попробуйте [другие варианты](/"
+"fingerprinting/)."
 
 #: ../content/pages/faq.md:block 15 (header)
 msgid "What is the best source of information about JShelter?"
-msgstr ""
+msgstr "Какой лучший источник информации о JShelter?"
 
 #: ../content/pages/faq.md:block 16 (paragraph)
 msgid ""
 "The best sources for JShelter information can be found on [our website]"
 "(https://jshelter.org/) and our [paper](https://arxiv.org/abs/2204.01392)."
 msgstr ""
+"Лучшие источники информации о JShelter можно найти на [нашем сайте](https://"
+"jshelter.org/) и в [газете](https://arxiv.org/abs/2204.01392)."
 
 #: ../content/pages/faq.md:block 17 (header)
 msgid "What is the threat model?"
-msgstr ""
+msgstr "Что такое модель угрозы?"
 
 #: ../content/pages/faq.md:block 18 (paragraph)
 msgid ""
@@ -589,10 +707,14 @@ msgid ""
 "JShelter. You should read the page before you install the extension. Make "
 "sure that JShelter aligns with the threats you see on the web."
 msgstr ""
+"Мы создали [специальную страницу с описанием модели угроз] (/threatmodel/) "
+"для JShelter. Вам следует прочитать эту страницу перед установкой "
+"расширения. Убедитесь, что JShelter соответствует угрозам, которые вы видите "
+"в Интернете."
 
 #: ../content/pages/faq.md:block 19 (header)
 msgid "JShelter broke a page, what should I do?"
-msgstr ""
+msgstr "JShelter сломал страницу, что делать?"
 
 #: ../content/pages/faq.md:block 20 (paragraph)
 msgid ""
@@ -600,6 +722,9 @@ msgid ""
 "[JShelter is not there yet](#what-is-the-current-jshelter-status-is-it-ready-"
 "or-is-it-still-a-work-in-progress)."
 msgstr ""
+"Это происходит время от времени. Мы хотим устранить такие страницы, но "
+"[JShelter еще не готов] (#what-is-the-current-jshelter-status-is-it-ready-or-"
+"is-it-still-a-work-in-progress)."
 
 #: ../content/pages/faq.md:block 21 (paragraph)
 msgid ""
@@ -612,20 +737,31 @@ msgid ""
 "believe the owner of the visited page or are tempted to view the content so "
 "much that you turn the protection off."
 msgstr ""
+"Ваша страница может быть повреждена из-за того, что [Network Boundary Shield]"
+"(/nbs/) (NBS) или [fingerprint Detector](/fpd/) (FPD) обнаружили проблему. В "
+"таких случаях вы должны были увидеть уведомление, если только вы не "
+"отключили уведомления. Мы не рекомендуем отключать уведомления (см. "
+"[вопросы об уведомлениях](#why-do-i-see-so-many-notifications-from-jshelter))"
+". Когда NBS или FPD обнаруживают возможную проблему на сайте, вы сами "
+"решаете, верите ли вы владельцу посещаемой страницы или соблазн просмотреть "
+"содержимое настолько велик, что вы отключаете защиту."
 
 #: ../content/pages/faq.md:block 22 (header)
+#, fuzzy
 msgid "Fingerprint Detector (FPD)"
-msgstr ""
+msgstr "Fingerprint Detector (FPD)"
 
 #: ../content/pages/faq.md:block 23 (paragraph)
 msgid "If you see a notification like:"
-msgstr ""
+msgstr "Если вы увидите уведомление типа:"
 
 #: ../content/pages/faq.md:block 24 (paragraph)
 msgid ""
 "![Fingerprint Detector notification]({attach}/images/fpdetection/"
 "notifications.png)"
 msgstr ""
+"![Уведомление детектора отпечатков пальцев]({attach}/images/fpdetection/"
+"notifications.png)"
 
 #: ../content/pages/faq.md:block 25 (paragraph)
 msgid ""
@@ -637,20 +773,32 @@ msgid ""
 "fingerprint you in such a case. Open the popup by clicking on the JShelter "
 "logo badge icon and turn off the FPD for the visited site."
 msgstr ""
+"В этом случае FPD оценивает, что страница пытается снять с вас отпечатки "
+"пальцев. FPD может быть дополнительно настроен на предотвращение загрузки "
+"отпечатка пальца на сервер. В этом случае FPD блокирует все дальнейшие "
+"запросы посещенной страницы и удаляет доступные ей хранилища. Некоторые веб-"
+"страницы используют отпечатки пальцев браузера в целях безопасности. В этом "
+"случае вы можете разрешить странице снимать с вас отпечатки пальцев. "
+"Откройте всплывающее окно, щелкнув на значке с логотипом JShelter, и "
+"отключите FPD для посещаемого сайта."
 
 #: ../content/pages/faq.md:block 26 (paragraph)
 msgid "![Turn FPD off](/images/faq/fpd_off.png)"
-msgstr ""
+msgstr "![Выключить FPD](/images/faq/fpd_off.png)"
 
 #: ../content/pages/faq.md:block 27 (paragraph)
 msgid ""
 "The depicted setting will turn FPD off for all pages of the visited origin. "
 "If you want to disable FPD for all pages, change the `Global settings`."
 msgstr ""
+"Изображенная настройка отключает FPD для всех страниц посещаемого сайта. "
+"Если вы хотите отключить FPD для всех страниц, измените `глобальные "
+"настройки`."
 
 #: ../content/pages/faq.md:block 28 (header)
+#, fuzzy
 msgid "Network Boundary Shield (NBS)"
-msgstr ""
+msgstr "Network Boundary Shield (NBS)"
 
 #: ../content/pages/faq.md:block 30 (paragraph)
 msgid ""
