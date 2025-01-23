@@ -1,7 +1,7 @@
 #
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2025-01-23 06:47+0000\n"
+"PO-Revision-Date: 2025-01-23 23:45+0000\n"
 "Last-Translator: gfbdrgng <hnaofegnp@hldrive.com>\n"
 "Language-Team: Russian <https://hosted.weblate.org/projects/jshelter/website/"
 "ru/>\n"
@@ -804,6 +804,8 @@ msgstr "Network Boundary Shield (NBS)"
 msgid ""
 "![JShelter blocks the scan]({attach}/images/portscan-2_request_blocked.png)"
 msgstr ""
+"![JShelter блокирует сканирование]({attach}/images/portscan-"
+"2_request_blocked.png)"
 
 #: ../content/pages/faq.md:block 31 (paragraph)
 msgid ""
@@ -814,20 +816,31 @@ msgid ""
 "false positives when using DNS-based filtering programs. If you use one, "
 "make sure that DNS returns 0.0.0.0 for the blocked domains."
 msgstr ""
+"Тогда именно NBS заблокировала некоторые запросы. В редких случаях некоторые "
+"страницы могут быть нарушены, поскольку они требуют взаимодействия между "
+"публичным Интернетом и локальной сетью. Например, Network Boundary Shield "
+"может сломать некоторые информационные системы интрасети. Пользователи "
+"JShelter также сообщили об увеличении числа ложных срабатываний при "
+"использовании программ фильтрации на основе DNS. Если вы используете такую "
+"программу, убедитесь, что DNS возвращает 0.0.0.0 для заблокированных доменов."
 
 #: ../content/pages/faq.md:block 32 (paragraph)
 msgid "![Turn NBS off](/images/faq/nbs_off.png)"
-msgstr ""
+msgstr "![Выключить NBS](/images/faq/nbs_off.png)"
 
 #: ../content/pages/faq.md:block 33 (paragraph)
 msgid ""
 "The depicted setting will turn NBS off for all pages of the visited origin. "
 "If you want to disable NBS for all pages, change the `Global settings`."
 msgstr ""
+"Изображенная настройка отключает NBS для всех страниц посещаемого сайта. "
+"Если вы хотите отключить NBS для всех страниц, измените `глобальные "
+"настройки`."
 
 #: ../content/pages/faq.md:block 34 (header)
+#, fuzzy
 msgid "JavaScript Shield (JSS)"
-msgstr ""
+msgstr "JavaScript Shield (JSS)"
 
 #: ../content/pages/faq.md:block 35 (paragraph)
 msgid ""
@@ -838,27 +851,34 @@ msgid ""
 "uses-web-workers-but-it-is-broken-how-can-i-fix-the-site) for specific JSS "
 "tweaks that might solve your problem."
 msgstr ""
+"Если вы не видели никаких уведомлений (и не отключали уведомления вручную), "
+"возможно, страница сломалась из-за JavaScript Shield (JSS). Смотрите вопросы "
+"[broken videos](#how-can-i-fix-videos-if-they-fail-to-play-or-retrieve-data-"
+"in-time) и [web workers](#i-want-to-use-a-website-that-uses-web-workers-but-"
+"it-is-broken-how-can-i-fix-the-site) для конкретных настроек JSS, которые "
+"могут решить вашу проблему."
 
 #: ../content/pages/faq.md:block 36 (paragraph)
 msgid "In other cases, depending on your courage, try:"
-msgstr ""
+msgstr "В других случаях, в зависимости от вашей смелости, попробуйте:"
 
 #: ../content/pages/faq.md:block 37 (header)
 msgid "Disable JSS for this domain"
-msgstr ""
+msgstr "Отключить JSS для этого домена"
 
 #: ../content/pages/faq.md:block 38 (paragraph)
 msgid ""
 "You can disable JSS for all pages on the visited domain by turning JSS off:"
 msgstr ""
+"Вы можете отключить JSS для всех страниц на посещаемом домене, выключив JSS:"
 
 #: ../content/pages/faq.md:block 39 (paragraph)
 msgid "![Turn JSS off](/images/faq/jss_off.png)"
-msgstr ""
+msgstr "![Выключить JSS](/images/faq/jss_off.png)"
 
 #: ../content/pages/faq.md:block 41 (paragraph)
 msgid "Advanced users can change JSS level:"
-msgstr ""
+msgstr "Опытные пользователи могут изменить уровень JSS:"
 
 #: ../content/pages/faq.md:block 42 (ordered list)
 msgid ""
@@ -866,10 +886,13 @@ msgid ""
 "does not try to fingerprint you, you might want to disable all "
 "fingerprinting protection."
 msgstr ""
+"Подделка результатов вызовов API требует определенных ресурсов. Если вы "
+"видите, что страница не пытается установить ваши отпечатки пальцев, "
+"возможно, вам стоит отключить всю защиту от отпечатков пальцев."
 
 #: ../content/pages/faq.md:block 42 (ordered list)
 msgid "Click the `Modify` button next to the JavaScript Shield label."
-msgstr ""
+msgstr "Нажмите кнопку `Модифицировать` рядом с ярлыком JavaScript Shield."
 
 #: ../content/pages/faq.md:block 42 (ordered list)
 msgid ""
@@ -877,19 +900,24 @@ msgid ""
 "related [wrappers](#what-is-a-wrapper), but all fingerprinting protection "
 "will be disabled."
 msgstr ""
+"Выберите `Включить защиту от отпечатков пальцев на уровне`. Это позволит "
+"сохранить связанные с безопасностью [обертки](#what-is-a-wrapper), но вся "
+"защита от отпечатков пальцев будет отключена."
 
 #: ../content/pages/faq.md:block 43 (paragraph)
 msgid "![Turn JSS fingerprinting protection off](/images/faq/jss_low.png)"
-msgstr ""
+msgstr "![[Выключить защиту от отпечатков пальцев JSS](/images/faq/jss_low.png)"
 
 #: ../content/pages/faq.md:block 44 (paragraph)
 msgid ""
 "You can create your own JSS protection levels on the `Global settings` page."
 msgstr ""
+"Вы можете создать собственные уровни защиты JSS на странице `Глобальные "
+"настройки`."
 
 #: ../content/pages/faq.md:block 45 (header)
 msgid "Tweak JSS for this domain"
-msgstr ""
+msgstr "Настройте JSS для этого домена"
 
 #: ../content/pages/faq.md:block 46 (paragraph)
 msgid ""
@@ -900,14 +928,20 @@ msgid ""
 "way that breaks a page. In that case, you might want to tweak your "
 "protection level."
 msgstr ""
+"Иногда вы захотите немного подправить JSS. Например, обычно вам не нужен "
+"звук. Тем не менее, на некоторых страницах вы можете захотеть сделать "
+"звонок. Или вы обычно не хотите раскрывать свое местоположение, но хотите "
+"использовать страницу карты для навигации. Иногда JSS может модифицировать "
+"API таким образом, что это приведет к поломке страницы. В этом случае вам "
+"может понадобиться изменить уровень защиты."
 
 #: ../content/pages/faq.md:block 47 (ordered list)
 msgid "Click the `Detail tweaks of JS Shield for this site` button."
-msgstr ""
+msgstr "Нажмите кнопку `Подробные настройки JS Shield для этого сайта`."
 
 #: ../content/pages/faq.md:block 48 (paragraph)
 msgid "![Go to tweaking JSS mode](/images/faq/jss_tweak_start.png)"
-msgstr ""
+msgstr "![Перейдите к настройке режима JSS](/images/faq/jss_tweak_start.png)"
 
 #: ../content/pages/faq.md:block 49 (paragraph)
 msgid ""
@@ -916,26 +950,34 @@ msgid ""
 "to tweak the settings of one of the groups with the most calls. See the "
 "highlighted column:"
 msgstr ""
+"Раскроется раздел JSS. Применяемые группы защиты сортируются в зависимости "
+"от количества вызовов каждой группы API. Как правило, вы захотите изменить "
+"настройки одной из групп с наибольшим количеством вызовов. Смотрите "
+"выделенный столбец:"
 
 #: ../content/pages/faq.md:block 50 (paragraph)
 msgid "![Tweaking JSS mode](/images/faq/jss_tweak_sorting.png)"
-msgstr ""
+msgstr "![Настройка режима JSS](/images/faq/jss_tweak_sorting.png)"
 
 #: ../content/pages/faq.md:block 51 (ordered list)
 msgid "Before you tweak any wrapping group, see the description."
 msgstr ""
+"Прежде чем настраивать какую-либо группу оберток, ознакомьтесь с ее "
+"описанием."
 
 #: ../content/pages/faq.md:block 51 (ordered list)
 msgid "Tweak the protection according to your needs."
-msgstr ""
+msgstr "Настройте защиту в соответствии с вашими потребностями."
 
 #: ../content/pages/faq.md:block 52 (paragraph)
 msgid "![Tweaking JSS mode](/images/faq/jss_tweaking.png)"
-msgstr ""
+msgstr "![Настройка режима JSS](/images/faq/jss_tweaking.png)"
 
 #: ../content/pages/faq.md:block 53 (header)
 msgid "How can I fix videos if they fail to play or retrieve data in time?"
 msgstr ""
+"Как исправить видео, если оно не воспроизводится или не получает данные "
+"вовремя?"
 
 #: ../content/pages/faq.md:block 54 (paragraph)
 msgid ""
@@ -949,6 +991,16 @@ msgid ""
 "replace Workers with synchronous code. However, so far, we offer only "
 "policies that either disable Workers or make them inoperable."
 msgstr ""
+"JShelter реимплементирует более 100 API JavaScript. Однако страницы могут "
+"использовать несколько способов доступа к одному и тому же API. К сожалению, "
+"браузеры не позволяют последовательно исправлять все возможности с помощью "
+"простого вызова. Одной из возможностей доступа к API являются веб-рабочие ("
+"см. далее [threats](#what-are-web-workers-and-what-are-the-threats-"
+"that-i-face)). Наша конечная цель - постоянное исправление API. Однако "
+"исправление Web Worker - дело непростое, и нам еще предстоит найти способ "
+"беспрепятственного исправления Workers. Наша конечная цель - заменить "
+"Workers синхронным кодом. Однако пока мы предлагаем только политики, которые "
+"либо отключают Workers, либо делают их неработоспособными."
 
 #: ../content/pages/faq.md:block 55 (paragraph)
 msgid ""
@@ -959,6 +1011,12 @@ msgid ""
 "benign purposes. The page also cannot detect breakage to limit the "
 "fingerprintability of the browsers."
 msgstr ""
+"Мы [работаем](https://pagure.io/JShelter/webextension/issue/43) над "
+"[улучшениями](https://pagure.io/JShelter/webextension/issue/80). В настоящее "
+"время мы патчим Web Workers на уровне `Recommended` (политика `Remove`). Тем "
+"не менее, этот метод ломает Web Workers, и их нельзя использовать в "
+"доброкачественных целях. Страница также не может обнаружить поломку, чтобы "
+"ограничить возможность отпечатка пальца в браузерах."
 
 #: ../content/pages/faq.md:block 56 (paragraph)
 msgid ""
@@ -971,6 +1029,15 @@ msgid ""
 "you can make the page work at the cost of increased fingerprintability. Use "
 "FPD to evaluate that threat."
 msgstr ""
+"Пользователи JShelter сообщили, что часто страдают серверы потокового видео. "
+"Мы столкнулись со страницами, которые определяют наличие поддержки Web "
+"Worker в браузерах и предоставляют полифиллы, если они не обнаруживают "
+"поддержку Web Worker. Политика `Remove` WebWorker идеально подходит для "
+"таких серверов. Страница может легко обнаружить отсутствие поддержки Web "
+"Worker. Предположим, страница предоставляет свои собственные альтернативы, "
+"такие как полифиллы. Эти альтернативы не обладают возможностями Web Worker, "
+"поэтому вы можете заставить страницу работать ценой увеличения возможности "
+"отпечатков пальцев. Используйте FPD для оценки этой угрозы."
 
 #: ../content/pages/faq.md:block 57 (paragraph)
 msgid ""
@@ -982,10 +1049,17 @@ msgid ""
 "Videos and other functionality requiring Web Workers should work. To change "
 "the policy, follow these steps:"
 msgstr ""
+"Если вы уверены, что оператор сервера и его партнеры не будут злоупотреблять "
+"Web Workers для доступа к оригинальным API и [другими способами](#what-are-"
+"web-workers-and-what-are-the-threats-that-i-face), или если вы не против, "
+"измените политику `WebWorker` с `Remove` на `Low` (в Chrome) или полностью "
+"деактивируйте ее ([в Firefox](https://pagure.io/JShelter/webextension/issue/"
+"80)). Видео и другие функции, требующие использования Web Workers, должны "
+"работать. Чтобы изменить политику, выполните следующие действия:"
 
 #: ../content/pages/faq.md:block 58 (ordered list)
 msgid "Navigate to a page with a video you want to watch."
-msgstr ""
+msgstr "Перейдите на страницу с видео, которое вы хотите посмотреть."
 
 #: ../content/pages/faq.md:block 58 (ordered list)
 msgid ""
@@ -994,20 +1068,28 @@ msgid ""
 "see-a-jshelter-badge-icon-next-to-my-navigation-bar-i-want-to-interact-with-"
 "the-extension-easily-and-avoid-going-through-settings))."
 msgstr ""
+"Щелкните на значке значка JShelter (обычно он находится на панели "
+"инструментов рядом с панелью навигации; если вы не можете найти этот значок, "
+"смотрите [этот вопрос](#can-i-see-a-jshelter-badge-icon-next-to-my-"
+"navigation-bar-i-want-to-interact-with-the-extension-easily-and-avoid-going-"
+"through-settings))."
 
 #: ../content/pages/faq.md:block 58 (ordered list)
 msgid "Click on the `Modify` button."
-msgstr ""
+msgstr "Нажмите на кнопку `Изменить`."
 
 #: ../content/pages/faq.md:block 58 (ordered list)
 msgid "Click on the `Detail tweaks of JS shield for this site` button."
-msgstr ""
+msgstr "Нажмите на кнопку `Подробные настройки JS shield для этого сайта`."
 
 #: ../content/pages/faq.md:block 58 (ordered list)
 msgid ""
 "Click and drag the `WebWorker` slider to the left until `Remove` is replaced "
 "by the `Low` value (Chromium-based browser) or `Unprotected` (Firefox)."
 msgstr ""
+"Нажмите и перетащите ползунок `WebWorker` влево, пока `Удалить` не будет "
+"заменен значением `Низкий` (браузер на базе Chromium) или `Незащищенный` "
+"(Firefox)."
 
 #: ../content/pages/faq.md:block 58 (ordered list)
 msgid "Click on the `Refresh page` button at the top."
