@@ -1,7 +1,7 @@
 #
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2025-01-22 23:45+0000\n"
+"PO-Revision-Date: 2025-01-23 03:45+0000\n"
 "Last-Translator: gfbdrgng <hnaofegnp@hldrive.com>\n"
 "Language-Team: Russian <https://hosted.weblate.org/projects/jshelter/"
 "website-wrappers/ru/>\n"
@@ -230,10 +230,14 @@ msgid ""
 "several ways to obtain timestamps, we need to provide the same precision for"
 " the Event API."
 msgstr ""
+"События несут в себе временную метку их создания. Поскольку мы позволяем "
+"использовать несколько способов получения временных меток, нам необходимо "
+"обеспечить такую же точность для Event API."
 
 #: ../content/wrappers/ecma-array.md:block 1 (paragraph)
 msgid "Title: ECMAscript arrays Filename: ../common/wrappingS-ECMA-ARRAY.js"
 msgstr ""
+"Название: Массивы ECMAscript Filename: ../common/wrappingS-ECMA-ARRAY.js"
 
 #: ../content/wrappers/ecma-array.md:block 2 (paragraph)
 msgid ""
@@ -241,26 +245,34 @@ msgid ""
 "and Spectre. This code was originally a part of "
 "[ChromeZero](https://github.com/IAIK/ChromeZero)."
 msgstr ""
+"Эта обертка направлена на предотвращение микроархитектурных атак типа "
+"Meltdown и Spectre. Изначально этот код был частью [ChromeZero](https://"
+"github.com/IAIK/ChromeZero)."
 
 #: ../content/wrappers/ecma-array.md:block 3 (paragraph)
 msgid "**Known bug**: The `subarray()` method always ruturns the full array."
 msgstr ""
+"**Известная ошибка**: Метод `subarray()` всегда возвращает полный массив."
 
 #: ../content/wrappers/ecma-array.md:block 4 (paragraph)
 msgid "The wrappers support the following behaviour:"
-msgstr ""
+msgstr "Обертки поддерживают следующее поведение:"
 
 #: ../content/wrappers/ecma-array.md:block 5 (unordered list)
 msgid ""
 "Offset: The content of the buffer is shifted by a fix offset. This is a "
 "faster method but can be removed."
 msgstr ""
+"Смещение: Содержимое буфера сдвигается на фиксированное смещение. Это более "
+"быстрый метод, но он может быть удален."
 
 #: ../content/wrappers/ecma-array.md:block 5 (unordered list)
 msgid ""
 "Random mapping: All items are mapped randomly. This is a slower method but "
 "more reliable."
 msgstr ""
+"Случайное отображение: Все предметы наносятся на карту случайным образом. "
+"Это более медленный метод, но более надежный."
 
 #: ../content/wrappers/ecma-array.md:block 6 (paragraph)
 msgid ""
@@ -268,10 +280,12 @@ msgid ""
 "<https://www.fit.vut.cz/study/thesis/22374/?year=0&sup=Pol%C4%8D%C3%A1k>, "
 "especially Sect. 5.1"
 msgstr ""
+"\\ смотрите <https://www.fit.vut.cz/study/thesis/22374/"
+"?year=0&sup=Pol%C4%8D%C3%A1k>, особенно раздел 5.1"
 
 #: ../content/wrappers/ecma-date.md:block 1 (paragraph)
 msgid "Title: ECMAscript date Filename: ../common/wrappingS-ECMA-DATE.js"
-msgstr ""
+msgstr "Название: ECMAscript дата Filename: ../common/wrappingS-ECMA-DATE.js"
 
 #: ../content/wrappers/ecma-date.md:block 2 (paragraph)
 msgid ""
@@ -279,6 +293,9 @@ msgid ""
 "attacks, and other time related attacks. The goal is to limit the precision "
 "of the time returned by the Date object."
 msgstr ""
+"Эта обертка направлена на предотвращение микроархитектурных атак, атак, "
+"связанных с перекосом часов, и других атак, связанных со временем. Цель - "
+"ограничить точность времени, возвращаемого объектом Date."
 
 #: ../content/wrappers/ecma-date.md:block 3 (paragraph)
 msgid ""
@@ -286,6 +303,8 @@ msgid ""
 "<https://www.fit.vut.cz/study/thesis/22308/?year=0&sup=Pol%C4%8D%C3%A1k>, "
 "especially Sect. 7.2."
 msgstr ""
+"\\ смотрите <https://www.fit.vut.cz/study/thesis/22308/"
+"?year=0&sup=Pol%C4%8D%C3%A1k>, особенно раздел 7.2."
 
 #: ../content/wrappers/ecma-date.md:block 4 (paragraph)
 msgid ""
@@ -294,12 +313,18 @@ msgid ""
 "[Link](https://lirias.kuleuven.be/retrieve/389086), "
 "[DOI](http://dx.doi.org/10.1145/2810103.2813632)"
 msgstr ""
+"\\Смотрите: Том Ван Гетем, Ваутер Йосен, Ник Никифоракис. Часы все еще "
+"тикают: Атаки на время в современном вебе. CCS'15. [Link](https://"
+"lirias.kuleuven.be/retrieve/389086), [DOI](http://dx.doi.org/10.1145/"
+"2810103.2813632)"
 
 #: ../content/wrappers/ecma-date.md:block 5 (paragraph)
 msgid ""
 "\\see Schwarz, M., Lipp, M. a Gruss, D. JavaScript Zero: Real JavaScript and"
 " Zero Side-Channel Attacks. NDSS'18."
 msgstr ""
+"\\see Шварц, М., Липп, М. a Грусс, Д. JavaScript Zero: Реальный JavaScript и "
+"атаки с нулевым побочным каналом. NDSS'18."
 
 #: ../content/wrappers/ecma-date.md:block 6 (paragraph)
 msgid ""
@@ -309,23 +334,34 @@ msgid ""
 "FC 2017. Lecture Notes in Computer Science, vol 10322. Springer, Cham. "
 "https://doi.org/10.1007/978-3-319-70972-7_13"
 msgstr ""
+"\\Здесь Шварц М., Морис К., Грусс Д., Мангард С. (2017) Фантастические "
+"таймеры и где их найти: микроархитектурные атаки высокого разрешения в "
+"JavaScript. In: Kiayias A. (eds) Financial Cryptography and Data Security. "
+"FC 2017. Lecture Notes in Computer Science, vol 10322. Springer, Cham. "
+"https://doi.org/10.1007/978-3-319-70972-7_13"
 
 #: ../content/wrappers/ecma-date.md:block 8 (unordered list)
 msgid ""
 "Round timestamp: Limit the precision by removing (a part of) the decimal "
 "part of the timestamp."
 msgstr ""
+"Округлить временную метку: Ограничение точности путем удаления (части) "
+"десятичной части временной метки."
 
 #: ../content/wrappers/ecma-date.md:block 8 (unordered list)
 msgid ""
 "Randomize after rounding: Create a fake decimal part to confuse attackers "
 "and to create timestamps that look similar to expected timestamps."
 msgstr ""
+"Рандомизация после округления: Создайте фальшивую десятичную часть, чтобы "
+"запутать злоумышленников и создать временные метки, похожие на ожидаемые "
+"временные метки."
 
 #: ../content/wrappers/ecma-shared.md:block 1 (paragraph)
 msgid ""
 "Title: ECMA shared buffers Filename: ../common/wrappingS-ECMA-SHARED.js"
 msgstr ""
+"Название: Общие буферы ECMA Filename: ../common/wrappingS-ECMA-SHARED.js"
 
 #: ../content/wrappers/ecma-shared.md:block 2 (paragraph)
 msgid ""
@@ -333,6 +369,10 @@ msgid ""
 "perfect timers and to perfrom microarchitectural attacks. This code was "
 "originally a part of [ChromeZero](https://github.com/IAIK/ChromeZero)."
 msgstr ""
+"Эта обертка направлена на предотвращение использования `SharedArrayBuffer` "
+"для создания идеальных таймеров и защиты от микроархитектурных атак. "
+"Изначально этот код был частью [ChromeZero](https://github.com/IAIK/"
+"ChromeZero)."
 
 #: ../content/wrappers/ecma-shared.md:block 3 (paragraph)
 msgid ""
