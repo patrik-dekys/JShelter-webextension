@@ -1,7 +1,7 @@
 #
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2025-01-23 06:47+0000\n"
+"PO-Revision-Date: 2025-01-23 23:45+0000\n"
 "Last-Translator: gfbdrgng <hnaofegnp@hldrive.com>\n"
 "Language-Team: Russian <https://hosted.weblate.org/projects/jshelter/"
 "website-wrappers/ru/>\n"
@@ -877,19 +877,23 @@ msgid ""
 "The goal is to prevent fingerprinting by modifying return value of "
 "enumerateDevices."
 msgstr ""
+"Цель - предотвратить отпечатки пальцев, изменив возвращаемое значение "
+"enumerateDevices."
 
 #: ../content/wrappers/mcs.md:block 5 (unordered list)
 msgid "(0) - return promise with shuffled array"
-msgstr ""
+msgstr "(0) - вернуть обещание с перетасованным массивом"
 
 #: ../content/wrappers/mcs.md:block 5 (unordered list)
 msgid ""
 "(1) - return promise with shuffled array with additional 0-4 fake devices"
 msgstr ""
+"(1) - вернуть обещание с перетасованным массивом с дополнительными 0-4 "
+"поддельными устройствами"
 
 #: ../content/wrappers/mcs.md:block 5 (unordered list)
 msgid "(2) - return empty promise"
-msgstr ""
+msgstr "(2) - вернуть пустое обещание"
 
 #: ../content/wrappers/mcs.md:block 6 (paragraph)
 msgid ""
@@ -898,32 +902,41 @@ msgid ""
 "[here](https://github.com/brave/brave-"
 "core/blob/master/chromium_src/third_party/blink/renderer/modules/mediastream/media_devices.cc)."
 msgstr ""
+"Подход к перетасовке вдохновлен алгоритмами, созданными [Brave Software]"
+"(https://brave.com), доступными [здесь](https://github.com/brave/brave-core/"
+"blob/master/chromium_src/third_party/blink/renderer/modules/mediastream/"
+"media_devices.cc)."
 
 #: ../content/wrappers/media-capabilities.md:block 1 (paragraph)
 msgid ""
 "Title: Media capabilities Filename: ../common/wrappingS-MEDIA-"
 "CAPABILITIES.js"
 msgstr ""
+"Название: Возможности мультимедиа Имя файла: ../common/wrappingS-MEDIA-"
+"CAPABILITIES.js"
 
 #: ../content/wrappers/media-capabilities.md:block 2 (paragraph)
 msgid ""
 "`` provides access to `MediaKeySystemAccess` object that allows to query "
 "supported codecs and other informations about the system."
 msgstr ""
+"``предоставляет доступ к объекту `MediaKeySystemAccess``, который позволяет "
+"запрашивать поддерживаемые кодеки и другую информацию о системе."
 
 #: ../content/wrappers/media-capabilities.md:block 4 (paragraph)
 msgid "\\see https://w3c.github.io/media-capabilities/"
-msgstr ""
+msgstr "\\смотреть https://w3c.github.io/media-capabilities/"
 
 #: ../content/wrappers/media-capabilities.md:block 6 (ordered list)
 msgid ""
 "Farbling approach changes the output to a non-existing codec with 12.5% "
 "probability."
 msgstr ""
+"Подход Farbling меняет выход на несуществующий кодек с вероятностью 12,5 %."
 
 #: ../content/wrappers/net.md:block 1 (paragraph)
 msgid "Title: Network information Filename: ../common/wrappingS-NET.js"
-msgstr ""
+msgstr "Название: Информация о сети Filename: ../common/wrappingS-NET.js"
 
 #: ../content/wrappers/net.md:block 2 (paragraph)
 msgid ""
@@ -931,6 +944,8 @@ msgid ""
 "[NetworkInformation](https://developer.mozilla.org/en-"
 "US/docs/Web/API/NetworkInformation#specifications)."
 msgstr ""
+"Этот файл содержит обертку для [NetworkInformation](https://"
+"developer.mozilla.org/en-US/docs/Web/API/NetworkInformation#specifications)."
 
 #: ../content/wrappers/net.md:block 3 (paragraph)
 msgid ""
@@ -939,30 +954,39 @@ msgid ""
 "Long-term observers may learn about traveling patterns through observation "
 "of repeated values (for example a network at work, home, travel, etc.)."
 msgstr ""
+"NetworkInformation позволяет сайтам узнавать о состоянии локальной сети, "
+"запрашивая `navigator.connection`. Специалисты по отпечаткам пальцев могут "
+"злоупотреблять этой функцией. Долгосрочные наблюдатели могут узнать о "
+"шаблонах путешествий, наблюдая за повторяющимися значениями (например, сеть "
+"на работе, дома, в путешествии и т. д.)."
 
 #: ../content/wrappers/net.md:block 4 (paragraph)
 msgid ""
 "We implement the same protection as Brave: https://github.com/brave/brave-"
 "browser/issues/20122."
 msgstr ""
+"Мы используем ту же защиту, что и Brave: https://github.com/brave/"
+"brave-browser/issues/20122."
 
 #: ../content/wrappers/nfc.md:block 1 (paragraph)
 msgid "Title: Web NFC Filename: ../common/wrappingS-NFC.js"
-msgstr ""
+msgstr "Название: Web NFC Filename: ../common/wrappingS-NFC.js"
 
 #: ../content/wrappers/nfc.md:block 2 (paragraph)
 msgid ""
 "This file contains a wrapper for [Web NFC "
 "API](https://developer.mozilla.org/en-US/docs/Web/API/Web_NFC_API)."
 msgstr ""
+"Этот файл содержит обертку для [Web NFC API](https://developer.mozilla.org/"
+"en-US/docs/Web/API/Web_NFC_API)."
 
 #: ../content/wrappers/nfc.md:block 3 (paragraph)
 msgid "This API is not broadly supported and we just disable all objects."
-msgstr ""
+msgstr "Этот API не имеет широкой поддержки, и мы просто отключаем все объекты."
 
 #: ../content/wrappers/np.md:block 1 (paragraph)
 msgid "Title: Navigator Plugins Filename: ../common/wrappingS-NP.js"
-msgstr ""
+msgstr "Название: Плагины для навигатора Имя файла: ../common/wrappingS-NP.js"
 
 #: ../content/wrappers/np.md:block 2 (paragraph)
 msgid ""
@@ -972,28 +996,38 @@ msgid ""
 "types](https://developer.mozilla.org/en-"
 "US/docs/Web/API/NavigatorPlugins/mimeTypes)."
 msgstr ""
+"Этот файл содержит обертки для NavigatorPlugins. См. документацию MDN по "
+"[плагинам](https://developer.mozilla.org/en-US/docs/Web/API/NavigatorPlugins/"
+"plugins) и [типам MIME](https://developer.mozilla.org/en-US/docs/Web/API/"
+"NavigatorPlugins/mimeTypes)."
 
 #: ../content/wrappers/np.md:block 3 (paragraph)
 msgid ""
 "The goal is to prevent fingerprinting by modifying value returned by getters"
 " navigator.plugins and navigator.mimeTypes"
 msgstr ""
+"Цель - предотвратить отпечатки пальцев путем изменения значений, "
+"возвращаемых геттерами navigator.plugins и navigator.mimeTypes"
 
 #: ../content/wrappers/np.md:block 5 (unordered list)
 msgid ""
 "(0) - replace by shuffled edited PluginArray with two added fake plugins, "
 "edited MimeTypeArray"
 msgstr ""
+"(0) - заменен на перетасованный отредактированный PluginArray с двумя "
+"добавленными фальшивыми плагинами, отредактирован MimeTypeArray"
 
 #: ../content/wrappers/np.md:block 5 (unordered list)
 msgid ""
 "(1) - replace by shuffled PluginArray with two fake plugins, empty "
 "MimeTypeArray"
 msgstr ""
+"(1) - заменить на перетасованный PluginArray с двумя фальшивыми плагинами, "
+"пустой MimeTypeArray"
 
 #: ../content/wrappers/np.md:block 5 (unordered list)
 msgid "(2) - replace by empty PluginArray and MimeTypeArray"
-msgstr ""
+msgstr "(2) - заменить на пустые PluginArray и MimeTypeArray"
 
 #: ../content/wrappers/np.md:block 6 (paragraph)
 msgid ""
@@ -1002,6 +1036,10 @@ msgid ""
 "[here](https://github.com/brave/brave-"
 "core/blob/master/chromium_src/third_party/blink/renderer/modules/plugins/dom_plugin_array.cc)."
 msgstr ""
+"Эти подходы вдохновлены алгоритмами, созданными компанией [Brave Software]"
+"(https://brave.com), доступными [здесь](https://github.com/brave/brave-core/"
+"blob/master/chromium_src/third_party/blink/renderer/modules/plugins/"
+"dom_plugin_array.cc)."
 
 #: ../content/wrappers/np.md:block 7 (paragraph)
 msgid ""
@@ -1010,40 +1048,51 @@ msgid ""
 "fingerprintable. Consequently, JShelter does not modify an empty list. So no"
 " matter the configuration, an empty list is not populated by the wrappers."
 msgstr ""
+"Обертки предназначены исключительно для предотвращения отпечатков пальцев. "
+"Однако браузеры, модифицирующие массив, выделяются из толпы, что делает их "
+"более уязвимыми для отпечатков пальцев. Следовательно, JShelter не "
+"модифицирует пустой список. Таким образом, независимо от конфигурации, "
+"пустой список не будет заполнен обертками."
 
 #: ../content/wrappers/np.md:block 8 (paragraph)
 msgid "If PDF inline viewing is supported, Firefox returns 5 plugins:"
 msgstr ""
+"Если встроенный просмотр PDF поддерживается, Firefox возвращает 5 плагинов:"
 
 #: ../content/wrappers/np.md:block 9 (unordered list)
 msgid "\"PDF Viewer\""
-msgstr ""
+msgstr "\"Просмотрщик PDF\""
 
 #: ../content/wrappers/np.md:block 9 (unordered list)
 msgid "\"Chrome PDF Viewer\""
-msgstr ""
+msgstr "\"Просмотрщик PDF в Chrome\""
 
 #: ../content/wrappers/np.md:block 9 (unordered list)
 msgid "\"Chromium PDF Viewer\""
-msgstr ""
+msgstr "\"Хромированный просмотрщик PDF\""
 
 #: ../content/wrappers/np.md:block 9 (unordered list)
+#, fuzzy
 msgid "\"Microsoft Edge PDF Viewer\""
-msgstr ""
+msgstr "\"Microsoft Edge PDF Viewer\""
 
 #: ../content/wrappers/np.md:block 9 (unordered list)
 msgid "\"WebKit built-in PDF\""
-msgstr ""
+msgstr "\"WebKit, встроенный в PDF\""
 
 #: ../content/wrappers/np.md:block 10 (paragraph)
 msgid ""
 "A list containing exactly these plugins is treated as the empty list and it "
 "is not modified."
 msgstr ""
+"Список, содержащий именно эти плагины, рассматривается как пустой и не "
+"изменяется."
 
 #: ../content/wrappers/pt2.md:block 1 (paragraph)
 msgid "Title: Performance Timeline (L2) Filename: ../common/wrappingS-PT2.js"
 msgstr ""
+"Название: Временная шкала производительности (L2) Filename: ../common/"
+"wrappingS-PT2.js"
 
 #: ../content/wrappers/pt2.md:block 2 (paragraph)
 msgid ""
@@ -1051,11 +1100,15 @@ msgid ""
 "attacks, and other time related attacks. The goal is to limit the precision "
 "of the time returned by the Performance Timeline API."
 msgstr ""
+"Эта обертка направлена на предотвращение микроархитектурных атак, атак с "
+"перекосом часов и других атак, связанных с временем. Цель состоит в том, "
+"чтобы ограничить точность времени, возвращаемого API Performance Timeline."
 
 #: ../content/wrappers/sensor-accelerometer.md:block 1 (paragraph)
 msgid ""
 "Title: Accelerometer Filename: ../common/wrappingS-SENSOR-ACCELEROMETER.js"
 msgstr ""
+"Название: Акселерометр Filename: ../common/wrappingS-SENSOR-ACCELEROMETER.js"
 
 #: ../content/wrappers/sensor-accelerometer.md:block 2 (paragraph)
 msgid ""
@@ -1070,6 +1123,16 @@ msgid ""
 "https://www.researchgate.net/publication/220990763_ACComplice_Location_ "
 "inference_using_accelerometers_on_smartphones)."
 msgstr ""
+"МОТИВАЦИЯ Показания акселерометра, датчика линейного ускорения и датчика "
+"силы тяжести из Generic Sensor API должны быть защищены, поскольку они "
+"предоставляют потенциально ценные данные для создания отпечатков пальцев. "
+"Существует несколько вариантов. Уникальный отпечаток пальца можно получить, "
+"описав вибрации устройства (см. https://link.springer.com/chapter/10.1007/"
+"978-3-319-30806-7_7). Используя вывод траектории и сопоставление модели с "
+"данными карты, можно использовать показания акселерометра для определения "
+"положения устройства (см. https://www.researchgate.net/publication/"
+"220990763_ACComplice_Location_ "
+"inference_using_accelerometers_on_smartphones)."
 
 #: ../content/wrappers/sensor-accelerometer.md:block 3 (paragraph)
 msgid ""
