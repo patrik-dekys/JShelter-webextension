@@ -1,7 +1,7 @@
 #
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2025-01-23 03:45+0000\n"
+"PO-Revision-Date: 2025-01-23 06:47+0000\n"
 "Last-Translator: gfbdrgng <hnaofegnp@hldrive.com>\n"
 "Language-Team: Russian <https://hosted.weblate.org/projects/jshelter/"
 "website-posts/ru/>\n"
@@ -537,6 +537,12 @@ msgid ""
 "being said, almost 50% of JavaScript APIs implemented in the browser at the "
 "time were not used by any of the measured pages."
 msgstr ""
+"Исследование Снайдеров показывает, что некоторые API JavaScript чрезвычайно "
+"популярны и используются более чем на 90% измеренных страниц (например, "
+"хорошо известный метод `Document.createElement` из DOM API). С другой "
+"стороны, существует множество API, которые используются на меньшинстве "
+"измеряемых страниц. Так, почти 50 % API JavaScript, реализованных в браузере "
+"на тот момент, не использовались ни на одной из измеренных страниц."
 
 #: ../content/posts/crawling.md:block 17 (paragraph)
 msgid ""
@@ -548,6 +554,13 @@ msgid ""
 "quite new JavaScript APIs, that are used very frequently (i.e., `Selectors "
 "API Level 1`)."
 msgstr ""
+"Исследование также показывает, что нет прямой связи между датой внедрения "
+"того или иного JavaScript API в браузер (или датой его спецификации "
+"некоторыми поставщиками спецификаций) и его популярностью в использовании на "
+"веб-сайтах. В частности, есть некоторые старые JavaScript API, такие как "
+"`XMLHttpRequest`, которые все еще очень популярны. Однако есть и совсем "
+"новые API JavaScript, которые используются очень часто (например, `Selectors "
+"API Level 1`)."
 
 #: ../content/posts/crawling.md:block 18 (paragraph)
 msgid ""
@@ -559,10 +572,17 @@ msgid ""
 " APIs were used on less than 1% of websites when the page was visited with "
 "active blocking extension."
 msgstr ""
+"В ходе исследования страницы также измерялись двумя способами - с "
+"блокировщиком рекламы и без расширения для блокировки рекламы. Результаты "
+"измерений показали, что блокировка различных JavaScript API происходит "
+"неравномерно, и некоторые API блокируются чаще, чем другие. В частности, 10 "
+"% JavaScript API блокировались в 90 % случаев, в результате чего 83 % API "
+"использовались менее чем на 1 % сайтов, когда страница посещалась с активным "
+"блокирующим расширением."
 
 #: ../content/posts/crawling.md:block 19 (header)
 msgid "Web API Manager"
-msgstr ""
+msgstr "Web API-менеджер"
 
 #: ../content/posts/crawling.md:block 20 (paragraph)
 msgid ""
@@ -571,6 +591,10 @@ msgid ""
 "in several studies conducted by [Snyders et "
 "al.](https://www.peteresnyder.com/https://www.peteresnyder.com/)."
 msgstr ""
+"Web API Manager - это расширение для браузера, предназначенное для "
+"блокировки явно определенных API JavaScript. Оно было разработано Снайдерсом "
+"в 2016 году и использовалось в нескольких исследованиях, проведенных "
+"[Snyders et al.](https://www.peteresnyder.com/https://www.peteresnyder.com/)."
 
 #: ../content/posts/crawling.md:block 21 (paragraph)
 msgid ""
@@ -578,6 +602,9 @@ msgid ""
 "JavaScript APIs. However, in our measurements, we just need to intercept the"
 " API calls, log these calls and delegate the calls to original receivers."
 msgstr ""
+"Первоначальное назначение Web API Manager - блокировать явно определенные "
+"API JavaScript. Однако в наших измерениях нам нужно просто перехватывать "
+"вызовы API, регистрировать их и делегировать вызовы оригинальным получателям."
 
 #: ../content/posts/crawling.md:block 22 (paragraph)
 msgid ""
@@ -588,6 +615,13 @@ msgid ""
 "only to intercept these operations and delegate them to their original "
 "receivers. We will use the Log Aggregator interface to log the API calls."
 msgstr ""
+"Основной принцип работы Web API Manager основан на использовании Proxy-"
+"объектов. Эта техника метапрограммирования позволяет перехватывать вызовы, "
+"выполняемые над объектами. В то время как основная цель расширения Web API "
+"Manager - блокировать вызовы, выполняемые над объектами, принадлежащими "
+"определенным JavaScript API, наша задача - лишь перехватить эти операции и "
+"делегировать их исходным получателям. Для регистрации вызовов API мы будем "
+"использовать интерфейс Log Aggregator."
 
 #: ../content/posts/crawling.md:block 23 (paragraph)
 msgid ""
@@ -596,10 +630,13 @@ msgid ""
 "available as [IDL files](https://searchfox.org/mozilla-"
 "central/source/dom/webidl)."
 msgstr ""
+"Чтобы предоставить менеджеру Web API список членов JavaScript API, нам нужен "
+"список поддерживаемых API. API, реализованные в Mozilla Firefox, доступны в "
+"виде [IDL-файлов](https://searchfox.org/mozilla-central/source/dom/webidl)."
 
 #: ../content/posts/crawling.md:block 24 (header)
 msgid "Measurement tools"
-msgstr ""
+msgstr "Инструменты измерения"
 
 #: ../content/posts/crawling.md:block 25 (paragraph)
 msgid ""
@@ -608,14 +645,17 @@ msgid ""
 "orchestrates Selenium and Mozilla Firefox with the proxy-based intercepting "
 "Web API Manager."
 msgstr ""
+"На рисунке ниже показана упрощенная иллюстрация измерительной платформы. В "
+"центре архитектуры находится OpenWPM. OpenWPM объединяет Selenium и Mozilla "
+"Firefox с прокси-сервером, перехватывающим Web API Manager."
 
 #: ../content/posts/crawling.md:block 26 (paragraph)
 msgid "![image]({attach}/images/crawling-architecture.png)"
-msgstr ""
+msgstr "![изображение]({attach}/images/crawling-architecture.png)"
 
 #: ../content/posts/crawling.md:block 27 (header)
 msgid "The impact on JShelter"
-msgstr ""
+msgstr "Влияние на JShelter"
 
 #: ../content/posts/crawling.md:block 28 (paragraph)
 msgid ""
@@ -629,6 +669,15 @@ msgid ""
 "fingerprint to the server, (3) prevent storing the fingerprint for later "
 "usage."
 msgstr ""
+"Как только мы получим данные нашего исследования краулинга, мы сравним их с "
+"данными [другого недавнего исследования] (https://github.com/uiowa-irl/"
+"FP-Inspector/blob/master/Data/potential_fingerprinting_APIs.md). Как уже "
+"упоминалось, мы хотим разработать систему обнаружения отпечатков пальцев, "
+"основанную на подсчете количества различных API, используемых страницей, "
+"особенно API, которые не часто используются в доброкачественных целях. При "
+"обнаружении попытки отпечатка мы хотим (1) сообщить об этом пользователю, (2)"
+" предотвратить загрузку отпечатка на сервер, (3) предотвратить хранение "
+"отпечатка для последующего использования."
 
 #: ../content/posts/crawling_results.md:block 1 (header)
 msgid ""
@@ -636,6 +685,10 @@ msgid ""
 "date: 2022-01-14 12:00\n"
 "Series: JavaScript API usage"
 msgstr ""
+"название: \"РЕЗУЛЬТАТЫ: Измерение использования JavaScript API в Интернете\""
+"\n"
+"дата: 2022-01-14 12:00\n"
+"Серия: Использование JavaScript API"
 
 #: ../content/posts/crawling_results.md:block 2 (paragraph)
 msgid ""
@@ -650,10 +703,20 @@ msgid ""
 "thousands of websites and collected JavaScript calls on the visited web "
 "pages."
 msgstr ""
+"В [предыдущем блоге](/crawling/) была представлена методология измерения "
+"использования API JavaScript в Интернете путем просмотра веб-страниц. "
+"Отправной точкой нашего исследования веб-ползания стала "
+"[работа Питера Снайдера](https://www.peteresnyder.com/static/papers/"
+"improving-web-privacy-and-security-thesis.pdf). Самое главное, мы хотели "
+"сравнить разницу в использовании JS API между браузерами с расширением "
+"конфиденциальности (например, uBlock Origin) и без него. Мы завершили "
+"разработку [инструмента для краулинга](https://github.com/martinbednar/"
+"web_crawler). Мы просмотрели тысячи веб-сайтов и собрали вызовы JavaScript "
+"на посещенных веб-страницах."
 
 #: ../content/posts/crawling_results.md:block 3 (paragraph)
 msgid "This blog post introduces the methodology and results of the crawling."
-msgstr ""
+msgstr "В этой записи блога представлены методология и результаты исследования."
 
 #: ../content/posts/crawling_results.md:block 5 (paragraph)
 msgid ""
@@ -664,28 +727,37 @@ msgid ""
 "create a [device fingerprint](https://arxiv.org/pdf/1905.01051.pdf) that can"
 " be used to identify the user."
 msgstr ""
+"Когда пользователь открывает веб-страницу в веб-браузере с поддержкой "
+"JavaScript, эта веб-страница может получить доступ к различным API, "
+"поддерживаемым веб-браузером. Веб-страница может считывать, например, "
+"значение performance.now(), состояние батареи или данные с датчиков (если "
+"они доступны). Все эти значения могут быть использованы для создания "
+"[отпечатка пальца устройства](https://arxiv.org/pdf/1905.01051.pdf), который "
+"может быть использован для идентификации пользователя."
 
 #: ../content/posts/crawling_results.md:block 6 (paragraph)
 msgid ""
 "We aim to research how JS APIs are used on websites. The main research "
 "questions are:"
 msgstr ""
+"Наша цель - изучить, как JS API используются на веб-сайтах. Основными "
+"вопросами исследования являются:"
 
 #: ../content/posts/crawling_results.md:block 7 (unordered list)
 msgid "What APIs do websites use?"
-msgstr ""
+msgstr "Какие API используют веб-сайты?"
 
 #: ../content/posts/crawling_results.md:block 7 (unordered list)
 msgid "How many APIs does a website use?"
-msgstr ""
+msgstr "Сколько API использует сайт?"
 
 #: ../content/posts/crawling_results.md:block 7 (unordered list)
 msgid "What endpoints do websites access most often?"
-msgstr ""
+msgstr "К каким конечным точкам веб-сайты обращаются чаще всего?"
 
 #: ../content/posts/crawling_results.md:block 7 (unordered list)
 msgid "How many JS calls are made?"
-msgstr ""
+msgstr "Сколько звонков сделано в JS?"
 
 #: ../content/posts/crawling_results.md:block 7 (unordered list)
 msgid ""
@@ -693,6 +765,10 @@ msgid ""
 "active privacy web-browser extension (e.g., uBlock Origin)? For example, "
 "What JS calls are blocked by uBlock Origin?"
 msgstr ""
+"Каковы различия в результатах ответов на все предыдущие вопросы при "
+"использовании активного расширения для веб-браузера, обеспечивающего "
+"конфиденциальность (например, uBlock Origin)? Например, какие вызовы JS "
+"блокируются uBlock Origin?"
 
 #: ../content/posts/crawling_results.md:block 8 (paragraph)
 msgid ""
@@ -701,6 +777,10 @@ msgid ""
 "behaviour indicating that the website is trying to fingerprint the user's "
 "device."
 msgstr ""
+"Ответы на эти вопросы должны помочь нам лучше понять поведение веб-сайтов. "
+"На основе полученных данных мы хотим определить подозрительное поведение, "
+"указывающее на то, что сайт пытается снять отпечатки пальцев с устройства "
+"пользователя."
 
 #: ../content/posts/crawling_results.md:block 9 (paragraph)
 msgid ""
@@ -708,28 +788,34 @@ msgid ""
 "based on derived heuristics. The heuristics are derived from the following "
 "statistics:"
 msgstr ""
+"Мы планируем постоянно обновлять [механизм защиты от отпечатков пальцев](/"
+"fpdetection/), основываясь на выведенных эвристиках. Эвристика выводится из "
+"следующей статистики:"
 
 #: ../content/posts/crawling_results.md:block 10 (unordered list)
 msgid "How many APIs and endpoints does the website access?"
-msgstr ""
+msgstr "К скольким API и конечным точкам обращается сайт?"
 
 #: ../content/posts/crawling_results.md:block 10 (unordered list)
 msgid "How many JS calls did the website make?"
-msgstr ""
+msgstr "Сколько вызовов JS было сделано сайтом?"
 
 #: ../content/posts/crawling_results.md:block 10 (unordered list)
 msgid "Is the number and combination of JS APIs calls suspicious?"
-msgstr ""
+msgstr "Не вызывает ли подозрений количество и сочетание вызовов JS API?"
 
 #: ../content/posts/crawling_results.md:block 11 (paragraph)
 msgid ""
 "When our anti-fingerprint mechanism detects suspicious combinations or a "
 "high number of used APIs, it can block communication with the webpage."
 msgstr ""
+"Когда наш механизм защиты от отпечатков пальцев обнаруживает подозрительные "
+"комбинации или большое количество используемых API, он может заблокировать "
+"связь с веб-страницей."
 
 #: ../content/posts/crawling_results.md:block 12 (header)
 msgid "Crawler"
-msgstr ""
+msgstr "Гусеница"
 
 #: ../content/posts/crawling_results.md:block 13 (paragraph)
 msgid ""
@@ -741,10 +827,16 @@ msgid ""
 "browser extension [Web API Manager](https://github.com/pes10k/web-api-"
 "manager) collects statistics on called JS APIs."
 msgstr ""
+"Мы разработали [Web crawler](https://github.com/martinbednar/web_crawler/) - "
+"инструмент для автоматического посещения сайтов из заданного списка и сбора "
+"вызовов JavaScript, выполняемых сайтом. Наш веб-краулер основан на платформе "
+"[OpenWPM](https://github.com/openwpm/OpenWPM). Модифицированное расширение "
+"для браузера [Web API Manager](https://github.com/pes10k/web-api-manager) "
+"собирает статистику по вызываемым JS API."
 
 #: ../content/posts/crawling_results.md:block 14 (paragraph)
 msgid "The crawling process can be described in the following steps:"
-msgstr ""
+msgstr "Процесс ползания можно описать в виде следующих шагов:"
 
 #: ../content/posts/crawling_results.md:block 15 (ordered list)
 msgid ""
@@ -753,18 +845,26 @@ msgid ""
 " The parameters set in the Python startup script are given to the Docker "
 "container as environmental variables."
 msgstr ""
+"Python-скрипт `start_docker_runs.py` запускает Docker-образ "
+"[martan305/web_crawler](https://hub.docker.com/repository/docker/martan305/"
+"web_crawler). Параметры, заданные в скрипте запуска на Python, передаются "
+"контейнеру Docker в качестве переменных окружения."
 
 #: ../content/posts/crawling_results.md:block 15 (ordered list)
 msgid ""
 "If a privacy extension is required (in the script parameter), uBlock Origin "
 "will be installed as soon as the web browser is started."
 msgstr ""
+"Если требуется расширение конфиденциальности (в параметре сценария), uBlock "
+"Origin будет установлен сразу после запуска веб-браузера."
 
 #: ../content/posts/crawling_results.md:block 15 (ordered list)
 msgid ""
 "Python script running in the container visits web pages from a given list "
 "one by one."
 msgstr ""
+"Python-скрипт, запущенный в контейнере, поочередно посещает веб-страницы из "
+"заданного списка."
 
 #: ../content/posts/crawling_results.md:block 15 (ordered list)
 msgid ""
@@ -772,6 +872,9 @@ msgid ""
 "extension Web API Manager intercepts JS calls and stores the stats into the "
 "SQLite database."
 msgstr ""
+"Браузер ожидает 30 секунд на каждой странице. Настроенное расширение для "
+"браузера Web API Manager перехватывает вызовы JS и сохраняет статистику в "
+"базе данных SQLite."
 
 #: ../content/posts/crawling_results.md:block 15 (ordered list)
 msgid ""
@@ -780,6 +883,10 @@ msgid ""
 "crawling continues with step 3 and the new list of web pages to visit. If "
 "the crawler visited all sites, the crawling ends."
 msgstr ""
+"Когда скрипт завершает обход назначенных страниц, он проверяет, нет ли в "
+"списке еще не посещенных страниц. Если есть необработанная партия, проползка "
+"продолжается с шага 3 и нового списка веб-страниц для посещения. Если "
+"краулер посетил все сайты, краулинг завершается."
 
 #: ../content/posts/crawling_results.md:block 16 (paragraph)
 msgid ""
@@ -789,6 +896,12 @@ msgid ""
 "visiting login pages, where we expect fingerprint scripts to be included. "
 "Then, we can compare API calls on login pages and other pages."
 msgstr ""
+"Пока что мы посещали только главные страницы, потому что хотели посетить как "
+"можно больше разных сайтов. В будущем мы планируем запустить долгосрочный "
+"краулинг, который будет включать в себя подстраницы. В частности, мы хотим "
+"сосредоточиться на посещении страниц входа в систему, где, как мы ожидаем, "
+"будут присутствовать скрипты отпечатков пальцев. Затем мы сможем сравнить "
+"вызовы API на страницах входа и других страницах."
 
 #: ../content/posts/crawling_results.md:block 17 (paragraph)
 msgid ""
@@ -796,31 +909,40 @@ msgid ""
 "tool](https://github.com/martinbednar/web_crawler_data_analysis). The "
 "analysis process consists of the following steps:"
 msgstr ""
+"После этого мы анализируем собранные данные с помощью автономного "
+"[инструмента анализа] (https://github.com/martinbednar/"
+"web_crawler_data_analysis). Процесс анализа состоит из следующих этапов:"
 
 #: ../content/posts/crawling_results.md:block 18 (ordered list)
 msgid ""
 "Databases created by browsing with and without the web-browser extension "
 "uBlock Origin are loaded separately."
 msgstr ""
+"Базы данных, созданные при просмотре с использованием расширения веб-"
+"браузера uBlock Origin и без него, загружаются отдельно."
 
 #: ../content/posts/crawling_results.md:block 18 (ordered list)
 msgid ""
 "Aggregation SQL queries are executed in databases. The results are loaded "
 "into Python dictionaries."
 msgstr ""
+"Агрегационные SQL-запросы выполняются в базах данных. Результаты загружаются "
+"в словари Python."
 
 #: ../content/posts/crawling_results.md:block 18 (ordered list)
 msgid ""
 "Data sets are analysed, compared and the results are exported to CSV files."
 msgstr ""
+"Наборы данных анализируются, сравниваются, а результаты экспортируются в "
+"файлы CSV."
 
 #: ../content/posts/crawling_results.md:block 19 (header)
 msgid "Measurement results"
-msgstr ""
+msgstr "Результаты измерений"
 
 #: ../content/posts/crawling_results.md:block 20 (paragraph)
 msgid "This section presents the results of the analysis."
-msgstr ""
+msgstr "В этом разделе представлены результаты анализа."
 
 #: ../content/posts/crawling_results.md:block 21 (paragraph)
 msgid ""
@@ -832,6 +954,12 @@ msgid ""
 "databases](https://nextcloud.fit.vutbr.cz/s/XKm3PCZnr2xkPH9) that have a "
 "total size of over 880 GB."
 msgstr ""
+"Мы попытались посетить первые 250 000 сайтов из [списка Tranco X79N](https"
+"://tranco-list.eu/list/X79N/1000000). 211 843 домашние страницы сайтов из "
+"списка Tranco были успешно посещены в обоих режимах - с uBlock Origin и без "
+"него. Более 4 000 000 000 JS-вызовов были перехвачены и сохранены в 5 000 "
+"[SQLite баз данных](https://nextcloud.fit.vutbr.cz/s/XKm3PCZnr2xkPH9), общий "
+"размер которых превышает 880 ГБ."
 
 #: ../content/posts/crawling_results.md:block 22 (paragraph)
 msgid ""
@@ -841,72 +969,91 @@ msgid ""
 " [results stored on the "
 "server](https://nextcloud.fit.vutbr.cz/s/xDfSAe3Nx7iFSm4)."
 msgstr ""
+"Давайте сосредоточимся на ответах на вопросы исследования, касающиеся "
+"вызовов JavaScript API, выполняемых веб-сайтами. В этой записи блога обычно "
+"приводится только 10 строк результатов для каждого эксперимента. Полные "
+"таблицы со всеми строками можно найти в разделе "
+"[результаты хранятся на сервере](https://nextcloud.fit.vutbr.cz/s/"
+"xDfSAe3Nx7iFSm4)."
 
 #: ../content/posts/crawling_results.md:block 23 (paragraph)
 msgid "The meaning of the table columns:"
-msgstr ""
+msgstr "Значение столбцов таблицы:"
 
 #: ../content/posts/crawling_results.md:block 24 (unordered list)
 msgid "Endpoint = a function or a property provided by a web browser."
-msgstr ""
+msgstr "Конечная точка = функция или свойство, предоставляемое веб-браузером."
 
 #: ../content/posts/crawling_results.md:block 24 (unordered list)
 msgid ""
 "API = a group of functions and properties that are thematically related."
-msgstr ""
+msgstr "API = группа функций и свойств, тематически связанных между собой."
 
 #: ../content/posts/crawling_results.md:block 24 (unordered list)
 msgid "Website = URL of the visited website."
-msgstr ""
+msgstr "Website = URL-адрес посещенного веб-сайта."
 
 #: ../content/posts/crawling_results.md:block 24 (unordered list)
 msgid ""
 "Calls without uBlock Origin = the number of JavaScript calls intercepted "
 "without the uBlock Origin extension."
 msgstr ""
+"Звонки без uBlock Origin = количество вызовов JavaScript, перехваченных без "
+"использования расширения uBlock Origin."
 
 #: ../content/posts/crawling_results.md:block 24 (unordered list)
 msgid ""
 "Calls with uBlock Origin = the number of JavaScript calls intercepted with "
 "the uBlock Origin extension."
 msgstr ""
+"Звонки с uBlock Origin = количество вызовов JavaScript, перехваченных с "
+"помощью расширения uBlock Origin."
 
 #: ../content/posts/crawling_results.md:block 24 (unordered list)
 msgid ""
 "Difference = the difference between the number of JavaScript calls "
 "intercepted with and without the uBlock Origin extension."
 msgstr ""
+"Разница = разница между количеством вызовов JavaScript, перехваченных с "
+"использованием расширения uBlock Origin и без него."
 
 #: ../content/posts/crawling_results.md:block 24 (unordered list)
 msgid ""
 "Difference [%] = the difference expressed as a percentage. Difference [%] = "
 "100 \\* Difference/Calls without uBlock Origin"
 msgstr ""
+"Разница [%] = разница, выраженная в процентах. Разница [%] = 100 \\* Разница/"
+"Вызовы без uBlock Origin"
 
 #: ../content/posts/crawling_results.md:block 24 (unordered list)
 msgid ""
 "Websites without uBlock [%] - what percentage of websites use the given API "
 "(measured without the uBlock Origin extension installed)."
 msgstr ""
+"Веб-сайты без uBlock [%] - какой процент веб-сайтов использует данный API ("
+"измеряется без установленного расширения uBlock Origin)."
 
 #: ../content/posts/crawling_results.md:block 24 (unordered list)
 msgid ""
 "Websites with uBlock [%] - what percentage of websites use the given API "
 "(measured with the uBlock Origin extension installed)."
 msgstr ""
+"Веб-сайты с uBlock [%] - какой процент веб-сайтов использует данный API ("
+"измеряется с установленным расширением uBlock Origin)."
 
 #: ../content/posts/crawling_results.md:block 25 (paragraph)
 msgid ""
 "All result tables are sorted by the `Difference [%]` column decreasing."
-msgstr ""
+msgstr "Все таблицы результатов сортируются по убыванию столбца `Разница [%]`."
 
 #: ../content/posts/crawling_results.md:block 26 (header)
 msgid "The most blocked API"
-msgstr ""
+msgstr "Самый заблокированный API"
 
 #: ../content/posts/crawling_results.md:block 27 (table)
+#, fuzzy
 msgid "API"
-msgstr ""
+msgstr "API"
 
 #: ../content/posts/crawling_results.md:block 27 (table)
 msgid "Calls without uBlock"
@@ -2948,7 +3095,7 @@ msgstr ""
 
 #: ../content/posts/farbling.md:block 6 (paragraph)
 msgid "[TOC]"
-msgstr ""
+msgstr "[КАТАЛОГ]"
 
 #: ../content/posts/farbling.md:block 7 (header)
 msgid "Brave fingerprinting protection"
