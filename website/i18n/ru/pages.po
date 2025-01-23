@@ -1,7 +1,7 @@
 #
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2025-01-22 23:45+0000\n"
+"PO-Revision-Date: 2025-01-23 03:45+0000\n"
 "Last-Translator: gfbdrgng <hnaofegnp@hldrive.com>\n"
 "Language-Team: Russian <https://hosted.weblate.org/projects/jshelter/website/"
 "ru/>\n"
@@ -160,44 +160,52 @@ msgid ""
 "Functions, methods, classes, ifs, cycles etc. have opening braces at the "
 "same line."
 msgstr ""
+"Функции, методы, классы, if, циклы и т. д. имеют открывающие скобки в одной "
+"строке."
 
 #: ../content/pages/coding-style.md:block 3 (unordered list)
 msgid ""
 "Text width preferred less than 80 characters, maximum 100 characters. It is "
 "better having readable code than pursuing this limit."
 msgstr ""
+"Желательно, чтобы ширина текста не превышала 80 символов, максимум 100. "
+"Лучше иметь читабельный код, чем стремиться к этому ограничению."
 
 #: ../content/pages/coding-style.md:block 3 (unordered list)
 msgid "Always enclose blocks of expressions into brackets."
-msgstr ""
+msgstr "Всегда заключайте блоки выражений в скобки."
 
 #: ../content/pages/coding-style.md:block 3 (unordered list)
 msgid ""
 "Names are lower case and preferably explain the purpose of the variable, "
 "class, etc."
 msgstr ""
+"Имена даются в нижнем регистре и желательно поясняют назначение переменной, "
+"класса и т.д."
 
 #: ../content/pages/coding-style.md:block 3 (unordered list)
 msgid ""
 "Comment classes, functions, etc. in Doxygen style. Use `make doc` to "
 "generate documentation."
 msgstr ""
+"Комментируйте классы, функции и т.д. в стиле Doxygen. Используйте `make doc` "
+"для создания документации."
 
 #: ../content/pages/coding-style.md:block 4 (header)
 msgid "Code examples"
-msgstr ""
+msgstr "Примеры кода"
 
 #: ../content/pages/coding-style.md:block 5 (paragraph)
 msgid "Correct code example:"
-msgstr ""
+msgstr "Правильный пример кода:"
 
 #: ../content/pages/coding-style.md:block 7 (paragraph)
 msgid "Bad code example:"
-msgstr ""
+msgstr "Плохой пример кода:"
 
 #: ../content/pages/coding-style.md:block 9 (header)
 msgid "Version control workflow"
-msgstr ""
+msgstr "Контрольный рабочий процесс"
 
 #: ../content/pages/coding-style.md:block 10 (unordered list)
 msgid ""
@@ -206,12 +214,19 @@ msgid ""
 "Preferably provide one commit that fixes the issues and another (others) "
 "that improve the code, add new functionality etc."
 msgstr ""
+"Не выкладывайте коммиты, связанные с плохим стилем кодирования. Единственное "
+"исключение - если вы хотите улучшить код, который не соответствует правилам "
+"стиля кодирования. Предпочтительно предоставить один коммит, исправляющий "
+"проблемы, и другой (другие), улучшающий код, добавляющий новую "
+"функциональность и т.д."
 
 #: ../content/pages/coding-style.md:block 10 (unordered list)
 msgid ""
 "Atomic commits are useful, see [this page](https://www.freshconsulting.com/"
 "atomic-commits/) for help."
 msgstr ""
+"Полезны атомарные коммиты, смотрите [эту страницу](https://"
+"www.freshconsulting.com/atomic-commits/)."
 
 #: ../content/pages/coding-style.md:block 10 (unordered list)
 msgid ""
@@ -220,12 +235,20 @@ msgid ""
 "should go to a separate commit with a message explaining why is the change "
 "necessary (if it is not obvious like in the case of missing semicolons)."
 msgstr ""
+"Коммит не должен содержать добавления недостающих точек с запятой, изменений "
+"в генерируемом коде, исправления ошибок и добавления новой функциональности. "
+"Каждое из этих изменений должно быть вынесено в отдельный коммит с "
+"сообщением, объясняющим, почему это изменение необходимо (если оно не "
+"очевидно, как в случае с отсутствующими точками с запятой)."
 
 #: ../content/pages/coding-style.md:block 10 (unordered list)
 msgid ""
 "Provide meaningful commit messages. For help, see points 1, 2 and 7 of [this "
 "guide](https://chris.beams.io/posts/git-commit/)"
 msgstr ""
+"Создавайте содержательные сообщения о фиксации. За помощью обратитесь к "
+"пунктам 1, 2 и 7 [этого руководства](https://chris.beams.io/posts/git-commit/"
+")"
 
 #: ../content/pages/coding-style.md:block 10 (unordered list)
 msgid ""
@@ -234,12 +257,18 @@ msgid ""
 "commit. Available Git operations for this are `rebase (-i)`, `fixup`, "
 "`squash` and `push --force`."
 msgstr ""
+"Не бойтесь изменять коммиты, которые пока не являются публичными. Если вы "
+"создали ошибку и обнаружили её до слияния, лучше исправить её в исходном "
+"коммите. Для этого в Git доступны такие операции, как `rebase (-i)`, `fixup`"
+", ``squash` и `push --force`."
 
 #: ../content/pages/coding-style.md:block 10 (unordered list)
 msgid ""
 "This pull request (FIXME: need to find link) contains an example of big "
 "commits that needed to be refactored."
 msgstr ""
+"Этот pull request (FIXME: нужно найти ссылку) содержит пример больших "
+"коммитов, которые нужно было рефакторить."
 
 #: ../content/pages/coding-style.md:block 10 (unordered list)
 msgid ""
@@ -248,10 +277,14 @@ msgid ""
 "code that is understandable and does not repeat itself. If possible, use "
 "variables instead of copying the same code."
 msgstr ""
+"Чаще отправляйте запросы на слияние, а не комментируйте большие изменения. "
+"Если вы исправляете Makefile или другие скрипты, выкладывайте изменения и не "
+"ждите. Создавайте понятный и не повторяющийся код. Если возможно, "
+"используйте переменные, а не копируйте один и тот же код."
 
 #: ../content/pages/credits.md:block 1 (paragraph)
 msgid "Title: Credits"
-msgstr ""
+msgstr "Название: Кредиты"
 
 #: ../content/pages/credits.md:block 2 (paragraph)
 msgid "[TOC]"
