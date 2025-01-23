@@ -1,7 +1,7 @@
 #
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2025-01-23 06:47+0000\n"
+"PO-Revision-Date: 2025-01-23 23:45+0000\n"
 "Last-Translator: gfbdrgng <hnaofegnp@hldrive.com>\n"
 "Language-Team: Russian <https://hosted.weblate.org/projects/jshelter/"
 "website-posts/ru/>\n"
@@ -1057,143 +1057,167 @@ msgstr "API"
 
 #: ../content/posts/crawling_results.md:block 27 (table)
 msgid "Calls without uBlock"
-msgstr ""
+msgstr "Звонки без uBlock"
 
 #: ../content/posts/crawling_results.md:block 27 (table)
 msgid "Calls with uBlock"
-msgstr ""
+msgstr "Звонки с помощью uBlock"
 
 #: ../content/posts/crawling_results.md:block 27 (table)
 msgid "Difference"
-msgstr ""
+msgstr "Разница"
 
 #: ../content/posts/crawling_results.md:block 27 (table)
 msgid "Difference [%]"
-msgstr ""
+msgstr "Разница [%]"
 
 #: ../content/posts/crawling_results.md:block 27 (table)
 msgid "Non-Standard"
-msgstr ""
+msgstr "Нестандартный"
 
 #: ../content/posts/crawling_results.md:block 27 (table)
+#, fuzzy
 msgid "340 777"
-msgstr ""
+msgstr "340 777"
 
 #: ../content/posts/crawling_results.md:block 27 (table)
+#, fuzzy
 msgid "18 180"
-msgstr ""
+msgstr "18 180"
 
 #: ../content/posts/crawling_results.md:block 27 (table)
+#, fuzzy
 msgid "322 597"
-msgstr ""
+msgstr "322 597"
 
 #: ../content/posts/crawling_results.md:block 27 (table)
+#, fuzzy
 msgid "94,67%"
-msgstr ""
+msgstr "94,67%"
 
 #: ../content/posts/crawling_results.md:block 27 (table)
 msgid "Web Audio API"
-msgstr ""
+msgstr "API веб-аудио"
 
 #: ../content/posts/crawling_results.md:block 27 (table)
+#, fuzzy
 msgid "14 390 507"
-msgstr ""
+msgstr "14 390 507"
 
 #: ../content/posts/crawling_results.md:block 27 (table)
+#, fuzzy
 msgid "1 431 286"
-msgstr ""
+msgstr "1 431 286"
 
 #: ../content/posts/crawling_results.md:block 27 (table)
+#, fuzzy
 msgid "12 959 221"
-msgstr ""
+msgstr "12 959 221"
 
 #: ../content/posts/crawling_results.md:block 27 (table)
+#, fuzzy
 msgid "90,05%"
-msgstr ""
+msgstr "90,05%"
 
 #: ../content/posts/crawling_results.md:block 27 (table)
 msgid "Web Speech API"
-msgstr ""
+msgstr "Речевой веб-интерфейс API"
 
 #: ../content/posts/crawling_results.md:block 27 (table)
+#, fuzzy
 msgid "93 889"
-msgstr ""
+msgstr "93 889"
 
 #: ../content/posts/crawling_results.md:block 27 (table)
+#, fuzzy
 msgid "10 712"
-msgstr ""
+msgstr "10 712"
 
 #: ../content/posts/crawling_results.md:block 27 (table)
+#, fuzzy
 msgid "83 177"
-msgstr ""
+msgstr "83 177"
 
 #: ../content/posts/crawling_results.md:block 27 (table)
+#, fuzzy
 msgid "88,59%"
-msgstr ""
+msgstr "88,59%"
 
 #: ../content/posts/crawling_results.md:block 27 (table)
 msgid "Background Tasks API"
-msgstr ""
+msgstr "API фоновых задач"
 
 #: ../content/posts/crawling_results.md:block 27 (table)
+#, fuzzy
 msgid "5 950 947"
-msgstr ""
+msgstr "5 950 947"
 
 #: ../content/posts/crawling_results.md:block 27 (table)
+#, fuzzy
 msgid "954 740"
-msgstr ""
+msgstr "954 740"
 
 #: ../content/posts/crawling_results.md:block 27 (table)
+#, fuzzy
 msgid "4 996 207"
-msgstr ""
+msgstr "4 996 207"
 
 #: ../content/posts/crawling_results.md:block 27 (table)
+#, fuzzy
 msgid "83,96%"
-msgstr ""
+msgstr "83,96%"
 
 #: ../content/posts/crawling_results.md:block 27 (table)
 msgid "High Resolution Time (Level 2)"
-msgstr ""
+msgstr "Время высокого разрешения (уровень 2)"
 
 #: ../content/posts/crawling_results.md:block 27 (table)
+#, fuzzy
 msgid "367 400 369"
-msgstr ""
+msgstr "367 400 369"
 
 #: ../content/posts/crawling_results.md:block 27 (table)
+#, fuzzy
 msgid "63 507 434"
-msgstr ""
+msgstr "63 507 434"
 
 #: ../content/posts/crawling_results.md:block 27 (table)
+#, fuzzy
 msgid "303 892 935"
-msgstr ""
+msgstr "303 892 935"
 
 #: ../content/posts/crawling_results.md:block 27 (table)
+#, fuzzy
 msgid "82,71%"
-msgstr ""
+msgstr "82,71%"
 
 #: ../content/posts/crawling_results.md:block 27 (table)
 msgid "Navigation Timing"
-msgstr ""
+msgstr "Время навигации"
 
 #: ../content/posts/crawling_results.md:block 27 (table)
+#, fuzzy
 msgid "8 160"
-msgstr ""
+msgstr "8 160"
 
 #: ../content/posts/crawling_results.md:block 27 (table)
+#, fuzzy
 msgid "1 749"
-msgstr ""
+msgstr "1 749"
 
 #: ../content/posts/crawling_results.md:block 27 (table)
+#, fuzzy
 msgid "6 411"
-msgstr ""
+msgstr "6 411"
 
 #: ../content/posts/crawling_results.md:block 27 (table)
+#, fuzzy
 msgid "78,57%"
-msgstr ""
+msgstr "78,57%"
 
 #: ../content/posts/crawling_results.md:block 27 (table)
 msgid "CSS Animations Level 1"
-msgstr ""
+msgstr "CSS-анимации Уровень 1"
 
 #: ../content/posts/crawling_results.md:block 27 (table)
 msgid "1 301"
@@ -5135,6 +5159,8 @@ msgstr ""
 msgid ""
 "![JShelter blocks the scan]({attach}/images/portscan-2_request_blocked.png)"
 msgstr ""
+"![JShelter блокирует сканирование]({attach}/images/portscan-"
+"2_request_blocked.png)"
 
 #: ../content/posts/localportscanning.md:block 23 (paragraph)
 msgid ""
