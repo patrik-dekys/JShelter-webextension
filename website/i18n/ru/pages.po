@@ -1,7 +1,7 @@
 #
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2025-01-24 06:42+0000\n"
+"PO-Revision-Date: 2025-01-24 06:43+0000\n"
 "Last-Translator: gfbdrgng <hnaofegnp@hldrive.com>\n"
 "Language-Team: Russian <https://hosted.weblate.org/projects/jshelter/website/"
 "ru/>\n"
@@ -1302,7 +1302,7 @@ msgstr ""
 
 #: ../content/pages/faq.md:block 80 (header)
 msgid "Browser fingerprinting"
-msgstr ""
+msgstr "Отпечатки пальцев браузера"
 
 #: ../content/pages/faq.md:block 81 (header)
 msgid "What is the little lies approach to protect from fingerprinters?"
