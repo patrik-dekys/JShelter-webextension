@@ -1340,8 +1340,9 @@ msgid "2 587"
 msgstr "2 587"
 
 #: ../content/posts/crawling_results.md:block 29 (table)
+#, fuzzy
 msgid "99,39%"
-msgstr ""
+msgstr "99,39%"
 
 #: ../content/posts/crawling_results.md:block 29 (table)
 msgid "Range.prototype.setStartAfter"
@@ -6242,6 +6243,8 @@ msgid ""
 "The randomness of the generator should be high enough to prevent attackers "
 "from deducing the sensor values."
 msgstr ""
+"Степень случайности генератора должна быть достаточно высокой, чтобы "
+"злоумышленники не смогли вычислить значения датчиков."
 
 #: ../content/posts/sensorapi.md:block 68 (unordered list)
 msgid ""
