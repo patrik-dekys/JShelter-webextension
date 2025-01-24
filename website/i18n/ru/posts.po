@@ -1,7 +1,7 @@
 #
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2025-01-23 23:45+0000\n"
+"PO-Revision-Date: 2025-01-24 06:42+0000\n"
 "Last-Translator: gfbdrgng <hnaofegnp@hldrive.com>\n"
 "Language-Team: Russian <https://hosted.weblate.org/projects/jshelter/"
 "website-posts/ru/>\n"
@@ -1220,104 +1220,124 @@ msgid "CSS Animations Level 1"
 msgstr "CSS-анимации Уровень 1"
 
 #: ../content/posts/crawling_results.md:block 27 (table)
+#, fuzzy
 msgid "1 301"
-msgstr ""
+msgstr "1 301"
 
 #: ../content/posts/crawling_results.md:block 27 (table)
+#, fuzzy
 msgid "317"
-msgstr ""
+msgstr "317"
 
 #: ../content/posts/crawling_results.md:block 27 (table)
+#, fuzzy
 msgid "984"
-msgstr ""
+msgstr "984"
 
 #: ../content/posts/crawling_results.md:block 27 (table)
+#, fuzzy
 msgid "75,63%"
-msgstr ""
+msgstr "75,63%"
 
 #: ../content/posts/crawling_results.md:block 27 (table)
 msgid "Beacon"
-msgstr ""
+msgstr "Маяк"
 
 #: ../content/posts/crawling_results.md:block 27 (table)
+#, fuzzy
 msgid "223 209"
-msgstr ""
+msgstr "223 209"
 
 #: ../content/posts/crawling_results.md:block 27 (table)
+#, fuzzy
 msgid "62 651"
-msgstr ""
+msgstr "62 651"
 
 #: ../content/posts/crawling_results.md:block 27 (table)
+#, fuzzy
 msgid "160 558"
-msgstr ""
+msgstr "160 558"
 
 #: ../content/posts/crawling_results.md:block 27 (table)
+#, fuzzy
 msgid "71,93%"
-msgstr ""
+msgstr "71,93%"
 
 #: ../content/posts/crawling_results.md:block 27 (table)
 msgid "DOM Level 2: Traversal and Range"
-msgstr ""
+msgstr "Уровень 2 DOM: обход и диапазон"
 
 #: ../content/posts/crawling_results.md:block 27 (table)
+#, fuzzy
 msgid "25 814 025"
-msgstr ""
+msgstr "25 814 025"
 
 #: ../content/posts/crawling_results.md:block 27 (table)
+#, fuzzy
 msgid "7 996 500"
-msgstr ""
+msgstr "7 996 500"
 
 #: ../content/posts/crawling_results.md:block 27 (table)
+#, fuzzy
 msgid "17 817 525"
-msgstr ""
+msgstr "17 817 525"
 
 #: ../content/posts/crawling_results.md:block 27 (table)
+#, fuzzy
 msgid "69,02%"
-msgstr ""
+msgstr "69,02%"
 
 #: ../content/posts/crawling_results.md:block 27 (table)
 msgid "Indexed Database API"
-msgstr ""
+msgstr "API индексированной базы данных"
 
 #: ../content/posts/crawling_results.md:block 27 (table)
+#, fuzzy
 msgid "1 308 464"
-msgstr ""
+msgstr "1 308 464"
 
 #: ../content/posts/crawling_results.md:block 27 (table)
+#, fuzzy
 msgid "408 983"
-msgstr ""
+msgstr "408 983"
 
 #: ../content/posts/crawling_results.md:block 27 (table)
+#, fuzzy
 msgid "899 481"
-msgstr ""
+msgstr "899 481"
 
 #: ../content/posts/crawling_results.md:block 27 (table)
+#, fuzzy
 msgid "68,74%"
-msgstr ""
+msgstr "68,74%"
 
 #: ../content/posts/crawling_results.md:block 28 (header)
 msgid "The most blocked API endpoints"
-msgstr ""
+msgstr "Наиболее заблокированные конечные точки API"
 
 #: ../content/posts/crawling_results.md:block 29 (table)
 msgid "Endpoint"
-msgstr ""
+msgstr "Конечная точка"
 
 #: ../content/posts/crawling_results.md:block 29 (table)
+#, fuzzy
 msgid "Range.prototype.cloneContents"
-msgstr ""
+msgstr "Range.prototype.cloneContents"
 
 #: ../content/posts/crawling_results.md:block 29 (table)
+#, fuzzy
 msgid "2 603"
-msgstr ""
+msgstr "2 603"
 
 #: ../content/posts/crawling_results.md:block 29 (table)
+#, fuzzy
 msgid "16"
-msgstr ""
+msgstr "16"
 
 #: ../content/posts/crawling_results.md:block 29 (table)
+#, fuzzy
 msgid "2 587"
-msgstr ""
+msgstr "2 587"
 
 #: ../content/posts/crawling_results.md:block 29 (table)
 msgid "99,39%"
