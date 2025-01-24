@@ -1471,6 +1471,8 @@ msgid ""
 "The randomness of the generator should be high enough to prevent attackers "
 "from deducing the sensor values."
 msgstr ""
+"Степень случайности генератора должна быть достаточно высокой, чтобы "
+"злоумышленники не смогли вычислить значения датчиков."
 
 #: ../content/wrappers/sensor-magnet.md:block 9 (unordered list)
 msgid ""
