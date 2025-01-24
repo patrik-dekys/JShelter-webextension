@@ -1,7 +1,7 @@
 #
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2025-01-24 06:43+0000\n"
+"PO-Revision-Date: 2025-01-24 23:45+0000\n"
 "Last-Translator: gfbdrgng <hnaofegnp@hldrive.com>\n"
 "Language-Team: Russian <https://hosted.weblate.org/projects/jshelter/"
 "website-posts/ru/>\n"
@@ -1350,609 +1350,747 @@ msgid "Range.prototype.setStartAfter"
 msgstr "Range.prototype.setStartAfter"
 
 #: ../content/posts/crawling_results.md:block 29 (table)
+#, fuzzy
 msgid "1 234"
-msgstr ""
+msgstr "1 234"
 
 #: ../content/posts/crawling_results.md:block 29 (table)
+#, fuzzy
 msgid "9"
-msgstr ""
+msgstr "9"
 
 #: ../content/posts/crawling_results.md:block 29 (table)
+#, fuzzy
 msgid "1 225"
-msgstr ""
+msgstr "1 225"
 
 #: ../content/posts/crawling_results.md:block 29 (table)
+#, fuzzy
 msgid "99,27%"
-msgstr ""
+msgstr "99,27%"
 
 #: ../content/posts/crawling_results.md:block 29 (table)
+#, fuzzy
 msgid "MessagePort.prototype.close"
-msgstr ""
+msgstr "MessagePort.prototype.close"
 
 #: ../content/posts/crawling_results.md:block 29 (table)
 msgid "HTML: Channel Messaging"
-msgstr ""
+msgstr "HTML: Передача сообщений по каналам"
 
 #: ../content/posts/crawling_results.md:block 29 (table)
+#, fuzzy
 msgid "51 802"
-msgstr ""
+msgstr "51 802"
 
 #: ../content/posts/crawling_results.md:block 29 (table)
+#, fuzzy
 msgid "416"
-msgstr ""
+msgstr "416"
 
 #: ../content/posts/crawling_results.md:block 29 (table)
+#, fuzzy
 msgid "51 386"
-msgstr ""
+msgstr "51 386"
 
 #: ../content/posts/crawling_results.md:block 29 (table)
+#, fuzzy
 msgid "99,20%"
-msgstr ""
+msgstr "99,20%"
 
 #: ../content/posts/crawling_results.md:block 29 (table)
+#, fuzzy
 msgid "SubtleCrypto.prototype.deriveBits"
-msgstr ""
+msgstr "SubtleCrypto.prototype.deriveBits"
 
 #: ../content/posts/crawling_results.md:block 29 (table)
 msgid "Web Cryptography API"
-msgstr ""
+msgstr "API веб-криптографии"
 
 #: ../content/posts/crawling_results.md:block 29 (table)
+#, fuzzy
 msgid "208"
-msgstr ""
+msgstr "208"
 
 #: ../content/posts/crawling_results.md:block 29 (table)
+#, fuzzy
 msgid "2"
-msgstr ""
+msgstr "2"
 
 #: ../content/posts/crawling_results.md:block 29 (table)
+#, fuzzy
 msgid "206"
-msgstr ""
+msgstr "206"
 
 #: ../content/posts/crawling_results.md:block 29 (table)
+#, fuzzy
 msgid "99,04%"
-msgstr ""
+msgstr "99,04%"
 
 #: ../content/posts/crawling_results.md:block 29 (table)
+#, fuzzy
 msgid "Range.prototype.selectNode"
-msgstr ""
+msgstr "Range.prototype.selectNode"
 
 #: ../content/posts/crawling_results.md:block 29 (table)
+#, fuzzy
 msgid "337 795"
-msgstr ""
+msgstr "337 795"
 
 #: ../content/posts/crawling_results.md:block 29 (table)
+#, fuzzy
 msgid "7 384"
-msgstr ""
+msgstr "7 384"
 
 #: ../content/posts/crawling_results.md:block 29 (table)
+#, fuzzy
 msgid "330 411"
-msgstr ""
+msgstr "330 411"
 
 #: ../content/posts/crawling_results.md:block 29 (table)
+#, fuzzy
 msgid "97,81%"
-msgstr ""
+msgstr "97,81%"
 
 #: ../content/posts/crawling_results.md:block 29 (table)
+#, fuzzy
 msgid "Range.prototype.getBoundingClientRect"
-msgstr ""
+msgstr "Range.prototype.getBoundingClientRect"
 
 #: ../content/posts/crawling_results.md:block 29 (table)
+#, fuzzy
 msgid "337 650"
-msgstr ""
+msgstr "337 650"
 
 #: ../content/posts/crawling_results.md:block 29 (table)
+#, fuzzy
 msgid "7 565"
-msgstr ""
+msgstr "7 565"
 
 #: ../content/posts/crawling_results.md:block 29 (table)
+#, fuzzy
 msgid "330 085"
-msgstr ""
+msgstr "330 085"
 
 #: ../content/posts/crawling_results.md:block 29 (table)
+#, fuzzy
 msgid "97,76%"
-msgstr ""
+msgstr "97,76%"
 
 #: ../content/posts/crawling_results.md:block 29 (table)
+#, fuzzy
 msgid "Document.prototype.close"
-msgstr ""
+msgstr "Document.prototype.close"
 
 #: ../content/posts/crawling_results.md:block 29 (table)
 msgid "HTML: Dynamic Markup Insertion"
-msgstr ""
+msgstr "HTML: Динамическая вставка разметки"
 
 #: ../content/posts/crawling_results.md:block 29 (table)
+#, fuzzy
 msgid "21 666"
-msgstr ""
+msgstr "21 666"
 
 #: ../content/posts/crawling_results.md:block 29 (table)
+#, fuzzy
 msgid "666"
-msgstr ""
+msgstr "666"
 
 #: ../content/posts/crawling_results.md:block 29 (table)
+#, fuzzy
 msgid "21 000"
-msgstr ""
+msgstr "21 000"
 
 #: ../content/posts/crawling_results.md:block 29 (table)
+#, fuzzy
 msgid "96,93%"
-msgstr ""
+msgstr "96,93%"
 
 #: ../content/posts/crawling_results.md:block 29 (table)
+#, fuzzy
 msgid "Navigator.prototype.javaEnabled"
-msgstr ""
+msgstr "Navigator.prototype.javaEnabled"
 
 #: ../content/posts/crawling_results.md:block 29 (table)
+#, fuzzy
 msgid "334 580"
-msgstr ""
+msgstr "334 580"
 
 #: ../content/posts/crawling_results.md:block 29 (table)
+#, fuzzy
 msgid "11 781"
-msgstr ""
+msgstr "11 781"
 
 #: ../content/posts/crawling_results.md:block 29 (table)
+#, fuzzy
 msgid "322 799"
-msgstr ""
+msgstr "322 799"
 
 #: ../content/posts/crawling_results.md:block 29 (table)
+#, fuzzy
 msgid "96,48%"
-msgstr ""
+msgstr "96,48%"
 
 #: ../content/posts/crawling_results.md:block 29 (table)
+#, fuzzy
 msgid "ServiceWorkerContainer.prototype.getRegistration"
-msgstr ""
+msgstr "ServiceWorkerContainer.prototype.getRegistration"
 
 #: ../content/posts/crawling_results.md:block 29 (table)
 msgid "Service Workers"
-msgstr ""
+msgstr "Работники сферы обслуживания"
 
 #: ../content/posts/crawling_results.md:block 29 (table)
+#, fuzzy
 msgid "34 176"
-msgstr ""
+msgstr "34 176"
 
 #: ../content/posts/crawling_results.md:block 29 (table)
+#, fuzzy
 msgid "1 375"
-msgstr ""
+msgstr "1 375"
 
 #: ../content/posts/crawling_results.md:block 29 (table)
+#, fuzzy
 msgid "32 801"
-msgstr ""
+msgstr "32 801"
 
 #: ../content/posts/crawling_results.md:block 29 (table)
+#, fuzzy
 msgid "95,98%"
-msgstr ""
+msgstr "95,98%"
 
 #: ../content/posts/crawling_results.md:block 29 (table)
+#, fuzzy
 msgid "FormData.prototype.append"
-msgstr ""
+msgstr "FormData.prototype.append"
 
 #: ../content/posts/crawling_results.md:block 29 (table)
+#, fuzzy
 msgid "XMLHttpRequest"
-msgstr ""
+msgstr "XMLHttpRequest"
 
 #: ../content/posts/crawling_results.md:block 29 (table)
+#, fuzzy
 msgid "670 137"
-msgstr ""
+msgstr "670 137"
 
 #: ../content/posts/crawling_results.md:block 29 (table)
+#, fuzzy
 msgid "27 767"
-msgstr ""
+msgstr "27 767"
 
 #: ../content/posts/crawling_results.md:block 29 (table)
+#, fuzzy
 msgid "642 370"
-msgstr ""
+msgstr "642 370"
 
 #: ../content/posts/crawling_results.md:block 29 (table)
+#, fuzzy
 msgid "95,86%"
-msgstr ""
+msgstr "95,86%"
 
 #: ../content/posts/crawling_results.md:block 30 (header)
 msgid "Use of APIs on websites"
-msgstr ""
+msgstr "Использование API на веб-сайтах"
 
 #: ../content/posts/crawling_results.md:block 31 (table)
 msgid "Websites without uBlock [%]"
-msgstr ""
+msgstr "Сайты без uBlock [%]"
 
 #: ../content/posts/crawling_results.md:block 31 (table)
 msgid "Websites with uBlock [%]"
-msgstr ""
+msgstr "Сайты с uBlock [%]"
 
 #: ../content/posts/crawling_results.md:block 31 (table)
+#, fuzzy
 msgid "62,06%"
-msgstr ""
+msgstr "62,06%"
 
 #: ../content/posts/crawling_results.md:block 31 (table)
+#, fuzzy
 msgid "4,80%"
-msgstr ""
+msgstr "4,80%"
 
 #: ../content/posts/crawling_results.md:block 31 (table)
+#, fuzzy
 msgid "57,29%"
-msgstr ""
+msgstr "57,29%"
 
 #: ../content/posts/crawling_results.md:block 31 (table)
+#, fuzzy
 msgid "61,40%"
-msgstr ""
+msgstr "61,40%"
 
 #: ../content/posts/crawling_results.md:block 31 (table)
+#, fuzzy
 msgid "21,98%"
-msgstr ""
+msgstr "21,98%"
 
 #: ../content/posts/crawling_results.md:block 31 (table)
+#, fuzzy
 msgid "39,56%"
-msgstr ""
+msgstr "39,56%"
 
 #: ../content/posts/crawling_results.md:block 31 (table)
+#, fuzzy
 msgid "32,91%"
-msgstr ""
+msgstr "32,91%"
 
 #: ../content/posts/crawling_results.md:block 31 (table)
+#, fuzzy
 msgid "7,60%"
-msgstr ""
+msgstr "7,60%"
 
 #: ../content/posts/crawling_results.md:block 31 (table)
+#, fuzzy
 msgid "25,36%"
-msgstr ""
+msgstr "25,36%"
 
 #: ../content/posts/crawling_results.md:block 31 (table)
+#, fuzzy
 msgid "71,53%"
-msgstr ""
+msgstr "71,53%"
 
 #: ../content/posts/crawling_results.md:block 31 (table)
+#, fuzzy
 msgid "47,76%"
-msgstr ""
+msgstr "47,76%"
 
 #: ../content/posts/crawling_results.md:block 31 (table)
+#, fuzzy
 msgid "24,08%"
-msgstr ""
+msgstr "24,08%"
 
 #: ../content/posts/crawling_results.md:block 31 (table)
+#, fuzzy
 msgid "45,58%"
-msgstr ""
+msgstr "45,58%"
 
 #: ../content/posts/crawling_results.md:block 31 (table)
+#, fuzzy
 msgid "24,71%"
-msgstr ""
+msgstr "24,71%"
 
 #: ../content/posts/crawling_results.md:block 31 (table)
+#, fuzzy
 msgid "21,03%"
-msgstr ""
+msgstr "21,03%"
 
 #: ../content/posts/crawling_results.md:block 31 (table)
 msgid "Performance Timeline"
-msgstr ""
+msgstr "Сроки выполнения"
 
 #: ../content/posts/crawling_results.md:block 31 (table)
+#, fuzzy
 msgid "41,15%"
-msgstr ""
+msgstr "41,15%"
 
 #: ../content/posts/crawling_results.md:block 31 (table)
+#, fuzzy
 msgid "21,22%"
-msgstr ""
+msgstr "21,22%"
 
 #: ../content/posts/crawling_results.md:block 31 (table)
+#, fuzzy
 msgid "20,06%"
-msgstr ""
+msgstr "20,06%"
 
 #: ../content/posts/crawling_results.md:block 31 (table)
+#, fuzzy
 msgid "57,37%"
-msgstr ""
+msgstr "57,37%"
 
 #: ../content/posts/crawling_results.md:block 31 (table)
+#, fuzzy
 msgid "39,24%"
-msgstr ""
+msgstr "39,24%"
 
 #: ../content/posts/crawling_results.md:block 31 (table)
+#, fuzzy
 msgid "18,39%"
-msgstr ""
+msgstr "18,39%"
 
 #: ../content/posts/crawling_results.md:block 31 (table)
+#, fuzzy
 msgid "HTML 5"
-msgstr ""
+msgstr "HTML 5"
 
 #: ../content/posts/crawling_results.md:block 31 (table)
+#, fuzzy
 msgid "50,14%"
-msgstr ""
+msgstr "50,14%"
 
 #: ../content/posts/crawling_results.md:block 31 (table)
+#, fuzzy
 msgid "33,45%"
-msgstr ""
+msgstr "33,45%"
 
 #: ../content/posts/crawling_results.md:block 31 (table)
+#, fuzzy
 msgid "16,91%"
-msgstr ""
+msgstr "16,91%"
 
 #: ../content/posts/crawling_results.md:block 31 (table)
 msgid "HTML: Web Storage"
-msgstr ""
+msgstr "HTML: Веб-хранилище"
 
 #: ../content/posts/crawling_results.md:block 31 (table)
+#, fuzzy
 msgid "65,69%"
-msgstr ""
+msgstr "65,69%"
 
 #: ../content/posts/crawling_results.md:block 31 (table)
+#, fuzzy
 msgid "49,48%"
-msgstr ""
+msgstr "49,48%"
 
 #: ../content/posts/crawling_results.md:block 31 (table)
+#, fuzzy
 msgid "16,53%"
-msgstr ""
+msgstr "16,53%"
 
 #: ../content/posts/crawling_results.md:block 31 (table)
+#, fuzzy
 msgid "URL"
-msgstr ""
+msgstr "URL"
 
 #: ../content/posts/crawling_results.md:block 31 (table)
+#, fuzzy
 msgid "29,73%"
-msgstr ""
+msgstr "29,73%"
 
 #: ../content/posts/crawling_results.md:block 31 (table)
+#, fuzzy
 msgid "15,79%"
-msgstr ""
+msgstr "15,79%"
 
 #: ../content/posts/crawling_results.md:block 31 (table)
+#, fuzzy
 msgid "14,05%"
-msgstr ""
+msgstr "14,05%"
 
 #: ../content/posts/crawling_results.md:block 31 (table)
+#, fuzzy
 msgid "14,41%"
-msgstr ""
+msgstr "14,41%"
 
 #: ../content/posts/crawling_results.md:block 31 (table)
+#, fuzzy
 msgid "0,81%"
-msgstr ""
+msgstr "0,81%"
 
 #: ../content/posts/crawling_results.md:block 31 (table)
+#, fuzzy
 msgid "13,61%"
-msgstr ""
+msgstr "13,61%"
 
 #: ../content/posts/crawling_results.md:block 31 (table)
+#, fuzzy
 msgid "22,23%"
-msgstr ""
+msgstr "22,23%"
 
 #: ../content/posts/crawling_results.md:block 31 (table)
+#, fuzzy
 msgid "9,40%"
-msgstr ""
+msgstr "9,40%"
 
 #: ../content/posts/crawling_results.md:block 31 (table)
+#, fuzzy
 msgid "12,89%"
-msgstr ""
+msgstr "12,89%"
 
 #: ../content/posts/crawling_results.md:block 31 (table)
 msgid "HTML: Canvas Element"
-msgstr ""
+msgstr "HTML: Элемент холста"
 
 #: ../content/posts/crawling_results.md:block 31 (table)
+#, fuzzy
 msgid "42,54%"
-msgstr ""
+msgstr "42,54%"
 
 #: ../content/posts/crawling_results.md:block 31 (table)
+#, fuzzy
 msgid "29,89%"
-msgstr ""
+msgstr "29,89%"
 
 #: ../content/posts/crawling_results.md:block 31 (table)
+#, fuzzy
 msgid "12,85%"
-msgstr ""
+msgstr "12,85%"
 
 #: ../content/posts/crawling_results.md:block 32 (header)
 msgid "The number of APIs used by the website"
-msgstr ""
+msgstr "Количество API, используемых веб-сайтом"
 
 #: ../content/posts/crawling_results.md:block 33 (paragraph)
 msgid ""
 "**Average value** - Number of APIs used without uBlock Origin: **18.78**"
 msgstr ""
+"**Среднее значение** - Количество API, используемых без uBlock Origin: "
+"**18.78**"
 
 #: ../content/posts/crawling_results.md:block 34 (paragraph)
 msgid "![image]({attach}/images/crawling_results/APIs_without_uBlock.png)"
 msgstr ""
+"![ изображение]({attach}/images/crawling_results/APIs_without_uBlock.png)"
 
 #: ../content/posts/crawling_results.md:block 35 (paragraph)
 msgid "**Average value** - Number of APIs used with uBlock Origin: **14.27**"
 msgstr ""
+"**Среднее значение** - Количество API, используемых с uBlock Origin: "
+"**14.27**"
 
 #: ../content/posts/crawling_results.md:block 36 (paragraph)
 msgid "![image]({attach}/images/crawling_results/APIs_with_uBlock.png)"
-msgstr ""
+msgstr "![ изображение]({attach}/images/crawling_results/APIs_with_uBlock.png)"
 
 #: ../content/posts/crawling_results.md:block 37 (header)
 msgid "The number of JavaScript calls on websites"
-msgstr ""
+msgstr "Количество вызовов JavaScript на веб-сайтах"
 
 #: ../content/posts/crawling_results.md:block 38 (paragraph)
 msgid ""
 "**Average value** - Number of JavaScript calls made without uBlock Origin: "
 "**10 629.92**"
 msgstr ""
+"**Среднее значение** - Количество вызовов JavaScript, выполненных без uBlock "
+"Origin: **10 629.92**"
 
 #: ../content/posts/crawling_results.md:block 39 (paragraph)
 msgid "![image]({attach}/images/crawling_results/JScalls_without_uBlock.png)"
 msgstr ""
+"![ изображение]({attach}/images/crawling_results/JScalls_without_uBlock.png)"
 
 #: ../content/posts/crawling_results.md:block 40 (paragraph)
 msgid ""
 "**Average value** - Number of JavaScript calls made with uBlock Origin: **7 "
 "176.2**"
 msgstr ""
+"**Среднее значение** - Количество вызовов JavaScript, выполненных с помощью "
+"uBlock Origin: **7 176.2**"
 
 #: ../content/posts/crawling_results.md:block 41 (paragraph)
 msgid "![image]({attach}/images/crawling_results/JScalls_with_uBlock.png)"
 msgstr ""
+"![ изображение]({attach}/images/crawling_results/JScalls_with_uBlock.png)"
 
 #: ../content/posts/crawling_results.md:block 42 (header)
 msgid "The number of endpoint calls on websites"
-msgstr ""
+msgstr "Количество вызовов конечных точек на веб-сайтах"
 
 #: ../content/posts/crawling_results.md:block 43 (table)
 msgid "Website"
-msgstr ""
+msgstr "Веб-сайт"
 
 #: ../content/posts/crawling_results.md:block 43 (table)
+#, fuzzy
 msgid "https://www.woolworths.co.za/"
-msgstr ""
+msgstr "https://www.woolworths.co.za/"
 
 #: ../content/posts/crawling_results.md:block 43 (table)
+#, fuzzy
 msgid "window.getComputedStyle"
-msgstr ""
+msgstr "window.getComputedStyle"
 
 #: ../content/posts/crawling_results.md:block 43 (table)
+#, fuzzy
 msgid "202 013"
-msgstr ""
+msgstr "202 013"
 
 #: ../content/posts/crawling_results.md:block 43 (table)
+#, fuzzy
 msgid "1"
-msgstr ""
+msgstr "1"
 
 #: ../content/posts/crawling_results.md:block 43 (table)
+#, fuzzy
 msgid "202 012"
-msgstr ""
+msgstr "202 012"
 
 #: ../content/posts/crawling_results.md:block 43 (table)
+#, fuzzy
 msgid "100,00%"
-msgstr ""
+msgstr "100,00%"
 
 #: ../content/posts/crawling_results.md:block 43 (table)
+#, fuzzy
 msgid "https://www.superkopilka.com/"
-msgstr ""
+msgstr "https://www.superkopilka.com/"
 
 #: ../content/posts/crawling_results.md:block 43 (table)
+#, fuzzy
 msgid "Performance.prototype.now"
-msgstr ""
+msgstr "Performance.prototype.now"
 
 #: ../content/posts/crawling_results.md:block 43 (table)
+#, fuzzy
 msgid "158 034"
-msgstr ""
+msgstr "158 034"
 
 #: ../content/posts/crawling_results.md:block 43 (table)
+#, fuzzy
 msgid "158 033"
-msgstr ""
+msgstr "158 033"
 
 #: ../content/posts/crawling_results.md:block 43 (table)
+#, fuzzy
 msgid "https://www.jarir.com/"
-msgstr ""
+msgstr "https://www.jarir.com/"
 
 #: ../content/posts/crawling_results.md:block 43 (table)
+#, fuzzy
 msgid "DOMTokenList.prototype.contains"
-msgstr ""
+msgstr "DOMTokenList.prototype.contains"
 
 #: ../content/posts/crawling_results.md:block 43 (table)
+#, fuzzy
 msgid "156 917"
-msgstr ""
+msgstr "156 917"
 
 #: ../content/posts/crawling_results.md:block 43 (table)
+#, fuzzy
 msgid "156 916"
-msgstr ""
+msgstr "156 916"
 
 #: ../content/posts/crawling_results.md:block 43 (table)
+#, fuzzy
 msgid "https://shm.ru/#"
-msgstr ""
+msgstr "https://shm.ru/#"
 
 #: ../content/posts/crawling_results.md:block 43 (table)
+#, fuzzy
 msgid "153 653"
-msgstr ""
+msgstr "153 653"
 
 #: ../content/posts/crawling_results.md:block 43 (table)
+#, fuzzy
 msgid "153 652"
-msgstr ""
+msgstr "153 652"
 
 #: ../content/posts/crawling_results.md:block 43 (table)
+#, fuzzy
 msgid "https://znanium.com/"
-msgstr ""
+msgstr "https://znanium.com/"
 
 #: ../content/posts/crawling_results.md:block 43 (table)
+#, fuzzy
 msgid "138 465"
-msgstr ""
+msgstr "138 465"
 
 #: ../content/posts/crawling_results.md:block 43 (table)
+#, fuzzy
 msgid "138 464"
-msgstr ""
+msgstr "138 464"
 
 #: ../content/posts/crawling_results.md:block 43 (table)
+#, fuzzy
 msgid "https://www.soliton.az/"
-msgstr ""
+msgstr "https://www.soliton.az/"
 
 #: ../content/posts/crawling_results.md:block 43 (table)
+#, fuzzy
 msgid "137 467"
-msgstr ""
+msgstr "137 467"
 
 #: ../content/posts/crawling_results.md:block 43 (table)
+#, fuzzy
 msgid "137 466"
-msgstr ""
+msgstr "137 466"
 
 #: ../content/posts/crawling_results.md:block 43 (table)
+#, fuzzy
 msgid "https://www.lasenza.com/"
-msgstr ""
+msgstr "https://www.lasenza.com/"
 
 #: ../content/posts/crawling_results.md:block 43 (table)
+#, fuzzy
 msgid "118 945"
-msgstr ""
+msgstr "118 945"
 
 #: ../content/posts/crawling_results.md:block 43 (table)
+#, fuzzy
 msgid "118 944"
-msgstr ""
+msgstr "118 944"
 
 #: ../content/posts/crawling_results.md:block 43 (table)
+#, fuzzy
 msgid "https://nethouse.ru/"
-msgstr ""
+msgstr "https://nethouse.ru/"
 
 #: ../content/posts/crawling_results.md:block 43 (table)
+#, fuzzy
 msgid "113 580"
-msgstr ""
+msgstr "113 580"
 
 #: ../content/posts/crawling_results.md:block 43 (table)
+#, fuzzy
 msgid "113 579"
-msgstr ""
+msgstr "113 579"
 
 #: ../content/posts/crawling_results.md:block 43 (table)
+#, fuzzy
 msgid "https://boodmo.com/"
-msgstr ""
+msgstr "https://boodmo.com/"
 
 #: ../content/posts/crawling_results.md:block 43 (table)
+#, fuzzy
 msgid "108 376"
-msgstr ""
+msgstr "108 376"
 
 #: ../content/posts/crawling_results.md:block 43 (table)
+#, fuzzy
 msgid "108 375"
-msgstr ""
+msgstr "108 375"
 
 #: ../content/posts/crawling_results.md:block 43 (table)
+#, fuzzy
 msgid "https://fipi.ru/"
-msgstr ""
+msgstr "https://fipi.ru/"
 
 #: ../content/posts/crawling_results.md:block 43 (table)
+#, fuzzy
 msgid "108 255"
-msgstr ""
+msgstr "108 255"
 
 #: ../content/posts/crawling_results.md:block 43 (table)
+#, fuzzy
 msgid "108 254"
-msgstr ""
+msgstr "108 254"
 
 #: ../content/posts/crawling_results.md:block 43 (table)
+#, fuzzy
 msgid "https://belregion.ru/"
-msgstr ""
+msgstr "https://belregion.ru/"
 
 #: ../content/posts/crawling_results.md:block 43 (table)
+#, fuzzy
 msgid "105 227"
-msgstr ""
+msgstr "105 227"
 
 #: ../content/posts/crawling_results.md:block 43 (table)
+#, fuzzy
 msgid "105 226"
-msgstr ""
+msgstr "105 226"
 
 #: ../content/posts/crawling_results.md:block 43 (table)
+#, fuzzy
 msgid "https://tsargrad.tv/"
-msgstr ""
+msgstr "https://tsargrad.tv/"
 
 #: ../content/posts/crawling_results.md:block 43 (table)
+#, fuzzy
 msgid "99 445"
-msgstr ""
+msgstr "99 445"
 
 #: ../content/posts/crawling_results.md:block 43 (table)
+#, fuzzy
 msgid "99 444"
-msgstr ""
+msgstr "99 444"
 
 #: ../content/posts/crawling_results.md:block 44 (header)
 msgid "Measurement results for opensource websites only"
-msgstr ""
+msgstr "Результаты измерений только для веб-сайтов с открытым исходным кодом"
 
 #: ../content/posts/crawling_results.md:block 45 (paragraph)
 msgid ""
@@ -1960,12 +2098,17 @@ msgid ""
 "general results with a list of pages connected to free software or open "
 "source."
 msgstr ""
+"Поскольку этот проект посвящен свободному и открытому программному "
+"обеспечению, мы сравнили общие результаты со списком страниц, связанных со "
+"свободным программным обеспечением или открытым исходным кодом."
 
 #: ../content/posts/crawling_results.md:block 46 (paragraph)
 msgid ""
 "We collected the list of the home pages from [Gentoo "
 "repository](https://gitweb.gentoo.org/repo/gentoo.git/tree/)."
 msgstr ""
+"Мы собрали список домашних страниц из [репозитория Gentoo](https://"
+"gitweb.gentoo.org/repo/gentoo.git/tree/)."
 
 #: ../content/posts/crawling_results.md:block 47 (paragraph)
 msgid ""
@@ -1975,6 +2118,10 @@ msgid ""
 "databases](https://nextcloud.fit.vutbr.cz/s/yoLa5rcGzkgbSka) that have a "
 "total size of over 3 GB."
 msgstr ""
+"Мы попытались посетить все 5 271 собранный сайт. 4 528 домашних страниц были "
+"успешно посещены в обоих режимах, с uBlock Origin и без него. Более 11 000 "
+"000 вызовов JS были перехвачены и сохранены в 2 [SQLite базы данных](https://"
+"nextcloud.fit.vutbr.cz/s/yoLa5rcGzkgbSka) общим размером более 3 ГБ."
 
 #: ../content/posts/crawling_results.md:block 48 (paragraph)
 msgid ""
@@ -1982,34 +2129,44 @@ msgid ""
 "Complete tables with all rows can be found in the [results stored on the "
 "server](https://nextcloud.fit.vutbr.cz/s/LWANmRxoXc5YYzy)."
 msgstr ""
+"Обычно ниже приводятся только первые 10 строк результатов анализа. Полные "
+"таблицы со всеми строками можно найти в разделе "
+"[результаты, хранящиеся на сервере](https://nextcloud.fit.vutbr.cz/s/"
+"LWANmRxoXc5YYzy)."
 
 #: ../content/posts/crawling_results.md:block 50 (table)
 msgid "Resource Timing Level 2"
-msgstr ""
+msgstr "Временные ресурсы Уровень 2"
 
 #: ../content/posts/crawling_results.md:block 50 (table)
+#, fuzzy
 msgid "348"
-msgstr ""
+msgstr "348"
 
 #: ../content/posts/crawling_results.md:block 50 (table)
+#, fuzzy
 msgid "8"
-msgstr ""
+msgstr "8"
 
 #: ../content/posts/crawling_results.md:block 50 (table)
+#, fuzzy
 msgid "340"
-msgstr ""
+msgstr "340"
 
 #: ../content/posts/crawling_results.md:block 50 (table)
+#, fuzzy
 msgid "97,70%"
-msgstr ""
+msgstr "97,70%"
 
 #: ../content/posts/crawling_results.md:block 50 (table)
+#, fuzzy
 msgid "1 711"
-msgstr ""
+msgstr "1 711"
 
 #: ../content/posts/crawling_results.md:block 50 (table)
+#, fuzzy
 msgid "66"
-msgstr ""
+msgstr "66"
 
 #: ../content/posts/crawling_results.md:block 50 (table)
 msgid "1 645"
@@ -6261,6 +6418,8 @@ msgid ""
 "The readings are deterministic - e.g., for a given website and time, we must"
 " be able to say what values to return."
 msgstr ""
+"Показания детерминированы - например, для заданного сайта и времени мы "
+"должны быть в состоянии сказать, какие значения будут возвращены."
 
 #: ../content/posts/sensorapi.md:block 69 (paragraph)
 msgid ""
