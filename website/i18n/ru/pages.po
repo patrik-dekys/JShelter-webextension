@@ -1295,6 +1295,10 @@ msgid ""
 "no way to differentiate between such DNS blocker and an attack like the one "
 "in the [blog](/localportscanning/)."
 msgstr ""
+"Если ваш DNS-фильтр возвращает `0.0.0.0` или `::`, он предоставит JShelter "
+"отчет о намерениях. Если же он возвращает `127.0.0.1` или `::1`, JShelter не "
+"имеет возможности отличить такой DNS-блокировщик от атаки, подобной той, что "
+"описана в [блоге](/localportscanning/)."
 
 #: ../content/pages/faq.md:block 80 (header)
 msgid "Browser fingerprinting"
