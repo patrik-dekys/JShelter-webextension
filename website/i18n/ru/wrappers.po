@@ -1,7 +1,7 @@
 #
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2025-01-24 06:42+0000\n"
+"PO-Revision-Date: 2025-01-24 06:43+0000\n"
 "Last-Translator: gfbdrgng <hnaofegnp@hldrive.com>\n"
 "Language-Team: Russian <https://hosted.weblate.org/projects/jshelter/"
 "website-wrappers/ru/>\n"
@@ -1479,6 +1479,9 @@ msgid ""
 "Multiple scripts from the same website that access readings with the same "
 "timestamp must get the same results. And thus:"
 msgstr ""
+"Несколько скриптов одного и того же сайта, обращающихся к показаниям с одной "
+"и той же временной меткой, должны получать одинаковые результаты. И таким "
+"образом:"
 
 #: ../content/wrappers/sensor-magnet.md:block 9 (unordered list)
 msgid ""
