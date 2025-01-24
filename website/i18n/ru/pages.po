@@ -1,7 +1,7 @@
 #
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2025-01-23 23:45+0000\n"
+"PO-Revision-Date: 2025-01-24 06:42+0000\n"
 "Last-Translator: gfbdrgng <hnaofegnp@hldrive.com>\n"
 "Language-Team: Russian <https://hosted.weblate.org/projects/jshelter/website/"
 "ru/>\n"
@@ -1093,29 +1093,35 @@ msgstr ""
 
 #: ../content/pages/faq.md:block 58 (ordered list)
 msgid "Click on the `Refresh page` button at the top."
-msgstr ""
+msgstr "Нажмите на кнопку `Обновить страницу` в верхней части."
 
 #: ../content/pages/faq.md:block 58 (ordered list)
 msgid "Watch the video."
-msgstr ""
+msgstr "Смотрите видео."
 
 #: ../content/pages/faq.md:block 59 (header)
 msgid ""
 "I want to use a website that uses Web Workers, but it is broken. How can I "
 "fix the site?"
 msgstr ""
+"Я хочу использовать сайт, который использует Web Workers, но он сломан. Как "
+"я могу починить сайт?"
 
 #: ../content/pages/faq.md:block 60 (paragraph)
 msgid ""
 "First, see the explanation of [Web Workers](#what-are-web-workers-and-what-"
 "are-the-threats-that-i-face)."
 msgstr ""
+"Во-первых, посмотрите объяснение [Web Workers](#what-are-web-workers-and-"
+"what-are-the-threats-that-i-face)."
 
 #: ../content/pages/faq.md:block 61 (paragraph)
 msgid ""
 "See the [answer to the video question](#how-can-i-fix-videos-if-they-fail-to-"
 "play-or-retrieve-data-in-time)."
 msgstr ""
+"Смотрите [ответ на вопрос о видео](#how-can-i-fix-videos-if-they-fail-to-"
+"play-or-retrieve-data-in-time)."
 
 #: ../content/pages/faq.md:block 62 (paragraph)
 msgid ""
@@ -1124,16 +1130,22 @@ msgid ""
 "tracker](https://pagure.io/JShelter/webextension/issues) or send us [e-mail]"
 "(mailto:jshelter@gnu.org)."
 msgstr ""
+"Если вы обнаружили сайт, для которого защита WebWorker установлена на "
+"`Строгий` и не работает с `Удалить` или наоборот, сообщите нам об этом в "
+"[issue tracker](https://pagure.io/JShelter/webextension/issues) или "
+"отправьте нам [e-mail](mailto:jshelter@gnu.org)."
 
 #: ../content/pages/faq.md:block 63 (header)
 msgid "User interface issues"
-msgstr ""
+msgstr "Проблемы с пользовательским интерфейсом"
 
 #: ../content/pages/faq.md:block 64 (header)
 msgid ""
 "Can I see a JShelter (badge) icon next to my navigation bar? I want to "
 "interact with the extension easily and avoid going through settings."
 msgstr ""
+"Могу ли я увидеть значок JShelter (значок) рядом с панелью навигации? Я хочу "
+"легко взаимодействовать с расширением и не копаться в настройках."
 
 #: ../content/pages/faq.md:block 65 (paragraph)
 msgid ""
@@ -1141,20 +1153,26 @@ msgid ""
 "However, browsers tend to hide the icon. If you cannot see a JShelter icon "
 "to the right of the bar where you enter URLs. Try to:"
 msgstr ""
+"В панели инструментов JShelter есть значок, который позволяет открыть "
+"всплывающее окно. Однако браузеры обычно скрывают этот значок. Если вы не "
+"видите значок JShelter справа от панели, где вы вводите URL-адреса. "
+"Попробуйте:"
 
 #: ../content/pages/faq.md:block 66 (ordered list)
 msgid "Click on the extension icon (typically looks like a puzzle tile)."
-msgstr ""
+msgstr "Щелкните на значке расширения (обычно он выглядит как плитка-пазл)."
 
 #: ../content/pages/faq.md:block 66 (ordered list)
 msgid "Pin JShelter to the toolbar."
-msgstr ""
+msgstr "Закрепите JShelter на панели инструментов."
 
 #: ../content/pages/faq.md:block 67 (paragraph)
 msgid ""
 "The figure below shows how to accomplish these two steps in Firefox and a "
 "Chromium-based browser."
 msgstr ""
+"На рисунке ниже показано, как выполнить эти два шага в Firefox и браузере на "
+"базе Chromium."
 
 #: ../content/pages/faq.md:block 68 (paragraph)
 msgid ""
@@ -1162,38 +1180,46 @@ msgid ""
 "png) ![Pin JShelter to a Chromium-based browser toolbar]({attach}/images/faq/"
 "chromium_pintoolbar.png)"
 msgstr ""
+"![Прикрепить JShelter к панели инструментов Firefox]({attach}/images/faq/"
+"firefox_pintoolbar.png) !"
+"[Прикрепить JShelter к панели инструментов браузера на базе Chromium]"
+"({attach}/images/faq/chromium_pintoolbar.png)"
 
 #: ../content/pages/faq.md:block 69 (header)
 msgid ""
 "A site opened a popup window, I want to tweak settings for that window, but "
 "I do not see a badge JShelter icon there. How can I tweak JShelter settings?"
 msgstr ""
+"На сайте открылось всплывающее окно, я хочу настроить параметры этого окна, "
+"но не вижу там значка JShelter. Как я могу настроить параметры JShelter?"
 
 #: ../content/pages/faq.md:block 70 (paragraph)
 msgid "If you are using Firefox:"
-msgstr ""
+msgstr "Если вы используете Firefox:"
 
 #: ../content/pages/faq.md:block 71 (ordered list)
 msgid "Open `about:config`, click to `Accept the Risk and Continue`,"
-msgstr ""
+msgstr "Откройте `about:config`, нажмите на `Принять риск и продолжить`,"
 
 #: ../content/pages/faq.md:block 71 (ordered list)
 msgid "set `browser.link.open_newwindow` to `3`,"
-msgstr ""
+msgstr "установите `browser.link.open_newwindow` на `3`,"
 
 #: ../content/pages/faq.md:block 71 (ordered list)
 msgid "set `browser.link.open_newwindow.restriction` to `0`."
-msgstr ""
+msgstr "установите `browser.link.open_newwindow.restriction` на `0`."
 
 #: ../content/pages/faq.md:block 72 (paragraph)
 msgid ""
 "This will force all popup windows to open in a new tab, meaning the JShelter "
 "settings could be adjusted easily everywhere."
 msgstr ""
+"Это заставит все всплывающие окна открываться в новой вкладке, а значит, "
+"настройки JShelter можно будет легко настроить везде."
 
 #: ../content/pages/faq.md:block 73 (header)
 msgid "Why do I see so many notifications from JShelter?"
-msgstr ""
+msgstr "Почему я вижу так много уведомлений от JShelter?"
 
 #: ../content/pages/faq.md:block 74 (paragraph)
 msgid ""
@@ -1202,22 +1228,32 @@ msgid ""
 "JShelter behavior and its possible changes to the page's ability to make "
 "network requests that often break the page's behavior."
 msgstr ""
+"В целом, вы должны видеть только несколько уведомлений от JShelter. "
+"Настройки по умолчанию предназначены для предоставления пользователю "
+"критической информации о поведении JShelter и его возможных изменениях в "
+"способности страницы выполнять сетевые запросы, которые часто нарушают "
+"поведение страницы."
 
 #: ../content/pages/faq.md:block 75 (paragraph)
 msgid ""
 "We suggest installing a tracker blocker like uBlock Origin. The blocker will "
 "eliminate the most common security and privacy threats."
 msgstr ""
+"Мы рекомендуем установить блокировщик трекеров, например uBlock Origin. "
+"Блокировщик устранит наиболее распространенные угрозы безопасности и "
+"конфиденциальности."
 
 #: ../content/pages/faq.md:block 76 (paragraph)
 msgid ""
 "Also, see [the question on NBS notifications](#i-am-seeing-too-many-nbs-"
 "notifications)."
 msgstr ""
+"Также смотрите [вопрос об уведомлениях NBS](#i-am-seeing-too-many-nbs-"
+"notifications)."
 
 #: ../content/pages/faq.md:block 77 (header)
 msgid "I am seeing too many NBS notifications"
-msgstr ""
+msgstr "Я вижу слишком много уведомлений NBS"
 
 #: ../content/pages/faq.md:block 78 (paragraph)
 msgid ""
@@ -1228,6 +1264,13 @@ msgid ""
 "DNS-blocking resolver returns `127.0.0.1` and `::1`. Please reconfigure the "
 "resolver to return `0.0.0.0` or `::`."
 msgstr ""
+"NBS защищает от атак, которые происходят очень редко. Пользователи JShelter "
+"часто жалуются на слишком большое количество уведомлений при использовании "
+"блокировки на основе DNS. DNS-блокирующий резолвер преобразует "
+"предопределенные домены в поддельные IP-адреса, обычно `0.0.0.0` или "
+"`127.0.0.1` (IPv4) и `::` или `::1` (IPv6). Если ваш DNS-блокирующий "
+"резолвер возвращает `127.0.0.1` и `::1`. Пожалуйста, перенастройте резолвер "
+"на возврат `0.0.0.0` или `::`."
 
 #: ../content/pages/faq.md:block 79 (ordered list)
 msgid ""
@@ -1238,6 +1281,12 @@ msgid ""
 "machine. Note that Linux hosts try to establish a connection to a localhost "
 "port on all these addresses."
 msgstr ""
+"В зависимости от вашей ОС вы будете потреблять меньше ресурсов. Например, "
+"машины Windows не создают TCP-поток, когда веб-сайт подключается к `0.0.0.0` "
+"или `::`, но создают TCP-поток к `127.0.0.1` и `::1`. Таким образом, "
+"удаленная веб-страница может получить доступ к веб-серверу, если он запущен "
+"на локальной машине. Обратите внимание, что хосты Linux пытаются установить "
+"соединение с портом localhost по всем этим адресам."
 
 #: ../content/pages/faq.md:block 79 (ordered list)
 msgid ""
