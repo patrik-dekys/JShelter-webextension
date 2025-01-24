@@ -1,7 +1,7 @@
 #
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2025-01-24 06:43+0000\n"
+"PO-Revision-Date: 2025-01-24 23:45+0000\n"
 "Last-Translator: gfbdrgng <hnaofegnp@hldrive.com>\n"
 "Language-Team: Russian <https://hosted.weblate.org/projects/jshelter/website/"
 "ru/>\n"
@@ -1306,39 +1306,49 @@ msgstr "Отпечатки пальцев браузера"
 
 #: ../content/pages/faq.md:block 81 (header)
 msgid "What is the little lies approach to protect from fingerprinters?"
-msgstr ""
+msgstr "В чем заключается маленькая ложь для защиты от дактилоскопистов?"
 
 #: ../content/pages/faq.md:block 82 (paragraph)
 msgid "Please see [the blog post](/farbling/)."
-msgstr ""
+msgstr "Пожалуйста, посмотрите [запись в блоге](/farbling/)."
 
 #: ../content/pages/faq.md:block 83 (header)
 msgid ""
 "What is the difference between the little lies and white lies approach to "
 "protect from fingerprinters and farbling?"
 msgstr ""
+"В чем разница между маленькой ложью и белой ложью для защиты от "
+"дактилоскопистов и фарцовщиков?"
 
 #: ../content/pages/faq.md:block 84 (paragraph)
 msgid ""
 "None. All refer to the same technique [that is explained in another question]"
 "(#what-is-the-little-lies-approach-to-protect-from-fingerprinters)."
 msgstr ""
+"Нет. Все они относятся к одной и той же технике "
+"[которая объясняется в другом вопросе] (#what-is-the-little-lies-approach-to-"
+"protect-fingerprinters)."
 
 #: ../content/pages/faq.md:block 85 (header)
 msgid "What JShelter configuration should I pick?"
-msgstr ""
+msgstr "Какую конфигурацию JShelter мне выбрать?"
 
 #: ../content/pages/faq.md:block 86 (paragraph)
 msgid ""
 "First, see our [blog post](/fingerprinting/). Consult also other [blog posts]"
 "(/blog/) and other questions in this FAQ."
 msgstr ""
+"Для начала ознакомьтесь с нашим [сообщением в блоге](/fingerprinting/). "
+"Обратитесь также к другим [записям блога](/blog/) и другим вопросам в этом "
+"FAQ."
 
 #: ../content/pages/faq.md:block 87 (ordered list)
 msgid ""
 "If you want to have the same fingerprint as many users, We suggest going for "
 "Tor Browser (do not install JShelter in Tor Browser)."
 msgstr ""
+"Если вы хотите иметь одинаковые отпечатки пальцев у многих пользователей, мы "
+"советуем использовать Tor Browser (не устанавливайте JShelter в Tor Browser)."
 
 #: ../content/pages/faq.md:block 87 (ordered list)
 msgid ""
@@ -1347,24 +1357,32 @@ msgid ""
 "data at the cost of having the same fingerprint on different sites, go for "
 "the `Strict` JShelter level."
 msgstr ""
+"Если вы хотите затруднить межсайтовую связь отпечатков пальцев, выбирайте "
+"уровень `Рекомендовано` JShelter. Если вам нужна более надежная защита "
+"реальных данных ценой наличия одинаковых отпечатков на разных сайтах, "
+"выбирайте уровень `Строгий` JShelter."
 
 #: ../content/pages/faq.md:block 87 (ordered list)
 msgid "Keep NBS active."
-msgstr ""
+msgstr "Поддерживайте NBS в активном состоянии."
 
 #: ../content/pages/faq.md:block 87 (ordered list)
 msgid "If you want to detect and prevent fingerprinting attempts, use FPD."
 msgstr ""
+"Если вы хотите обнаружить и предотвратить попытки отпечатков пальцев, "
+"используйте FPD."
 
 #: ../content/pages/faq.md:block 88 (header)
 msgid ""
 "I have a unique fingerprint? Some properties wrapped by JShelter return "
 "random values."
 msgstr ""
+"У меня есть уникальный отпечаток пальца? Некоторые свойства, обернутые "
+"JShelter, возвращают случайные значения."
 
 #: ../content/pages/faq.md:block 89 (paragraph)
 msgid "First, see our [blog post](/fingerprinting/)."
-msgstr ""
+msgstr "Для начала ознакомьтесь с нашей [записью в блоге](/fingerprinting/)."
 
 #: ../content/pages/faq.md:block 90 (paragraph)
 msgid ""
@@ -1374,6 +1392,11 @@ msgid ""
 "properties contain random strings that uniquely identify your browser "
 "session."
 msgstr ""
+"JShelter действительно изменяет некоторые свойства, такие как строки WebGL "
+"(`рендерер`, `вендор`), на случайные строки на уровне `Рекомендованные`. "
+"JShelter также не изменяет случайные идентификаторы микрофонов и камер. Все "
+"эти свойства содержат случайные строки, которые однозначно идентифицируют "
+"сессию браузера."
 
 #: ../content/pages/faq.md:block 91 (paragraph)
 msgid ""
@@ -1383,12 +1406,19 @@ msgid ""
 "the random strings, use `Strict` protection (but see [other FAQ entries]"
 "(#browser-fingerprinting))."
 msgstr ""
+"JShelter предоставляет различную информацию на разных доменах, поэтому кросс-"
+"доменная связь затруднена. Но помните, что один домен может связать все ваши "
+"действия во время сессии браузера. Если вы не хотите, чтобы JShelter "
+"генерировал случайные строки, используйте защиту `Строгий` (но см. "
+"[другие записи FAQ](#browser-fingerprinting))."
 
 #: ../content/pages/faq.md:block 92 (paragraph)
 msgid ""
 "We are [considering](https://pagure.io/JShelter/webextension/issue/68) "
 "adding better control for the little lies approach."
 msgstr ""
+"Мы [рассматриваем возможность](https://pagure.io/JShelter/webextension/issue/"
+"68) добавления лучшего контроля для подхода \"маленькая ложь\"."
 
 #: ../content/pages/faq.md:block 93 (paragraph)
 msgid ""
@@ -1400,10 +1430,16 @@ msgid ""
 "fingerprinter might reveal the inconsistencies anyway, we do not actively "
 "work on the issue."
 msgstr ""
+"Мы также [рассматриваем](https://pagure.io/JShelter/webextension/issue/69) "
+"замену случайных строк Web GL API на реальные строки. Однако у нас нет такой "
+"базы данных. Мы также опасаемся возникновения несоответствий, если мы будем "
+"применять недопустимые комбинации реальных строк. Поскольку создание базы "
+"данных реальных строк займет много времени, а специальный принтер пальцев "
+"все равно выявит несоответствия, мы не работаем над этим вопросом активно."
 
 #: ../content/pages/faq.md:block 94 (header)
 msgid "Is browser fingerprinting a real threat?"
-msgstr ""
+msgstr "Является ли отпечаток браузера реальной угрозой?"
 
 #: ../content/pages/faq.md:block 95 (paragraph)
 msgid ""
@@ -1415,12 +1451,23 @@ msgid ""
 "actively scanning a device for specific characteristics, e.g., installed "
 "fonts or screen resolution, use such an identifier to re-identify a device."
 msgstr ""
+"В документе [adtech transparency a consent framework] (https://"
+"www.fit.vutbr.cz/~polcak/tcf/tcf2.html) более 100 рекламных компаний "
+"сообщают, что они действительно активно сканируют характеристики устройств "
+"для их идентификации: устройства могут быть идентифицированы на основе "
+"сканирования уникальной комбинации характеристик устройства. Поставщики "
+"могут создать идентификатор на основе данных, собранных в ходе активного "
+"сканирования устройства на наличие определенных характеристик, например, "
+"установленных шрифтов или разрешения экрана, и использовать такой "
+"идентификатор для повторной идентификации устройства."
 
 #: ../content/pages/faq.md:block 96 (paragraph)
 msgid ""
 "![TCF participants actively scanning devices to create a fingerprint]"
 "(https://www.fit.vutbr.cz/~polcak/tcf/graphs/v2sf2.svg)"
 msgstr ""
+"![Участники TCF активно сканируют устройства, чтобы создать отпечаток "
+"пальца](https://www.fit.vutbr.cz/~polcak/tcf/graphs/v2sf2.svg)"
 
 #: ../content/pages/faq.md:block 97 (paragraph)
 msgid ""
@@ -1429,10 +1476,16 @@ msgid ""
 "github.io/FP-Inspector/) or [The Elephant in the Background](https://fpmon."
 "github.io/fingerprinting-monitor/files/FPMON.pdf)."
 msgstr ""
+"См. такие статьи, как [Browser Fingerprinting: A survey](https://arxiv.org/"
+"pdf/1905.01051.pdf), [Fingerprinting the Fingerprinters](https://uiowa-"
+"irl.github.io/FP-Inspector/) или [The Elephant in the Background](https://"
+"fpmon.github.io/fingerprinting-monitor/files/FPMON.pdf)."
 
 #: ../content/pages/faq.md:block 98 (header)
 msgid "Does FPD collect a list of pages/origins that fingerprinted me?"
 msgstr ""
+"Собирает ли FPD список страниц/оригиналов, которые сняли с меня отпечатки "
+"пальцев?"
 
 #: ../content/pages/faq.md:block 99 (paragraph)
 msgid ""
@@ -1440,6 +1493,9 @@ msgid ""
 "detection that is not dependent on previous interactions between the browser "
 "and the site."
 msgstr ""
+"Нет, FPD не хранит никакой информации. При каждой загрузке страницы "
+"начинается новое обнаружение, которое не зависит от предыдущих "
+"взаимодействий между браузером и сайтом."
 
 #: ../content/pages/faq.md:block 100 (header)
 msgid ""
@@ -1447,10 +1503,14 @@ msgid ""
 "the extension will apply stronger protection like switching to the `Strict` "
 "JSS level or applying the blocking of HTTP requests initiated by the domain?"
 msgstr ""
+"Когда FPD обнаруживает, что источник пытался снять с меня отпечатки пальцев, "
+"означает ли это, что расширение применит более сильную защиту, например, "
+"переключится на уровень `Строгий` JSS или применит блокировку HTTP-запросов, "
+"инициированных доменом?"
 
 #: ../content/pages/faq.md:block 101 (paragraph)
 msgid "No."
-msgstr ""
+msgstr "Нет."
 
 #: ../content/pages/faq.md:block 102 (paragraph)
 msgid ""
@@ -1458,6 +1518,10 @@ msgid ""
 "fingerprinting. In fact, it makes your fingerprint stable. We do not "
 "recommend using `Strict` level as an anti-fingerprinting mechanism."
 msgstr ""
+"Прежде всего, уровень `Строгий` JSS не означает более сильную защиту от "
+"отпечатков пальцев. На самом деле, он делает отпечатки стабильными. Мы не "
+"рекомендуем использовать уровень `Строгий` в качестве механизма защиты от "
+"фингерпринтинга."
 
 #: ../content/pages/faq.md:block 103 (paragraph)
 msgid ""
@@ -1465,24 +1529,34 @@ msgid ""
 "fingerprints you, it does not mean that all pages are going to fingerprint "
 "you."
 msgstr ""
+"Во-вторых, отпечатки пальцев довольно часто встречаются на страницах входа в "
+"систему. Если одна страница оставляет отпечатки пальцев, это не значит, что "
+"все страницы будут оставлять отпечатки пальцев."
 
 #: ../content/pages/faq.md:block 104 (paragraph)
 msgid ""
 "Thirdly, the fingerprinting script may be loaded into the page irregularly. "
 "We want to prevent blocking the site when no fingerprinting is detected."
 msgstr ""
+"В-третьих, скрипт отпечатков пальцев может загружаться на страницу "
+"нерегулярно. Мы хотим предотвратить блокировку сайта, когда отпечатки "
+"пальцев не обнаружены."
 
 #: ../content/pages/faq.md:block 105 (paragraph)
 msgid ""
 "If you want to switch to a different level for the website, you can do so "
 "manually. We do not recommend such action."
 msgstr ""
+"Если вы хотите переключиться на другой уровень для сайта, вы можете сделать "
+"это вручную. Мы не рекомендуем выполнять такие действия."
 
 #: ../content/pages/faq.md:block 106 (header)
 msgid ""
 "My bank (or another trusted site) fingerprinted me during a login attempt. "
 "Should I worry?"
 msgstr ""
+"Мой банк (или другой надежный сайт) снял с меня отпечатки пальцев при "
+"попытке входа в систему. Стоит ли мне беспокоиться?"
 
 #: ../content/pages/faq.md:block 107 (paragraph)
 msgid ""
@@ -1492,6 +1566,11 @@ msgid ""
 "you do not turn off JavaScript Shield and its anti-fingerprinting "
 "protections."
 msgstr ""
+"Отпечатки пальцев браузера - распространенная часть многофакторной "
+"аутентификации. Провайдер пытается защитить вашу учетную запись. Поэтому вам "
+"не стоит беспокоиться, но вы можете быть вынуждены отключить FPD для этого "
+"сайта. Однако мы рекомендуем не отключать JavaScript Shield и его защиту от "
+"отпечатков пальцев."
 
 #: ../content/pages/faq.md:block 108 (paragraph)
 msgid ""
@@ -1506,6 +1585,17 @@ msgid ""
 "Nevertheless, whether all fingerprinting is proportionate is an open "
 "question."
 msgstr ""
+"С точки зрения Европы, [WP29 разъяснил](https://ec.europa.eu/justice/"
+"article-29/documentation/opinion-recommendation/files/2014/wp224_en.pdf) ("
+"пример использования 7.5), что безопасность, ориентированная на "
+"пользователя, может рассматриваться как строго необходимая для "
+"предоставления веб-услуги. Таким образом, представляется вероятным, что "
+"снятие отпечатков пальцев браузера в целях безопасности действительно "
+"подпадает под исключение ePrivacy, и согласие пользователя не требуется. В "
+"зависимости от обстоятельств, отпечаток может быть персональными данными. "
+"Также может применяться GDPR. В GDPR безопасность указана в качестве "
+"возможного законного интереса контролера данных, см. главу 49. Тем не менее, "
+"вопрос о том, насколько соразмерны все отпечатки пальцев, остается открытым."
 
 #: ../content/pages/faq.md:block 109 (paragraph)
 msgid ""
@@ -1516,10 +1606,17 @@ msgid ""
 "(`Recommended` level, keep in mind that you are providing your login, so "
 "your actions are linkable), or you want to create your own level."
 msgstr ""
+"Мы понимаем, что наши пользователи не хотят предоставлять информацию о своих "
+"устройствах. Поэтому мы рекомендуем активировать JavaScript Shield на сайтах "
+"с отпечатками пальцев. Вы сами решаете, хотите ли вы предоставлять как можно "
+"меньше информации (уровень `Строгий`), хотите ли иметь разные отпечатки при "
+"каждом посещении (уровень `Рекомендованный`, не забывайте, что вы "
+"предоставляете свой логин, поэтому ваши действия могут быть связаны), или вы "
+"хотите создать свой собственный уровень."
 
 #: ../content/pages/faq.md:block 110 (header)
 msgid "Do you protect against font enumeration fingerprinting?"
-msgstr ""
+msgstr "Защищаете ли вы от отпечатков пальцев при перечислении шрифтов?"
 
 #: ../content/pages/faq.md:block 111 (paragraph)
 msgid ""
@@ -1527,6 +1624,10 @@ msgid ""
 "If you are concerned about font enumeration, you can track the relevant "
 "JShelter [issue](https://pagure.io/JShelter/webextension/issue/60)."
 msgstr ""
+"Нет. В настоящее время у нас нет последовательного метода, который бы "
+"надежно подменял шрифты. Если вас беспокоит перечисление шрифтов, вы можете "
+"отследить соответствующую проблему JShelter [issue](https://pagure.io/"
+"JShelter/webextension/issue/60)."
 
 #: ../content/pages/faq.md:block 112 (paragraph)
 msgid ""
@@ -1536,20 +1637,29 @@ msgid ""
 "resistfingerprinting-should-i-continue-should-i-turn-firefox-fingerprinting-"
 "protection-on)."
 msgstr ""
+"Если вы используете Firefox и хотите, чтобы ваши шрифты были скрыты "
+"постоянно, активируйте resistFingerprinting. Однако обратите внимание на "
+"[взаимодействие между JShelter и resistFingerprinting] (#i-am-using-firefox-"
+"fingerprinting-protection-resistfingerprinting-should-i-continue-should-i"
+"-turn-firefox-fingerprinting-protection-on)."
 
 #: ../content/pages/faq.md:block 113 (header)
 msgid "Does JShelter completely prevent browser fingerprinting?"
-msgstr ""
+msgstr "Полностью ли JShelter предотвращает отпечатки браузеров?"
 
 #: ../content/pages/faq.md:block 114 (paragraph)
 msgid ""
 "No. See the [threat model](/threatmodel/). As explained there, JShelter "
 "applies reasonable precautions but:"
 msgstr ""
+"Нет. Смотрите [модель угроз] (/threatmodel/). Как объясняется там, JShelter "
+"применяет разумные меры предосторожности, но:"
 
 #: ../content/pages/faq.md:block 115 (ordered list)
 msgid "There is no clear boundary between fingerprinting and benign behavior."
 msgstr ""
+"Не существует четкой границы между отпечатками пальцев и доброкачественным "
+"поведением."
 
 #: ../content/pages/faq.md:block 115 (ordered list)
 msgid ""
@@ -1557,30 +1667,41 @@ msgid ""
 "undetectable and reasonable countermeasures, expect that a focused and "
 "motivated attacker will be able to detect JShelter users."
 msgstr ""
+"Злоумышленник может проводить целенаправленные атаки. Несмотря на то, что мы "
+"стараемся внедрить необнаруживаемые и разумные контрмеры, ожидается, что "
+"целенаправленный и мотивированный злоумышленник сможет обнаружить "
+"пользователей JShelter."
 
 #: ../content/pages/faq.md:block 115 (ordered list)
 msgid ""
 "We expect that users will run FPD and JSS in parallel. As both protect from "
 "fingerprinting differently, they complement each other."
 msgstr ""
+"Мы ожидаем, что пользователи будут использовать FPD и JSS параллельно. "
+"Поскольку обе системы защищают от отпечатков пальцев по-разному, они "
+"дополняют друг друга."
 
 #: ../content/pages/faq.md:block 116 (paragraph)
 msgid ""
 "Also, read [the other questions in the browser fingerprinting section]"
 "(#browser-fingerprinting)."
 msgstr ""
+"Также прочитайте [другие вопросы в разделе \"Отпечатки пальцев браузера\"]"
+"(#browser-fingerprinting)."
 
 #: ../content/pages/faq.md:block 117 (header)
 msgid "Other protections by JShelter"
-msgstr ""
+msgstr "Другие защиты от JShelter"
 
 #: ../content/pages/faq.md:block 118 (header)
 msgid "What are Web Workers, and what are the threats that I face?"
-msgstr ""
+msgstr "Что такое Web Workers и с какими угрозами я сталкиваюсь?"
 
 #: ../content/pages/faq.md:block 119 (paragraph)
 msgid "In essence, Web Workers are a threat to JShelter users for two reasons:"
 msgstr ""
+"По сути, Web Workers представляют угрозу для пользователей JShelter по двум "
+"причинам:"
 
 #: ../content/pages/faq.md:block 120 (ordered list)
 msgid ""
@@ -1589,12 +1710,18 @@ msgid ""
 "not apply WebWorker protection, you risk that Web Workers can remove other "
 "protections."
 msgstr ""
+"Они позволяют получить доступ к некоторым модифицированным API. Не "
+"существует простого вызова, который JShelter может выполнить для применения "
+"модификаций к Web Workers. Поэтому, если вы не примените защиту WebWorker, "
+"вы рискуете тем, что Web Workers могут удалить другие защиты."
 
 #: ../content/pages/faq.md:block 120 (ordered list)
 msgid ""
 "They increase the capabilities of attackers. For example, malicious actors "
 "can install long-lived proxies to the browser."
 msgstr ""
+"Они расширяют возможности злоумышленников. Например, злоумышленники могут "
+"устанавливать в браузер долгоживущие прокси-серверы."
 
 #: ../content/pages/faq.md:block 121 (paragraph)
 msgid ""
@@ -1608,10 +1735,20 @@ msgid ""
 "and other [works](http://www.diva-portal.se/smash/get/diva2:1218197/"
 "FULLTEXT01.pdf)."
 msgstr ""
+"Более подробную информацию можно найти в [документации по Web Worker]"
+"(https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API/"
+"Using_web_workers), в "
+"[объяснении использования Web Workers в качестве Man-In-The-Middle proxy]"
+"(https://betterprogramming.pub/man-in-the-middle-attacks-via-javascript-"
+"service-workers-52647ac929a2), в статьях типа "
+"[Assessing the threat of web worker distributed attacks](https://"
+"www.researchgate.net/publication/"
+"313953354_Assessing_the_threat_of_web_worker_distributed_attacks) и других "
+"[работах](http://www.diva-portal.se/smash/get/diva2:1218197/FULLTEXT01.pdf)."
 
 #: ../content/pages/faq.md:block 122 (header)
 msgid "What is Network Boundary Shield (NBS)?"
-msgstr ""
+msgstr "Что такое Network Boundary Shield (NBS)?"
 
 #: ../content/pages/faq.md:block 123 (paragraph)
 msgid ""
@@ -1622,12 +1759,20 @@ msgid ""
 "[dedicated page](/nbs/) and our [blog post](/localportscanning/) for more "
 "information."
 msgstr ""
+"Создатели посещаемой страницы (или злоумышленники, успешно внедрившие свой "
+"код в посещаемую страницу) могут приказать вашему браузеру действовать в "
+"качестве устройства-посредника, создающего соединения с другими устройствами "
+"в сети. Компания NBS обнаруживает и предотвращает такие атаки, подробнее об "
+"этом можно узнать на ее [специальной странице](/nbs/) и в нашем [блоге](/"
+"localportscanning/)."
 
 #: ../content/pages/faq.md:block 124 (header)
 msgid ""
 "My device has a lot of sensors. Are these accessible by web pages? Does "
 "JShelter help me?"
 msgstr ""
+"В моем устройстве много датчиков. Доступны ли они на веб-страницах? Поможет "
+"ли мне JShelter?"
 
 #: ../content/pages/faq.md:block 125 (paragraph)
 msgid ""
@@ -1635,10 +1780,14 @@ msgid ""
 "leading to various attacks that include revealing hidden information, and "
 "fingerprinting. JShelter [deals with sensors](/sensorapi/)."
 msgstr ""
+"В зависимости от браузера и настроек веб-страницы могут считывать данные с "
+"датчиков, что приводит к различным атакам, в том числе к раскрытию скрытой "
+"информации и снятию отпечатков пальцев. JShelter [работает с сенсорами] (/"
+"sensorapi/)."
 
 #: ../content/pages/faq.md:block 126 (header)
 msgid "Does JShelter help me against attacks exploiting hardware faults?"
-msgstr ""
+msgstr "Помогает ли JShelter от атак, использующих аппаратные сбои?"
 
 #: ../content/pages/faq.md:block 127 (paragraph)
 msgid ""
@@ -1650,20 +1799,30 @@ msgid ""
 "jucs_21_09_1210_1233_polcak.pdf) of your device quickly. See [our paper]"
 "(#what-is-the-proper-way-to-cite-jshelter-in-a-paper) for more details."
 msgstr ""
+"Да, JShelter изменяет все временные метки, что ограничивает точность "
+"измерения времени. JShelter округляет временные метки и добавляет случайное "
+"количество миллисекунд к округленному значению, сохраняя однообразие "
+"временных меток. Модификации также устраняют возможность быстрого "
+"[обнаружения перекоса часов](https://www.jucs.org/jucs_21_9/"
+"clock_skew_based_computer/jucs_21_09_1210_1233_polcak.pdf) вашего "
+"устройства. Подробнее см. в [нашей статье](#what-is-the-proper-way-to-cite-"
+"jshelter-in-a-paper)."
 
 #: ../content/pages/faq.md:block 128 (header)
 msgid "Does JShelter protect my IP address?"
-msgstr ""
+msgstr "Защищает ли JShelter мой IP-адрес?"
 
 #: ../content/pages/faq.md:block 129 (paragraph)
 msgid ""
 "No, and it never will. You need to find a VPN, Tor, or a similar technique "
 "to hide your IP address."
 msgstr ""
+"Нет, и никогда не будет. Вам нужно найти VPN, Tor или другую подобную "
+"технику, чтобы скрыть свой IP-адрес."
 
 #: ../content/pages/faq.md:block 130 (header)
 msgid "Does JShelter replace a tracker blocker?"
-msgstr ""
+msgstr "Заменяет ли JShelter блокировку трекеров?"
 
 #: ../content/pages/faq.md:block 131 (paragraph)
 msgid ""
@@ -1672,12 +1831,18 @@ msgid ""
 "tracker blocker like [uBlock Origin](https://github.com/gorhill/"
 "uBlock#ublock-origin) in parallel with JShelter."
 msgstr ""
+"Нет, многие расширения специализируются на отслеживании списков. Мы считаем, "
+"что отслеживание по списку не входит в задачи JShelter. Вам следует "
+"продолжать использовать блокировщик трекеров, например [uBlock Origin]"
+"(https://github.com/gorhill/uBlock#ublock-origin), параллельно с JShelter."
 
 #: ../content/pages/faq.md:block 132 (header)
 msgid ""
 "Does JShelter modify identifiers in cookies, web storage or other tracking "
 "IDs?"
 msgstr ""
+"Изменяет ли JShelter идентификаторы в файлах cookie, веб-хранилищах или "
+"других идентификаторах отслеживания?"
 
 #: ../content/pages/faq.md:block 133 (paragraph)
 msgid ""
@@ -1685,6 +1850,9 @@ msgid ""
 "protection mechanisms and tracker blockers are excellent tools that "
 "complement JShelter well."
 msgstr ""
+"Не напрямую. Используйте другие инструменты для блокировки таких трекеров. "
+"Встроенные в Firefox механизмы защиты и блокировщики трекеров - отличные "
+"инструменты, которые хорошо дополняют JShelter."
 
 #: ../content/pages/faq.md:block 134 (paragraph)
 msgid ""
@@ -1693,14 +1861,18 @@ msgid ""
 "and your JShelter settings, your identity might change for each visited "
 "origin and each session."
 msgstr ""
+"Тем не менее, некоторые идентификаторы могут быть получены на основе "
+"скриптов отпечатков пальцев. В этом случае JShelter будет изменять такой "
+"идентификатор, и в зависимости от реализации и настроек JShelter ваша "
+"личность может меняться для каждого посещаемого источника и каждой сессии."
 
 #: ../content/pages/faq.md:block 135 (header)
 msgid "Interactions between JShelter and other similar tools"
-msgstr ""
+msgstr "Взаимодействие между JShelter и другими подобными инструментами"
 
 #: ../content/pages/faq.md:block 136 (header)
 msgid "What other extension do you recommend to run along JShelter?"
-msgstr ""
+msgstr "Какое еще расширение вы рекомендуете использовать вместе с JShelter?"
 
 #: ../content/pages/faq.md:block 137 (paragraph)
 msgid ""
@@ -1713,6 +1885,15 @@ msgid ""
 "first-line defense. However, blockers are not enough as niche cases evade "
 "the blockers."
 msgstr ""
+"Мы считаем, что блокировщик трекеров, такой как [uBlock Origin](https://"
+"github.com/gorhill/uBlock#ublock-origin), просто необходим. Он ускорит "
+"работу браузера, сделает страницы чистыми и улучшит вашу конфиденциальность. "
+"Тем не менее обойти блокировщики несложно. Вредоносному веб-серверу "
+"достаточно изменить URL-адрес скрипта. Разработчики JShelter столкнулись с "
+"несколькими вредоносными скриптами, которые обходили обычные списки. Таким "
+"образом, фильтрация на основе блок-списков полезна в качестве первой линии "
+"защиты. Однако блокираторов недостаточно, поскольку нишевые случаи обходят "
+"блокираторы."
 
 #: ../content/pages/faq.md:block 138 (paragraph)
 msgid ""
@@ -1732,6 +1913,22 @@ msgid ""
 "accidentally allowing malicious code. The NoScript Suite main developer is a "
 "part of the JShelter team, and JShelter shares a lot of code with NoScript."
 msgstr ""
+"Такие веб-расширения, как [NoScript Security Suite](https://noscript.net/) "
+"или [uMatrix](https://github.com/gorhill/uMatrix), позволяют пользователям "
+"блокировать JavaScript или другое содержимое, как полностью, так и по "
+"доменам. Однако пользователю необходимо оценить, в каких доменах разрешить "
+"скрипты. По данным [HTTP Archive](https://httparchive.org/reports/page-"
+"weight?start=earliest&end=latest&view=list#reqJs), средняя страница включает "
+"(на момент написания этого текста) 22 внешних запроса (21 запрос для "
+"мобильных устройств). Многие страницы зависят от JavaScript. Пользователи "
+"должны выбирать, какому контенту доверять. Типичная страница содержит "
+"ресурсы из множества внешних источников, поэтому от пользователя требуются "
+"отличные знания. Более того, вредоносный код может быть только частью "
+"ресурса, остальная часть может быть необходима для корректной работы "
+"страницы. Мы считаем, что такие веб-расширения, как NoScript Security Suite "
+"и uMatrix origin, хороши, но не защищают пользователя от случайного допуска "
+"вредоносного кода. Главный разработчик NoScript Suite входит в команду "
+"JShelter, и JShelter имеет много общего с NoScript."
 
 #: ../content/pages/faq.md:block 139 (paragraph)
 msgid ""
@@ -1741,16 +1938,24 @@ msgid ""
 "extensions are important in making your browser leak as little data as "
 "possible, and all these protections are out-of-scope of JShelter."
 msgstr ""
+"Мы рекомендуем вам использовать другие расширения, такие как "
+"[Cookie AutoDelete](https://github.com/Cookie-AutoDelete/Cookie-AutoDelete), "
+"[Decentraleyes](https://decentraleyes.org), [ClearURLs]"
+"(https://docs.clearurls.xyz). Все эти расширения важны для того, чтобы ваш "
+"браузер сливал как можно меньше данных, и все эти средства защиты не входят "
+"в сферу действия JShelter."
 
 #: ../content/pages/faq.md:block 140 (paragraph)
 msgid ""
 "Also consider that [web extensions cannot hide your IP address](#does-"
 "jshelter-protect-my-ip-address)."
 msgstr ""
+"Также учитывайте, что [веб-расширения не могут скрыть ваш IP-адрес] (#does-"
+"jshelter-protect-my-ip-address)."
 
 #: ../content/pages/faq.md:block 141 (header)
 msgid "I already have a blocking extension installed. Do I need JShelter?"
-msgstr ""
+msgstr "У меня уже установлено блокирующее расширение. Нужен ли мне JShelter?"
 
 #: ../content/pages/faq.md:block 142 (paragraph)
 msgid ""
@@ -1760,6 +1965,12 @@ msgid ""
 "discovered. Others might be added to a small or specialized list only. "
 "JShelter protects you from some threats not yet added to the lists."
 msgstr ""
+"Блокирующие расширения обычно основаны на списке общеизвестных вредоносных "
+"URL. Следовательно, кто-то должен сначала обнаружить такой URL. Некоторые "
+"вредоносные URL никогда не добавляются в списки блокировки, потому что они "
+"не были обнаружены. Другие могут быть добавлены только в небольшой или "
+"специализированный список. JShelter защищает вас от некоторых угроз, которые "
+"еще не добавлены в списки."
 
 #: ../content/pages/faq.md:block 143 (paragraph)
 msgid ""
@@ -1768,12 +1979,20 @@ msgid ""
 "JShelter can limit (`Strict` level) or fake (`Recommended` level) "
 "information commonly used for browser fingerprinting."
 msgstr ""
+"Некоторые страницы входа в систему снимают с вас отпечатки пальцев в "
+"процессе входа. Но вы можете захотеть сохранить свою конфигурацию устройства "
+"в тайне от такой страницы. JShelter может ограничить (уровень `Строгий`) или "
+"подделать (уровень `Рекомендованный`) информацию, обычно используемую для "
+"снятия отпечатков браузеров."
 
 #: ../content/pages/faq.md:block 144 (header)
 msgid ""
 "I am using Firefox Fingerprinting Protection (resistFingerprinting). Should "
 "I continue? Should I turn Firefox Fingerprinting Protection on?"
 msgstr ""
+"Я использую защиту от отпечатков пальцев Firefox (resistFingerprinting). "
+"Следует ли мне продолжать? Включить ли защиту от отпечатков пальцев в "
+"Firefox?"
 
 #: ../content/pages/faq.md:block 145 (paragraph)
 msgid ""
@@ -1786,6 +2005,15 @@ msgid ""
 "question if the homogeneous fingerprint strategy makes sense before it is "
 "adopted by all users."
 msgstr ""
+"Mozilla работает над интеграцией методов защиты от отпечатков пальцев "
+"[из Torbrowser] (https://bugzilla.mozilla.org/show_bug.cgi?id=1329996) в "
+"Firefox (Firefox Fingerprinting Protection, также известная как resist "
+"fingerprinting). Однако работа еще не закончена. Firefox Fingerprinting "
+"Protection пытается запутать простые дактилоскописты случайными данными. "
+"Сложные дактилоскописты создают [однородный отпечаток](/fingerprinting/). "
+"Вопрос о том, имеет ли смысл стратегия однородных отпечатков пальцев до "
+"того, как она будет принята всеми пользователями, является предметом "
+"исследования."
 
 #: ../content/pages/faq.md:block 146 (paragraph)
 msgid ""
@@ -1795,6 +2023,11 @@ msgid ""
 "creates a false sense of protection. JShelter modifies 2D and WebGL canvas "
 "consistently."
 msgstr ""
+"Более того, возникают несоответствия. Например, Torbrowser не реализует "
+"WebGL. Поскольку Firefox перенял защиту от отпечатков пальцев у Torbrowser, "
+"Firefox изменяет показания 2D-холста и не изменяет холст WebGL. Это создает "
+"ложное ощущение защиты. JShelter последовательно модифицирует 2D- и "
+"WebGL-холсты."
 
 #: ../content/pages/faq.md:block 147 (paragraph)
 msgid ""
@@ -1803,16 +2036,23 @@ msgid ""
 "if you like to have the same fingerprint as many other users, we suggest "
 "that you use Tor Browser."
 msgstr ""
+"Защита от отпечатков пальцев Firefox может быть полезна в таких случаях, как "
+"обычный ноутбук с настройками по умолчанию, который часто меняет IP-адреса. "
+"Но если вы хотите иметь такой же отпечаток пальца, как и у многих других "
+"пользователей, мы советуем вам воспользоваться браузером Tor."
 
 #: ../content/pages/faq.md:block 148 (paragraph)
 msgid ""
 "You cannot tweak Firefox Fingerprinting Protection. You must activate all or "
 "nothing. JShelter provides options to modify behavior per domain."
 msgstr ""
+"Вы не можете настроить Firefox Fingerprinting Protection. Вы должны "
+"активировать все или ничего. JShelter предоставляет опции для изменения "
+"поведения для каждого домена."
 
 #: ../content/pages/faq.md:block 149 (header)
 msgid "Should I install JShelter if I am using Brave browser?"
-msgstr ""
+msgstr "Нужно ли устанавливать JShelter, если я использую браузер Brave?"
 
 #: ../content/pages/faq.md:block 150 (paragraph)
 msgid ""
@@ -1823,18 +2063,31 @@ msgid ""
 "we keep a close eye on Brave protection, we do not offer any protection "
 "specifically tailored for Brave. If you have one, please let us know."
 msgstr ""
+"Многие средства защиты JShelter заимствованы из Brave. Хотя JShelter "
+"предлагает некоторые дополнительные средства защиты, ключевые детали "
+"используются совместно с Brave. Вам не следует использовать JavaScript "
+"Shield, или вам следует настроить его уровни, чтобы удалить дубликаты. Вам "
+"следует использовать Network Boundary Shield и Fingerprint Detector. Хотя мы "
+"внимательно следим за защитой Brave, мы не предлагаем никаких средств "
+"защиты, специально предназначенных для Brave. Если у вас есть такая защита, "
+"пожалуйста, сообщите нам."
 
 #: ../content/pages/faq.md:block 151 (header)
 msgid ""
 "I am using some other anti-fingerprinting extension. Should I continue? "
 "Should I combine such extensions?"
 msgstr ""
+"Я использую другое расширение для борьбы с отпечатками пальцев. Стоит ли мне "
+"продолжать? Следует ли мне комбинировать эти расширения?"
 
 #: ../content/pages/faq.md:block 152 (paragraph)
 msgid ""
 "You should consider (at least) the following. But first, see our blog post "
 "on [fingerprinting](/fingerprinting/)."
 msgstr ""
+"Вам следует рассмотреть (по крайней мере) следующие варианты. Но сначала "
+"ознакомьтесь с нашей статьей в блоге о [отпечатки пальцев] (/fingerprinting/"
+")."
 
 #: ../content/pages/faq.md:block 153 (paragraph)
 msgid ""
@@ -1846,6 +2099,15 @@ msgid ""
 "However, you might as well use a unique combination and be easily "
 "fingerprintable by a focused or advanced fingerprinter."
 msgstr ""
+"JSS изменяет отпечаток пальца, а FPD обнаруживает или предотвращает (если "
+"это разрешено) отпечатки пальцев. Если объединить несколько подходов к "
+"изменению отпечатка пальца, результаты будут непредсказуемыми. Все "
+"расширения могут модифицировать одни и те же или похожие данные, или же они "
+"могут модифицировать разные API. Если вы используете несколько подходов, "
+"ориентированных на разные API, вы можете быть менее уязвимы для отпечатков "
+"пальцев. Однако с тем же успехом вы можете использовать уникальную "
+"комбинацию, и тогда вас легко сможет отпечатать специализированный или "
+"продвинутый дактилоскопист."
 
 #: ../content/pages/faq.md:block 154 (paragraph)
 msgid ""
@@ -1856,6 +2118,12 @@ msgid ""
 "by A. The little lies approach would slightly modify the modifications of A. "
 "That would likely be pointless or even counterproductive."
 msgstr ""
+"Давайте рассмотрим пример. Предположим, что вы установили расширение A, "
+"которое изменяет содержимое элемента canvas. Поскольку JShelter изменяет "
+"только данные при чтении из canvas, он применит свои контрмеры после "
+"контрмер A. На уровне `Strict` он отменит все модификации A. Подход, "
+"основанный на маленькой лжи, слегка изменит модификации A. Это, скорее "
+"всего, будет бессмысленно или даже контрпродуктивно."
 
 #: ../content/pages/faq.md:block 155 (paragraph)
 msgid ""
@@ -1866,6 +2134,13 @@ msgid ""
 "JShelter or less because the fingerprinter sees different fingerprints. "
 "Which one is correct depends on how smart and focused the fingerprinter is."
 msgstr ""
+"Теперь рассмотрим другое расширение B, которое также изменяет данные для "
+"чтения. Оба расширения пытаются изменить одни и те же API, что, вероятно, "
+"создает условия гонки, в которых побеждает защитный механизм. Если это "
+"действительно условие гонки, вы можете быть отпечатаны лучше как тот, кто "
+"использует и B, и JShelter, или меньше, потому что дактилоскопист видит "
+"разные отпечатки. Какой из них правильный, зависит от того, насколько умен и "
+"сосредоточен дактилоскопист."
 
 #: ../content/pages/faq.md:block 156 (paragraph)
 msgid ""
@@ -1873,12 +2148,17 @@ msgid ""
 "only a subset of APIs that JShelter modifies, and an advanced fingerprinter "
 "can misuse that information to improve the fingerprint."
 msgstr ""
+"Jshelter старается применять последовательные модификации. Однако если B "
+"модифицирует только подмножество API, которые изменяет JShelter, продвинутый "
+"фингерпринтер может использовать эту информацию для улучшения отпечатка."
 
 #: ../content/pages/faq.md:block 157 (paragraph)
 msgid ""
 "If you use more approaches similar to FPD, they will likely not interact "
 "badly with each other."
 msgstr ""
+"Если вы используете несколько подходов, схожих с FPD, они, скорее всего, не "
+"будут плохо взаимодействовать друг с другом."
 
 #: ../content/pages/faq.md:block 158 (paragraph)
 msgid ""
@@ -1887,6 +2167,11 @@ msgid ""
 "protection off\" built-in level to keep the non-fingerprinting "
 "countermeasures. You can also turn JSS off and benefit from FPD and NBS."
 msgstr ""
+"Вы можете настроить JShelter на применение только некоторых видов защиты. "
+"Например, создав собственные уровни JSS. Вы также можете использовать "
+"встроенный уровень \"Отключить защиту от отпечатков пальцев\", чтобы "
+"сохранить контрмеры, не связанные с отпечатками пальцев. Вы также можете "
+"отключить JSS и воспользоваться преимуществами FPD и NBS."
 
 #: ../content/pages/faq.md:block 159 (paragraph)
 msgid ""
@@ -1898,6 +2183,13 @@ msgid ""
 "firefox-bug-1267027) on [Firefox bug 1267027](https://bugzilla.mozilla.org/"
 "show_bug.cgi?id=1267027)."
 msgstr ""
+"JShelter включает в себя передовые методы [NSCL](https://noscript.net/"
+"commons-library) для своевременного и надежного внедрения [оберток](#what-"
+"is-a-wrapper) API. Другие расширения могут не применять свою защиту надежно. "
+"См. также [вопрос](#i-saw-several-extensions-that-claim-that-it-is-not-"
+"possible-to-modify-the-javascript-environment-reliably-are-you-aware-of-the-"
+"firefox-bug-1267027) на [Firefox bug 1267027](https://bugzilla.mozilla.org/"
+"show_bug.cgi?id=1267027)."
 
 #: ../content/pages/faq.md:block 160 (paragraph)
 msgid ""
@@ -1907,6 +2199,12 @@ msgid ""
 "Nevertheless, some fingerprinters can be confused even in that case, so you "
 "might be less identifiable by such dumb fingerprinters."
 msgstr ""
+"Большинство других инструментов ориентированы на "
+"[однородные отпечатки пальцев] (/fingerprinting/). Запустив `рекомендованный`"
+" уровень JShelter JSS, вы измените отпечаток и создадите очень маленькую "
+"группу, состоящую, скорее всего, только из вас. Тем не менее, некоторые "
+"фингерпринтеры могут запутаться даже в этом случае, так что вы можете быть "
+"менее идентифицируемы такими тупыми фингерпринтерами."
 
 #: ../content/pages/faq.md:block 161 (paragraph)
 msgid ""
@@ -1915,6 +2213,10 @@ msgid ""
 "session and on each domain. There is no point in installing other "
 "fingerprint-modifying extensions."
 msgstr ""
+"Предположим, что тупой дактилоскопический принтер создает единый номер, "
+"объединяя все данные, которые можно отпечатать. Поскольку JShelter "
+"модифицирует API по-разному в каждой сессии и на каждом домене. Нет смысла "
+"устанавливать другие расширения, модифицирующие отпечатки пальцев."
 
 #: ../content/pages/faq.md:block 162 (paragraph)
 msgid ""
@@ -1924,6 +2226,11 @@ msgid ""
 "unexpected behavior of multiple extensions, so multiple extensions might "
 "help you confuse the fingerprinter."
 msgstr ""
+"Предположим, что существует более умный отпечаток пальца, который каким-то "
+"образом анализирует отпечатываемые данные. Он может обнаружить, что вы "
+"используете JShelter или аналогичный подход. Однако возможно, что анализ не "
+"сработает в случае неожиданного поведения нескольких расширений, поэтому "
+"несколько расширений могут помочь вам запутать дактилоскописта."
 
 #: ../content/pages/faq.md:block 163 (paragraph)
 msgid ""
@@ -1934,6 +2241,12 @@ msgid ""
 "fingerprinters, you will be better off if you do not let JShelter modify the "
 "fingerprint."
 msgstr ""
+"Еще более умный дактилоскопист может сосредоточиться на уникальных "
+"особенностях ваших расширений (которые изменяют страницу, включая декораторы "
+"страниц или расширения, включающие кнопки на странице, например загрузчики "
+"или менеджеры паролей). Поскольку [модель угроз] (/threatmodel/) JShelter не "
+"защищает от таких фингерпринтеров, вам будет лучше, если вы не позволите "
+"JShelter изменять отпечатки пальцев."
 
 #: ../content/pages/faq.md:block 164 (header)
 msgid ""
@@ -1941,6 +2254,9 @@ msgid ""
 "JavaScript environment reliably. Are you aware of the [Firefox bug 1267027]"
 "(https://bugzilla.mozilla.org/show_bug.cgi?id=1267027)"
 msgstr ""
+"Я видел несколько расширений, которые утверждают, что невозможно надежно "
+"изменить среду JavaScript. Знаете ли вы о [Firefox bug 1267027](https://"
+"bugzilla.mozilla.org/show_bug.cgi?id=1267027)"
 
 #: ../content/pages/faq.md:block 165 (paragraph)
 msgid ""
@@ -1955,11 +2271,25 @@ msgid ""
 "CSP, and others. See our [paper](https://arxiv.org/pdf/1905.01051.pdf) for "
 "more details on the integration of NSCL to JShelter."
 msgstr ""
+"Да, мы знаем о проблемах, связанных с надежными инъекциями скриптов до того, "
+"как скрипты страницы смогут получить постоянный доступ к оригинальным "
+"вызовам API. На самом деле JShelter (тогда JavaScript Restrictor) "
+"[страдал от этой ошибки](https://github.com/polcak/jsrestrictor/issues/25) "
+"на протяжении нескольких версий. В JShelter интегрирован [NSCL](https://"
+"noscript.net/commons-library), который позволяет JShelter надежно вставлять "
+"свои скрипты до того, как начнут выполняться скрипты страницы. Таким "
+"образом, API гарантированно защищены. NSCL обеспечивает кросс-браузерный "
+"слой, направленный на модификацию всех способов получения API-функций, таких "
+"как iframe, страницы, защищенные CSP, и другие. Более подробно об интеграции "
+"NSCL в JShelter читайте в нашей [статье] (https://arxiv.org/pdf/"
+"1905.01051.pdf)."
 
 #: ../content/pages/faq.md:block 166 (header)
 msgid ""
 "How does NBS interact with proxies? Do my DNS requests leak through NBS?"
 msgstr ""
+"Как NBS взаимодействует с прокси-серверами? Протекают ли мои DNS-запросы "
+"через NBS?"
 
 #: ../content/pages/faq.md:block 167 (paragraph)
 msgid ""
@@ -1967,6 +2297,9 @@ msgid ""
 "through the proxy to the local network of the proxy (but keep in mind that "
 "this might not be true for more complex configurations)."
 msgstr ""
+"Если вы используете прокси, атаки, которые пытается предотвратить NBS, "
+"проходят через прокси в локальную сеть прокси (но имейте в виду, что это "
+"может быть не так для более сложных конфигураций)."
 
 #: ../content/pages/faq.md:block 168 (paragraph)
 msgid ""
@@ -1975,6 +2308,9 @@ msgid ""
 "Depending on the deployment and exact configuration, it may also protect "
 "your local network."
 msgstr ""
+"NBS в браузерах на базе Chromium работает так же, как и без прокси. В этом "
+"случае NBS защищает локальную сеть прокси. В зависимости от развертывания и "
+"точной конфигурации, он может защищать и вашу локальную сеть."
 
 #: ../content/pages/faq.md:block 169 (paragraph)
 msgid ""
@@ -1990,14 +2326,27 @@ msgid ""
 "useful for users running an HTTP proxy in their local network. If you have "
 "good arguments for changing the behavior, please share them with us."
 msgstr ""
+"NBS в Firefox использует DNS API, который инициирует DNS-запросы. "
+"Контекстная идентификация позволяет пользователям проходить через прокси в "
+"одних вкладках и не проходить в других. Мы решили не выполнять разрешение "
+"DNS в NBS для проксированных запросов. Подробнее см. <a href="
+"\"https://pagure.io/JShelter/webextension/issue/41\">выпуск 41</a> и <a href="
+"\"https://pagure.io/JShelter/webextension/issue/85\">выпуск 85</a>. "
+"Возможно, в будущем мы решим реализовать NBS в Firefox аналогично версии для "
+"Chromium для проксированных запросов. Еще одним возможным вариантом, который "
+"мы можем рассмотреть в будущем, является добавление опции конфигурации, "
+"позволяющей пользователям отказаться от выполнения разрешения DNS в NBS, что "
+"было бы полезно для пользователей, использующих HTTP-прокси в своей "
+"локальной сети. Если у вас есть веские аргументы в пользу изменения "
+"поведения, пожалуйста, поделитесь ими с нами."
 
 #: ../content/pages/faq.md:block 170 (header)
 msgid "Limitations of supported browsers"
-msgstr ""
+msgstr "Ограничения поддерживаемых браузеров"
 
 #: ../content/pages/faq.md:block 171 (header)
 msgid "Why does JShelter/NSCL initiate web requests to ff00::?"
-msgstr ""
+msgstr "Почему JShelter/NSCL инициирует веб-запросы на ff00::?"
 
 #: ../content/pages/faq.md:block 172 (paragraph)
 msgid ""
@@ -2005,6 +2354,9 @@ msgid ""
 "saw-several-extensions-that-claim-that-it-is-not-possible-to-modify-the-"
 "javascript-environment-reliably-are-you-aware-of-the-firefox-bug-1267027)."
 msgstr ""
+"Во-первых, смотрите [вопрос о надежных модификациях среды JavaScript](#i-saw-"
+"several-extensions-that-claim-that-it-is-not-possible-to-modify-the-"
+"javascript-environment-reliably-are-you-aware-of-the-firefox-bug-1267027)."
 
 #: ../content/pages/faq.md:block 173 (paragraph)
 msgid ""
@@ -2014,22 +2366,33 @@ msgid ""
 "hackademix/nscl/blob/40e765f0d66a10b25a27a375bc62ea141a73734f/common/"
 "SyncMessage.js#L106)."
 msgstr ""
+"NSCL необходим синхронный способ передачи данных между различными скриптами "
+"расширения. API веб-расширения допускают только асинхронную передачу данных. "
+"Но не стоит беспокоиться. Запрос отменяется в [коде](https://github.com/"
+"hackademix/nscl/blob/40e765f0d66a10b25a27a375bc62ea141a73734f/common/"
+"SyncMessage.js#L106)."
 
 #: ../content/pages/faq.md:block 174 (paragraph)
 msgid "Additionally [ff00::]"
-msgstr ""
+msgstr "Дополнительно [ff00::]"
 
 #: ../content/pages/faq.md:block 175 (unordered list)
 msgid ""
 "is a [reserved multicast IPV6 address](https://www.iana.org/assignments/ipv6-"
 "multicast-addresses/ipv6-multicast-addresses.xhtml#ipv6-scope),"
 msgstr ""
+"является [зарезервированным многоадресным IPV6-адресом](https://www.iana.org/"
+"assignments/ipv6-multicast-addresses/ipv6-multicast-"
+"addresses.xhtml#ipv6-scope),"
 
 #: ../content/pages/faq.md:block 175 (unordered list)
 msgid ""
 "hence, it is not a valid HTTP endpoint (if you try to navigate http://"
 "[ff00::] the browser will always tell you that the resource is unreachable),"
 msgstr ""
+"Следовательно, он не является корректной конечной точкой HTTP (если вы "
+"попытаетесь перейти по адресу http://[ff00::], браузер всегда будет сообщать "
+"вам, что ресурс недоступен),"
 
 #: ../content/pages/faq.md:block 175 (unordered list)
 msgid ""
@@ -2037,15 +2400,20 @@ msgid ""
 "hackademix/nscl/blob/40e765f0d66a10b25a27a375bc62ea141a73734f/common/"
 "SyncMessage.js#L106)."
 msgstr ""
+"[Внутренняя часть SyncMessage отменяет веб-запрос](https://github.com/"
+"hackademix/nscl/blob/40e765f0d66a10b25a27a375bc62ea141a73734f/common/"
+"SyncMessage.js#L106)."
 
 #: ../content/pages/faq.md:block 176 (paragraph)
 msgid ""
 "Some tools can see such a request, but it will never leave your browser."
 msgstr ""
+"Некоторые инструменты могут увидеть такой запрос, но он никогда не покинет "
+"ваш браузер."
 
 #: ../content/pages/faq.md:block 177 (header)
 msgid "Does NBS work the same way in Firefox and Chromium-based browsers?"
-msgstr ""
+msgstr "Работает ли NBS одинаково в браузерах на базе Firefox и Chromium?"
 
 #: ../content/pages/faq.md:block 178 (paragraph)
 msgid ""
@@ -2055,6 +2423,11 @@ msgid ""
 "perform the resolution before any request leaves the browser, JShelter can "
 "prevent each attempt to cross the network boundary."
 msgstr ""
+"Нет. Firefox позволяет веб-расширениям выполнять DNS-разрешение доменного "
+"имени, информацию о котором собирается получить браузер. Разрешение DNS-"
+"имени на IP-адрес имеет решающее значение для FPD. Поскольку Firefox "
+"позволяет выполнить разрешение до того, как запрос покинет браузер, JShelter "
+"может предотвратить каждую попытку пересечь границу сети."
 
 #: ../content/pages/faq.md:block 179 (paragraph)
 msgid ""
@@ -2064,6 +2437,11 @@ msgid ""
 "first request for each domain name goes through. JShleter blocks all "
 "subsequent requests only."
 msgstr ""
+"Браузеры на базе Chromium не предлагают API разрешения DNS. JShelter "
+"собирает результаты разрешения в кэш, который заполняется во время обработки "
+"каждого запроса (после того, как браузер выполнит запрос). Это означает, что "
+"первый запрос для каждого доменного имени проходит. JShleter блокирует "
+"только все последующие запросы."
 
 #: ../content/pages/faq.md:block 180 (paragraph)
 msgid ""
@@ -2074,10 +2452,17 @@ msgid ""
 "change domain names (for example, see [our blog](/localportscanning/)). So "
 "we keep the NBS in Chromium-based browsers, even though it is not perfect."
 msgstr ""
+"Помните, что злоумышленник может менять домен при каждом запросе. Например, "
+"злоумышленник может использовать a.attacker.com, b.a.attacker.com, "
+"c.b.a.attacker.com в последовательности, чтобы его запросы проходили. Таким "
+"образом, злоумышленнику легко обойти NBS. На практике мы знаем о "
+"злоумышленниках, которые не меняют доменные имена (например, см. [наш блог](/"
+"localportscanning/)). Поэтому мы сохраняем NBS в браузерах на базе Chromium, "
+"хотя она и не идеальна."
 
 #: ../content/pages/faq.md:block 181 (header)
 msgid "Do you support Firefox for Android?"
-msgstr ""
+msgstr "Вы поддерживаете Firefox для Android?"
 
 #: ../content/pages/faq.md:block 182 (paragraph)
 msgid ""
@@ -2086,11 +2471,16 @@ msgid ""
 "volunteer that tracks the status of JShelter in Firefox for Android is "
 "welcomed."
 msgstr ""
+"В прошлом мы тестировали JShelter в Firefox для Android, и он работал так, "
+"как ожидалось. Мы не тестируем JShelter в Firefox для Android регулярно, но "
+"добровольцы, которые отслеживают состояние JShelter в Firefox для Android, "
+"приветствуются."
 
 #: ../content/pages/faq.md:block 183 (header)
 msgid ""
 "I cannot see JShelter listed in the addons supported by Firefox for Android."
 msgstr ""
+"Я не вижу JShelter в списке аддонов, поддерживаемых Firefox для Android."
 
 #: ../content/pages/faq.md:block 184 (paragraph)
 msgid ""
@@ -2100,6 +2490,11 @@ msgid ""
 "some great extensions there like uBlock Origin, NoScript, and DarkReader, "
 "but JShelter was not one of them."
 msgstr ""
+"По какой-то причине Mozilla решила по умолчанию установить в своем мобильном "
+"приложении только [небольшое количество курируемых расширений](https://"
+"support.mozilla.org/en-US/kb/find-and-install-add-ons-firefox-android). Там "
+"есть несколько отличных расширений, таких как uBlock Origin, NoScript и "
+"DarkReader, но JShelter не входит в их число."
 
 #: ../content/pages/faq.md:block 185 (paragraph)
 msgid ""
@@ -2107,20 +2502,24 @@ msgid ""
 "with JShelter](https://www.androidpolice.com/install-add-on-extension-"
 "mozilla-firefox-android/)."
 msgstr ""
+"Вы можете обойти ограничения, создав [коллекцию с JShelter](https://"
+"www.androidpolice.com/install-add-on-extension-mozilla-firefox-android/)."
 
 #: ../content/pages/faq.md:block 186 (paragraph)
 msgid ""
 "A change in the policy of the default extensions listed by Addons Mozilla."
 "org is out of our control."
 msgstr ""
+"Изменение политики расширений по умолчанию, перечисленных на сайте Addons "
+"Mozilla.org, находится вне нашего контроля."
 
 #: ../content/pages/faq.md:block 187 (header)
 msgid "Other questions"
-msgstr ""
+msgstr "Другие вопросы"
 
 #: ../content/pages/faq.md:block 188 (header)
 msgid "What is a wrapper?"
-msgstr ""
+msgstr "Что такое обертка?"
 
 #: ../content/pages/faq.md:block 189 (paragraph)
 msgid ""
@@ -2133,10 +2532,18 @@ msgid ""
 "to-modify-the-javascript-environment-reliably-are-you-aware-of-the-firefox-"
 "bug-1267027)."
 msgstr ""
+"Обертка - это небольшой блок кода, который JShelter прикрепляет к некоторым "
+"API, предлагаемым браузером. Этот код обычно считывает исходное значение, "
+"чтобы изменить его перед возвратом вызывающему пользователю. Скрипты "
+"страницы не могут обойти обертки, чтобы получить прямой доступ к "
+"оригинальному API. Тем не менее, смотрите "
+"[вопрос о надежных модификациях среды JavaScript](#i-saw-several-extensions-"
+"that-claim-that-it-is-not-possible-to-modify-the-javascript-environment-"
+"reliably-are-you-aware-of-the-firefox-bug-1267027)."
 
 #: ../content/pages/faq.md:block 190 (header)
 msgid "What is WebAssembly speed-up?"
-msgstr ""
+msgstr "Что такое ускорение WebAssembly?"
 
 #: ../content/pages/faq.md:block 191 (paragraph)
 msgid ""
@@ -2144,6 +2551,10 @@ msgid ""
 "[wrappers](#what-is-a-wrapper) were reimplemented in WebAssembly with the "
 "focus on providing the same results as the original JavaScript-only wrappers."
 msgstr ""
+"В 2023 году мы улучшили скорость работы некоторого кода внутри JShelter. "
+"Некоторые [обертки](#what-is-a-wrapper) были переделаны на WebAssembly с "
+"упором на то, чтобы обеспечить те же результаты, что и оригинальные обертки "
+"только на JavaScript."
 
 #: ../content/pages/faq.md:block 192 (paragraph)
 msgid ""
@@ -2152,14 +2563,18 @@ msgid ""
 "keep WebAssembly wrappers activated. However, you can turn off WebAssembly "
 "speed-up and return to JavaScript-only wrappers."
 msgstr ""
+"Если в Chrome не обнаружен баг, препятствующий внедрению оберток WebAssembly "
+"на некоторые страницы, обертки WebAssembly включены по умолчанию. Мы "
+"советуем не отключать обёртки WebAssembly. Однако вы можете отключить "
+"ускорение WebAssembly и вернуться к оберткам только для JavaScript."
 
 #: ../content/pages/faq.md:block 193 (header)
 msgid "I am a web developer, can JShelter help me?"
-msgstr ""
+msgstr "Я веб-разработчик, может ли JShelter помочь мне?"
 
 #: ../content/pages/faq.md:block 194 (paragraph)
 msgid "Possibly yes."
-msgstr ""
+msgstr "Возможно, да."
 
 #: ../content/pages/faq.md:block 195 (paragraph)
 msgid ""
@@ -2167,6 +2582,10 @@ msgid ""
 "that your page calls. Of course, FPD focuses on APIs that are often misused "
 "during browser fingerprinting, so that you learn only some APIs."
 msgstr ""
+"Прежде всего, вы можете использовать [FPD и его отчеты](/fpd/), чтобы узнать "
+"API, которые вызывает ваша страница. Конечно, FPD фокусируется на API, "
+"которые часто используются не по назначению во время \"отпечатков пальцев\" "
+"браузера, так что вы узнаете только некоторые API."
 
 #: ../content/pages/faq.md:block 196 (paragraph)
 msgid ""
@@ -2174,30 +2593,38 @@ msgid ""
 "workers, or access to sensor API to test that your page handles such "
 "browsers."
 msgstr ""
+"Вы можете создать уровни JSS, которые удаляют некоторые функции, такие как "
+"геолокация, рабочие или доступ к API датчиков, чтобы проверить, что ваша "
+"страница работает с такими браузерами."
 
 #: ../content/pages/faq.md:block 197 (header)
 msgid ""
 "I am a data protection officer or I work for a data protection agency. Can "
 "JShelter help me?"
 msgstr ""
+"Я являюсь сотрудником службы защиты данных или работаю в агентстве по защите "
+"данных. Может ли JShelter помочь мне?"
 
 #: ../content/pages/faq.md:block 198 (paragraph)
 msgid "Yes. Change JShelter configuration to passive mode:"
-msgstr ""
+msgstr "Да. Измените конфигурацию JShelter на пассивный режим:"
 
 #: ../content/pages/faq.md:block 199 (ordered list)
 msgid "*Turn JavaScript Shield off*,"
-msgstr ""
+msgstr "*Выключите JavaScript Shield*,"
 
 #: ../content/pages/faq.md:block 199 (ordered list)
 msgid "disable blocking behaviour of [NBS](/nbs/) but keep the notifications,"
-msgstr ""
+msgstr "Отключить блокировку поведения [NBS](/nbs/), но сохранить уведомления,"
 
 #: ../content/pages/faq.md:block 199 (ordered list)
 msgid ""
 "set [FPD](/fpd/) to passive, keep the notifications on, and depending on "
 "your use case, set the detection mode to *default* or *strict*."
 msgstr ""
+"Установите [FPD](/fpd/) на пассивный режим, сохраните уведомления и, в "
+"зависимости от случая использования, установите режим обнаружения на "
+"*умолчанию* или *строго*."
 
 #: ../content/pages/faq.md:block 200 (paragraph)
 msgid ""
@@ -2205,15 +2632,18 @@ msgid ""
 "report](/fpd/) to the information in the privacy policy of the tested "
 "website."
 msgstr ""
+"Сравните информацию, предоставленную NBS и FPD в уведомлениях и [отчете FPD]"
+"(/fpd/), с информацией, содержащейся в политике конфиденциальности "
+"проверенного веб-сайта."
 
 #: ../content/pages/faq.md:block 201 (paragraph)
 msgid ""
 "[Let us know](mailto:jshelter@gnu.org) about any question or experience."
-msgstr ""
+msgstr "[Сообщите нам](mailto:jshelter@gnu.org) о любом вопросе или опыте."
 
 #: ../content/pages/faq.md:block 202 (header)
 msgid "What is the proper way to cite JShelter in a paper?"
-msgstr ""
+msgstr "Как правильно ссылаться на JShelter в статье?"
 
 #: ../content/pages/faq.md:block 203 (paragraph)
 msgid ""
@@ -2223,6 +2653,10 @@ msgid ""
 "- Science and Technology Publications, 2023, pp. 287-294. ISBN "
 "978-989-758-666-8.*"
 msgstr ""
+"Пожалуйста, цитируйте *Полчак Либор, Сало Марек, Маоне Джорджио, Хреницке "
+"Радек и Макмахон Майкл. JShelter: Верните мне мой браузер. В: Труды 20-й "
+"Международной конференции по безопасности и криптографии. Рим: SciTePress - "
+"Наука и техника, 2023, pp. 287-294. ISBN 978-989-758-666-8.*"
 
 #: ../content/pages/faq.md:block 205 (paragraph)
 msgid ""
@@ -2230,10 +2664,14 @@ msgid ""
 "abs/2204.01392). Please cite the published version if possible. We are "
 "working on other publications. We will update this answer in the future."
 msgstr ""
+"Расширенная версия этой статьи размещена на [ArXiv paper](https://arxiv.org/"
+"abs/2204.01392). Пожалуйста, по возможности, ссылайтесь на опубликованную "
+"версию. Мы работаем над другими публикациями. Мы обновим этот ответ в "
+"будущем."
 
 #: ../content/pages/fpd.md:block 1 (paragraph)
 msgid "Title: Fingerprint Detector"
-msgstr ""
+msgstr "Название: Детектор отпечатков пальцев"
 
 #: ../content/pages/fpd.md:block 2 (paragraph)
 msgid ""
@@ -2249,6 +2687,18 @@ msgid ""
 "However, the fingerprinter can gradually upload detected values and a "
 "partial fingerprint can leak from the browser."
 msgstr ""
+"Детектор отпечатков пальцев (FPD) обеспечивает эвристический анализ "
+"поведения, связанного с отпечатками пальцев. FPD отслеживает API, которые "
+"обычно используются дактилоскопистами, и применяет эвристический подход для "
+"обнаружения попыток дактилоскопии в режиме реального времени. При "
+"обнаружении попытки отпечатка пальца FPD уведомляет пользователя. "
+"Пользователь может настроить JShelter на реактивное блокирование последующих "
+"асинхронных HTTP-запросов, инициированных страницей с отпечатком пальца, и "
+"очистить хранилища, в которых страница могла хранить (частичный) отпечаток "
+"пальца. Однако такое поведение может привести к поломке страницы. Цель "
+"агрессивного режима - не дать странице загрузить полный отпечаток на сервер. "
+"Однако дактилоскоп может постепенно загружать обнаруженные значения, и "
+"частичный отпечаток может просочиться из браузера."
 
 #: ../content/pages/fpd.md:block 3 (paragraph)
 msgid ""
@@ -2257,15 +2707,22 @@ msgid ""
 "part of this approach is a careful selection of detection conditions. The "
 "heuristics contain two basic types of entries:"
 msgstr ""
+"Эвристический подход был выбран, поскольку многие предыдущие исследования "
+"доказали, что он является жизнеспособным подходом с очень низким процентом "
+"ложных срабатываний. Наиболее сложной частью этого подхода является "
+"тщательный выбор условий обнаружения. Эвристика содержит два основных типа "
+"записей:"
 
 #: ../content/pages/fpd.md:block 4 (ordered list)
 msgid ""
 "JavaScript API endpoints, which are relevant for fingerprinting detection and"
 msgstr ""
+"Конечные точки API JavaScript, которые важны для обнаружения отпечатков "
+"пальцев и"
 
 #: ../content/pages/fpd.md:block 4 (ordered list)
 msgid "a hierarchy of groups of related endpoints."
-msgstr ""
+msgstr "иерархия групп связанных конечных точек."
 
 #: ../content/pages/fpd.md:block 5 (paragraph)
 msgid ""
@@ -2278,6 +2735,15 @@ msgid ""
 "threat that a webpage tried to obtain enough information to compute a unique "
 "fingerprint."
 msgstr ""
+"Например, FPD группирует конечные точки в соответствии с их семантическими "
+"свойствами. Представьте, что есть две разные конечные точки. Обе "
+"предоставляют информацию об аппаратном обеспечении устройства. FPD может "
+"отнести обе конечные точки к группе, которая охватывает доступ к одним и тем "
+"же свойствам оборудования. Эвристики позволяют группировать группы с другими "
+"группами и создавать иерархию групп. В конечном итоге эвристики представляют "
+"собой древовидную структуру, которая рассчитывает угрозу того, что веб-"
+"страница пыталась получить достаточно информации, чтобы вычислить уникальный "
+"отпечаток пальца."
 
 #: ../content/pages/fpd.md:block 6 (paragraph)
 msgid ""
@@ -2285,6 +2751,9 @@ msgid ""
 "a web page. FPD analyses the calls themselves. Hence, the dynamic analysis "
 "overcomes any obfuscation of fingerprinting scripts."
 msgstr ""
+"Весь процесс оценки динамически наблюдает за вызовами API, выполняемыми веб-"
+"страницей. FPD анализирует сами вызовы. Таким образом, динамический анализ "
+"преодолевает любую обфускацию скриптов отпечатков пальцев."
 
 #: ../content/pages/fpd.md:block 7 (paragraph)
 msgid ""
@@ -2294,6 +2763,12 @@ msgid ""
 "Additionally, the report can be generated from passive observation of web "
 "page calls without any JShelter interaction with the page (no API blocking)."
 msgstr ""
+"FPD предоставляет отчет, в котором объясняется, почему FPD оценила "
+"посещенную страницу как отпечаток пальца. Цель отчета - просветить "
+"пользователей о фингерпринтинге и сообщить, почему FPD уведомила "
+"пользователя и, при желании, заблокировала страницу. Кроме того, отчет может "
+"быть сгенерирован на основе пассивного наблюдения за вызовами веб-страниц "
+"без какого-либо взаимодействия JShelter со страницей (без блокировки API)."
 
 #: ../content/pages/fpd.md:block 8 (paragraph)
 msgid ""
@@ -2305,43 +2780,54 @@ msgstr ""
 
 #: ../content/pages/home.md:block 1 (paragraph)
 msgid "Title: Home Template: home save_as: index.html URL:"
-msgstr ""
+msgstr "Название: Дом Шаблон: дом save_as: index.html URL:"
 
 #: ../content/pages/install.md:block 1 (paragraph)
 msgid "Title: Installing"
-msgstr ""
+msgstr "Название: Установка"
 
 #: ../content/pages/install.md:block 2 (paragraph)
 msgid ""
 "JShelter can be installed directly through each browser's extension "
 "repository:"
 msgstr ""
+"JShelter можно установить непосредственно через репозиторий расширений "
+"каждого браузера:"
 
 #: ../content/pages/install.md:block 3 (unordered list)
+#, fuzzy
 msgid ""
 "[Firefox](https://addons.mozilla.org/firefox/addon/javascript-restrictor/)"
 msgstr ""
+"[Firefox](https://addons.mozilla.org/firefox/addon/javascript-restrictor/)"
 
 #: ../content/pages/install.md:block 3 (unordered list)
+#, fuzzy
 msgid ""
 "[Chrome](https://chrome.google.com/webstore/detail/javascript-restrictor/"
 "ammoloihpcbognfddfjcljgembpibcmb)"
 msgstr ""
+"[Chrome](https://chrome.google.com/webstore/detail/javascript-restrictor/"
+"ammoloihpcbognfddfjcljgembpibcmb)"
 
 #: ../content/pages/install.md:block 3 (unordered list)
+#, fuzzy
 msgid ""
 "[Opera](https://addons.opera.com/extensions/details/javascript-restrictor/)"
 msgstr ""
+"[Opera](https://addons.opera.com/extensions/details/javascript-restrictor/)"
 
 #: ../content/pages/install.md:block 4 (paragraph)
 msgid ""
 "To compile the extension from the source code, see the [building from "
 "scratch](/build/) documentation."
 msgstr ""
+"Чтобы скомпилировать расширение из исходного кода, смотрите документацию "
+"[сборка с нуля](/build/)."
 
 #: ../content/pages/integration_tests.md:block 1 (paragraph)
 msgid "Title: Instructions on how to run integration tests"
-msgstr ""
+msgstr "Название: Инструкции по проведению интеграционных тестов"
 
 #: ../content/pages/integration_tests.md:block 2 (paragraph)
 msgid ""
@@ -2349,34 +2835,39 @@ msgid ""
 "supported JavaScript APIs and does not affect other attributes. You need to "
 "set up your test environment before the first test run!"
 msgstr ""
+"Интеграционные тесты JShelter автоматически проверяют, что JShelter "
+"оборачивает поддерживаемые API JavaScript и не влияет на другие атрибуты. "
+"Перед первым запуском тестов необходимо настроить тестовое окружение!"
 
 #: ../content/pages/integration_tests.md:block 3 (header)
 msgid "SET UP TEST ENVIRONMENT"
-msgstr ""
+msgstr "НАСТРОЙКА ТЕСТОВОЙ СРЕДЫ"
 
 #: ../content/pages/integration_tests.md:block 4 (header)
 msgid "Install required programs and tools"
-msgstr ""
+msgstr "Установите необходимые программы и инструменты"
 
 #: ../content/pages/integration_tests.md:block 5 (paragraph)
 msgid "The integration tests depend on the following packages:"
-msgstr ""
+msgstr "Интеграционные тесты зависят от следующих пакетов:"
 
 #: ../content/pages/integration_tests.md:block 6 (unordered list)
+#, fuzzy
 msgid "[Python 3.5+](https://www.python.org/downloads/)"
-msgstr ""
+msgstr "[Python 3.5+](https://www.python.org/downloads/)"
 
 #: ../content/pages/integration_tests.md:block 6 (unordered list)
 msgid "[Python package `pytest`](https://pypi.org/project/pytest/)"
-msgstr ""
+msgstr "[Python-пакет `pytest`](https://pypi.org/project/pytest/)"
 
 #: ../content/pages/integration_tests.md:block 6 (unordered list)
 msgid "[Python package `selenium`](https://pypi.org/project/selenium/)"
-msgstr ""
+msgstr "[Python-пакет `selenium`](https://pypi.org/project/selenium/)"
 
 #: ../content/pages/integration_tests.md:block 6 (unordered list)
 msgid "[Google Chrome](https://www.google.com/chrome/) - Chromium also work."
 msgstr ""
+"[Google Chrome](https://www.google.com/chrome/) - Chromium также работает."
 
 #: ../content/pages/integration_tests.md:block 6 (unordered list)
 msgid ""
@@ -2386,10 +2877,15 @@ msgid ""
 "desktop/#nightly) edition are required. The standard edition is not "
 "supported."
 msgstr ""
+"Mozilla Firefox - Будьте осторожны, требуется редакция [ESR](https://"
+"www.mozilla.org/en-US/firefox/all/#product-desktop-esr), [Developer](https://"
+"www.mozilla.org/en-US/firefox/developer/) или [Nightly](https://"
+"www.mozilla.org/en-US/firefox/channel/desktop/#nightly). Стандартная версия "
+"не поддерживается."
 
 #: ../content/pages/integration_tests.md:block 6 (unordered list)
 msgid "[Web browser drivers](#webdrivers), see below"
-msgstr ""
+msgstr "[Драйверы веб-браузеров](#webdrivers), см. ниже"
 
 #: ../content/pages/integration_tests.md:block 7 (paragraph)
 msgid ""
