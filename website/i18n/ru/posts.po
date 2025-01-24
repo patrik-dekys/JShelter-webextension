@@ -1,7 +1,7 @@
 #
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2025-01-24 06:42+0000\n"
+"PO-Revision-Date: 2025-01-24 06:43+0000\n"
 "Last-Translator: gfbdrgng <hnaofegnp@hldrive.com>\n"
 "Language-Team: Russian <https://hosted.weblate.org/projects/jshelter/"
 "website-posts/ru/>\n"
@@ -1345,8 +1345,9 @@ msgid "99,39%"
 msgstr "99,39%"
 
 #: ../content/posts/crawling_results.md:block 29 (table)
+#, fuzzy
 msgid "Range.prototype.setStartAfter"
-msgstr ""
+msgstr "Range.prototype.setStartAfter"
 
 #: ../content/posts/crawling_results.md:block 29 (table)
 msgid "1 234"
@@ -6251,6 +6252,9 @@ msgid ""
 "Multiple scripts from the same website that access readings with the same "
 "timestamp must get the same results. And thus:"
 msgstr ""
+"Несколько скриптов одного и того же сайта, обращающихся к показаниям с одной "
+"и той же временной меткой, должны получать одинаковые результаты. И таким "
+"образом:"
 
 #: ../content/posts/sensorapi.md:block 68 (unordered list)
 msgid ""
