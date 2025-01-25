@@ -1,7 +1,7 @@
 #
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2025-01-24 23:45+0000\n"
+"PO-Revision-Date: 2025-01-25 23:45+0000\n"
 "Last-Translator: gfbdrgng <hnaofegnp@hldrive.com>\n"
 "Language-Team: Russian <https://hosted.weblate.org/projects/jshelter/website/"
 "ru/>\n"
@@ -2895,10 +2895,15 @@ msgid ""
 "installs JShelter by itself. We suggest that you use a separate profile for "
 "testing."
 msgstr ""
+"Драйвер [веб-браузера](#webdrivers) выбирает установленную версию веб-"
+"браузера. Один из вариантов - установить только одну версию каждого "
+"браузера. В профилях веб-браузеров не должен быть установлен JShelter. "
+"Сценарий тестирования устанавливает JShelter самостоятельно. Мы рекомендуем "
+"использовать отдельный профиль для тестирования."
 
 #: ../content/pages/integration_tests.md:block 8 (header)
 msgid "How to install Mozilla Firefox on Linux"
-msgstr ""
+msgstr "Как установить Mozilla Firefox на Linux"
 
 #: ../content/pages/integration_tests.md:block 9 (paragraph)
 msgid ""
@@ -2908,14 +2913,20 @@ msgid ""
 "firefox/channel/desktop/#nightly) channels to a local directories. Set "
 "`firefox_binary_location` in the test configuration accordingly."
 msgstr ""
+"Мы рекомендуем загружать двоичные файлы Firefox из каналов [ESR](https://"
+"www.mozilla.org/en-US/firefox/all/#product-desktop-esr), [Developer](https://"
+"www.mozilla.org/en-US/firefox/developer/) или [Nightly](https://"
+"www.mozilla.org/en-US/firefox/channel/desktop/#nightly) в локальную "
+"директорию. Установите `firefox_binary_location` в тестовой конфигурации "
+"соответствующим образом."
 
 #: ../content/pages/integration_tests.md:block 10 (paragraph)
 msgid "In Ubuntu, you can install ESR following:"
-msgstr ""
+msgstr "В Ubuntu вы можете установить ESR следующим образом:"
 
 #: ../content/pages/integration_tests.md:block 12 (header)
 msgid "Setup web browsers"
-msgstr ""
+msgstr "Настройка веб-браузеров"
 
 #: ../content/pages/integration_tests.md:block 13 (paragraph)
 msgid ""
@@ -2925,6 +2936,12 @@ msgid ""
 "en-US/kb/add-on-signing-in-firefox#w_what-are-my-options-if-i-want-to-use-an-"
 "unsigned-add-on-advanced-users)."
 msgstr ""
+"Откройте Mozilla Firefox ESR и измените предпочтение "
+"`xpinstall.signatures.required` на `false` в редакторе конфигурации Firefox ("
+"страница `about:config`). Вы можете обратиться за помощью к "
+"[официальной поддержке Mozilla] (https://support.mozilla.org/en-US/kb/add-on-"
+"signing-in-firefox#w_what-are-my-options-if-i-want-to-use-an-unsigned-add-on-"
+"advanced-users)."
 
 #: ../content/pages/integration_tests.md:block 14 (paragraph)
 msgid ""
@@ -2933,16 +2950,22 @@ msgid ""
 "enable the page to access the location. Check the option *Remember this "
 "decision* and then click *Allow*."
 msgstr ""
+"Откройте [страницу тестирования](https://polcak.github.io/jsrestrictor/test/"
+"test.html) и нажмите кнопку *Показать данные GPS*. Firefox спросит вас, "
+"хотите ли вы разрешить странице доступ к местоположению. Отметьте опцию *"
+"Запомнить это решение*, а затем нажмите *Разрешить*."
 
 #: ../content/pages/integration_tests.md:block 15 (paragraph)
 msgid ""
 "The default configuration of Google Chrome is sufficient for integration "
 "tests, so the Chrome settings do not need to be changed."
 msgstr ""
+"Для интеграционных тестов достаточно стандартной конфигурации Google Chrome, "
+"поэтому настройки Chrome менять не нужно."
 
 #: ../content/pages/integration_tests.md:block 16 (header)
 msgid "<a name=\"webdrivers\">Download web browser drivers</a>"
-msgstr ""
+msgstr "<a name=\"webdrivers\">Скачать драйверы веб-браузеров</a>"
 
 #: ../content/pages/integration_tests.md:block 17 (paragraph)
 msgid ""
@@ -2951,6 +2974,11 @@ msgid ""
 "from your repository, download the web browser drivers for your web browsers "
 "- Google Chrome and Mozilla Firefox - and your platform - Windows and Linux."
 msgstr ""
+"Для управления браузером Selenium нужны драйверы веб-браузера. Если "
+"драйверов Selenium нет в вашем репозитории пакетов или вы не хотите "
+"использовать драйверы из вашего репозитория, загрузите драйверы веб-браузера "
+"для ваших браузеров - Google Chrome и Mozilla Firefox - и вашей платформы - "
+"Windows и Linux."
 
 #: ../content/pages/integration_tests.md:block 18 (paragraph)
 msgid ""
@@ -2962,6 +2990,12 @@ msgid ""
 "incompatible version, you will see an error during the initialization of the "
 "tests."
 msgstr ""
+"Загрузите драйвер ChromeDriver с [страницы загрузки](https://"
+"chromedriver.chromium.org/downloads) для Google Chrome. Выберите версию, "
+"соответствующую версии вашего браузера Google Chrome. Загрузите нужный "
+"ChromeDriver в папку `../common_files/webbrowser_drivers` с именем "
+"`chromedriver.exe` (для Windows) или `chromedriver` (для Linux). Если вы "
+"загрузите несовместимую версию, то увидите ошибку при инициализации тестов."
 
 #: ../content/pages/integration_tests.md:block 19 (paragraph)
 msgid ""
@@ -2973,30 +3007,40 @@ msgid ""
 "`geckodriver` (for Linux). If you download an incompatible version, you will "
 "see an error during starting tests."
 msgstr ""
+"Загрузите GeckoDriver с [страницы загрузки](https://github.com/mozilla/"
+"geckodriver/releases) для Mozilla Firefox. Выберите версию, соответствующую "
+"версии вашего браузера Mozilla Firefox (обычно это самая новая версия). "
+"Загрузите нужный GeckoDriver в папку `../common_files/webbrowser_drivers` с "
+"именем `geckodriver.exe` (для Windows) или `geckodriver` (для Linux). Если "
+"вы загрузите несовместимую версию, то при запуске тестов вы увидите ошибку."
 
 #: ../content/pages/integration_tests.md:block 20 (header)
 msgid "Integration tests' configuration"
-msgstr ""
+msgstr "Конфигурация интеграционных тестов"
 
 #: ../content/pages/integration_tests.md:block 21 (paragraph)
 msgid ""
 "You can change selected browsers, their profiles, and tested JShelter levels "
 "by modifying the file `./testing/configuration.py`."
 msgstr ""
+"Вы можете изменить выбранные браузеры, их профили и протестированные уровни "
+"JShelter, изменив файл `./testing/configuration.py`."
 
 #: ../content/pages/integration_tests.md:block 22 (header)
 msgid "RUN TESTS"
-msgstr ""
+msgstr "ТЕСТЫ НА ВЫПОЛНЕНИЕ"
 
 #: ../content/pages/integration_tests.md:block 23 (header)
 msgid "on Windows OS"
-msgstr ""
+msgstr "на ОС Windows"
 
 #: ../content/pages/integration_tests.md:block 24 (ordered list)
 msgid ""
 "Install Windows Subsystem for Linux (WSL): https://docs.microsoft.com/en-us/"
 "windows/wsl/install-win10."
 msgstr ""
+"Установка Windows Subsystem для Linux (WSL): https://docs.microsoft.com/"
+"en-us/windows/wsl/install-win10."
 
 #: ../content/pages/integration_tests.md:block 24 (ordered list)
 msgid ""
@@ -3004,18 +3048,24 @@ msgid ""
 "JShelter project) and `nscl/include.sh` from Windows (CR LF) to Unix (LF) - "
 "you can use the tool `dos2unix` in WSL to convert CR LF to LF."
 msgstr ""
+"Преобразуйте EOL в скриптах `fix_manifest.sh` (в корневом каталоге проекта "
+"JShelter) и `nscl/include.sh` из Windows (CR LF) в Unix (LF) - вы можете "
+"использовать инструмент `dos2unix` в WSL для преобразования CR LF в LF."
 
 #: ../content/pages/integration_tests.md:block 24 (ordered list)
 msgid ""
 "Open the root directory of JShelter project in WSL and run the command "
 "`make`."
 msgstr ""
+"Откройте корневой каталог проекта JShelter в WSL и выполните команду `make`."
 
 #: ../content/pages/integration_tests.md:block 24 (ordered list)
 msgid ""
 "Open PowerShell in folder *integration_tests* and run command: `."
 "\\start_integration_tests.ps1`"
 msgstr ""
+"Откройте PowerShell в папке *integration_tests* и выполните команду: `."
+"\\start_integration_tests.ps1`"
 
 #: ../content/pages/integration_tests.md:block 25 (paragraph)
 msgid ""
@@ -3023,6 +3073,8 @@ msgid ""
 "exe is stored and where the files of the Firefox ESR default profile are "
 "stored."
 msgstr ""
+"Сценарий может попросить вас указать путь к директории, в которой хранится "
+"файл chrome.exe и файлы профиля Firefox ESR по умолчанию."
 
 #: ../content/pages/integration_tests.md:block 26 (paragraph)
 msgid ""
@@ -3032,28 +3084,39 @@ msgid ""
 "\\Users\\<username>\\AppData\\Roaming\\Mozilla\\Firefox\\Profiles\\<profilename>."
 "default-esr`"
 msgstr ""
+"По умолчанию chrome.exe находится в каталоге: `C:\\Program Files (x86)"
+"\\Google\\Chrome\\Application` По умолчанию профиль Firefox ESR находится в "
+"каталоге: `C:\\Users\\<имя пользователя>\\AppData\\Roaming\\Mozilla\\Firefox"
+"\\Profiles\\<profilename>.default-esr`"
 
 #: ../content/pages/integration_tests.md:block 27 (paragraph)
 msgid ""
 "If the script does not find the needed files in the default locations, it "
 "prompts you to insert the path."
 msgstr ""
+"Если сценарий не находит нужных файлов в стандартных местах, он предлагает "
+"вам вставить путь."
 
 #: ../content/pages/integration_tests.md:block 28 (paragraph)
 msgid ""
 "When script execution starts for the first time, OS Windows may ask you to "
 "allow Firewall Exception for this script (for Python). Click *Allow*."
 msgstr ""
+"Когда сценарий запускается в первый раз, OS Windows может попросить вас "
+"разрешить исключение из брандмауэра для этого сценария (для Python). Нажмите "
+"*Разрешить*."
 
 #: ../content/pages/integration_tests.md:block 29 (header)
 msgid "on Linux OS"
-msgstr ""
+msgstr "на Linux OS"
 
 #: ../content/pages/integration_tests.md:block 30 (paragraph)
 msgid ""
 "Open Terminal in folder *integration_tests* and run command: `./"
 "start_integration_tests.sh`"
 msgstr ""
+"Откройте Терминал в папке *integration_tests* и выполните команду: `./"
+"start_integration_tests.sh`"
 
 #: ../content/pages/integration_tests.md:block 31 (paragraph)
 msgid ""
@@ -3061,16 +3124,21 @@ msgid ""
 "default location of the default profile is: `/home/<username>/.mozilla/"
 "firefox/<profilename>.default-esr`"
 msgstr ""
+"Сценарий может попросить вас указать путь к профилю Firefox ESR по "
+"умолчанию. По умолчанию профиль по умолчанию расположен в каталоге: `/home/"
+"<имя пользователя>/.mozilla/firefox/<profilename>.default-esr`"
 
 #: ../content/pages/integration_tests.md:block 32 (paragraph)
 msgid ""
 "If the script does not find the needed files in the default location, it "
 "prompts you for the path."
 msgstr ""
+"Если скрипт не находит нужных файлов в стандартном расположении, он "
+"запрашивает путь."
 
 #: ../content/pages/levels.md:block 1 (paragraph)
 msgid "Title: JavaScript Shield"
-msgstr ""
+msgstr "Название: Щит JavaScript"
 
 #: ../content/pages/levels.md:block 2 (paragraph)
 msgid ""
@@ -3079,6 +3147,10 @@ msgid ""
 "confuse fingerprinters or make webpage triggered attacks impossible or "
 "harder."
 msgstr ""
+"JavaScript Shield изменяет поведение среды JavaScript, доступной для "
+"посещаемой веб-страницы. JShelter предоставляет поддельную информацию, чтобы "
+"запутать фингерпринтеры или сделать невозможными или затруднительными атаки "
+"на веб-страницы."
 
 #: ../content/pages/levels.md:block 3 (paragraph)
 msgid ""
@@ -3087,6 +3159,10 @@ msgid ""
 "defined by standards. The behaviour of the most of the wrappers can be "
 "divided into several categories:"
 msgstr ""
+"Внутренняя часть JavaScript Shield состоит из оберток - небольших фрагментов "
+"кода, которые изменяют оригинальное поведение API JavaScript (функции или "
+"свойства), определенное стандартами. Поведение большинства оберток можно "
+"разделить на несколько категорий:"
 
 #: ../content/pages/levels.md:block 4 (unordered list)
 msgid ""
@@ -3094,6 +3170,10 @@ msgid ""
 "necessary for most use cases. JavaScript Shield modifies the values so that "
 "typical and benign use cases are not affected."
 msgstr ""
+"**Уменьшение точности**: Исходное значение слишком точное и не нужно для "
+"большинства случаев использования. JavaScript Shield изменяет значения таким "
+"образом, чтобы не затрагивать типичные и доброкачественные случаи "
+"использования."
 
 #: ../content/pages/levels.md:block 4 (unordered list)
 msgid ""
@@ -3102,6 +3182,10 @@ msgid ""
 "so that the same instructions produce different result in each session and "
 "for each domain."
 msgstr ""
+"**Предоставление фальшивой информации**: Некоторые обертки предоставляют "
+"фальшивую информацию, чтобы запутать фингерпринтеров. Например, обертки для "
+"холстов модифицируют изображение так, что одни и те же инструкции дают "
+"разный результат в каждой сессии и для каждого домена."
 
 #: ../content/pages/levels.md:block 4 (unordered list)
 msgid ""
@@ -3110,26 +3194,35 @@ msgid ""
 "JavaScript Shield might return an error, an empty value, or block the API "
 "completely."
 msgstr ""
+"**Скрыть информацию**: Некоторые API предоставляют информацию, которая "
+"обычно не нужна и может быть скрыта от большинства страниц. В зависимости от "
+"API, JavaScript Shield может вернуть ошибку, пустое значение или полностью "
+"заблокировать API."
 
 #: ../content/pages/levels.md:block 5 (paragraph)
 msgid ""
 "See our blog posts for more information on [browser fingerprinting counter-"
 "measures](/fingerprinting/) and [farbling](/farbling/)."
 msgstr ""
+"Подробнее о [мерах борьбы с отпечатками пальцев в браузере](/fingerprinting/)"
+" и [фарблинге] (/farbling/) читайте в нашем блоге."
 
 #: ../content/pages/levels.md:block 6 (header)
 msgid "Protection levels"
-msgstr ""
+msgstr "Уровень защиты"
 
 #: ../content/pages/levels.md:block 7 (paragraph)
 msgid "JShelter supports the following protection levels:"
-msgstr ""
+msgstr "JShelter поддерживает следующие уровни защиты:"
 
 #: ../content/pages/levels.md:block 8 (unordered list)
 msgid ""
 "**Turn JavaScript Shield off**: Use for pages that you trust and you want to "
 "give them access to full APIs supported by the browser."
 msgstr ""
+"**Включите JavaScript Shield**: Используйте для страниц, которым вы "
+"доверяете и хотите предоставить им доступ к полным API, поддерживаемым "
+"браузером."
 
 #: ../content/pages/levels.md:block 8 (unordered list)
 msgid ""
@@ -3141,6 +3234,14 @@ msgid ""
 "and your temptation to use the service is so high that you do not want to be "
 "protected."
 msgstr ""
+"**Отключите защиту от отпечатков пальцев**: Применяйте меры безопасности, "
+"которые, скорее всего, не приведут к поломке веб-страниц, но не защитят от "
+"отпечатков пальцев. Отключите API, которые не используются часто. "
+"Используйте этот уровень, если Fingerprint Detector сообщает о низкой "
+"вероятности отпечатков пальцев, вы доверяете посещаемому сервису и/или "
+"считаете, что защита делает страницу медленной или нерабочей, и ваше "
+"искушение воспользоваться сервисом настолько велико, что вы не хотите быть "
+"защищенным."
 
 #: ../content/pages/levels.md:block 8 (unordered list)
 msgid ""
@@ -3155,6 +3256,17 @@ msgid ""
 "to compute the same fingerprint. Restart your browser if you want to change "
 "your fingerprint. If in doubt, use this level."
 msgstr ""
+"**Рекомендуется**: Заставьте браузер выглядеть по-другому для различных "
+"дактилоскопических устройств. Применять контрмеры безопасности, которые, "
+"скорее всего, не приведут к поломке веб-страниц. Слегка изменяйте результаты "
+"вызовов API на разных доменах, чтобы межсайтовый отпечаток не был "
+"стабильным. Сгенерированные значения отпечатков также отличаются при каждом "
+"перезапуске браузера. Если вам нужен другой отпечаток для одного и того же "
+"сайта без перезапуска, используйте режим инкогнито. Имейте в виду, что даже "
+"если вы выйдете с сайта, очистите куки, смените IP-адрес, модифицированные "
+"API будут предоставлять возможность вычислить тот же отпечаток. "
+"Перезапустите браузер, если хотите изменить отпечаток. Если вы сомневаетесь, "
+"используйте этот уровень."
 
 #: ../content/pages/levels.md:block 8 (unordered list)
 msgid ""
@@ -3166,34 +3278,48 @@ msgid ""
 "to limit the information provided by your browser. If you are worried about "
 "fingerprinters, make sure the Fingerprint Detector is activated."
 msgstr ""
+"**Строго**: Включите все неэкспериментальные средства защиты. Обернутые API "
+"возвращают фальшивые значения. Некоторые API блокируются полностью, другие "
+"предоставляют значимые, но редкие значения. Некоторые возвращаемые значения "
+"бессмысленны. Этот уровень сделает вас уязвимым для отпечатков пальцев, "
+"поскольку результаты вызовов API обычно изменяются одинаково на всех веб-"
+"узлах и в каждой сессии. Используйте этот уровень, если хотите ограничить "
+"информацию, предоставляемую браузером. Если вас беспокоят дактилоскописты, "
+"убедитесь, что активирован детектор отпечатков пальцев."
 
 #: ../content/pages/license.md:block 1 (paragraph)
 msgid "Title: GNU General Public License"
-msgstr ""
+msgstr "Название: GNU General Public License"
 
 #: ../content/pages/license.md:block 2 (paragraph)
 msgid "Version 3, 29 June 2007"
-msgstr ""
+msgstr "Версия 3, 29 июня 2007 г"
 
 #: ../content/pages/license.md:block 3 (paragraph)
 msgid "Copyright (C) 2007 [Free Software Foundation, Inc.](https://fsf.org/)"
 msgstr ""
+"Авторское право (C) 2007 [ Фонд свободного программного обеспечения, Inc.]"
+"(https://fsf.org/)"
 
 #: ../content/pages/license.md:block 4 (paragraph)
 msgid ""
 "Everyone is permitted to copy and distribute verbatim copies of this license "
 "document, but changing it is not allowed."
 msgstr ""
+"Всем разрешается копировать и распространять дословные копии этого "
+"лицензионного документа, но изменять его не разрешается."
 
 #: ../content/pages/license.md:block 5 (header)
 msgid "Preamble"
-msgstr ""
+msgstr "Преамбула"
 
 #: ../content/pages/license.md:block 6 (paragraph)
 msgid ""
 "The GNU General Public License is a free, copyleft license for software and "
 "other kinds of works."
 msgstr ""
+"Стандартная общественная лицензия GNU - это свободная лицензия с авторским "
+"левом для программ и других видов работ."
 
 #: ../content/pages/license.md:block 7 (paragraph)
 msgid ""
@@ -3205,6 +3331,15 @@ msgid ""
 "License for most of our software; it applies also to any other work released "
 "this way by its authors. You can apply it to your programs, too."
 msgstr ""
+"Лицензии на большинство программ и других практических работ разработаны "
+"так, чтобы лишить вас свободы делиться ими и изменять их. В отличие от них, "
+"Стандартная общественная лицензия GNU призвана гарантировать вашу свободу "
+"делиться и изменять все версии программы - чтобы убедиться, что она остается "
+"свободной для всех пользователей. Мы, Фонд свободного программного "
+"обеспечения, используем Стандартную общественную лицензию GNU для "
+"большинства наших программ; она также применяется к любым другим работам, "
+"выпущенным таким образом их авторами. Вы тоже можете применять ее к своим "
+"программам."
 
 #: ../content/pages/license.md:block 8 (paragraph)
 msgid ""
@@ -3215,6 +3350,12 @@ msgid ""
 "change the software or use pieces of it in new free programs, and that you "
 "know you can do these things."
 msgstr ""
+"Когда мы говорим о свободных программах, мы имеем в виду свободу, а не цену. "
+"Наши общедоступные лицензии разработаны для того, чтобы вы могли свободно "
+"распространять копии свободных программ (и брать за них деньги, если хотите)"
+", чтобы вы получали исходный текст или могли его получить, если хотите, "
+"чтобы вы могли изменять программы или использовать их части в новых "
+"свободных программах, и чтобы вы знали, что можете делать эти вещи."
 
 #: ../content/pages/license.md:block 9 (paragraph)
 msgid ""
@@ -3223,6 +3364,10 @@ msgid ""
 "responsibilities if you distribute copies of the software, or if you modify "
 "it: responsibilities to respect the freedom of others."
 msgstr ""
+"Чтобы защитить ваши права, мы должны помешать другим отказывать вам в этих "
+"правах или просить вас отказаться от них. Поэтому вы несете определенные "
+"обязанности, если распространяете копии программного обеспечения или вносите "
+"в него изменения: обязанности уважать свободу других людей."
 
 #: ../content/pages/license.md:block 10 (paragraph)
 msgid ""
@@ -3231,6 +3376,10 @@ msgid ""
 "received. You must make sure that they, too, receive or can get the source "
 "code. And you must show them these terms so they know their rights."
 msgstr ""
+"Например, если вы распространяете копии такой программы, безвозмездно или за "
+"плату, вы должны передать получателям те же свободы, которые получили вы. Вы "
+"должны убедиться, что они тоже получат или смогут получить исходный код. И "
+"вы должны показать им эти условия, чтобы они знали свои права."
 
 #: ../content/pages/license.md:block 11 (paragraph)
 msgid ""
@@ -3238,6 +3387,9 @@ msgid ""
 "assert copyright on the software, and (2) offer you this License giving you "
 "legal permission to copy, distribute and/or modify it."
 msgstr ""
+"Разработчики, использующие GNU GPL, защищают ваши права в два этапа: (1) "
+"подтверждают авторские права на программу и (2) предлагают вам эту лицензию, "
+"дающую вам законное разрешение копировать, распространять и/или изменять ее."
 
 #: ../content/pages/license.md:block 12 (paragraph)
 msgid ""
@@ -3247,6 +3399,10 @@ msgid ""
 "their problems will not be attributed erroneously to authors of previous "
 "versions."
 msgstr ""
+"Для защиты разработчиков и авторов GPL ясно объясняет, что на эти свободные "
+"программы нет никакой гарантии. Для защиты пользователей и авторов GPL "
+"требует, чтобы измененные версии помечались как измененные, чтобы их "
+"проблемы не были ошибочно приписаны авторам предыдущих версий."
 
 #: ../content/pages/license.md:block 13 (paragraph)
 msgid ""
@@ -3261,6 +3417,17 @@ msgid ""
 "those domains in future versions of the GPL, as needed to protect the "
 "freedom of users."
 msgstr ""
+"Некоторые устройства спроектированы таким образом, чтобы запретить "
+"пользователям устанавливать или запускать модифицированные версии "
+"программного обеспечения, хотя производитель может это сделать. Это в корне "
+"несовместимо с целью защиты свободы пользователей изменять программное "
+"обеспечение. Систематические злоупотребления такого рода происходят в "
+"области продуктов, предназначенных для индивидуального использования, и "
+"именно здесь они наиболее неприемлемы. Поэтому мы разработали эту версию "
+"GPL, чтобы запретить такую практику для этих продуктов. Если подобные "
+"проблемы возникнут в других областях, мы готовы распространить это положение "
+"на эти области в будущих версиях GPL, если это будет необходимо для защиты "
+"свободы пользователей."
 
 #: ../content/pages/license.md:block 14 (paragraph)
 msgid ""
@@ -3271,30 +3438,42 @@ msgid ""
 "effectively proprietary. To prevent this, the GPL assures that patents "
 "cannot be used to render the program non-free."
 msgstr ""
+"Наконец, каждой программе постоянно угрожают патенты на программное "
+"обеспечение. Государства не должны позволять патентам ограничивать "
+"разработку и использование программ на компьютерах общего назначения, но в "
+"тех государствах, которые это делают, мы хотим избежать особой опасности, "
+"что патенты, применяемые к свободной программе, могут сделать ее фактически "
+"несвободной. Чтобы предотвратить это, GPL гарантирует, что патенты не могут "
+"быть использованы для того, чтобы сделать программу несвободной."
 
 #: ../content/pages/license.md:block 15 (paragraph)
 msgid ""
 "The precise terms and conditions for copying, distribution and modification "
 "follow."
 msgstr ""
+"Далее следуют точные условия копирования, распространения и модификации."
 
 #: ../content/pages/license.md:block 16 (header)
 msgid "TERMS AND CONDITIONS"
-msgstr ""
+msgstr "ПРАВИЛА И УСЛОВИЯ"
 
 #: ../content/pages/license.md:block 17 (header)
 msgid "0. Definitions."
-msgstr ""
+msgstr "0. Определения."
 
 #: ../content/pages/license.md:block 18 (paragraph)
 msgid "\"This License\" refers to version 3 of the GNU General Public License."
 msgstr ""
+"\"Эта лицензия\" относится к версии 3 Стандартной общественной лицензии GNU."
 
 #: ../content/pages/license.md:block 19 (paragraph)
 msgid ""
 "\"Copyright\" also means copyright-like laws that apply to other kinds of "
 "works, such as semiconductor masks."
 msgstr ""
+"Под \"авторским правом\" также понимаются законы, подобные авторскому праву, "
+"которые применяются к другим видам работ, например, к полупроводниковым "
+"маскам."
 
 #: ../content/pages/license.md:block 20 (paragraph)
 msgid ""
@@ -3302,6 +3481,10 @@ msgid ""
 "License. Each licensee is addressed as \"you\". \"Licensees\" and "
 "\"recipients\" may be individuals or organizations."
 msgstr ""
+"Под \"Программой\" понимается любая работа, защищенная авторским правом, "
+"лицензируемая в соответствии с настоящей Лицензией. Каждый лицензиат "
+"обозначается как \"вы\". \"Лицензиаты\" и \"получатели\" могут быть частными "
+"лицами или организациями."
 
 #: ../content/pages/license.md:block 21 (paragraph)
 msgid ""
@@ -3310,12 +3493,19 @@ msgid ""
 "copy. The resulting work is called a \"modified version\" of the earlier "
 "work or a work \"based on\" the earlier work."
 msgstr ""
+"Модифицировать\" произведение - значит скопировать с него или адаптировать "
+"его полностью или частично таким образом, который требует разрешения на "
+"авторское право, кроме создания точной копии. Полученное в результате "
+"произведение называется \"измененной версией\" предыдущего произведения или "
+"произведением, \"основанным\" на предыдущем произведении."
 
 #: ../content/pages/license.md:block 22 (paragraph)
 msgid ""
 "A \"covered work\" means either the unmodified Program or a work based on "
 "the Program."
 msgstr ""
+"Охватываемое произведение\" означает либо немодифицированную Программу, либо "
+"произведение, основанное на Программе."
 
 #: ../content/pages/license.md:block 23 (paragraph)
 msgid ""
@@ -3326,6 +3516,12 @@ msgid ""
 "or without modification), making available to the public, and in some "
 "countries other activities as well."
 msgstr ""
+"\"Распространять\" произведение означает делать с ним все, что без "
+"разрешения может привести к прямой или вторичной ответственности за "
+"нарушение действующего законодательства об авторском праве, за исключением "
+"исполнения на компьютере или модификации частной копии. Распространение "
+"включает в себя копирование, распространение (с изменениями или без), "
+"доведение до всеобщего сведения, а в некоторых странах и другие действия."
 
 #: ../content/pages/license.md:block 24 (paragraph)
 msgid ""
@@ -3333,6 +3529,10 @@ msgid ""
 "parties to make or receive copies. Mere interaction with a user through a "
 "computer network, with no transfer of a copy, is not conveying."
 msgstr ""
+"Под \"передачей\" произведения понимается любой вид распространения, "
+"позволяющий другим лицам создавать или получать копии. Простое "
+"взаимодействие с пользователем через компьютерную сеть, без передачи копии, "
+"не является передачей."
 
 #: ../content/pages/license.md:block 25 (paragraph)
 msgid ""
@@ -3345,10 +3545,20 @@ msgid ""
 "commands or options, such as a menu, a prominent item in the list meets this "
 "criterion."
 msgstr ""
+"Интерактивный пользовательский интерфейс отображает "
+"\"Соответствующие правовые уведомления\" в той мере, в какой он включает "
+"удобную и заметную функцию, которая (1) отображает соответствующее "
+"уведомление об авторских правах и (2) сообщает пользователю, что на "
+"произведение не предоставляется гарантия (за исключением случаев, когда "
+"гарантии предоставляются), что лицензиаты могут передавать произведение в "
+"соответствии с настоящей Лицензией, и как просмотреть копию настоящей "
+"Лицензии. Если интерфейс представляет собой список команд или опций "
+"пользователя, например, меню, то этому критерию соответствует заметный пункт "
+"в списке."
 
 #: ../content/pages/license.md:block 26 (header)
 msgid "1. Source Code."
-msgstr ""
+msgstr "1. Исходный код."
 
 #: ../content/pages/license.md:block 27 (paragraph)
 msgid ""
@@ -3356,6 +3566,9 @@ msgid ""
 "making modifications to it. \"Object code\" means any non-source form of a "
 "work."
 msgstr ""
+"Исходный код\" произведения означает предпочтительную форму произведения для "
+"внесения в него изменений. \"Объектный код\" означает любую форму "
+"произведения, не являющуюся исходной."
 
 #: ../content/pages/license.md:block 28 (paragraph)
 msgid ""
@@ -3364,6 +3577,11 @@ msgid ""
 "interfaces specified for a particular programming language, one that is "
 "widely used among developers working in that language."
 msgstr ""
+"Стандартный интерфейс\" означает интерфейс, который либо является "
+"официальным стандартом, определенным признанным органом по стандартизации, "
+"либо, в случае интерфейсов, определенных для конкретного языка "
+"программирования, широко используется среди разработчиков, работающих на "
+"этом языке."
 
 #: ../content/pages/license.md:block 29 (paragraph)
 msgid ""
@@ -3378,6 +3596,17 @@ msgid ""
 "compiler used to produce the work, or an object code interpreter used to run "
 "it."
 msgstr ""
+"Системные библиотеки\" исполняемого произведения включают все, кроме "
+"произведения в целом, что (a) включено в обычную форму упаковки основного "
+"компонента, но не является частью этого основного компонента, и (b) служит "
+"только для обеспечения возможности использования произведения с этим "
+"основным компонентом или для реализации стандартного интерфейса, реализация "
+"которого доступна публике в виде исходного кода. Основной компонент\" в "
+"данном контексте означает основной существенный компонент (ядро, оконная "
+"система и т. д.) конкретной операционной системы (если таковая имеется), на "
+"которой выполняется исполняемое произведение, или компилятор, используемый "
+"для создания произведения, или интерпретатор объектного кода, используемый "
+"для его выполнения."
 
 #: ../content/pages/license.md:block 30 (paragraph)
 msgid ""
@@ -3393,21 +3622,38 @@ msgid ""
 "designed to require, such as by intimate data communication or control flow "
 "between those subprograms and other parts of the work."
 msgstr ""
+"Соответствующий источник\" для произведения в форме объектного кода означает "
+"весь исходный код, необходимый для создания, установки и (для исполняемого "
+"произведения) запуска объектного кода и модификации произведения, включая "
+"скрипты для управления этими действиями. Однако оно не включает системные "
+"библиотеки произведения, а также инструменты общего назначения или "
+"общедоступные бесплатные программы, которые используются без изменений при "
+"выполнении этих действий, но не являются частью произведения. Например, "
+"соответствующий источник включает файлы определения интерфейса, связанные с "
+"исходными файлами произведения, и исходный код совместно используемых "
+"библиотек и динамически связываемых подпрограмм, которые специально "
+"разработаны для того, чтобы требовать от произведения, например, для "
+"интимной передачи данных или потока управления между этими подпрограммами и "
+"другими частями произведения."
 
 #: ../content/pages/license.md:block 31 (paragraph)
 msgid ""
 "The Corresponding Source need not include anything that users can regenerate "
 "automatically from other parts of the Corresponding Source."
 msgstr ""
+"Соответствующий источник не должен включать ничего, что пользователи могут "
+"автоматически регенерировать из других частей соответствующего источника."
 
 #: ../content/pages/license.md:block 32 (paragraph)
 msgid ""
 "The Corresponding Source for a work in source code form is that same work."
 msgstr ""
+"Соответствующим источником для произведения в форме исходного кода является "
+"это же произведение."
 
 #: ../content/pages/license.md:block 33 (header)
 msgid "2. Basic Permissions."
-msgstr ""
+msgstr "2. Основные разрешения."
 
 #: ../content/pages/license.md:block 34 (paragraph)
 msgid ""
@@ -3419,6 +3665,16 @@ msgid ""
 "work. This License acknowledges your rights of fair use or other equivalent, "
 "as provided by copyright law."
 msgstr ""
+"Все права, предоставляемые по данной Лицензии, предоставляются на срок "
+"действия авторских прав на Программу и являются безотзывными при соблюдении "
+"указанных условий. Настоящая Лицензия однозначно подтверждает ваше "
+"неограниченное разрешение на запуск немодифицированной Программы. На "
+"выходные данные, полученные в результате выполнения произведения, на которое "
+"распространяется действие настоящей Лицензии, распространяется только в том "
+"случае, если выходные данные, с учетом их содержания, представляют собой "
+"произведение, на которое распространяется действие настоящей Лицензии. "
+"Настоящая Лицензия признает ваши права на добросовестное использование или "
+"другие эквиваленты, предусмотренные законом об авторском праве."
 
 #: ../content/pages/license.md:block 35 (paragraph)
 msgid ""
@@ -3433,6 +3689,18 @@ msgid ""
 "making any copies of your copyrighted material outside their relationship "
 "with you."
 msgstr ""
+"Вы можете создавать, запускать и распространять закрытые работы, которые вы "
+"не передаете, без каких-либо условий до тех пор, пока ваша лицензия остается "
+"в силе. Вы можете передавать произведения, на которые распространяется "
+"действие лицензии, другим лицам с единственной целью, чтобы они вносили "
+"изменения исключительно для вас или предоставляли вам средства для запуска "
+"таких произведений, при условии, что вы соблюдаете условия настоящей "
+"Лицензии при передаче всех материалов, авторские права на которые вам не "
+"принадлежат. Те, кто таким образом делает или запускает для вас работы, на "
+"которые распространяется действие Лицензии, должны делать это исключительно "
+"от вашего имени, под вашим руководством и контролем, на условиях, "
+"запрещающих им делать любые копии ваших материалов, защищенных авторским "
+"правом, вне рамок их отношений с вами."
 
 #: ../content/pages/license.md:block 36 (paragraph)
 msgid ""
@@ -3440,10 +3708,13 @@ msgid ""
 "conditions stated below. Sublicensing is not allowed; section 10 makes it "
 "unnecessary."
 msgstr ""
+"Передача при любых других обстоятельствах разрешена только на условиях, "
+"указанных ниже. Сублицензирование не допускается; раздел 10 делает его "
+"ненужным."
 
 #: ../content/pages/license.md:block 37 (header)
 msgid "3. Protecting Users' Legal Rights From Anti-Circumvention Law."
-msgstr ""
+msgstr "3. Защита законных прав пользователей от обхода закона."
 
 #: ../content/pages/license.md:block 38 (paragraph)
 msgid ""
@@ -3452,6 +3723,11 @@ msgid ""
 "copyright treaty adopted on 20 December 1996, or similar laws prohibiting or "
 "restricting circumvention of such measures."
 msgstr ""
+"Ни одно из охваченных произведений не должно считаться частью эффективной "
+"технологической меры в соответствии с любым применимым законом, выполняющим "
+"обязательства по статье 11 Договора ВОИС по авторскому праву, принятого 20 "
+"декабря 1996 г., или аналогичными законами, запрещающими или ограничивающими "
+"обход таких мер."
 
 #: ../content/pages/license.md:block 39 (paragraph)
 msgid ""
@@ -3462,10 +3738,18 @@ msgid ""
 "the work as a means of enforcing, against the work's users, your or third "
 "parties' legal rights to forbid circumvention of technological measures."
 msgstr ""
+"При передаче произведения, на которое распространяется действие лицензии, вы "
+"отказываетесь от любых юридических прав на запрет обхода технологических мер "
+"в той мере, в какой такой обход осуществляется путем осуществления прав, "
+"предусмотренных настоящей Лицензией в отношении произведения, на которое "
+"распространяется действие лицензии, и вы отказываетесь от любых намерений "
+"ограничить эксплуатацию или модификацию произведения в качестве средства "
+"принуждения пользователей произведения к осуществлению ваших или третьих лиц "
+"юридических прав на запрет обхода технологических мер."
 
 #: ../content/pages/license.md:block 40 (header)
 msgid "4. Conveying Verbatim Copies."
-msgstr ""
+msgstr "4. Передача стенографических копий."
 
 #: ../content/pages/license.md:block 41 (paragraph)
 msgid ""
@@ -3477,16 +3761,26 @@ msgid ""
 "warranty; and give all recipients a copy of this License along with the "
 "Program."
 msgstr ""
+"Вы можете передавать дословные копии исходного кода Программы по мере их "
+"получения на любом носителе при условии, что на каждой копии будет помещено "
+"соответствующее уведомление об авторских правах; будут сохранены все "
+"уведомления о том, что настоящая Лицензия и любые не разрешающие условия, "
+"добавленные в соответствии с разделом 7, применяются к коду; будут сохранены "
+"все уведомления об отсутствии каких-либо гарантий; всем получателям вместе с "
+"Программой будет передана копия настоящей Лицензии."
 
 #: ../content/pages/license.md:block 42 (paragraph)
 msgid ""
 "You may charge any price or no price for each copy that you convey, and you "
 "may offer support or warranty protection for a fee."
 msgstr ""
+"Вы можете взимать любую цену или не взимать никакой цены за каждую "
+"передаваемую вами копию, а также предлагать поддержку или гарантийную защиту "
+"за определенную плату."
 
 #: ../content/pages/license.md:block 43 (header)
 msgid "5. Conveying Modified Source Versions."
-msgstr ""
+msgstr "5. Передача измененных версий источника."
 
 #: ../content/pages/license.md:block 44 (paragraph)
 msgid ""
@@ -3494,12 +3788,17 @@ msgid ""
 "it from the Program, in the form of source code under the terms of section "
 "4, provided that you also meet all of these conditions:"
 msgstr ""
+"Вы можете передать произведение, основанное на Программе или модификациях "
+"для ее создания на основе Программы, в виде исходного кода в соответствии с "
+"условиями раздела 4 при условии, что вы также выполните все эти условия:"
 
 #: ../content/pages/license.md:block 45 (unordered list)
 msgid ""
 "a) The work must carry prominent notices stating that you modified it, and "
 "giving a relevant date."
 msgstr ""
+"a) На работе должны быть заметные надписи о том, что вы внесли в нее "
+"изменения, и указана соответствующая дата."
 
 #: ../content/pages/license.md:block 45 (unordered list)
 msgid ""
@@ -3507,6 +3806,10 @@ msgid ""
 "this License and any conditions added under section 7. This requirement "
 "modifies the requirement in section 4 to \"keep intact all notices\"."
 msgstr ""
+"b) На произведении должны быть заметные уведомления о том, что оно выпущено "
+"в соответствии с настоящей Лицензией и любыми условиями, добавленными в "
+"соответствии с разделом 7. Это требование изменяет требование раздела 4 о "
+"\"сохранении в неизменном виде всех уведомлений\"."
 
 #: ../content/pages/license.md:block 45 (unordered list)
 msgid ""
@@ -3517,6 +3820,13 @@ msgid ""
 "License gives no permission to license the work in any other way, but it "
 "does not invalidate such permission if you have separately received it."
 msgstr ""
+"c) Вы обязаны предоставлять лицензию на все произведение в целом в "
+"соответствии с настоящей Лицензией любому, кто получит копию. Таким образом, "
+"настоящая Лицензия применяется, наряду с любыми применимыми дополнительными "
+"условиями раздела 7, ко всему произведению и всем его частям, независимо от "
+"того, как они упакованы. Настоящая Лицензия не дает разрешения на "
+"лицензирование произведения каким-либо другим способом, но не отменяет "
+"такого разрешения, если оно было получено вами отдельно."
 
 #: ../content/pages/license.md:block 45 (unordered list)
 msgid ""
@@ -3525,6 +3835,11 @@ msgid ""
 "interfaces that do not display Appropriate Legal Notices, your work need not "
 "make them do so."
 msgstr ""
+"d) Если произведение имеет интерактивные пользовательские интерфейсы, каждый "
+"из них должен отображать соответствующие правовые уведомления; однако если "
+"программа имеет интерактивные интерфейсы, которые не отображают "
+"соответствующие правовые уведомления, в вашем произведении нет необходимости "
+"заставлять их это делать."
 
 #: ../content/pages/license.md:block 46 (paragraph)
 msgid ""
@@ -3537,10 +3852,20 @@ msgid ""
 "permit. Inclusion of a covered work in an aggregate does not cause this "
 "License to apply to the other parts of the aggregate."
 msgstr ""
+"Компиляция покрытого произведения с другими отдельными и независимыми "
+"произведениями, которые по своей природе не являются продолжением покрытого "
+"произведения и которые не объединены с ним таким образом, чтобы образовать "
+"более крупную программу, в объеме или на объеме носителя хранения или "
+"распространения, называется \"совокупностью\", если компиляция и вытекающие "
+"из нее авторские права не используются для ограничения доступа или законных "
+"прав пользователей компиляции сверх того, что допускают отдельные "
+"произведения. Включение в сборник произведения, на которое распространяется "
+"авторское право, не влечет за собой применения настоящей Лицензии к другим "
+"частям сборника."
 
 #: ../content/pages/license.md:block 47 (header)
 msgid "6. Conveying Non-Source Forms."
-msgstr ""
+msgstr "6. Передача неисточниковых форм."
 
 #: ../content/pages/license.md:block 48 (paragraph)
 msgid ""
@@ -3548,6 +3873,10 @@ msgid ""
 "sections 4 and 5, provided that you also convey the machine-readable "
 "Corresponding Source under the terms of this License, in one of these ways:"
 msgstr ""
+"Вы можете передавать покрываемое произведение в форме объектного кода в "
+"соответствии с условиями разделов 4 и 5 при условии, что вы также передаете "
+"машиночитаемый Соответствующий исходный текст в соответствии с условиями "
+"настоящей Лицензии одним из следующих способов:"
 
 #: ../content/pages/license.md:block 49 (unordered list)
 msgid ""
@@ -3555,6 +3884,10 @@ msgid ""
 "a physical distribution medium), accompanied by the Corresponding Source "
 "fixed on a durable physical medium customarily used for software interchange."
 msgstr ""
+"a) Содержать объектный код в физическом продукте (включая физический "
+"носитель распространения) или воплощенный в нем, сопровождаемый "
+"соответствующим исходным кодом, зафиксированным на долговечном физическом "
+"носителе, обычно используемом для обмена программным обеспечением."
 
 #: ../content/pages/license.md:block 49 (unordered list)
 msgid ""
@@ -3569,6 +3902,17 @@ msgid ""
 "source, or (2) access to copy the Corresponding Source from a network server "
 "at no charge."
 msgstr ""
+"b) передать объектный код в физическом продукте (включая физический носитель)"
+", сопровождаемый письменным предложением, действительным в течение не менее "
+"трех лет и действующим до тех пор, пока вы предлагаете запасные части или "
+"поддержку клиентов для этой модели продукта, предоставить любому лицу, "
+"обладающему объектным кодом, либо (1) копию соответствующего исходного "
+"текста для всего программного обеспечения в продукте, на который "
+"распространяется настоящая Лицензия, на долговечном физическом носителе, "
+"обычно используемом для обмена программным обеспечением, по цене, не "
+"превышающей ваши разумные затраты на физическую передачу исходного текста, "
+"либо (2) доступ к копированию соответствующего исходного текста с сетевого "
+"сервера на безвозмездной основе."
 
 #: ../content/pages/license.md:block 49 (unordered list)
 msgid ""
@@ -3577,6 +3921,10 @@ msgid ""
 "occasionally and noncommercially, and only if you received the object code "
 "with such an offer, in accord with subsection 6b."
 msgstr ""
+"c) Передать отдельные копии объектного кода с копией письменного предложения "
+"предоставить Соответствующий источник. Этот вариант допускается только в "
+"отдельных случаях и некоммерческих целях, и только если вы получили "
+"объектный код вместе с таким предложением в соответствии с подразделом 6b."
 
 #: ../content/pages/license.md:block 49 (unordered list)
 msgid ""
@@ -3592,6 +3940,18 @@ msgid ""
 "Source, you remain obligated to ensure that it is available for as long as "
 "needed to satisfy these requirements."
 msgstr ""
+"d) Передавать объектный код, предоставляя доступ к нему из определенного "
+"места (бесплатно или за плату), и предлагать эквивалентный доступ к "
+"Соответствующему источнику тем же способом через то же место без "
+"дополнительной оплаты. Вам не нужно требовать от получателей копировать "
+"Соответствующий источник вместе с объектным кодом. Если местом копирования "
+"объектного кода является сетевой сервер, соответствующий источник может "
+"находиться на другом сервере (управляемом вами или третьей стороной), "
+"который поддерживает эквивалентные средства копирования, при условии, что "
+"рядом с объектным кодом вы сохраняете четкие указания, где найти "
+"соответствующий источник. Независимо от того, на каком сервере находится "
+"Соответствующий источник, вы обязаны обеспечить его доступность в течение "
+"времени, необходимого для выполнения этих требований."
 
 #: ../content/pages/license.md:block 49 (unordered list)
 msgid ""
@@ -3600,6 +3960,10 @@ msgid ""
 "work are being offered to the general public at no charge under subsection "
 "6d."
 msgstr ""
+"e) Передавать объектный код с помощью пиринговой передачи, при условии, что "
+"вы сообщите другим пиринговым пользователям, где объектный код и "
+"Соответствующий источник произведения предлагаются широкой публике бесплатно "
+"в соответствии с подразделом 6d."
 
 #: ../content/pages/license.md:block 50 (paragraph)
 msgid ""
@@ -3607,6 +3971,9 @@ msgid ""
 "the Corresponding Source as a System Library, need not be included in "
 "conveying the object code work."
 msgstr ""
+"Отделяемая часть объектного кода, исходный код которой исключен из "
+"соответствующего источника как системной библиотеки, не обязательно должна "
+"быть включена в передачу произведения объектного кода."
 
 #: ../content/pages/license.md:block 51 (paragraph)
 msgid ""
@@ -3623,6 +3990,20 @@ msgid ""
 "non-consumer uses, unless such uses represent the only significant mode of "
 "use of the product."
 msgstr ""
+"Пользовательский продукт\" - это либо (1) \"потребительский продукт\", что "
+"означает любую материальную личную собственность, которая обычно "
+"используется для личных, семейных или домашних целей, либо (2) что-либо, "
+"предназначенное или продаваемое для встраивания в жилище. При определении "
+"того, является ли товар потребительским товаром, сомнительные случаи должны "
+"решаться в пользу покрытия. В отношении конкретного товара, полученного "
+"конкретным пользователем, \"обычно используемый\" означает типичное или "
+"обычное использование данного класса товаров, независимо от статуса "
+"конкретного пользователя или способа, которым конкретный пользователь "
+"фактически использует, ожидает или предполагает использовать товар. Продукт "
+"является потребительским продуктом независимо от того, имеет ли он "
+"существенное коммерческое, промышленное или непотребительское применение, "
+"если только такое применение не является единственным существенным способом "
+"использования продукта."
 
 #: ../content/pages/license.md:block 52 (paragraph)
 msgid ""
@@ -3634,6 +4015,14 @@ msgid ""
 "no case prevented or interfered with solely because modification has been "
 "made."
 msgstr ""
+"\"Информация об установке\" для Пользовательского продукта означает любые "
+"методы, процедуры, ключи авторизации или другую информацию, необходимую для "
+"установки и выполнения модифицированных версий покрываемого произведения в "
+"данном Пользовательском продукте из модифицированной версии его "
+"Соответствующего источника. Информация должна быть достаточной для того, "
+"чтобы гарантировать, что дальнейшее функционирование модифицированного "
+"объектного кода ни в коем случае не будет предотвращено или нарушено только "
+"потому, что была произведена модификация."
 
 #: ../content/pages/license.md:block 53 (paragraph)
 msgid ""
@@ -3647,6 +4036,16 @@ msgid ""
 "third party retains the ability to install modified object code on the User "
 "Product (for example, the work has been installed in ROM)."
 msgstr ""
+"Если вы передаете произведение объектного кода в соответствии с этим "
+"разделом в составе или вместе с Пользовательским продуктом, или специально "
+"для использования в нем, и передача происходит как часть сделки, в которой "
+"право владения и использования Пользовательского продукта передается "
+"получателю на вечные времена или на определенный срок (независимо от того, "
+"как характеризуется сделка), Соответствующий источник, передаваемый в "
+"соответствии с этим разделом, должен сопровождаться Информацией об "
+"установке. Однако это требование не применяется, если ни вы, ни третье лицо "
+"не сохраняют возможности установки модифицированного объектного кода на "
+"Пользовательский продукт (например, произведение было установлено в ПЗУ)."
 
 #: ../content/pages/license.md:block 54 (paragraph)
 msgid ""
@@ -3658,6 +4057,13 @@ msgid ""
 "operation of the network or violates the rules and protocols for "
 "communication across the network."
 msgstr ""
+"Требование о предоставлении информации об установке не включает в себя "
+"требование о продолжении предоставления услуг поддержки, гарантии или "
+"обновлений для работы, которая была модифицирована или установлена "
+"получателем, или для Пользовательского продукта, в который она была "
+"модифицирована или установлена. В доступе к сети может быть отказано, если "
+"сама модификация существенно и негативно влияет на работу сети или нарушает "
+"правила и протоколы обмена данными в сети."
 
 #: ../content/pages/license.md:block 55 (paragraph)
 msgid ""
@@ -3667,10 +4073,15 @@ msgid ""
 "and must require no special password or key for unpacking, reading or "
 "copying."
 msgstr ""
+"Соответствующий источник, переданный в соответствии с этим разделом, и "
+"информация об установке, предоставленная в соответствии с этим разделом, "
+"должны быть в формате, который публично документирован (и с реализацией, "
+"доступной для общественности в виде исходного кода), и не должны требовать "
+"специального пароля или ключа для распаковки, чтения или копирования."
 
 #: ../content/pages/license.md:block 56 (header)
 msgid "7. Additional Terms."
-msgstr ""
+msgstr "7. Дополнительные условия."
 
 #: ../content/pages/license.md:block 57 (paragraph)
 msgid ""
@@ -3683,6 +4094,15 @@ msgid ""
 "entire Program remains governed by this License without regard to the "
 "additional permissions."
 msgstr ""
+"\"Дополнительные разрешения\" - это условия, которые дополняют условия "
+"настоящей Лицензии, делая исключения из одного или нескольких ее условий. "
+"Дополнительные разрешения, применимые ко всей Программе, рассматриваются так "
+"же, как если бы они были включены в настоящую Лицензию, в той степени, в "
+"которой они действительны в соответствии с применимым законодательством. "
+"Если дополнительные разрешения применяются только к части Программы, эта "
+"часть может быть использована отдельно в соответствии с этими разрешениями, "
+"но вся Программа остается под действием настоящей Лицензии без учета "
+"дополнительных разрешений."
 
 #: ../content/pages/license.md:block 58 (paragraph)
 msgid ""
@@ -3693,6 +4113,14 @@ msgid ""
 "added by you to a covered work, for which you have or can give appropriate "
 "copyright permission."
 msgstr ""
+"Когда вы передаете копию произведения, на которое распространяется действие "
+"лицензии, вы можете по своему усмотрению удалить любые дополнительные "
+"разрешения с этой копии или с любой ее части. (Дополнительные разрешения "
+"могут быть написаны таким образом, чтобы требовать их удаления в "
+"определенных случаях, когда вы изменяете произведение). Вы можете поместить "
+"дополнительные разрешения на материал, добавленный вами к покрытому "
+"произведению, на который вы имеете или можете предоставить соответствующее "
+"разрешение на авторские права."
 
 #: ../content/pages/license.md:block 59 (paragraph)
 msgid ""
@@ -3700,12 +4128,18 @@ msgid ""
 "a covered work, you may (if authorized by the copyright holders of that "
 "material) supplement the terms of this License with terms:"
 msgstr ""
+"Несмотря на любые другие положения настоящей Лицензии, в отношении "
+"материалов, которые вы добавляете к покрытому произведению, вы можете (при "
+"наличии разрешения владельцев авторских прав на эти материалы) дополнить "
+"условия настоящей Лицензии условиями:"
 
 #: ../content/pages/license.md:block 60 (unordered list)
 msgid ""
 "a) Disclaiming warranty or limiting liability differently from the terms of "
 "sections 15 and 16 of this License; or"
 msgstr ""
+"a) отказ от гарантий или ограничение ответственности, отличающиеся от "
+"условий разделов 15 и 16 настоящей Лицензии; или"
 
 #: ../content/pages/license.md:block 60 (unordered list)
 msgid ""
@@ -3713,6 +4147,9 @@ msgid ""
 "attributions in that material or in the Appropriate Legal Notices displayed "
 "by works containing it; or"
 msgstr ""
+"b) требуя сохранения определенных обоснованных юридических уведомлений или "
+"авторских атрибуций в этом материале или в соответствующих юридических "
+"уведомлениях, отображаемых в содержащих его произведениях; или"
 
 #: ../content/pages/license.md:block 60 (unordered list)
 msgid ""
@@ -3720,18 +4157,26 @@ msgid ""
 "requiring that modified versions of such material be marked in reasonable "
 "ways as different from the original version; or"
 msgstr ""
+"c) запрет на введение в заблуждение относительно происхождения такого "
+"материала или требование, чтобы измененные версии такого материала были "
+"помечены разумными способами как отличающиеся от оригинальной версии; или"
 
 #: ../content/pages/license.md:block 60 (unordered list)
 msgid ""
 "d) Limiting the use for publicity purposes of names of licensors or authors "
 "of the material; or"
 msgstr ""
+"d) ограничение использования в рекламных целях имен лицензиаров или авторов "
+"материала; или"
 
 #: ../content/pages/license.md:block 60 (unordered list)
 msgid ""
 "e) Declining to grant rights under trademark law for use of some trade "
 "names, trademarks, or service marks; or"
 msgstr ""
+"e) отказ от предоставления прав на использование некоторых торговых "
+"наименований, товарных знаков или знаков обслуживания в соответствии с "
+"законодательством о товарных знаках; или"
 
 #: ../content/pages/license.md:block 60 (unordered list)
 msgid ""
@@ -3741,6 +4186,11 @@ msgid ""
 "that these contractual assumptions directly impose on those licensors and "
 "authors."
 msgstr ""
+"f) Требование возмещения ущерба лицензиарам и авторам этого материала любым "
+"лицом, передающим материал (или его измененные версии) с договорными "
+"предположениями об ответственности получателя, за любую ответственность, "
+"которую эти договорные предположения непосредственно налагают на этих "
+"лицензиаров и авторов."
 
 #: ../content/pages/license.md:block 61 (paragraph)
 msgid ""
@@ -3754,6 +4204,16 @@ msgid ""
 "document, provided that the further restriction does not survive such "
 "relicensing or conveying."
 msgstr ""
+"Все прочие не разрешающие дополнительные условия считаются "
+"\"дополнительными ограничениями\" в значении раздела 10. Если Программа в "
+"том виде, в котором вы ее получили, или любая ее часть содержит уведомление "
+"о том, что она регулируется настоящей Лицензией, а также условие, являющееся "
+"дополнительным ограничением, вы можете удалить это условие. Если "
+"лицензионный документ содержит дополнительное ограничение, но разрешает "
+"перелицензирование или передачу в соответствии с настоящей Лицензией, вы "
+"можете добавить к покрытому произведению материал, регулируемый условиями "
+"такого лицензионного документа, при условии, что дальнейшее ограничение не "
+"сохраняется после такого перелицензирования или передачи."
 
 #: ../content/pages/license.md:block 62 (paragraph)
 msgid ""
@@ -3762,6 +4222,10 @@ msgid ""
 "that apply to those files, or a notice indicating where to find the "
 "applicable terms."
 msgstr ""
+"Если вы добавляете условия к покрываемой работе в соответствии с этим "
+"разделом, вы должны поместить в соответствующие исходные файлы заявление о "
+"дополнительных условиях, которые применяются к этим файлам, или уведомление, "
+"указывающее, где можно найти применимые условия."
 
 #: ../content/pages/license.md:block 63 (paragraph)
 msgid ""
@@ -3769,10 +4233,13 @@ msgid ""
 "a separately written license, or stated as exceptions; the above "
 "requirements apply either way."
 msgstr ""
+"Дополнительные условия, разрешительные или не разрешительные, могут быть "
+"изложены в виде отдельной письменной лицензии или указаны как исключения; "
+"вышеуказанные требования применимы в любом случае."
 
 #: ../content/pages/license.md:block 64 (header)
 msgid "8. Termination."
-msgstr ""
+msgstr "8. Прекращение."
 
 #: ../content/pages/license.md:block 65 (paragraph)
 msgid ""
@@ -3781,6 +4248,12 @@ msgid ""
 "and will automatically terminate your rights under this License (including "
 "any patent licenses granted under the third paragraph of section 11)."
 msgstr ""
+"Вы не имеете права распространять или изменять произведения, на которые "
+"распространяется действие лицензии, за исключением случаев, прямо "
+"предусмотренных настоящей Лицензией. Любая попытка распространить или "
+"изменить произведение иным образом является недействительной и автоматически "
+"прекращает ваши права по настоящей Лицензии (включая любые патентные "
+"лицензии, предоставленные в соответствии с третьим абзацем раздела 11)."
 
 #: ../content/pages/license.md:block 66 (paragraph)
 msgid ""
@@ -3790,6 +4263,11 @@ msgid ""
 "and (b) permanently, if the copyright holder fails to notify you of the "
 "violation by some reasonable means prior to 60 days after the cessation."
 msgstr ""
+"Однако если вы прекратите все нарушения настоящей Лицензии, то ваша лицензия "
+"от конкретного правообладателя будет восстановлена (а) временно, если только "
+"правообладатель не прекратит действие вашей лицензии явно и окончательно, и "
+"(б) навсегда, если правообладатель не уведомит вас о нарушении разумными "
+"средствами до истечения 60 дней после прекращения."
 
 #: ../content/pages/license.md:block 67 (paragraph)
 msgid ""
@@ -3799,6 +4277,11 @@ msgid ""
 "violation of this License (for any work) from that copyright holder, and you "
 "cure the violation prior to 30 days after your receipt of the notice."
 msgstr ""
+"Более того, ваша лицензия от конкретного правообладателя будет восстановлена "
+"навсегда, если правообладатель уведомит вас о нарушении каким-либо разумным "
+"способом, вы впервые получите уведомление о нарушении настоящей Лицензии ("
+"для любой работы) от этого правообладателя и устраните нарушение до "
+"истечения 30 дней после получения уведомления."
 
 #: ../content/pages/license.md:block 68 (paragraph)
 msgid ""
@@ -3808,10 +4291,15 @@ msgid ""
 "you do not qualify to receive new licenses for the same material under "
 "section 10."
 msgstr ""
+"Прекращение ваших прав в соответствии с этим разделом не прекращает действия "
+"лицензий сторон, получивших от вас копии или права в соответствии с "
+"настоящей Лицензией. Если ваши права были прекращены и не восстановлены на "
+"постоянной основе, вы не имеете права на получение новых лицензий на тот же "
+"материал в соответствии с разделом 10."
 
 #: ../content/pages/license.md:block 69 (header)
 msgid "9. Acceptance Not Required for Having Copies."
-msgstr ""
+msgstr "9. Принятие не требуется для получения копий."
 
 #: ../content/pages/license.md:block 70 (paragraph)
 msgid ""
@@ -3824,10 +4312,19 @@ msgid ""
 "modifying or propagating a covered work, you indicate your acceptance of "
 "this License to do so."
 msgstr ""
+"Вы не обязаны принимать настоящую Лицензию для того, чтобы получить или "
+"запустить копию Программы. Вспомогательное распространение покрытого "
+"произведения, происходящее исключительно в результате использования "
+"одноранговой передачи для получения копии, также не требует принятия. Однако "
+"ничто, кроме настоящей Лицензии, не дает вам разрешения распространять или "
+"изменять любое покрываемое произведение. Эти действия нарушают авторские "
+"права, если вы не принимаете настоящую Лицензию. Таким образом, изменяя или "
+"распространяя произведение, на которое распространяется авторское право, вы "
+"подтверждаете свое согласие с настоящей Лицензией."
 
 #: ../content/pages/license.md:block 71 (header)
 msgid "10. Automatic Licensing of Downstream Recipients."
-msgstr ""
+msgstr "10. Автоматическое лицензирование последующих получателей."
 
 #: ../content/pages/license.md:block 72 (paragraph)
 msgid ""
@@ -3836,6 +4333,11 @@ msgid ""
 "subject to this License. You are not responsible for enforcing compliance by "
 "third parties with this License."
 msgstr ""
+"Каждый раз, когда вы передаете произведение, на которое распространяется "
+"действие лицензии, получатель автоматически получает лицензию от "
+"первоначальных лицензиаров на использование, изменение и распространение "
+"этого произведения в соответствии с настоящей Лицензией. Вы не несете "
+"ответственности за обеспечение соблюдения настоящей Лицензии третьими лицами."
 
 #: ../content/pages/license.md:block 73 (paragraph)
 msgid ""
@@ -3849,6 +4351,15 @@ msgid ""
 "work from the predecessor in interest, if the predecessor has it or can get "
 "it with reasonable efforts."
 msgstr ""
+"Сделка с организацией\" - это сделка по передаче контроля над организацией "
+"или практически всех ее активов, или по разделению организации, или слиянию "
+"организаций. Если распространение охватываемого произведения происходит в "
+"результате сделки с организацией, каждая сторона этой сделки, получающая "
+"копию произведения, также получает все лицензии на произведение, которые "
+"предшественник заинтересованной стороны имел или мог предоставить в "
+"соответствии с предыдущим пунктом, плюс право на владение соответствующим "
+"источником произведения от предшественника заинтересованной стороны, если "
+"предшественник имеет его или может получить его с помощью разумных усилий."
 
 #: ../content/pages/license.md:block 74 (paragraph)
 msgid ""
@@ -3860,10 +4371,18 @@ msgid ""
 "making, using, selling, offering for sale, or importing the Program or any "
 "portion of it."
 msgstr ""
+"Вы не вправе налагать какие-либо дополнительные ограничения на осуществление "
+"прав, предоставленных или подтвержденных настоящей Лицензией. Например, вы "
+"не можете взимать лицензионный сбор, роялти или другие платежи за "
+"осуществление прав, предоставленных по настоящей Лицензии, и вы не можете "
+"инициировать судебный процесс (включая встречный иск или иск в судебном "
+"процессе), утверждая, что любое патентное требование нарушено в результате "
+"создания, использования, продажи, предложения для продажи или импорта "
+"Программы или любой ее части."
 
 #: ../content/pages/license.md:block 75 (header)
 msgid "11. Patents."
-msgstr ""
+msgstr "11. Патенты."
 
 #: ../content/pages/license.md:block 76 (paragraph)
 msgid ""
@@ -3871,6 +4390,10 @@ msgid ""
 "License of the Program or a work on which the Program is based. The work "
 "thus licensed is called the contributor's \"contributor version\"."
 msgstr ""
+"Контрибьютор\" - правообладатель, разрешающий использование Программы или "
+"произведения, на котором основана Программа, в соответствии с настоящей "
+"Лицензией. Работа, лицензируемая таким образом, называется "
+"\"версией контрибьютора\"."
 
 #: ../content/pages/license.md:block 77 (paragraph)
 msgid ""
@@ -3883,6 +4406,14 @@ msgid ""
 "includes the right to grant patent sublicenses in a manner consistent with "
 "the requirements of this License."
 msgstr ""
+"Существенные патентные притязания\" соавтора - это все патентные притязания, "
+"принадлежащие соавтору или контролируемые им, как уже приобретенные, так и "
+"приобретаемые в будущем, которые будут нарушены каким-либо разрешенным "
+"настоящей Лицензией способом создания, использования или продажи его версии, "
+"но не включают притязания, которые будут нарушены только в результате "
+"дальнейшей модификации версии соавтора. Для целей данного определения "
+"\"контроль\" включает право на предоставление патентных сублицензий в "
+"порядке, соответствующем требованиям настоящей Лицензии."
 
 #: ../content/pages/license.md:block 78 (paragraph)
 msgid ""
@@ -3891,6 +4422,11 @@ msgid ""
 "offer for sale, import and otherwise run, modify and propagate the contents "
 "of its contributor version."
 msgstr ""
+"Каждый автор предоставляет вам неисключительную, всемирную, безвозмездную "
+"патентную лицензию в соответствии с основными патентными требованиями автора "
+"на изготовление, использование, продажу, предложение к продаже, импорт и "
+"иное использование, изменение и распространение содержимого его версии, "
+"предоставленной автором."
 
 #: ../content/pages/license.md:block 79 (paragraph)
 msgid ""
@@ -3901,6 +4437,13 @@ msgid ""
 "make such an agreement or commitment not to enforce a patent against the "
 "party."
 msgstr ""
+"В следующих трех параграфах \"патентная лицензия\" - это любое явно "
+"выраженное соглашение или обязательство, как бы оно ни обозначалось, не "
+"приводить в исполнение патент (например, явно выраженное разрешение на "
+"применение патента на практике или соглашение не подавать иск о нарушении "
+"патента). Предоставить\" такую патентную лицензию стороне означает заключить "
+"такое соглашение или обязательство не приводить в исполнение патент в "
+"отношении этой стороны."
 
 #: ../content/pages/license.md:block 80 (paragraph)
 msgid ""
@@ -3917,6 +4460,19 @@ msgid ""
 "covered work in a country, would infringe one or more identifiable patents "
 "in that country that you have reason to believe are valid."
 msgstr ""
+"Если вы передаете произведение, заведомо полагаясь на патентную лицензию, а "
+"Соответствующий источник произведения не доступен для копирования, бесплатно "
+"и на условиях настоящей Лицензии, через общедоступный сетевой сервер или "
+"другим легкодоступным способом, то вы должны либо (1) сделать "
+"Соответствующий источник доступным, либо (2) организовать лишение себя "
+"преимуществ патентной лицензии на данное произведение, либо (3) "
+"организовать, в соответствии с требованиями настоящей Лицензии, "
+"распространение патентной лицензии на последующих получателей. "
+"\"Сознательно полагаясь\" означает, что вам известно, что без патентной "
+"лицензии передача вами покрытого произведения в стране или использование "
+"вашим получателем покрытого произведения в стране приведет к нарушению "
+"одного или нескольких идентифицируемых патентов в этой стране, которые, по "
+"вашему разумению, являются действительными."
 
 #: ../content/pages/license.md:block 81 (paragraph)
 msgid ""
@@ -3927,6 +4483,13 @@ msgid ""
 "covered work, then the patent license you grant is automatically extended to "
 "all recipients of the covered work and works based on it."
 msgstr ""
+"Если в рамках одной сделки или соглашения вы передаете или распространяете "
+"путем обеспечения передачи покрытое произведение и предоставляете патентную "
+"лицензию некоторым из сторон, получающим покрытое произведение, разрешая им "
+"использовать, распространять, изменять или передавать конкретную копию "
+"покрытого произведения, то предоставленная вами патентная лицензия "
+"автоматически распространяется на всех получателей покрытого произведения и "
+"произведений на его основе."
 
 #: ../content/pages/license.md:block 82 (paragraph)
 msgid ""
@@ -3944,6 +4507,21 @@ msgid ""
 "contain the covered work, unless you entered into that arrangement, or that "
 "patent license was granted, prior to 28 March 2007."
 msgstr ""
+"Патентная лицензия является \"дискриминационной\", если она не включает в "
+"сферу своего действия, запрещает осуществление или обусловливает "
+"неосуществление одного или нескольких прав, которые конкретно "
+"предоставляются в рамках настоящей Лицензии. Вы не имеете права передавать "
+"работу, на которую распространяется действие Лицензии, если вы являетесь "
+"стороной соглашения с третьим лицом, занимающимся распространением "
+"программного обеспечения, по которому вы производите оплату третьему лицу в "
+"зависимости от объема вашей деятельности по передаче работы, и по которому "
+"третье лицо предоставляет права любой из сторон, которая получит от вас "
+"работу, на которую распространяется действие Лицензии, дискриминационную "
+"патентную лицензию (a) в связи с переданными вами копиями охватываемого "
+"произведения (или копиями, сделанными с этих копий) или (b) главным образом "
+"для и в связи с конкретными продуктами или компиляциями, содержащими "
+"охватываемое произведение, если только вы не заключили такое соглашение или "
+"такая патентная лицензия не была предоставлена до 28 марта 2007 года."
 
 #: ../content/pages/license.md:block 83 (paragraph)
 msgid ""
@@ -3951,10 +4529,14 @@ msgid ""
 "implied license or other defenses to infringement that may otherwise be "
 "available to you under applicable patent law."
 msgstr ""
+"Ничто в настоящей Лицензии не должно быть истолковано как исключение или "
+"ограничение любой подразумеваемой лицензии или других способов защиты от "
+"нарушения, которые могут быть доступны вам в соответствии с действующим "
+"патентным законодательством."
 
 #: ../content/pages/license.md:block 84 (header)
 msgid "12. No Surrender of Others' Freedom."
-msgstr ""
+msgstr "12. Не отказываться от чужой свободы."
 
 #: ../content/pages/license.md:block 85 (paragraph)
 msgid ""
@@ -3968,10 +4550,20 @@ msgid ""
 "Program, the only way you could satisfy both those terms and this License "
 "would be to refrain entirely from conveying the Program."
 msgstr ""
+"Если на вас наложены условия (по решению суда, соглашению или иным образом), "
+"которые противоречат условиям настоящей Лицензии, они не освобождают вас от "
+"выполнения условий настоящей Лицензии. Если вы не можете передать "
+"произведение, на которое распространяется действие настоящей Лицензии, таким "
+"образом, чтобы одновременно выполнить свои обязательства по настоящей "
+"Лицензии и любые другие соответствующие обязательства, то, как следствие, вы "
+"можете не передавать его вообще. Например, если вы согласны с условиями, "
+"обязывающими вас взимать роялти за дальнейшую передачу с тех, кому вы "
+"передаете Программу, единственным способом удовлетворить и эти условия, и "
+"настоящую Лицензию будет полный отказ от передачи Программы."
 
 #: ../content/pages/license.md:block 86 (header)
 msgid "13. Use with the GNU Affero General Public License."
-msgstr ""
+msgstr "13. Использование с GNU Affero General Public License."
 
 #: ../content/pages/license.md:block 87 (paragraph)
 msgid ""
@@ -3983,10 +4575,19 @@ msgid ""
 "Affero General Public License, section 13, concerning interaction through a "
 "network will apply to the combination as such."
 msgstr ""
+"Несмотря на любые другие положения этой Лицензии, вы имеете право соединять "
+"или объединять любое произведение, на которое распространяется действие "
+"Лицензии, с произведением, лицензированным по версии 3 Стандартной "
+"общественной лицензии GNU Affero, в единое комбинированное произведение и "
+"передавать полученное произведение. Условия настоящей Лицензии продолжают "
+"применяться к той части, которая является покрытым произведением, но особые "
+"требования раздела 13 Стандартной общественной лицензии GNU Affero, "
+"касающиеся взаимодействия через сеть, будут применяться к объединению как "
+"таковому."
 
 #: ../content/pages/license.md:block 88 (header)
 msgid "14. Revised Versions of this License."
-msgstr ""
+msgstr "14. Пересмотренные версии настоящей Лицензии."
 
 #: ../content/pages/license.md:block 89 (paragraph)
 msgid ""
@@ -3995,6 +4596,10 @@ msgid ""
 "similar in spirit to the present version, but may differ in detail to "
 "address new problems or concerns."
 msgstr ""
+"Фонд свободного программного обеспечения может время от времени публиковать "
+"пересмотренные и/или новые версии Стандартной общественной лицензии GNU. "
+"Такие новые версии будут схожи по духу с настоящей версией, но могут "
+"отличаться в деталях для решения новых проблем или вопросов."
 
 #: ../content/pages/license.md:block 90 (paragraph)
 msgid ""
@@ -4006,6 +4611,14 @@ msgid ""
 "version number of the GNU General Public License, you may choose any version "
 "ever published by the Free Software Foundation."
 msgstr ""
+"Каждой версии присваивается отличительный номер версии. Если в Программе "
+"указано, что к ней применяется определенная нумерованная версия Стандартной "
+"общественной лицензии GNU \"или любая более поздняя версия\", у вас есть "
+"возможность следовать условиям либо этой нумерованной версии, либо любой "
+"более поздней версии, опубликованной Фондом свободного программного "
+"обеспечения. Если в Программе не указан номер версии Стандартной "
+"общественной лицензии GNU, вы можете выбрать любую версию, когда-либо "
+"опубликованную Фондом свободного программного обеспечения."
 
 #: ../content/pages/license.md:block 91 (paragraph)
 msgid ""
@@ -4014,6 +4627,10 @@ msgid ""
 "acceptance of a version permanently authorizes you to choose that version "
 "for the Program."
 msgstr ""
+"Если в Программе указано, что доверенное лицо может решать, какие будущие "
+"версии Стандартной общественной лицензии GNU могут быть использованы, "
+"публичное заявление доверенного лица о принятии той или иной версии навсегда "
+"уполномочивает вас выбрать эту версию для Программы."
 
 #: ../content/pages/license.md:block 92 (paragraph)
 msgid ""
@@ -4021,10 +4638,14 @@ msgid ""
 "However, no additional obligations are imposed on any author or copyright "
 "holder as a result of your choosing to follow a later version."
 msgstr ""
+"Более поздние версии лицензии могут предоставлять вам дополнительные или "
+"иные разрешения. Однако никакие дополнительные обязательства не налагаются "
+"на автора или обладателя авторских прав в результате того, что вы решили "
+"следовать более поздней версии."
 
 #: ../content/pages/license.md:block 93 (header)
 msgid "15. Disclaimer of Warranty."
-msgstr ""
+msgstr "15. Отказ от гарантий."
 
 #: ../content/pages/license.md:block 94 (paragraph)
 msgid ""
@@ -4037,10 +4658,18 @@ msgid ""
 "SHOULD THE PROGRAM PROVE DEFECTIVE, YOU ASSUME THE COST OF ALL NECESSARY "
 "SERVICING, REPAIR OR CORRECTION."
 msgstr ""
+"НА ПРОГРАММУ НЕ ПРЕДОСТАВЛЯЕТСЯ НИКАКИХ ГАРАНТИЙ, НАСКОЛЬКО ЭТО РАЗРЕШЕНО "
+"ДЕЙСТВУЮЩИМ ЗАКОНОДАТЕЛЬСТВОМ. ЕСЛИ ИНОЕ НЕ УКАЗАНО В ПИСЬМЕННОМ ВИДЕ, "
+"ПРАВООБЛАДАТЕЛИ И/ИЛИ ДРУГИЕ СТОРОНЫ ПРЕДОСТАВЛЯЮТ ПРОГРАММУ \"КАК ЕСТЬ\" "
+"БЕЗ КАКИХ-ЛИБО ГАРАНТИЙ, ЯВНЫХ ИЛИ ПОДРАЗУМЕВАЕМЫХ, ВКЛЮЧАЯ, НО НЕ "
+"ОГРАНИЧИВАЯСЬ, ПОДРАЗУМЕВАЕМЫМИ ГАРАНТИЯМИ ТОВАРНОГО СОСТОЯНИЯ И ПРИГОДНОСТИ "
+"ДЛЯ КОНКРЕТНОЙ ЦЕЛИ. ВЕСЬ РИСК, СВЯЗАННЫЙ С КАЧЕСТВОМ И ПРОИЗВОДИТЕЛЬНОСТЬЮ "
+"ПРОГРАММЫ, ЛЕЖИТ НА ВАС. ЕСЛИ ПРОГРАММА ОКАЖЕТСЯ НЕИСПРАВНОЙ, ВЫ БЕРЕТЕ НА "
+"СЕБЯ РАСХОДЫ НА ВСЕ НЕОБХОДИМОЕ ОБСЛУЖИВАНИЕ, РЕМОНТ ИЛИ ИСПРАВЛЕНИЕ."
 
 #: ../content/pages/license.md:block 95 (header)
 msgid "16. Limitation of Liability."
-msgstr ""
+msgstr "16. Ограничение ответственности."
 
 #: ../content/pages/license.md:block 96 (paragraph)
 msgid ""
@@ -4054,10 +4683,20 @@ msgid ""
 "EVEN IF SUCH HOLDER OR OTHER PARTY HAS BEEN ADVISED OF THE POSSIBILITY OF "
 "SUCH DAMAGES."
 msgstr ""
+"НИ ПРИ КАКИХ ОБСТОЯТЕЛЬСТВАХ, ЗА ИСКЛЮЧЕНИЕМ СЛУЧАЕВ, ПРЕДУСМОТРЕННЫХ "
+"ДЕЙСТВУЮЩИМ ЗАКОНОДАТЕЛЬСТВОМ ИЛИ ОГОВОРЕННЫХ В ПИСЬМЕННОМ ВИДЕ, НИ ОДИН "
+"ПРАВООБЛАДАТЕЛЬ ИЛИ ЛЮБАЯ ДРУГАЯ СТОРОНА, ИЗМЕНЯЮЩАЯ И/ИЛИ ПЕРЕДАЮЩАЯ "
+"ПРОГРАММУ, КАК ЭТО РАЗРЕШЕНО ВЫШЕ, НЕ НЕСЕТ ОТВЕТСТВЕННОСТИ ПЕРЕД ВАМИ ЗА "
+"УЩЕРБ, ВКЛЮЧАЯ ЛЮБОЙ ОБЩИЙ, СПЕЦИАЛЬНЫЙ, СЛУЧАЙНЫЙ ИЛИ КОСВЕННЫЙ УЩЕРБ, "
+"ВОЗНИКШИЙ В РЕЗУЛЬТАТЕ ИСПОЛЬЗОВАНИЯ ИЛИ НЕВОЗМОЖНОСТИ ИСПОЛЬЗОВАНИЯ "
+"ПРОГРАММЫ (ВКЛЮЧАЯ, ПОМИМО ПРОЧЕГО, ПОТЕРЮ ДАННЫХ, НЕТОЧНОСТЬ ДАННЫХ ИЛИ "
+"УБЫТКИ, ПОНЕСЕННЫЕ ВАМИ ИЛИ ТРЕТЬИМИ ЛИЦАМИ, ИЛИ НЕСПОСОБНОСТЬ ПРОГРАММЫ "
+"РАБОТАТЬ С ЛЮБЫМИ ДРУГИМИ ПРОГРАММАМИ), ДАЖЕ ЕСЛИ ТАКОЙ ПРАВООБЛАДАТЕЛЬ ИЛИ "
+"ДРУГАЯ СТОРОНА БЫЛИ ПРЕДУПРЕЖДЕНЫ О ВОЗМОЖНОСТИ ТАКОГО УЩЕРБА."
 
 #: ../content/pages/license.md:block 97 (header)
 msgid "17. Interpretation of Sections 15 and 16."
-msgstr ""
+msgstr "17. Толкование разделов 15 и 16."
 
 #: ../content/pages/license.md:block 98 (paragraph)
 msgid ""
@@ -4068,14 +4707,20 @@ msgid ""
 "warranty or assumption of liability accompanies a copy of the Program in "
 "return for a fee."
 msgstr ""
+"Если вышеуказанные отказ от гарантий и ограничение ответственности не могут "
+"иметь юридической силы на местном уровне в соответствии с их условиями, "
+"суды, рассматривающие дела, должны применять местное законодательство, "
+"которое наиболее точно соответствует абсолютному отказу от любой гражданской "
+"ответственности в связи с Программой, если только гарантия или принятие "
+"ответственности не сопровождают копию Программы в обмен на вознаграждение."
 
 #: ../content/pages/license.md:block 99 (paragraph)
 msgid "END OF TERMS AND CONDITIONS"
-msgstr ""
+msgstr "КОНЕЦ ПОЛОЖЕНИЙ И УСЛОВИЙ"
 
 #: ../content/pages/license.md:block 100 (header)
 msgid "How to Apply These Terms to Your New Programs"
-msgstr ""
+msgstr "Как применить эти условия к вашим новым программам"
 
 #: ../content/pages/license.md:block 101 (paragraph)
 msgid ""
@@ -4083,6 +4728,10 @@ msgid ""
 "use to the public, the best way to achieve this is to make it free software "
 "which everyone can redistribute and change under these terms."
 msgstr ""
+"Если вы разрабатываете новую программу и хотите, чтобы она была максимально "
+"полезной для общества, лучший способ добиться этого - сделать ее свободным "
+"программным обеспечением, которое каждый может распространять и изменять на "
+"этих условиях."
 
 #: ../content/pages/license.md:block 102 (paragraph)
 msgid ""
@@ -4091,17 +4740,27 @@ msgid ""
 "exclusion of warranty; and each file should have at least the \"copyright\" "
 "line and a pointer to where the full notice is found."
 msgstr ""
+"Для этого прикрепите к программе следующие уведомления. Безопаснее всего "
+"прикреплять их в начале каждого исходного файла, чтобы наиболее эффективно "
+"заявить об исключении гарантии; и каждый файл должен содержать, по крайней "
+"мере, строку \"copyright\" и указатель на то, где можно найти полное "
+"уведомление."
 
 #: ../content/pages/license.md:block 104 (paragraph)
 msgid ""
 "Also add information on how to contact you by electronic and paper mail."
 msgstr ""
+"Также добавьте информацию о том, как с вами связаться по электронной и "
+"бумажной почте."
 
 #: ../content/pages/license.md:block 105 (paragraph)
 msgid ""
 "If the program does terminal interaction, make it output a short notice like "
 "this when it starts in an interactive mode:"
 msgstr ""
+"Если программа осуществляет взаимодействие с терминалом, сделайте так, чтобы "
+"при запуске в интерактивном режиме она выводила короткое уведомление вроде "
+"этого:"
 
 #: ../content/pages/license.md:block 107 (paragraph)
 msgid ""
@@ -4110,6 +4769,10 @@ msgid ""
 "commands might be different; for a GUI interface, you would use an \"about "
 "box\"."
 msgstr ""
+"Гипотетические команды \\`show w' и \\`show c' должны отображать "
+"соответствующие части Стандартной Общественной Лицензии. Конечно, команды "
+"вашей программы могут быть другими; для GUI-интерфейса вы бы использовали "
+"\"about box\"."
 
 #: ../content/pages/license.md:block 108 (paragraph)
 msgid ""
@@ -4118,6 +4781,11 @@ msgid ""
 "For more information on this, and how to apply and follow the GNU GPL, see "
 "<https://www.gnu.org/licenses/>."
 msgstr ""
+"Вам также следует попросить своего работодателя (если вы работаете "
+"программистом) или школу, если таковая имеется, подписать "
+"\"отказ от авторских прав\" на программу, если это необходимо. "
+"Дополнительную информацию об этом, а также о том, как применять и соблюдать "
+"GNU GPL, см. на сайте <https://www.gnu.org/licenses/>."
 
 #: ../content/pages/license.md:block 109 (paragraph)
 msgid ""
@@ -4128,10 +4796,16 @@ msgid ""
 "License instead of this License. But first, please read <https://www.gnu.org/"
 "licenses/why-not-lgpl.html>."
 msgstr ""
+"Стандартная общественная лицензия GNU не разрешает включать вашу программу в "
+"несвободные программы. Если ваша программа представляет собой библиотеку "
+"подпрограмм, вы можете счесть более полезным разрешить связывать несвободные "
+"приложения с библиотекой. Если вы хотите сделать именно это, используйте "
+"вместо этой лицензии GNU Lesser General Public License. Но сначала, "
+"пожалуйста, прочитайте <https://www.gnu.org/licenses/why-not-lgpl.html>."
 
 #: ../content/pages/nbs.md:block 1 (paragraph)
 msgid "Title: Network Boundary Shield"
-msgstr ""
+msgstr "Название: Экранирование границы сети"
 
 #: ../content/pages/nbs.md:block 2 (paragraph)
 msgid ""
@@ -4142,6 +4816,12 @@ msgid ""
 "[ForcePoint report](https://www.forcepoint.com/blog/x-labs/attacking-"
 "internal-network-public-internet-using-browser-proxy)."
 msgstr ""
+"Network Boundary Shield (NBS) - это защита от атак из внешней сети "
+"(Интернета) во внутреннюю сеть - особенно от разведывательных атак, когда "
+"веб-браузер используется в качестве прокси. Смотрите, например, "
+"[нашу статью в блоге о сканировании портов](/localportscanning/) или "
+"[отчет ForcePoint](https://www.forcepoint.com/blog/x-labs/attacking-internal-"
+"network-public-internet-using-browser-proxy)."
 
 #: ../content/pages/nbs.md:block 3 (paragraph)
 msgid ""
@@ -4150,6 +4830,11 @@ msgid ""
 "is paused before it is analyzed and allowed (if it seems benign) or blocked "
 "(if it is suspicious)."
 msgstr ""
+"Он работает путем фильтрации HTTP-запросов с помощью блокирующего API "
+"webRequest для обработки HTTP-запросов. Это означает, что обработка каждого "
+"HTTP-запроса приостанавливается, прежде чем он будет проанализирован и "
+"разрешен (если он кажется доброкачественным) или заблокирован (если он "
+"подозрителен)."
 
 #: ../content/pages/nbs.md:block 4 (paragraph)
 msgid ""
@@ -4161,6 +4846,14 @@ msgid ""
 "the user can allow specific web pages to access local resources (e.g. when "
 "using Intranet services)."
 msgstr ""
+"Основная цель NBS - предотвратить атаки, когда публичный веб-сайт "
+"запрашивает ресурс из внутренней сети (например, логотип производителя "
+"локального маршрутизатора); NBS обнаружит, что веб-страница, размещенная в "
+"публичном Интернете, пытается подключиться к локальному IP-адресу. NBS "
+"блокирует только HTTP-запросы от веб-страниц, размещенных на публичных IP-"
+"адресах, к ресурсам частной сети; пользователь может разрешить определенным "
+"веб-страницам доступ к локальным ресурсам (например, при использовании служб "
+"Интранет)."
 
 #: ../content/pages/nbs.md:block 5 (paragraph)
 msgid ""
@@ -4169,12 +4862,18 @@ msgid ""
 "and local IP address prefixes. Both IPv4 and IPv6 is supported. The CSV "
 "files are downloaded during the JShelter building process."
 msgstr ""
+"NBS использует [CSV-файлы, предоставленные IANA](https://www.iana.org/"
+"assignments/locally-served-dns-zones/locally-served-dns-zones.xml) для "
+"определения публичных и локальных префиксов IP-адресов. Поддерживаются как "
+"IPv4, так и IPv6. Файлы CSV загружаются в процессе сборки JShelter."
 
 #: ../content/pages/nbs.md:block 6 (paragraph)
 msgid ""
 "The NBS has a small performance footprint, which differs for each browser "
 "implementation."
 msgstr ""
+"NBS имеет небольшую производительность, которая отличается для каждой "
+"реализации браузера."
 
 #: ../content/pages/nbs.md:block 7 (paragraph)
 msgid ""
@@ -4182,10 +4881,13 @@ msgid ""
 "[master thesis by Pavel Pohner](https://www.vutbr.cz/studenti/zav-prace/"
 "detail/129272) (in Czech)."
 msgstr ""
+"Более подробную информацию о Network Boundary Shield можно получить из "
+"[магистерской диссертации Павла Похнера](https://www.vutbr.cz/studenti/"
+"zav-prace/detail/129272) (на чешском языке)."
 
 #: ../content/pages/new-wrapper.md:block 1 (paragraph)
 msgid "Title: How to write a new wrapper"
-msgstr ""
+msgstr "Название: Как написать новую обертку"
 
 #: ../content/pages/new-wrapper.md:block 2 (paragraph)
 msgid ""
@@ -4196,16 +4898,25 @@ msgid ""
 "conversions of the wrapped APIs, i.e. a correctly written wrapper creates a "
 "modified function but `wrapper.toString()` returns the original string."
 msgstr ""
+"Основной задачей jShelter является предоставление оберток для JavaScript "
+"API, ориентированных на безопасность и конфиденциальность. Поскольку часть "
+"кода в каждой обертке очень похожа, мы используем единый подход к описанию "
+"оберток. Этот подход описан ниже. Этот подход также помогает автоматически "
+"модифицировать преобразования `toString` обернутых API, т. е. правильно "
+"написанная обертка создает модифицированную функцию, но `wrapper.toString()` "
+"возвращает исходную строку."
 
 #: ../content/pages/new-wrapper.md:block 4 (header)
 msgid "File structure"
-msgstr ""
+msgstr "Структура файла"
 
 #: ../content/pages/new-wrapper.md:block 5 (unordered list)
 msgid ""
 "`wrapping.js` provides main facilities for interacting with specific "
 "wrappers:"
 msgstr ""
+"`wrapping.js` предоставляет основные средства для взаимодействия с "
+"конкретными обертками:"
 
 #: ../content/pages/new-wrapper.md:block 5 (unordered list)
 msgid ""
@@ -4213,6 +4924,9 @@ msgid ""
 "module with wrappers of a web standard APIS. ends with a call of "
 "`add_wrappers(list_of_all_wrappers_defined_by_the_module)`."
 msgstr ""
+"`add_wrappers()` должен быть предоставлен со всеми обертками. Таким образом, "
+"типичный модуль с обертками веб-стандарта APIS. заканчивается вызовом "
+"`add_wrappers(list_of_all_wrappers_defined_by_the_module)`."
 
 #: ../content/pages/new-wrapper.md:block 5 (unordered list)
 msgid ""
@@ -4220,12 +4934,17 @@ msgid ""
 "referenced by the levels wrapper list. Do not modify the "
 "`build_wrapping_code` variable directly, use `add_wrappers` instead."
 msgstr ""
+"`build_wrapping_code` содержит все зарегистрированные обертки. Ключи "
+"ссылаются на список обёрток уровней. Не изменяйте переменную "
+"`build_wrapping_code` напрямую, вместо этого используйте `add_wrappers`."
 
 #: ../content/pages/new-wrapper.md:block 5 (unordered list)
 msgid ""
 "The module also provides common functions used by the wrappers, e.g. "
 "`rounding_function` and `noise_function`."
 msgstr ""
+"Модуль также предоставляет общие функции, используемые обертками, например, "
+"`округление_функции` и `шум_функции`."
 
 #: ../content/pages/new-wrapper.md:block 5 (unordered list)
 msgid ""
@@ -4234,10 +4953,14 @@ msgid ""
 "the name. See the **wrapper specification** section for the properties of "
 "the wrapper objects."
 msgstr ""
+"`wrappingS-XYZ` - это файлы, посвященные API, представленным в конкретном "
+"веб-стандарте или стандарте ECMA. Подробности о части имени XYZ см. в "
+"разделе **Соглашения об именовании**. Свойства объектов-оберток см. в "
+"разделе **спецификация обертки**."
 
 #: ../content/pages/new-wrapper.md:block 6 (header)
 msgid "Naming conventions"
-msgstr ""
+msgstr "Соглашения об именовании"
 
 #: ../content/pages/new-wrapper.md:block 7 (paragraph)
 msgid ""
@@ -4245,6 +4968,8 @@ msgid ""
 "github.com/pes10k/web-api-manager/tree/master/sources/standards). See the "
 "paper:"
 msgstr ""
+"В jShelter приняты соглашения об именовании [Web API Manager](https://"
+"github.com/pes10k/web-api-manager/tree/master/sources/standards). См. статью:"
 
 #: ../content/pages/new-wrapper.md:block 8 (paragraph)
 msgid ""
@@ -4254,16 +4979,23 @@ msgid ""
 "Computer and Communications Security](https://www.sigsac.org/ccs/CCS2017/), "
 "2017."
 msgstr ""
+"Питер Снайдер, Синтия Тейлор и Крис Канич, \"[Большинству веб-сайтов не "
+"нужно вибрировать: Подход к улучшению безопасности браузеров с точки зрения "
+"затрат и выгод](https://arxiv.org/abs/1708.08510),\" в Трудах "
+"[2017 ACM конференции по компьютерной и коммуникационной безопасности]"
+"(https://www.sigsac.org/ccs/CCS2017/), 2017."
 
 #: ../content/pages/new-wrapper.md:block 9 (header)
 msgid "Wrapper specification"
-msgstr ""
+msgstr "Спецификация обертки"
 
 #: ../content/pages/new-wrapper.md:block 10 (paragraph)
 msgid ""
 "Once you are set with the file name for your wrappers, you can start coding. "
 "The basic structure of the file is:"
 msgstr ""
+"После того как вы определились с именем файла для обертки, можно приступать "
+"к кодированию. Основная структура файла такова:"
 
 #: ../content/pages/new-wrapper.md:block 12 (paragraph)
 msgid ""
@@ -4271,10 +5003,14 @@ msgid ""
 "the global namespace. The property values are strings that are generally "
 "interpreted either as identifiers or JS code."
 msgstr ""
+"Содержимое модуля должно быть в IIFE, чтобы не засорять глобальное "
+"пространство имен. Значения свойств - это строки, которые обычно "
+"интерпретируются либо как идентификаторы, либо как JS-код."
 
 #: ../content/pages/new-wrapper.md:block 13 (paragraph)
 msgid "Each wrapping object must have the following mandatory properties:"
 msgstr ""
+"Каждый объект-обертка должен обладать следующими обязательными свойствами:"
 
 #: ../content/pages/new-wrapper.md:block 14 (unordered list)
 msgid ""
@@ -4284,6 +5020,12 @@ msgid ""
 "to provide the object name to have the prototype changed. Finally, `Object."
 "freeze` can be optionally called on `parent_object.parent_object_property`."
 msgstr ""
+"`parent_object` и `parent_object_property` используются для определения "
+"имени обертки (`parent_object.parent_object_property`), на которую ссылаются "
+"обертки уровня. Кроме того, он используется, если определен "
+"`wrapper_prototype`, чтобы указать имя объекта для изменения прототипа. "
+"Наконец, опционально можно вызвать `Object.freeze` на "
+"`parent_object.parent_object_property`."
 
 #: ../content/pages/new-wrapper.md:block 14 (unordered list)
 msgid ""
@@ -4292,6 +5034,10 @@ msgid ""
 "API already provides some information. For example, `apply_if: \"navigator."
 "plugins.length > 0\"`."
 msgstr ""
+"Опционально `apply_if` указывает условие, которое должно быть выполнено для "
+"применения обертки. Например, если обёртка должна применяться только тогда, "
+"когда API уже предоставляет некоторую информацию. Например, `apply_if: "
+"\"navigator.plugins.length > 0\"`."
 
 #: ../content/pages/new-wrapper.md:block 14 (unordered list)
 msgid ""
@@ -4299,12 +5045,18 @@ msgid ""
 "(1 mandatory, 2 optional, typically, wrappers use one of the optional names "
 "in the wrapper code to access the original result of the call):"
 msgstr ""
+"`wrapped_objects` - это список объектов, каждый из которых имеет следующие "
+"свойства (1 обязательное, 2 необязательных, обычно обертки используют одно "
+"из необязательных имен в коде обертки для доступа к исходному результату "
+"вызова):"
 
 #: ../content/pages/new-wrapper.md:block 14 (unordered list)
 msgid ""
 "`original_name` (*mandatory*) - the original name of the object to be "
 "wrapped. Do not mention `window` here!"
 msgstr ""
+"`original_name` (*обязательное*) - оригинальное имя объекта, который нужно "
+"обернуть. Не упоминайте здесь `окно`!"
 
 #: ../content/pages/new-wrapper.md:block 14 (unordered list)
 msgid ""
@@ -4315,6 +5067,12 @@ msgid ""
 "reference the original object. Note that this name is not available outside "
 "the code generated by this wrappper."
 msgstr ""
+"`wrapped_name` - имя переменной, указывающее на реальный исходный объект. "
+"Оно может понадобиться оберткам для сравнения идентичности или других "
+"специфических для экземпляра случаев использования. Имя переменной может "
+"быть использовано `wrapping_function_body`, `helping_code` и другими "
+"участками кода для ссылки на исходный объект. Обратите внимание, что это имя "
+"недоступно за пределами кода, сгенерированного этим обертывателем."
 
 #: ../content/pages/new-wrapper.md:block 14 (unordered list)
 msgid ""
@@ -4331,6 +5089,19 @@ msgid ""
 "pages](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/"
 "WebExtensions/Sharing_objects_with_page_scripts)."
 msgstr ""
+"`callable_name` - аналогично `wrapped_name`, но переменная ссылается на "
+"прокси исходного объекта. Прокси перехватывает вызовы и автоматически "
+"маршализирует параметры и возвращаемые значения. Обертки ДОЛЖНЫ определять "
+"`callable_name`, если объект передается другому коду, например, объектам "
+"`Promise` или обратным вызовам. Переменная доступна только в коде, "
+"генерируемом данной оберткой. `callable_name` специально **предназначена для "
+"нативных методов и функций**, которые обёртка должна вызывать. Это особенно "
+"важно, если она **принимает аргументы обратного вызова или возвращает "
+"объекты `Promise`**: их вызов через их `callable_name` автоматизирует "
+"сложные шаги, которые в противном случае требуются для "
+"[sandboxed browser extensions to interact with web pages](https://"
+"developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/"
+"Sharing_objects_with_page_scripts)."
 
 #: ../content/pages/new-wrapper.md:block 15 (paragraph)
 msgid ""
@@ -4339,10 +5110,15 @@ msgid ""
 "object to other code, such as `Promise` objects or callbacks. Compared to "
 "`callable_name`, `wrapped_name` has less overhead and is the preferred way."
 msgstr ""
+"Вообще говоря, используйте `wrapped_name`, когда вам нужно получить доступ к "
+"оригинальным объектам только внутри обертки и вам не нужно передавать объект "
+"другому коду, например, объектам `Promise` или обратным вызовам. По "
+"сравнению с `callable_name`, `wrapped_name` имеет меньше накладных расходов "
+"и является более предпочтительным способом."
 
 #: ../content/pages/new-wrapper.md:block 16 (paragraph)
 msgid "Each wrapping object can have the following optional properties:"
-msgstr ""
+msgstr "Каждый объект обертки может иметь следующие необязательные свойства:"
 
 #: ../content/pages/new-wrapper.md:block 17 (unordered list)
 msgid ""
@@ -4351,6 +5127,10 @@ msgid ""
 "original method, it can be an empty string, a list of parameters, such as "
 "`\"source, target, color\"` or `\"...args\"`."
 msgstr ""
+"`wrapping_function_args` - это строка, которая используется в качестве "
+"списка аргументов для функции-обертки. Обычно эта строка отражает параметры "
+"исходного метода, она может быть пустой строкой, списком параметров, "
+"например `\" исходный, целевой, цветной\"` или `\"...args\"`."
 
 #: ../content/pages/new-wrapper.md:block 17 (unordered list)
 msgid ""
@@ -4359,6 +5139,10 @@ msgid ""
 "refer to the original implementation (available in the variable "
 "`wrapped_name`) and modify the original implementation."
 msgstr ""
+"`wrapping_function_body` задает поведение обернутой функции. Вы можете "
+"предоставить совершенно другую реализацию, но часто вы хотите ссылаться на "
+"исходную реализацию (доступную в переменной `wrapped_name`) и модифицировать "
+"ее."
 
 #: ../content/pages/new-wrapper.md:block 17 (unordered list)
 msgid ""
@@ -4366,12 +5150,18 @@ msgid ""
 "the other code inside the wrapper. For example to create another wrapper "
 "similar to the original wrapper."
 msgstr ""
+"Имя функции `wrapping_code_function_name` можно использовать для вызова "
+"функции обертки из другого кода внутри обертки. Например, чтобы создать "
+"другую обертку, аналогичную оригинальной."
 
 #: ../content/pages/new-wrapper.md:block 17 (unordered list)
 msgid ""
 "`wrapper_prototype` - if defined, `parent_object.parent_object_property` "
 "prototype is set to the prototype identifier provided by `wrapper_prototype`."
 msgstr ""
+"`wrapper_prototype` - если определено, прототип "
+"`parent_object.parent_object_property` устанавливается в идентификатор "
+"прототипа, указанный в `wrapper_prototype`."
 
 #: ../content/pages/new-wrapper.md:block 17 (unordered list)
 msgid ""
@@ -4380,24 +5170,34 @@ msgid ""
 "function. Instead of the wrapping code, `toString` returns the content of "
 "the original function."
 msgstr ""
+"`оригинальная_функция`, если она не указана, то по умолчанию используется "
+"`parent_object.parent_object_property`. Это имя используется для перегрузки "
+"функции `toString`. Вместо кода обертки `toString` возвращает содержимое "
+"исходной функции."
 
 #: ../content/pages/new-wrapper.md:block 17 (unordered list)
 msgid ""
 "`helping_code` provides you an option to define code available for both "
 "`replacement` function and `post_wrapping_code`"
 msgstr ""
+"`helping_code` предоставляет вам возможность определить код, доступный как "
+"для функции `замена`, так и для `post_wrapping_code`"
 
 #: ../content/pages/new-wrapper.md:block 17 (unordered list)
 msgid ""
 "`replace_original_function` is used to control which function should be "
 "replaced"
 msgstr ""
+"`replace_original_function` используется для управления тем, какая функция "
+"должна быть заменена"
 
 #: ../content/pages/new-wrapper.md:block 17 (unordered list)
 msgid ""
 "`post_replacement_code` Allows to provide additional code with the access to "
 "the original function and to the wrapped function"
 msgstr ""
+"`post_replacement_code` Позволяет предоставить дополнительный код с доступом "
+"к оригинальной функции и к обернутой функции"
 
 #: ../content/pages/new-wrapper.md:block 17 (unordered list)
 msgid ""
@@ -4409,40 +5209,54 @@ msgid ""
 "(otherwise our wrapping couldn't work) and therefore freezing them "
 "introduces a \"weirdness\", exploitable for fingerprinting."
 msgstr ""
+"`freeze`, если установлено значение `true`, приводит к замораживанию API. "
+"Это не обязательно, если обёртка выполняется на нужном уровне цепочки "
+"прототипов объекта (т.е. там, где изначально было определено изменяемое "
+"свойство, т.е. обычно в прототипе объекта). Используйте эту опцию с "
+"осторожностью, только в случае крайней необходимости, поскольку нативные API "
+"настраиваются (иначе наша обёртка не могла бы работать), и поэтому их "
+"замораживание вносит \"странности\", которые можно использовать для "
+"отпечатков пальцев."
 
 #: ../content/pages/new-wrapper.md:block 17 (unordered list)
 msgid ""
 "`post_wrapping_code` is a list of additional wrapping objects with a similar "
 "structure to the wrappers, see the section bellow."
 msgstr ""
+"`post_wrapping_code` - это список дополнительных объектов-оберток, имеющих "
+"структуру, аналогичную оберткам, см. раздел ниже."
 
 #: ../content/pages/new-wrapper.md:block 18 (header)
 msgid "Post wrapping code"
-msgstr ""
+msgstr "Обертывание кода"
 
 #: ../content/pages/new-wrapper.md:block 19 (paragraph)
 msgid "Complex wrappers need to provide additional wrapping code."
-msgstr ""
+msgstr "Сложные обертки должны предоставлять дополнительный код обертки."
 
 #: ../content/pages/new-wrapper.md:block 20 (paragraph)
 msgid ""
 "You can make the generation of the post wrapping code generation conditional "
 "by using `apply_if`, e.g.:"
 msgstr ""
+"Вы можете сделать генерацию кода пост-обертки условной, используя `apply_if`"
+", например:"
 
 #: ../content/pages/new-wrapper.md:block 22 (paragraph)
 msgid "(`enableGeolocation` is a Booloean variable)"
-msgstr ""
+msgstr "(`enableGeolocation` - переменная Booloean)"
 
 #: ../content/pages/new-wrapper.md:block 23 (paragraph)
 msgid "Currently jShelter supports additional wrapping of:"
-msgstr ""
+msgstr "В настоящее время jShelter поддерживает дополнительные обертывания:"
 
 #: ../content/pages/new-wrapper.md:block 24 (unordered list)
 msgid ""
 "Definition of a function (used, for example, to reintroduce `Date.now()` "
 "function to the wrapped `Date` object)"
 msgstr ""
+"Определение функции (используется, например, для повторного внедрения "
+"функции `Date.now()` в обернутый объект `Дата`)"
 
 #: ../content/pages/new-wrapper.md:block 26 (unordered list)
 msgid ""
@@ -4450,20 +5264,26 @@ msgid ""
 "following code exposes the unwrapped, i.e. original, version of Date.now to "
 "page scripts)"
 msgstr ""
+"Экспорт функции из пространства имен обертки (в настоящее время не "
+"используется, следующий код предоставляет скриптам страницы развернутую, "
+"т.е. оригинальную, версию Date.now)"
 
 #: ../content/pages/new-wrapper.md:block 28 (unordered list)
 msgid ""
 "Redefine an object property (used to prevent leaking iframe properties to "
 "the unwrapped objects):"
 msgstr ""
+"Переопределите свойство объекта (используется для предотвращения утечки "
+"свойств iframe в разворачиваемые объекты):"
 
 #: ../content/pages/new-wrapper.md:block 30 (unordered list)
 msgid "Deleting a property (used when you want to completely disable an API):"
 msgstr ""
+"Удаление свойства (используется, когда вы хотите полностью отключить API):"
 
 #: ../content/pages/new-wrapper.md:block 32 (header)
 msgid "The WrapHelper API"
-msgstr ""
+msgstr "API для WrapHelper"
 
 #: ../content/pages/new-wrapper.md:block 33 (paragraph)
 msgid ""
@@ -4476,6 +5296,15 @@ msgid ""
 "or in edge case not covered by `callable_name` and other declarative object "
 "replacement / property definition wrapper constructs:"
 msgstr ""
+"Объект `WrapHelper` глобально доступен для кода обёрток, раскрывая некоторые "
+"методы и свойства, которые в основном используются внутренними сборщиками "
+"кода для автоматизации таких задач, как работа с "
+"[Firefox's content script sandbox](https://developer.mozilla.org/en-US/docs/"
+"Mozilla/Add-ons/WebExtensions/Sharing_objects_with_page_scripts) или "
+"придание объектам замены как можно более естественного вида. Однако "
+"некоторые из них могут быть полезны для сложных обёрток или в крайних "
+"случаях, не охваченных `callable_name` и другими декларативными "
+"конструкциями обёрток для замены объектов / определения свойств:"
 
 #: ../content/pages/new-wrapper.md:block 34 (unordered list)
 msgid ""
@@ -4485,6 +5314,12 @@ msgid ""
 "attaching its own data objects as properties. **Warning**: namespacing is "
 "not enforced and up to the wrapper implementor, but obviously recommended."
 msgstr ""
+"`WrapHelper.shared: {}` - \"голый\" объект JavaScript, который обертка может "
+"использовать для обмена информацией с другими обертками (например, для "
+"координации поведения между связанными частями одного и того же API, "
+"требующими нескольких оберток), присоединяя свои собственные объекты данных "
+"в качестве свойств. **Предупреждение**: распределение имен не является "
+"обязательным и зависит от исполнителя обертки, но, очевидно, рекомендуется."
 
 #: ../content/pages/new-wrapper.md:block 34 (unordered list)
 msgid ""
@@ -4495,6 +5330,13 @@ msgid ""
 "native objects data in a less detectable / fingerprintable way than by using "
 "`Object.defineProperty()`. See `wrappingS-MCS.js` for an example."
 msgstr ""
+"`WrapHelper.overlay(obj, data)` - Проксирует прототип объекта `obj`, чтобы "
+"вернуть свойства объекта `data` так, как если бы они были нативными "
+"свойствами (например, как если бы они возвращались геттерами на цепочке "
+"прототипа, а не определялись на экземпляре). Это позволяет подделать данные "
+"некоторых нативных объектов менее заметным/отпечатываемым способом, чем при "
+"использовании `Object.defineProperty()`. Пример смотрите в файле `wrappingS-"
+"MCS.js`."
 
 #: ../content/pages/new-wrapper.md:block 34 (unordered list)
 msgid ""
@@ -4510,6 +5352,17 @@ msgid ""
 "in the wrapper sources and by proxying \"callable_name\" function references "
 "through `WrapHelper.pageAPI()` (see below)."
 msgstr ""
+"`WrapHelper.forPage(obj)` - в основном используется внутри и прозрачно "
+"`code_builder.js`, но может быть полезен для очень сложных прокси в крайних "
+"случаях, когда нужно явно подготовить объект/функцию, созданную в "
+"[среде скриптов контента в песочнице Firefox](https://developer.mozilla.org/"
+"en-US/docs/Mozilla/Add-ons/WebExtensions/Sharing_objects_with_page_scripts), "
+"к потреблению/вызову из контекста страницы, и чтобы замены нативных объектов "
+"и функций, предоставляемые обертками, выглядели как можно более нативными ("
+"на Chromium тоже). В большинстве случаев, однако, это автоматизируется "
+"сборщиками кода, которые заменяют методы Object их аналогами WrapHelper в "
+"исходниках оберток и проксируют ссылки на функции \"callable_name\" через "
+"`WrapHelper.pageAPI()` (см. ниже)."
 
 #: ../content/pages/new-wrapper.md:block 34 (unordered list)
 msgid ""
@@ -4521,10 +5374,18 @@ msgid ""
 "implementors should almost never need to use this API directly**, since any "
 "function referenced via its \"callable_name\" goes automatically through it."
 msgstr ""
+"`WrapHelper.pageAPI(f)` - проксирует функцию/метод f таким образом, что "
+"аргументы и возвращаемые значения, и особенно обратные вызовы и объекты "
+"`Promise`, управляются рекурсивно для прозрачного маршала объектов туда и "
+"обратно [Firefox's sandbox for extensions (https://developer.mozilla.org/"
+"en-US/docs/Mozilla/Add-ons/WebExtensions/Sharing_objects_with_page_scripts). "
+"**Реализаторам обертки почти никогда не нужно использовать этот API "
+"напрямую**, поскольку любая функция, на которую ссылаются через ее "
+"\"callable_name\", автоматически проходит через него."
 
 #: ../content/pages/new-wrapper.md:block 35 (header)
 msgid "The generated wrapper structure"
-msgstr ""
+msgstr "Созданная структура обертки"
 
 #: ../content/pages/new-wrapper.md:block 36 (paragraph)
 msgid ""
@@ -4536,20 +5397,29 @@ msgid ""
 "code builders. The code lives in an anonymous namespaces, so variables "
 "introduced here do not directly leak to page scripts."
 msgstr ""
+"Чтобы лучше понять, как генерируется код, посмотрите следующий псевдокод. "
+"Пожалуйста, не ссылайтесь на имена, созданные сборщиками кода из вашей "
+"обертки. Используйте свои собственные имена. Если это недоступно, "
+"пожалуйста, откройте вопрос, в котором объясните, чего вы пытаетесь достичь. "
+"Вероятно, мы введем новое свойство, которое позволит указывать свое имя "
+"сборщикам кода. Код живет в анонимном пространстве имен, поэтому переменные, "
+"введенные здесь, не просачиваются напрямую в скрипты страницы."
 
 #: ../content/pages/new-wrapper.md:block 38 (header)
 msgid "Compiling the wrappers"
-msgstr ""
+msgstr "Соединение оберток"
 
 #: ../content/pages/new-wrapper.md:block 39 (paragraph)
 msgid ""
 "Of course the wrappers need to be compiled to JavaScript before inserting "
 "the code to page scripts. See `code_builders.js`."
 msgstr ""
+"Конечно, обертки должны быть скомпилированы в JavaScript перед вставкой кода "
+"в сценарии страницы. Смотрите `code_builders.js`."
 
 #: ../content/pages/new-wrapper.md:block 40 (header)
 msgid "Registering a new wrapper"
-msgstr ""
+msgstr "Регистрация новой обертки"
 
 #: ../content/pages/new-wrapper.md:block 41 (paragraph)
 msgid ""
@@ -4557,12 +5427,17 @@ msgid ""
 "`wrapping*.js` to the manifest.json of the extension. There is no need for "
 "any additional action."
 msgstr ""
+"`fix_manifest.sh` автоматически добавляет все модули с именем файла "
+"`wrapping*.js` в manifest.json расширения. Никаких дополнительных действий "
+"не требуется."
 
 #: ../content/pages/new-wrapper.md:block 42 (header)
 msgid ""
 "Register new wrapper to be used by the extension in a level or available in "
 "the GUI."
 msgstr ""
+"Зарегистрируйте новую обертку, которая будет использоваться расширением на "
+"уровне или доступна в графическом интерфейсе."
 
 #: ../content/pages/new-wrapper.md:block 43 (paragraph)
 msgid ""
@@ -4571,59 +5446,69 @@ msgid ""
 "available in the built-in levels containing the group and in the GUI for "
 "custom levels."
 msgstr ""
+"Смотрите `levels.js` и его список `wrapping_groups.groups`. Как только вы "
+"добавите свою обертку в существующую группу или создадите новую группу, она "
+"станет доступна во встроенных уровнях, содержащих эту группу, и в "
+"графическом интерфейсе для пользовательских уровней."
 
 #: ../content/pages/new-wrapper.md:block 44 (header)
 msgid "Describe the wrapper for Doxygen documentation"
-msgstr ""
+msgstr "Опишите обертку для документации Doxygen"
 
 #: ../content/pages/new-wrapper.md:block 45 (paragraph)
 msgid "Describe what the wrapper tries to accomplish and its approach:"
-msgstr ""
+msgstr "Опишите, чего пытается добиться обертка и каков ее подход:"
 
 #: ../content/pages/new-wrapper.md:block 46 (unordered list)
 msgid ""
 "Add Doxygen comment at the top of the file with the following structure:"
 msgstr ""
+"Добавьте комментарий Doxygen в верхней части файла со следующей структурой:"
 
 #: ../content/pages/new-wrapper.md:block 48 (unordered list)
 msgid "Describe helping functions and `wrapping_function_body`"
-msgstr ""
+msgstr "Опишите помогающие функции и `wrapping_function_body`"
 
 #: ../content/pages/new-wrapper.md:block 48 (unordered list)
 msgid ""
 "Use Doxygen command `\\fn fake wrapped.object` for each "
 "`wrapping_function_body`"
 msgstr ""
+"Используйте команду Doxygen `\\fn fake wrapped.object` для каждой "
+"`wrapping_function_body`"
 
 #: ../content/pages/new-wrapper.md:block 48 (unordered list)
 msgid "Use the following structure for function comments:"
-msgstr ""
+msgstr "Используйте следующую структуру для комментариев к функциям:"
 
 #: ../content/pages/new-wrapper.md:block 50 (header)
 msgid "Write unit tests or integration tests for the wrapper"
-msgstr ""
+msgstr "Напишите модульные или интеграционные тесты для обертки"
 
 #: ../content/pages/new-wrapper.md:block 51 (paragraph)
 msgid ""
 "Follow instructions for [unit testing](/unit_tests/) and [integration "
 "testing](/integration_tests/)."
 msgstr ""
+"Следуйте инструкциям для [модульного тестирования](/unit_tests/) и "
+"[интеграционного тестирования](/integration_tests/)."
 
 #: ../content/pages/permissions.md:block 1 (paragraph)
 msgid "Title: Permissions"
-msgstr ""
+msgstr "Название: Разрешения"
 
 #: ../content/pages/permissions.md:block 2 (paragraph)
 msgid "JShelter requires these permissions:"
-msgstr ""
+msgstr "JShelter требует этих разрешений:"
 
 #: ../content/pages/permissions.md:block 3 (unordered list)
 msgid "**storage**: for storing extension configuration and user options"
 msgstr ""
+"**хранилище**: для хранения конфигурации расширений и пользовательских опций"
 
 #: ../content/pages/permissions.md:block 3 (unordered list)
 msgid "**tabs**: for updating the extension's icon badge on tab change"
-msgstr ""
+msgstr "**tabs**: для обновления значка расширения при смене вкладок"
 
 #: ../content/pages/permissions.md:block 3 (unordered list)
 msgid ""
@@ -4631,21 +5516,29 @@ msgid ""
 "objects and APIs on all pages, and for capturing and blocking malicious HTTP "
 "requests"
 msgstr ""
+"**webRequest, webRequestBlocking, all_urls**: для модификации объектов "
+"JavaScript и API на всех страницах, а также для перехвата и блокировки "
+"вредоносных HTTP-запросов"
 
 #: ../content/pages/permissions.md:block 3 (unordered list)
 msgid ""
 "**dns**: for resolving DNS queries in Firefox version of HTTP request shield"
 msgstr ""
+"**dns**: для разрешения DNS-запросов в Firefox-версии экрана HTTP-запросов"
 
 #: ../content/pages/permissions.md:block 3 (unordered list)
 msgid "**notifications**: for notifying users on blocked HTTP requests/hosts"
 msgstr ""
+"**уведомления**: для уведомления пользователей о заблокированных "
+"HTTP-запросах/хостах"
 
 #: ../content/pages/permissions.md:block 3 (unordered list)
 msgid ""
 "**browsingData**: Fingerprint Detector needs to remove data from any storage "
 "that can save the fingerprint"
 msgstr ""
+"**browsingData**: Детектор отпечатков пальцев должен удалить данные из "
+"любого хранилища, в котором может быть сохранен отпечаток пальца"
 
 #: ../content/pages/permissions.md:block 3 (unordered list)
 msgid ""
@@ -4654,16 +5547,22 @@ msgid ""
 "purpose in Chromium-based browsers. All brosers need the permission to apply "
 "`window.name` protection"
 msgstr ""
+"**webNavigation**: для развертывания оберток как можно раньше, чтобы "
+"избежать обращения скриптов страницы к необернутым объектам. NSCL использует "
+"другой подход для этой цели в браузерах на базе Chromium. Всем броузерам "
+"необходимо разрешение на применение защиты `window.name`"
 
 #: ../content/pages/permissions.md:block 4 (paragraph)
 msgid ""
 "jShelter stores all configuration data in the browser or in the user "
 "account. It does not upload any data to our servers."
 msgstr ""
+"jShelter хранит все данные конфигурации в браузере или в учетной записи "
+"пользователя. Он не загружает никаких данных на наши серверы."
 
 #: ../content/pages/threatmodel.md:block 1 (paragraph)
 msgid "Title: Threat model"
-msgstr ""
+msgstr "Название: Модель угрозы"
 
 #: ../content/pages/threatmodel.md:block 2 (paragraph)
 msgid ""
@@ -4675,10 +5574,18 @@ msgid ""
 "quickly to display an advertisement; it does not make sense for such an "
 "attacker to deploy scripts that take minutes to compute a fingerprint."
 msgstr ""
+"JShelter фокусируется на угрозах, направленных на обычных пользователей "
+"Интернета. Злоумышленники добывают информацию и создают атаки, направленные "
+"на основные браузеры, используя подходы, которые минимизируют требования к "
+"производительности таких атак. Например, мы можем рассмотреть противника, "
+"заинтересованного в идентификации пользователя в целях целевой рекламы. "
+"Таким образом, для показа рекламы ему необходимо быстро идентифицировать "
+"пользователя; такому злоумышленнику не имеет смысла развертывать скрипты, "
+"которым требуются минуты для вычисления отпечатка пальца."
 
 #: ../content/pages/threatmodel.md:block 3 (header)
 msgid "Fingerprinting countermeasures"
-msgstr ""
+msgstr "Противодействие отпечаткам пальцев"
 
 #: ../content/pages/threatmodel.md:block 4 (paragraph)
 msgid ""
@@ -4694,6 +5601,18 @@ msgid ""
 "modifications to fingerprinting are not performance-heavy, we consider them "
 "in the JShelter threat model."
 msgstr ""
+"Наш противник может попытаться применить низкопроизводительные контратаки. "
+"Например, в предыдущей литературе были найдены расширения, которые "
+"модифицируют вызовы в неправильной позиции в цепочке прототипов JavaScript. "
+"Для противника не составит труда использовать `Performance.prototype.now()` "
+"вместо `performance.now()`, поэтому в примере мы применяем код, "
+"модифицирующий оригинальный метод `Performance.prototype.now()`. Другой "
+"пример - противник несколько раз запускает отпечатки пальцев на холсте. Если "
+"противник получает разные результаты, он может вычислить среднее значение ("
+"или минимальное, или максимальное) и использовать эту информацию для "
+"получения правильного отпечатка. Поскольку эти модификации отпечатков "
+"пальцев не требуют большой производительности, мы рассматриваем их в модели "
+"угроз JShelter."
 
 #: ../content/pages/threatmodel.md:block 5 (paragraph)
 msgid ""
@@ -4709,6 +5628,19 @@ msgid ""
 "the user with Jshelter. JShelter should confuse a more advanced "
 "fingerprinter if they identify single or multiple users."
 msgstr ""
+"Хорошо известно, что некоторые расширения изменяют окружение браузера или "
+"веб-страницы. Например, менеджеры паролей добавляют кнопки для "
+"автоматического заполнения паролей. Настройщики страниц добавляют "
+"дополнительные кнопки на веб-страницы, чтобы упростить выполнение обычных "
+"задач или добавить информацию, которая, вероятно, нужна пользователю. "
+"JShelter ожидает таких пользователей и пытается помочь им не быть "
+"идентифицированными. Например, тупой дактилоскопист может объединить все "
+"данные отпечатков пальцев, чтобы создать единый номер. Такой дактилоскопист "
+"непреднамеренно создаст уникальный отпечаток пальца пользователя с "
+"уникальным набором расширений. Такой дактилоскопист не свяжет различные "
+"визиты пользователя с Jshelter. JShelter должен сбить с толку более "
+"продвинутого фингерпринтера, если он идентифицирует одного или нескольких "
+"пользователей."
 
 #: ../content/pages/threatmodel.md:block 6 (paragraph)
 msgid ""
@@ -4724,6 +5656,18 @@ msgid ""
 "aim is to explain the consequences of taking such an option but letting the "
 "user decide for themselves."
 msgstr ""
+"Мы также хотим предоставить опцию, которая ограничивает информацию, "
+"считываемую с компьютера, даже если такое поведение в целом приводит к "
+"улучшению отпечатков пальцев. Например, пользователь может захотеть "
+"отключить операции с холстом для страниц, которые не должны использовать "
+"холст (с точки зрения пользователя). Поскольку веб-страница находится в "
+"лучшем положении для развертывания мер противодействия техникам JShelter по "
+"борьбе с отпечатками пальцев, пользователь может захотеть, чтобы страница "
+"всегда читала пустой, белый или случайный холст. Это ограничило бы "
+"информацию, доступную для веб-страницы, ценой предоставления ей легкого "
+"способа определить, что некоторые контрмеры уже приняты. Наша цель - "
+"объяснить последствия принятия такого варианта, но предоставить пользователю "
+"возможность решать самому."
 
 #: ../content/pages/threatmodel.md:block 7 (paragraph)
 msgid ""
@@ -4734,6 +5678,12 @@ msgid ""
 "replace such techniques as we do not have the resources to create a "
 "consistent environment."
 msgstr ""
+"В предыдущей литературе указывалось, что противнику легко обнаружить "
+"несоответствия в вызовах API. Например, fingerprinter может узнать "
+"операционную систему по HTTP-заголовкам, `navigator.oscpu`, установленным "
+"шрифтам, результатам математических операций и другим методам. Мы не хотим "
+"заменять такие техники, поскольку у нас нет ресурсов для создания "
+"непротиворечивой среды."
 
 #: ../content/pages/threatmodel.md:block 8 (paragraph)
 msgid ""
@@ -4743,10 +5693,15 @@ msgid ""
 "able to decouple anti-fingerprinting countermeasures and other "
 "countermeasures."
 msgstr ""
+"Помимо отпечатков пальцев, JShelter также фокусируется на других угрозах, "
+"появляющихся в Интернете. Например, JShelter не позволяет веб-страницам "
+"превращать браузер в прокси для доступа к локальной [сети] (/"
+"localportscanning/). Пользователь должен уметь разделять меры по борьбе с "
+"отпечатками пальцев и другие меры противодействия."
 
 #: ../content/pages/threatmodel.md:block 9 (header)
 msgid "Limitations and mitigation methods"
-msgstr ""
+msgstr "Ограничения и методы смягчения последствий"
 
 #: ../content/pages/threatmodel.md:block 10 (paragraph)
 msgid ""
@@ -4764,6 +5719,20 @@ msgid ""
 "accept that the attacker can detect a JShelter user in the worst case. To do "
 "so reliably, the attacker should need to keep track of the code base changes."
 msgstr ""
+"У нас нет ресурсов для создания пуленепробиваемого решения, устраняющего все "
+"побочные каналы. Например, мы ожидаем, что противник сможет обнаружить, что "
+"в браузере происходит что-то странное. Например, противник может заполнить "
+"холст содержимым, контролируемым противником, и обнаружить изменения после "
+"считывания содержимого. Или противник может засечь длительность каждой/"
+"некоторых операций. Мы изменяем время считывания, и контрмеры занимают "
+"некоторое время. Таким образом, мы ожидаем, что противник сможет обнаружить, "
+"что пользователь изменил среду JavaScript с помощью патча или расширения. "
+"Наша цель - создать больший набор анонимности, к которому принадлежит "
+"пользователь. Таким образом, мы стараемся исключить возможность однозначной "
+"идентификации пользователя злоумышленником. Тем не менее, мы допускаем, что "
+"в худшем случае злоумышленник может обнаружить пользователя JShelter. Чтобы "
+"сделать это надежно, злоумышленнику необходимо следить за изменениями "
+"кодовой базы."
 
 #: ../content/pages/threatmodel.md:block 11 (paragraph)
 msgid ""
@@ -4779,6 +5748,19 @@ msgid ""
 "produced by JShelter. We are aware and do not hide that users of JShelter "
 "are vulnerable to focused attacks."
 msgstr ""
+"Тем не менее, мы хотим избежать того, чтобы злоумышленник мог легко "
+"идентифицировать пользователей JShelter. Мы не знаем ни одного "
+"изолированного побочного эффекта, который бы раскрывал JShelter. Например, "
+"некоторые похожие веб-расширения не изменяют `Function.prototype.toString`. "
+"Скрипт страницы может обнаружить такое расширение, поскольку каждое "
+"расширение, модифицирующее один и тот же вызов API с помощью одной и той же "
+"техники, скорее всего, будет использовать разный код. Наша цель - обеспечить "
+"защиту, неотличимую от другого средства повышения конфиденциальности, для "
+"каждого измененного API. Тем не менее, внимательный наблюдатель, скорее "
+"всего, всегда сможет узнать, что пользователь использует JShelter, если "
+"соберет воедино наблюдаемые несоответствия всех API, созданных JShelter. Мы "
+"знаем и не скрываем, что пользователи JShelter уязвимы для целенаправленных "
+"атак."
 
 #: ../content/pages/threatmodel.md:block 12 (paragraph)
 msgid ""
@@ -4787,58 +5769,68 @@ msgid ""
 "Browser](https://www.torproject.org/download/) or a similar privacy-"
 "enhancing tool for users concerned with targeted attacks."
 msgstr ""
+"Цель JShelter - сделать целевые атаки более сложными. Тем не менее, мы не "
+"считаем, что в состоянии полностью предотвратить их. Мы предлагаем "
+"использовать [Tor Browser](https://www.torproject.org/download/) или "
+"аналогичный инструмент для повышения конфиденциальности для пользователей, "
+"обеспокоенных целенаправленными атаками."
 
 #: ../content/pages/unit_tests.md:block 1 (paragraph)
 msgid "Title: Instructions on how to run unit tests"
-msgstr ""
+msgstr "Название: Инструкции по выполнению модульных тестов"
 
 #: ../content/pages/unit_tests.md:block 2 (header)
 msgid "on Linux"
-msgstr ""
+msgstr "под Linux"
 
 #: ../content/pages/unit_tests.md:block 3 (ordered list)
 msgid "Install [NodeJS](https://nodejs.org)."
-msgstr ""
+msgstr "Установить [NodeJS](https://nodejs.org)."
 
 #: ../content/pages/unit_tests.md:block 3 (ordered list)
 msgid "Install `jq` and another necessary tools (e.g. `sed`)."
-msgstr ""
+msgstr "Установить `jq` и другие необходимые инструменты (например, `sed`)."
 
 #: ../content/pages/unit_tests.md:block 3 (ordered list)
 msgid "Open Terminal."
-msgstr ""
+msgstr "Открытый терминал."
 
 #: ../content/pages/unit_tests.md:block 3 (ordered list)
 msgid "Run `npm install`."
-msgstr ""
+msgstr "Запустить `npm install`."
 
 #: ../content/pages/unit_tests.md:block 3 (ordered list)
 msgid "Run `npm test`."
-msgstr ""
+msgstr "Запустить `npm install`."
 
 #: ../content/pages/unit_tests.md:block 4 (header)
 msgid "on Windows"
-msgstr ""
+msgstr "на Windows"
 
 #: ../content/pages/unit_tests.md:block 5 (ordered list)
 msgid ""
 "Convert EOL in the script *./start_unit_tests.sh* from Windows (CR LF) to "
 "Unix (LF) - you can use the tool `dos2unix` in WSL to convert CR LF to LF."
 msgstr ""
+"Преобразуйте EOL в скрипте *./start_unit_tests.sh* из Windows (CR LF) в Unix "
+"(LF) - вы можете использовать инструмент `dos2unix` в WSL для преобразования "
+"CR LF в LF."
 
 #: ../content/pages/unit_tests.md:block 5 (ordered list)
 msgid ""
 "Follow the instructions for Linux. Install NodeJS and run the following "
 "commands in WSL."
 msgstr ""
+"Следуйте инструкциям для Linux. Установите NodeJS и выполните следующие "
+"команды в WSL."
 
 #: ../content/pages/unit_tests.md:block 6 (header)
 msgid "Developer documentation"
-msgstr ""
+msgstr "Документация для разработчиков"
 
 #: ../content/pages/unit_tests.md:block 7 (header)
 msgid "The framework"
-msgstr ""
+msgstr "Рамки"
 
 #: ../content/pages/unit_tests.md:block 8 (paragraph)
 msgid ""
@@ -4847,10 +5839,14 @@ msgid ""
 "for other shells might be accepted but will probably not be supported by the "
 "core team."
 msgstr ""
+"Тестовые примеры основаны на фреймворке Jasmine. `start_unit_tests.sh` "
+"выполняет предварительную обработку файлов с помощью команд оболочки. В "
+"случае сомнений используйте `bash`. Патчи для других оболочек могут быть "
+"приняты, но, скорее всего, не будут поддерживаться основной командой."
 
 #: ../content/pages/unit_tests.md:block 9 (header)
 msgid "Structure"
-msgstr ""
+msgstr "Структура"
 
 #: ../content/pages/unit_tests.md:block 10 (paragraph)
 msgid ""
@@ -4859,10 +5855,14 @@ msgid ""
 "suffix `_tests.js`. Each file and its requirements needs to be registered in "
 "`config/global.json` file."
 msgstr ""
+"Тестовые примеры хранятся в директории `тесты`. Имена файлов обычно "
+"повторяют имена тестируемых файлов в директории `common` веб-расширения с "
+"суффиксом `_tests.js`. Каждый файл и его требования должны быть "
+"зарегистрированы в файле `config/global.json`."
 
 #: ../content/pages/unit_tests.md:block 11 (paragraph)
 msgid "The configuration file stores for each test:"
-msgstr ""
+msgstr "Файл конфигурации хранится для каждого теста:"
 
 #: ../content/pages/unit_tests.md:block 13 (unordered list)
 msgid "`name` represents the tested file name (no `_tests.js` suffix)"
