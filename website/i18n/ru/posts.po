@@ -1,7 +1,7 @@
 #
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2025-01-26 23:45+0000\n"
+"PO-Revision-Date: 2025-01-27 14:16+0000\n"
 "Last-Translator: gfbdrgng <hnaofegnp@hldrive.com>\n"
 "Language-Team: Russian <https://hosted.weblate.org/projects/jshelter/"
 "website-posts/ru/>\n"
@@ -4923,6 +4923,14 @@ msgid ""
 " low false positive rate and an acceptable false negative rate in terms of "
 "methodology."
 msgstr ""
+"На первый взгляд, цифры близки, но не одинаковы. Основную разницу вызвали "
+"разные эвристические пороги расширений. Однако, как мы выяснили, истинное "
+"положение дел далеко не безупречно. В ходе тестирования мы столкнулись с "
+"множеством исключений и подробно их изучили. Во многих случаях FPD "
+"обнаруживает отпечатки пальцев, а эталонные расширения - нет. Так, для сайта "
+"`ebay.com` ни FPMON, ни DPFM не выявили отпечатки пальцев. Мы получили очень "
+"низкий процент ложных срабатываний и приемлемый процент ложных отрицаний с "
+"точки зрения методологии."
 
 #: ../content/posts/fpdetection.md:block 38 (paragraph)
 msgid ""
@@ -4936,10 +4944,22 @@ msgid ""
 "execution. Using FPD with a filter-based blocking tool can significantly "
 "improve user experience and privacy."
 msgstr ""
+"Во время тестирования мы наблюдали и другие примечательные особенности "
+"поведения. Асимметрия между обнаружением в разных браузерах была "
+"незначительной, но иногда возникала. Однако разница между браузерами должна "
+"быть минимальной. Мы реализовали механизм, который автоматически "
+"пересчитывает эвристику, чтобы компенсировать неподдерживаемые API. Наконец, "
+"обратите внимание, что блокирующие инструменты, такие как *adblockers*, "
+"могут значительно снизить количество положительных обнаружений. Эти "
+"инструменты используют списки фильтров для блокировки скриптов отслеживания "
+"до их выполнения. Использование FPD с инструментами блокировки на основе "
+"фильтров может значительно улучшить пользовательский опыт и "
+"конфиденциальность."
 
 #: ../content/posts/fpdetection.md:block 39 (header)
+#, fuzzy
 msgid "TL;DR"
-msgstr ""
+msgstr "TL;DR"
 
 #: ../content/posts/fpdetection.md:block 40 (paragraph)
 msgid ""
@@ -4953,6 +4973,17 @@ msgid ""
 "login pages. The results show that FPD identifies excessive fingerprinting "
 "behaviour and takes the necessary measures against fingerprint leakage."
 msgstr ""
+"Мы разработали модуль JShelter, предназначенный для обнаружения отпечатков "
+"пальцев в браузере, под названием *FingerPrint Detector (FPD)*. FPD "
+"применяет эвристический подход для обнаружения фингерпринтов в режиме "
+"реального времени. FPD подсчитывает вызовы API JavaScript, часто "
+"используемые скриптами для отпечатков пальцев. Когда FPD обнаруживает "
+"попытку снятия отпечатков пальцев, он (1) сообщает об этом пользователю, (2) "
+"предотвращает загрузку отпечатка пальца на сервер, (3) предотвращает "
+"хранение отпечатка пальца для последующего использования. Мы протестировали "
+"FPD на 100 лучших домашних страницах и страницах входа в систему. Результаты "
+"показали, что FPD выявляет чрезмерное поведение, связанное с отпечатками "
+"пальцев, и принимает необходимые меры против утечки отпечатков."
 
 #: ../content/posts/fpdetection.md:block 41 (paragraph)
 msgid ""
@@ -4963,6 +4994,12 @@ msgid ""
 "should not? What is the best behaviour (threshold) so that the users find "
 "the extension helpful?"
 msgstr ""
+"Тем не менее, всегда есть над чем работать. Эвристики обнаружения все еще "
+"нуждаются в улучшении. Тестирование в реальных условиях порождает "
+"стимулирующие исследовательские вопросы. Как определить чрезмерный "
+"отпечаток? Какие отпечатки должны блокироваться расширением, а какие - нет? "
+"Каково наилучшее поведение (порог), чтобы пользователи считали расширение "
+"полезным?"
 
 #: ../content/posts/i18n_developers.md:block 1 (header)
 msgid ""
@@ -4970,6 +5007,9 @@ msgid ""
 "date: 2023-08-31 15:00\n"
 "Series: i18n"
 msgstr ""
+"Название: Что должен знать разработчик JShelter об интернационализации?\n"
+"дата: 2023-08-31 15:00\n"
+"Серия: i18n"
 
 #: ../content/posts/i18n_developers.md:block 2 (paragraph)
 msgid ""
@@ -4981,10 +5021,17 @@ msgid ""
 " Please see our [other post](/i18n/) if you are looking for ways to "
 "translate JShelter."
 msgstr ""
+"Мы работаем над улучшением интернационализации JShelter. Хотя API "
+"webextension уже содержит [APIs](https://developer.mozilla.org/en-US/docs/"
+"Mozilla/Add-ons/WebExtensions/API/i18n) для интернационализации, не все "
+"работает хорошо. Этот пост написан для разработчиков webextension, а также "
+"для разработчиков JShelter, работающих со строками, представляемыми нашим "
+"пользователям. Пожалуйста, посмотрите наш [другой пост](/i18n/), если вы "
+"ищете способы перевода JShelter."
 
 #: ../content/posts/i18n_developers.md:block 4 (header)
 msgid "Translating manifest, CSS files, and JS files"
-msgstr ""
+msgstr "Перевод манифеста, CSS-файлов и JS-файлов"
 
 #: ../content/posts/i18n_developers.md:block 5 (paragraph)
 msgid ""
@@ -4997,19 +5044,28 @@ msgid ""
 "translatable description of your extension, you would change your "
 "`manifest.json` to contain a line like:"
 msgstr ""
+"Начнем с самого простого и легкого. Добавление переведенных строк в файлы "
+"[manifest](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/"
+"WebExtensions/Internationalization#internationalizing_manifest.json) и [CSS]"
+"(https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/"
+"Internationalization#locale-dependent_css) очень простое и понятное. "
+"Например, если вы хотите предоставить переводимое описание вашего "
+"расширения, вы должны изменить ваш `manifest.json`, чтобы он содержал такую "
+"строку, как:"
 
 #: ../content/posts/i18n_developers.md:block 7 (paragraph)
 msgid ""
 "You add the description as `extensionDescription` to your `messages.json`:"
 msgstr ""
+"Вы добавляете описание как `extensionDescription` в ваш `messages.json`:"
 
 #: ../content/posts/i18n_developers.md:block 9 (paragraph)
 msgid "Similarly, you can localize CSS files like:"
-msgstr ""
+msgstr "Аналогичным образом можно локализовать файлы CSS, например:"
 
 #: ../content/posts/i18n_developers.md:block 11 (paragraph)
 msgid "Afterward, you define `ShieldOnSlider`, and you are done."
-msgstr ""
+msgstr "После этого вы определяете `ShieldOnSlider`, и все готово."
 
 #: ../content/posts/i18n_developers.md:block 12 (paragraph)
 msgid ""
@@ -5021,10 +5077,17 @@ msgid ""
 "utilized inside the `messages.json` file. For example, you can pass a string"
 " that should appear inside the translated string:"
 msgstr ""
+"Переводы в файлах JavaScript работают немного по-другому, но адаптировать "
+"ваши файлы JavaScript несложно. Вы просто используете "
+"`browser.i18n.getMessage` [API](https://developer.mozilla.org/en-US/docs/"
+"Mozilla/Add-ons/WebExtensions/API/i18n/getMessage). Вы указываете ключ в "
+"файле `messages.json`. На этот раз вы можете добавить параметры, которые "
+"могут быть использованы внутри файла `messages.json`. Например, вы можете "
+"передать строку, которая должна появиться внутри переведенной строки:"
 
 #: ../content/posts/i18n_developers.md:block 14 (paragraph)
 msgid "and the `message.json` can contain something like:"
-msgstr ""
+msgstr "и `message.json` может содержать что-то вроде:"
 
 #: ../content/posts/i18n_developers.md:block 16 (paragraph)
 msgid ""
@@ -5036,10 +5099,17 @@ msgid ""
 "Luckily, JShelter does not need parameters in manifest and CSS files, and "
 "such a need is rare."
 msgstr ""
+"Если вам нравятся плейсхолдеры, например, потому что вы прочитали в лучших "
+"практиках, что замена плейсхолдеров помогает указать части, которые вы "
+"[не хотите переводить](https://developer.mozilla.org/en-US/docs/Mozilla/"
+"Add-ons/WebExtensions/Internationalization#hardcoded_substitution). Вам не "
+"повезло, если вы хотите добавить параметры в манифест или CSS-файлы. К "
+"счастью, JShelter не нуждается в параметрах в файлах манифеста и CSS, и "
+"такая необходимость возникает редко."
 
 #: ../content/posts/i18n_developers.md:block 17 (header)
 msgid "Translating HTML files"
-msgstr ""
+msgstr "Перевод HTML-файлов"
 
 #: ../content/posts/i18n_developers.md:block 18 (paragraph)
 msgid ""
@@ -5051,6 +5121,13 @@ msgid ""
 "do](https://stackoverflow.com/questions/25467009/internationalization-of-"
 "html-pages-for-my-google-chrome-extension)."
 msgstr ""
+"Веб-расширения содержат HTML-страницы. Например, вы можете настроить "
+"`options_ui` или `default_popup` в `manifest.json`. Несмотря на это, на "
+"[странице интернационализации на MDN](https://developer.mozilla.org/en-US/"
+"docs/Mozilla/Add-ons/WebExtensions/Internationalization) ничего не говорится "
+"об интернационализации HTML-файлов. Давайте посмотрим "
+"[на то, что делают другие](https://stackoverflow.com/questions/25467009/"
+"internationalization-of-html-pages-for-my-google-chrome-extension)."
 
 #: ../content/posts/i18n_developers.md:block 19 (paragraph)
 msgid ""
@@ -5059,6 +5136,10 @@ msgid ""
 "attribute to each element we want to translate. The attribute holds the key "
 "in the `message.json`. For example, JShelter defines:"
 msgstr ""
+"По сути, другие добавляют разметку в HTML-файл, а затем обрабатывают эту "
+"разметку в JS-файлах. Например, в JShelter мы добавляем атрибут `data-"
+"localize` к каждому элементу, который хотим перевести. Атрибут содержит ключ "
+"в файле `message.json`. Например, JShelter определяет:"
 
 #: ../content/posts/i18n_developers.md:block 21 (paragraph)
 msgid ""
@@ -5070,12 +5151,21 @@ msgid ""
 "[API](https://developer.mozilla.org/en-US/docs/Mozilla/Add-"
 "ons/WebExtensions/API/i18n/getMessage)."
 msgstr ""
+"Мы добавили [файл перевода](https://pagure.io/JShelter/webextension/blob/"
+"bff8ce9c69ca28c1952898125983429c1f7f8a32/f/common/i18n_translate_dom.js) "
+"`i18n_translate_dom.js` на все HTML-страницы с переводимыми элементами. "
+"Скрипт прост. Он находит элементы с нужными атрибутами и передает строки в "
+"`browser.i18n.getMessage` [API](https://developer.mozilla.org/en-US/docs/"
+"Mozilla/Add-ons/WebExtensions/API/i18n/getMessage)."
 
 #: ../content/posts/i18n_developers.md:block 22 (paragraph)
 msgid ""
 "Still, one needs to take care of special sections in the pages, like "
 "[templates](https://pagure.io/JShelter/webextension/blob/bff8ce9c69ca28c1952898125983429c1f7f8a32/f/common/i18n_translate_dom.js#_43)."
 msgstr ""
+"Тем не менее, необходимо позаботиться о специальных разделах на страницах, "
+"таких как [templates](https://pagure.io/JShelter/webextension/blob/"
+"bff8ce9c69ca28c1952898125983429c1f7f8a32/f/common/i18n_translate_dom.js#_43)."
 
 #: ../content/posts/i18n_developers.md:block 23 (paragraph)
 msgid ""
@@ -5083,10 +5173,13 @@ msgid ""
 "go to different webextension, they will likely have a similar script, but "
 "the details would be different. That is not optimal."
 msgstr ""
+"Отсутствие стандартного способа работы с HTML-переводами означает, что если "
+"вы обратитесь к разным веб-расширениям, то у них, скорее всего, будет "
+"похожий скрипт, но детали будут отличаться. Это неоптимально."
 
 #: ../content/posts/i18n_developers.md:block 24 (header)
 msgid "Language priorities"
-msgstr ""
+msgstr "Языковые приоритеты"
 
 #: ../content/posts/i18n_developers.md:block 25 (paragraph)
 msgid ""
@@ -5101,6 +5194,17 @@ msgid ""
 "successful, they go to the `default_locale`. The API returns an empty string"
 " if the default language does not contain the key."
 msgstr ""
+"В файле манифеста Webextension в качестве языка по умолчанию указывается "
+"`default_locale`. Этот язык используется в качестве последнего средства для "
+"выбора непереведенных строк. Каждый язык может иметь варианты, например "
+"`en_US` и `en_UK`. Переводчики могут создавать `message.json` для вариантов "
+"и базового языка (например, `en`). Браузеры выбирают переводы на основе "
+"[алгоритма, задокументированного на MDN](https://developer.mozilla.org/en-US/"
+"docs/Mozilla/Add-ons/WebExtensions/"
+"Internationalization#localized_string_selection). Сначала они ищут вариант, "
+"затем базовый язык, и если они не достигли успеха, они переходят к "
+"`default_locale`. API возвращает пустую строку, если язык по умолчанию не "
+"содержит ключа."
 
 #: ../content/posts/i18n_developers.md:block 26 (paragraph)
 msgid ""
@@ -5109,10 +5213,14 @@ msgid ""
 "versa. However, JShelter cannot tweak the algorithm to look at the Czech "
 "translation if a Slovak translation is missing."
 msgstr ""
+"К сожалению, нет возможности подстроить алгоритм. Например, некоторые языки "
+"похожи. Носители чешского языка в основном понимают словацкий, и наоборот. "
+"Однако JShelter не может настроить алгоритм таким образом, чтобы он "
+"обращался к чешскому переводу, если словацкий перевод отсутствует."
 
 #: ../content/posts/i18n_developers.md:block 27 (header)
 msgid "Handling plurals"
-msgstr ""
+msgstr "Работа с множественным числом"
 
 #: ../content/posts/i18n_developers.md:block 28 (paragraph)
 msgid ""
@@ -5122,6 +5230,12 @@ msgid ""
 "[differently](https://www.unicode.org/cldr/charts/43/supplemental/language_plural_rules.html)."
 " In essence, almost every language has a specific handling of plurals."
 msgstr ""
+"Множественное число в английском языке просто для кардинальных чисел. "
+"Существует только единственное и множественное число. Однако в английском "
+"языке есть несколько форм для порядковых чисел, например 1st, 2nd, 3rd, 4th "
+"или 21st. Другие языки ведут себя [по-другому] (https://www.unicode.org/cldr/"
+"charts/43/supplemental/language_plural_rules.html). По сути, почти в каждом "
+"языке есть свои особенности работы с множественным числом."
 
 #: ../content/posts/i18n_developers.md:block 29 (paragraph)
 msgid ""
@@ -5131,6 +5245,10 @@ msgid ""
 "JavaScript that is available to webextensions, there is no direct support "
 "for plural messages in the `browser.i18n` API."
 msgstr ""
+"Хотя в JavaScript существует `Intl.PluralRules()` [API](https://"
+"developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/"
+"Intl/PluralRules), доступный для веб-расширений, в API `browser.i18n` нет "
+"прямой поддержки множественных сообщений."
 
 #: ../content/posts/i18n_developers.md:block 30 (paragraph)
 msgid ""
@@ -5138,6 +5256,9 @@ msgid ""
 "suppose that JShelter needs to translate a string with `message.json` key "
 "`pluralExample`. We would create a code like:"
 msgstr ""
+"Мы рассмотрели возможность создания нескольких ключей для множественных "
+"форм. Например, предположим, что JShelter нужно перевести строку с "
+"`message.json` ключом `pluralExample`. Мы создадим код типа:"
 
 #: ../content/posts/i18n_developers.md:block 32 (paragraph)
 msgid ""
@@ -5153,10 +5274,20 @@ msgid ""
 "would not be defined in English. So, the string selection algorithm would "
 "yield an empty string."
 msgstr ""
+"На первый взгляд, это простое решение. Однако английский язык определяет "
+"только категории \"один\" и \"другой\". Представьте, что пользователь "
+"использует другую локаль с категорией \"несколько\". Если JShelter "
+"поддерживает этот язык и в нем определено `pluralExamplefew`, то все "
+"работает. Но представьте, что ключ `pluralExamplefew` отсутствует для этого "
+"языка. Алгоритм [string selection algorithm](https://developer.mozilla.org/"
+"en-US/docs/Mozilla/Add-ons/WebExtensions/"
+"Internationalization#localized_string_selection) будет искать "
+"`pluralExamplefew` в английском `message.json`. Однако в английском языке "
+"этот ключ не определен. Поэтому алгоритм выбора строки выдаст пустую строку."
 
 #: ../content/posts/i18n_developers.md:block 33 (paragraph)
 msgid "There are several solutions to the problem:"
-msgstr ""
+msgstr "Существует несколько решений этой проблемы:"
 
 #: ../content/posts/i18n_developers.md:block 34 (unordered list)
 msgid ""
@@ -5169,6 +5300,14 @@ msgid ""
 "translators of other languages would likely be confused and add their "
 "translations that would overwhelm them as well."
 msgstr ""
+"Определите все варианты для языка локали по умолчанию. Нам не нравится эта "
+"идея, потому что она запутает переводчиков - зачем нужны `pluralExamplefew` "
+"и другие категории, если в английском языке используются только `one` и "
+"`other`? Они могли бы попытаться удалить неиспользуемые варианты. Кроме "
+"того, мы излишне перегрузим переводчиков, поскольку им придется "
+"предоставлять перевод по умолчанию, даже если это будет то же самое, что и "
+"\"other\". Наконец, переводчики других языков, скорее всего, запутаются и "
+"добавят свои переводы, что также перегрузит их."
 
 #: ../content/posts/i18n_developers.md:block 34 (unordered list)
 msgid ""
@@ -5177,6 +5316,10 @@ msgid ""
 "the plural category for the English locale and the English translation. We "
 "might opt for this path in the future."
 msgstr ""
+"Мы можем создать код, который будет обрабатывать недостающие переводы. "
+"Например, программа должна проверять, что `message` не пуст. Если оно "
+"пустое, то будет получена категория множественного числа для английской "
+"локали и английский перевод. Возможно, в будущем мы выберем этот путь."
 
 #: ../content/posts/i18n_developers.md:block 34 (unordered list)
 msgid ""
@@ -5185,6 +5328,9 @@ msgid ""
 "in this task. However, `webextension-plural` has not been developed for "
 "several years."
 msgstr ""
+"Существуют библиотеки типа [webextension-plural](https://github.com/"
+"joelspadin/webextension-plural), которые специализируются на решении этой "
+"задачи. Однако `webextension-plural` не разрабатывалась уже несколько лет."
 
 #: ../content/posts/i18n_developers.md:block 35 (paragraph)
 msgid ""
@@ -5194,10 +5340,15 @@ msgid ""
 "additional dependencies. We decided to generate messages like \"Blocked "
 "messages: 5\"."
 msgstr ""
+"Поскольку JShelter будет использовать множественные числа только в "
+"уведомлениях о Network Boundary Shield, которые мы можем быть вынуждены "
+"удалить в Manifest v3, мы решили не писать сложный код для обработки всех "
+"исключений и не добавлять дополнительных зависимостей. Мы решили "
+"генерировать сообщения типа \"Заблокировано сообщений: 5\"."
 
 #: ../content/posts/i18n_developers.md:block 36 (header)
 msgid "Placeholders used in complex messages"
-msgstr ""
+msgstr "Местоимения, используемые в сложных сообщениях"
 
 #: ../content/posts/i18n_developers.md:block 37 (paragraph)
 msgid ""
@@ -5205,6 +5356,10 @@ msgid ""
 "sentences](https://mozilla-l10n.github.io/documentation/localization/dev_best_practices.html#splitting-"
 "and-composing-sentences). However, some texts need special rules."
 msgstr ""
+"[Разработчики не должны делать предположений о составе предложений] (https"
+"://mozilla-l10n.github.io/documentation/localization/dev_best_practices.html"
+"#splitting-and-composing-sentences). Однако некоторые тексты нуждаются в "
+"особых правилах."
 
 #: ../content/posts/i18n_developers.md:block 38 (paragraph)
 msgid ""
@@ -5215,12 +5370,20 @@ msgid ""
 " \"Enable.\" So the button caption uses HTML markup: "
 "`<strong>Enable</strong> for the selected domains`."
 msgstr ""
+"Рассмотрим кнопки для добавления и удаления исключений для Сетевого "
+"пограничного щита и Детектора отпечатков пальцев. Например, надпись на "
+"кнопке \"Включить для выбранных доменов\". Мы хотим дать пользователю полное "
+"и понятное объяснение, поэтому текст получился длинным. Но мы также хотим "
+"подчеркнуть слово \"Включить\". Поэтому надпись на кнопке использует "
+"разметку HTML: `<strong>Включить</strong> для выбранных доменов`."
 
 #: ../content/posts/i18n_developers.md:block 39 (paragraph)
 msgid ""
 "We decided to use placeholders to describe to translators how to handle the "
 "translation:"
 msgstr ""
+"Мы решили использовать местоимения, чтобы описать переводчикам, как работать "
+"с переводом:"
 
 #: ../content/posts/i18n_developers.md:block 41 (paragraph)
 msgid ""
@@ -5230,6 +5393,10 @@ msgid ""
 "&lt;strong&gt;povol&lt;/strong&gt;\". The word \"enable\" is translated as "
 "\"povol\". The translator can generate text like:"
 msgstr ""
+"Таким образом, переводчики могут свободно изменять структуру сообщения. "
+"Например, переводчик решает, что подходящим переводом на чешский будет "
+"\"Vybrané domény &lt;strong&gt;povol&lt;/strong&gt;\". Слово \"enable\" "
+"переводится как \"povol\". Переводчик может создать текст типа:"
 
 #: ../content/posts/i18n_developers.md:block 43 (paragraph)
 msgid ""
@@ -5246,10 +5413,21 @@ msgid ""
 "content of the placeholders. They cannot translate the content of the "
 "placeholder."
 msgstr ""
+"Все было прекрасно, пока мы не решили использовать [Weblate](https://"
+"hosted.weblate.org/projects/jshelter/webextension/) для помощи в переводе, "
+"например, для оповещения переводчиков о новых и измененных строках, "
+"нуждающихся в переводе. Согласно [docs](https://docs.weblate.org/en/latest/"
+"formats/webextension.html), Weblate поддерживает Webextension JSON. В "
+"руководстве [Weblate manual](https://readthedocs.org/projects/weblate/"
+"downloads/pdf/weblate-3.9.1/) указано, что поддерживаются `placeholders`. "
+"Пользовательский интерфейс Weblate не отображает placeholders должным "
+"образом. Переводчики [не видят описание](https://github.com/WeblateOrg/"
+"weblate/issues/3398) и примеры содержимого placeholders. Они не могут "
+"перевести содержимое плейсхолдера."
 
 #: ../content/posts/i18n_developers.md:block 44 (paragraph)
 msgid "In this case, we could change the definition to something like:"
-msgstr ""
+msgstr "В этом случае мы можем изменить определение на что-то вроде:"
 
 #: ../content/posts/i18n_developers.md:block 46 (paragraph)
 msgid ""
@@ -5263,10 +5441,19 @@ msgid ""
 "changes from Grammarly to main (or other branch), and after that, propagate "
 "the changes from that branch in the repository to Weblate."
 msgstr ""
+"Однако есть и другие сложные случаи, когда разделение сообщения на вставки "
+"имеет смысл. Например, мы предлагаем разные правила для перевода части "
+"сообщения, например имен API. Поэтому мы создали [scripts](https://pagure.io/"
+"JShelter/webextension/blob/main/f/tools/i18n) для синхронизации строк между "
+"репозиторием и Weblate, чтобы все строки могли быть переведены в Weblate. "
+"Разработчику необходимо запускать скрипты синхронизации вручную. "
+"Предполагаемый порядок - сначала распространить изменения из Grammarly в "
+"main (или другую ветку), а затем распространить изменения из этой ветки в "
+"репозитории в Weblate."
 
 #: ../content/posts/i18n_developers.md:block 47 (header)
 msgid "Additional reading"
-msgstr ""
+msgstr "Дополнительное чтение"
 
 #: ../content/posts/i18n_developers.md:block 48 (paragraph)
 msgid ""
@@ -5280,6 +5467,14 @@ msgid ""
 "documentation](https://developer.mozilla.org/en-US/docs/Mozilla/Add-"
 "ons/WebExtensions/API/i18n)."
 msgstr ""
+"Если вы являетесь разработчиком JShelter или хотите помочь развитию "
+"интернационализации JShelter, пожалуйста, прочитайте "
+"[Лучшие практики локализации для разработчиков](https://mozilla-"
+"l10n.github.io/documentation/localization/dev_best_practices.html), "
+"[Руководство MDN по интернационализации веб-расширений](https://"
+"developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/"
+"Internationalization) и [Документацию i18n API](https://"
+"developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/i18n)."
 
 #: ../content/posts/i18n.md:block 1 (header)
 msgid ""
@@ -5288,6 +5483,10 @@ msgid ""
 "Series: i18n\n"
 "series_index: 1"
 msgstr ""
+"Название: JShelter может быть переведен на разные языки\n"
+"дата: 2023-09-08 14:00\n"
+"Серия: i18n\n"
+"series_index: 1"
 
 #: ../content/posts/i18n.md:block 2 (paragraph)
 msgid ""
@@ -5295,6 +5494,9 @@ msgid ""
 "JShelter is now adding support for internationalization. Hence, it can be "
 "translated into languages other than English."
 msgstr ""
+"Аудитория JShelter является международной. Поскольку не все люди говорят по-"
+"английски, JShelter теперь поддерживает интернационализацию. Таким образом, "
+"он может быть переведен на другие языки, кроме английского."
 
 #: ../content/posts/i18n.md:block 3 (paragraph)
 msgid ""
@@ -5305,16 +5507,24 @@ msgid ""
 "ons/WebExtensions/Internationalization). This way we can localize not only "
 "the interface of the extension but also its description and even the name."
 msgstr ""
+"API webextension уже содержит [API](https://developer.mozilla.org/en-US/docs/"
+"Mozilla/Add-ons/WebExtensions/API/i18n), которые помогают "
+"[переводить расширения](https://developer.mozilla.org/en-US/docs/Mozilla/"
+"Add-ons/WebExtensions/Internationalization). Таким образом, мы можем "
+"локализовать не только интерфейс расширения, но и его описание и даже "
+"название."
 
 #: ../content/posts/i18n.md:block 5 (header)
 msgid "Status"
-msgstr ""
+msgstr "Статус"
 
 #: ../content/posts/i18n.md:block 6 (paragraph)
 msgid ""
 "JShelter can be translated to other languages as of version 0.14. Besides "
 "English, Czech and Russian translations are also available."
 msgstr ""
+"Начиная с версии 0.14 JShelter может быть переведен на другие языки. Помимо "
+"английского, доступны также чешский и русский переводы."
 
 #: ../content/posts/i18n.md:block 7 (paragraph)
 msgid ""
@@ -5324,10 +5534,15 @@ msgid ""
 "ongoing translations and that we can tell you if someone else is already "
 "interested in the same language as you."
 msgstr ""
+"Тем не менее, мы ищем переводчиков на другие языки. Если вы готовы перевести "
+"JShelter на язык, который вы знаете, пожалуйста, читайте дальше. Мы советуем "
+"вам связаться с нами заранее, чтобы у нас была информация о текущих "
+"переводах и чтобы мы могли сообщить вам, если кто-то уже заинтересован в том "
+"же языке, что и вы."
 
 #: ../content/posts/i18n.md:block 8 (header)
 msgid "How can I translate JShelter? Option 1: Weblate"
-msgstr ""
+msgstr "Как я могу перевести JShelter? Вариант 1: Weblate"
 
 #: ../content/posts/i18n.md:block 9 (paragraph)
 msgid ""
@@ -5339,44 +5554,53 @@ msgid ""
 "can send us suggestions without registration. However, some features, like "
 "notifications, are only available to registered users."
 msgstr ""
+"Для управления переводами мы используем [Weblate](https://github.com/"
+"WeblateOrg/weblate). Это программное обеспечение помогает нам следить за "
+"состоянием переводов, вносить предложения и улучшать жизнь переводчиков. "
+"Если вы хотите помочь, зайдите на сайт [JShelter on Weblate](https://"
+"hosted.weblate.org/projects/jshelter/webextension/). Вы можете отправлять "
+"нам предложения без регистрации. Однако некоторые функции, например "
+"уведомления, доступны только зарегистрированным пользователям."
 
 #: ../content/posts/i18n.md:block 10 (paragraph)
 msgid "When you start translating, you should see a form like:"
-msgstr ""
+msgstr "Когда вы начнете перевод, вы увидите форму, похожую на эту:"
 
 #: ../content/posts/i18n.md:block 11 (paragraph)
 msgid "![A screenshot from Weblate]({attach}/images/i18n/webly.png)"
-msgstr ""
+msgstr "![Скриншот из Weblate]({attach}/images/i18n/webly.png)"
 
 #: ../content/posts/i18n.md:block 12 (paragraph)
 msgid "The interface shows:"
-msgstr ""
+msgstr "На экране отображается интерфейс:"
 
 #: ../content/posts/i18n.md:block 13 (ordered list)
 msgid "The name of the key of the currently translated string,"
-msgstr ""
+msgstr "Имя ключа текущей переведенной строки,"
 
 #: ../content/posts/i18n.md:block 13 (ordered list)
 msgid "the original English translation,"
-msgstr ""
+msgstr "оригинальный английский перевод,"
 
 #: ../content/posts/i18n.md:block 13 (ordered list)
 msgid "the description of the usage of the string,"
-msgstr ""
+msgstr "описание использования строки,"
 
 #: ../content/posts/i18n.md:block 13 (ordered list)
 msgid "the translation to the current target language,"
-msgstr ""
+msgstr "перевод на текущий целевой язык,"
 
 #: ../content/posts/i18n.md:block 13 (ordered list)
 msgid ""
 "the information on similar and nearby strings that might be handy to grasp "
 "the context of the string,"
 msgstr ""
+"информация о похожих и соседних строках, которая может быть полезна для "
+"понимания контекста строки,"
 
 #: ../content/posts/i18n.md:block 13 (ordered list)
 msgid "glossary containing key terms used in the project."
-msgstr ""
+msgstr "глоссарий, содержащий основные термины, используемые в проекте."
 
 #: ../content/posts/i18n.md:block 14 (paragraph)
 msgid ""
@@ -5390,6 +5614,17 @@ msgid ""
 "###placeholders### placeholder name`. So, in this case, the key of the "
 "placeholder is `defaultLevelSelection###placeholders###levelName`."
 msgstr ""
+"Большинство строк, с которыми сталкиваются переводчики, являются простыми, "
+"как показано выше. Однако некоторые строки состоят из `заместителей` ("
+"подробнее о заполнителях см. в варианте перевода 2). Например, рассмотрим "
+"[строку `defaultLevelSelection`](https://hosted.weblate.org/translate/"
+"jshelter/webextension/en/"
+"?checksum=a11db49ff616c6f0&sort_by=-priority,position). Его английский "
+"перевод - `Уровень по умолчанию ($levelName$)`. Строки, окруженные знаками "
+"`$` (в данном случае `levelName`), являются `плейсхолдерами`. Каждый "
+"плейсхолдер находится в базе данных с ключом, составленным как `базовый ключ "
+"###placeholders## имя плейсхолдера`. Таким образом, в данном случае ключ "
+"местодержателя - это `defaultLevelSelection###placeholders###levelName`."
 
 #: ../content/posts/i18n.md:block 15 (paragraph)
 msgid ""
@@ -5399,6 +5634,11 @@ msgid ""
 "Always read carefully the description of the usage of the string that "
 "indicates how the string should be translated."
 msgstr ""
+"Большинство заполнителей не следует изменять. Типичное содержимое таких "
+"плейсхолдеров - `$1`. Это означает, что расширение генерирует содержимое, и, "
+"как правило, переводчики должны сохранять строку в неизменном виде. Всегда "
+"внимательно читайте описание использования строки, в котором указано, как ее "
+"следует переводить."
 
 #: ../content/posts/i18n.md:block 16 (paragraph)
 msgid ""
@@ -5409,6 +5649,12 @@ msgid ""
 "translators should keep the names of the APIs but translate the punctuation "
 "and conjunctions."
 msgstr ""
+"Некоторые строки placeholder содержат названия API или другие технические "
+"термины. Например, `jssgroupTimePrecisionDescription2###placeholders###apis` "
+"на английском языке содержит `( Дата, Производительность, События, Gamepad "
+"API и Web VR API)`. Пожалуйста, внимательно прочитайте инструкции для каждой "
+"строки. В данном случае переводчики должны сохранить названия API, но "
+"перевести пунктуацию и союзы."
 
 #: ../content/posts/i18n.md:block 17 (paragraph)
 msgid ""
@@ -5418,6 +5664,10 @@ msgid ""
 "instructions. Weblate should show the base string and its placeholders in "
 "the *Nearby strings* section."
 msgstr ""
+"Пожалуйста, учитывайте переводы каждого плейсхолдера в контексте базовой "
+"строки, чтобы вся строка имела смысл. Найти базовый ключ должно быть легко. "
+"Посмотрите на начало ключа-заместителя или на инструкцию. Weblate должен "
+"показывать базовую строку и ее заменители в разделе *Строки поблизости*."
 
 #: ../content/posts/i18n.md:block 18 (paragraph)
 msgid ""
@@ -5425,6 +5675,9 @@ msgid ""
 "there is a localized version of the content at the original URL. In such "
 "cases, it makes sense to provide URL to the localized version."
 msgstr ""
+"Строки, содержащие URL-адреса, не следует переводить. Однако иногда по "
+"исходному URL существует локализованная версия контента. В таких случаях "
+"имеет смысл указать URL на локализованную версию."
 
 #: ../content/posts/i18n.md:block 19 (paragraph)
 msgid ""
@@ -5432,10 +5685,13 @@ msgid ""
 "limitations and our decisions. So, use phrasing that does not need plurals. "
 "See the example for option 2 for more details."
 msgstr ""
+"Как мы объясним ниже, мы не поддерживаем формы множественного числа из-за "
+"технических ограничений и наших решений. Поэтому используйте фразы, в "
+"которых не нужны множественные числа. Подробнее см. пример для варианта 2."
 
 #: ../content/posts/i18n.md:block 20 (header)
 msgid "How can I translate JShelter? Option 2: JSON files in the repository"
-msgstr ""
+msgstr "Как я могу перевести JShelter? Вариант 2: JSON-файлы в хранилище"
 
 #: ../content/posts/i18n.md:block 21 (paragraph)
 msgid ""
@@ -5449,20 +5705,30 @@ msgid ""
 "US/docs/Mozilla/Add-"
 "ons/WebExtensions/Internationalization#localized_string_selection)."
 msgstr ""
+"Технически, переводы - это строки, расположенные в JSON-файлах, по одному "
+"JSON-файлу на каждый язык. Языки хранятся в директории [`common/_locales`]"
+"(https://pagure.io/JShelter/webextension/blob/i18n/f/common/_locales). Если "
+"вы не видите там своего языка, вы можете добавить новый язык, создав новый "
+"каталог с [кодом языка](https://www.unicode.org/cldr/charts/43/supplemental/"
+"language_plural_rules.html) в качестве имени, смотрите [docs](https://"
+"developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/"
+"Internationalization#localized_string_selection)."
 
 #: ../content/posts/i18n.md:block 22 (paragraph)
 msgid ""
 "Then, copy the `en/messages.json` to the just created directory, and you "
 "have the basis for the translation."
 msgstr ""
+"Затем скопируйте `en/messages.json` в только что созданный каталог, и у вас "
+"есть основа для перевода."
 
 #: ../content/posts/i18n.md:block 23 (paragraph)
 msgid "Next, go through all the strings and translate them to your language."
-msgstr ""
+msgstr "Затем просмотрите все строки и переведите их на свой язык."
 
 #: ../content/posts/i18n.md:block 24 (paragraph)
 msgid "Typically, a translation entry looks like this:"
-msgstr ""
+msgstr "Как правило, запись перевода выглядит следующим образом:"
 
 #: ../content/posts/i18n.md:block 26 (paragraph)
 msgid ""
@@ -5470,12 +5736,17 @@ msgid ""
 "JShelter pairs the name of the string with the locations in the source code "
 "where this translation should appear. So, do not change that line."
 msgstr ""
+"Первая строка (`javascriptShield`) отображает имя строки. JShelter "
+"сопоставляет название строки с местами в исходном коде, где должен появиться "
+"этот перевод. Поэтому не изменяйте эту строку."
 
 #: ../content/posts/i18n.md:block 27 (paragraph)
 msgid ""
 "The second line (key `message`) shows the actual translation. Usually, "
 "translators are supposed to change that line."
 msgstr ""
+"Вторая строка (ключ `message`) показывает фактический перевод. Обычно "
+"переводчики должны изменять эту строку."
 
 #: ../content/posts/i18n.md:block 28 (paragraph)
 msgid ""
@@ -5483,14 +5754,17 @@ msgid ""
 "example, the translator would learn where and how the extension uses the "
 "message. Please do not translate the description."
 msgstr ""
+"Третья строка - это описание контекста строки. Так, например, переводчик "
+"узнает, где и как расширение использует сообщение. Пожалуйста, не переводите "
+"описание."
 
 #: ../content/posts/i18n.md:block 29 (paragraph)
 msgid "So, for example, in the Czech translation, the entry becomes:"
-msgstr ""
+msgstr "Так, например, в чешском переводе запись выглядит следующим образом:"
 
 #: ../content/posts/i18n.md:block 31 (paragraph)
 msgid "However, some entries are more tricky, let us look at:"
-msgstr ""
+msgstr "Однако некоторые записи являются более сложными, давайте рассмотрим их:"
 
 #: ../content/posts/i18n.md:block 33 (paragraph)
 msgid ""
@@ -5501,6 +5775,12 @@ msgid ""
 "or hold data that should be translated according to the different rules than"
 " the `message`. Follow the `description` to learn the rules."
 msgstr ""
+"В `message` содержится переменная, заключенная в знак доллара (в данном "
+"случае `levelName`). Обратите внимание, что секция `placeholders` содержит "
+"спецификацию переменной. Мы добавляем в секцию `placeholders` подстроки со "
+"специальными свойствами. Такие подстроки либо заполняются автоматически, "
+"либо содержат данные, которые должны быть переведены по правилам, отличным "
+"от правил `message`. Чтобы узнать правила, следуйте `описанию`."
 
 #: ../content/posts/i18n.md:block 34 (paragraph)
 msgid ""
@@ -5513,14 +5793,22 @@ msgid ""
 "translators any further instructions (like in this case), please do not "
 "translate the `placeholder` section. So the translated entry becomes:"
 msgstr ""
+"В данном случае одна запись `placeholders` содержит три ключа: `content`, "
+"`description` и `example`. Значение описания такое же, как и в исходном "
+"случае. Оно объясняет контекст переменной. Кроме того, в `example` "
+"приводятся примеры строк или их описание, чтобы предоставить переводчику "
+"больше информации о возможном содержимом. Параметр `content` управляет "
+"процессом создания содержимого. Если файл не дает переводчику никаких "
+"дополнительных инструкций (как в данном случае), пожалуйста, не переводите "
+"секцию `placeholder`. Таким образом, переведенная запись становится:"
 
 #: ../content/posts/i18n.md:block 36 (paragraph)
 msgid "See that only the `message` string changed."
-msgstr ""
+msgstr "Убедитесь, что изменилась только строка `message`."
 
 #: ../content/posts/i18n.md:block 37 (paragraph)
 msgid "A more complicated example is:"
-msgstr ""
+msgstr "Более сложный пример:"
 
 #: ../content/posts/i18n.md:block 39 (paragraph)
 msgid ""
@@ -5533,6 +5821,14 @@ msgid ""
 "case). Do not change anything in entries like "
 "`jssgroupPhysicalLocationGeolocation` during the translation."
 msgstr ""
+"Эта строка содержит два заполнителя: `apis` и "
+"`jssgroupPhysicalLocationGeolocation`. Давайте начнем с конца. Переводчик не "
+"должен трогать `jssgroupPhysicalLocationGeolocation`. В тексте поясняется, "
+"что `jssgroupPhysicalLocationGeolocation` будет хранить перевод одноименной "
+"строки во время выполнения расширения ("
+"\"Физическое местоположение (геолокация)\" в данном случае). Не изменяйте "
+"ничего в записях типа `jssgroupPhysicalLocationGeolocation` во время "
+"перевода."
 
 #: ../content/posts/i18n.md:block 40 (paragraph)
 msgid ""
@@ -5546,6 +5842,16 @@ msgid ""
 "different languages have different rules for punctuation, and the "
 "conjunction *and* must be translated. So the translation can look like:"
 msgstr ""
+"Далее, есть запись под названием `apis`. Если посмотреть на ее содержимое, "
+"то она не ссылается на какую-либо автоматически заполняемую строку, как в "
+"предыдущих примерах. Вместо этого в строке содержатся имена нескольких API. "
+"В `desription` содержатся инструкции по обработке перевода. В данном случае "
+"мы предлагаем оставить названия API на английском языке. Таким образом, "
+"пользователь сможет найти API для получения дополнительной информации. Если "
+"вы переведете названия API, пользователь, скорее всего, не сможет найти "
+"никакой информации об API. Однако в разных языках существуют разные правила "
+"постановки знаков препинания, и связка *и* должна быть переведена. Поэтому "
+"перевод может выглядеть следующим образом:"
 
 #: ../content/posts/i18n.md:block 42 (paragraph)
 msgid ""
@@ -5555,12 +5861,19 @@ msgid ""
 " use quotation marks conflicting with the JSON quotation marks, so it does "
 "not need the '' sign."
 msgstr ""
+"Обратите внимание, что в оригинальном переводе использовался другой вид "
+"кавычек. В английском оригинале используется тот же символ, что и в "
+"разделителе JSON. Следовательно, символ '' предшествует кавычкам. В чешском "
+"переводе не используются кавычки, конфликтующие с кавычками JSON, поэтому "
+"знак '' не нужен."
 
 #: ../content/posts/i18n.md:block 43 (paragraph)
 msgid ""
 "Occasionally, we extract URLs to the `placeholders` section to highlight "
 "that they should not be translated like:"
 msgstr ""
+"Иногда мы извлекаем URL в раздел `placeholders`, чтобы подчеркнуть, что их "
+"не следует переводить, например:"
 
 #: ../content/posts/i18n.md:block 45 (paragraph)
 msgid ""
@@ -5569,34 +5882,47 @@ msgid ""
 "handle such texts differently, translators are free to apply such rules. The"
 " translation can look like:"
 msgstr ""
+"Обратите внимание, что в некоторых случаях строки для перевода могут "
+"содержать HTML-разметку. В этом случае мы рекомендуем оставить ту же "
+"разметку. Однако если в других языках подобные тексты обрабатываются иначе, "
+"переводчики могут применять такие правила. Перевод может выглядеть следующим "
+"образом:"
 
 #: ../content/posts/i18n.md:block 47 (paragraph)
 msgid ""
 "On rare occasions, we do not expect the translators to touch the `message` "
 "itself but rather work with the placeholders. For example, see:"
 msgstr ""
+"В редких случаях мы ожидаем, что переводчики не будут трогать само "
+"`сообщение`, а будут работать с заполнителями. Например, см:"
 
 #: ../content/posts/i18n.md:block 49 (paragraph)
 msgid ""
 "You can see that the message holds a template with an HTML markup. In this "
 "case, we opted for this approach for several reasons:"
 msgstr ""
+"Вы можете видеть, что сообщение содержит шаблон с HTML-разметкой. В данном "
+"случае мы выбрали этот подход по нескольким причинам:"
 
 #: ../content/posts/i18n.md:block 50 (unordered list)
 msgid ""
 "We expect translators to preserve the same template (`message`) in most, if "
 "not all, languages."
 msgstr ""
+"Мы ожидаем, что переводчики сохранят один и тот же шаблон (`сообщение`) в "
+"большинстве, если не во всех, языках."
 
 #: ../content/posts/i18n.md:block 50 (unordered list)
 msgid "Each paragraph (`placeholders` entry) can have specific instructions."
 msgstr ""
+"Каждый параграф (запись `placeholders`) может содержать определенные "
+"инструкции."
 
 #: ../content/posts/i18n.md:block 50 (unordered list)
 msgid ""
 "The text blocks are not as long as a single block containing all text would "
 "be."
-msgstr ""
+msgstr "Текстовые блоки не такие длинные, как один блок, содержащий весь текст."
 
 #: ../content/posts/i18n.md:block 51 (paragraph)
 msgid ""
@@ -5609,10 +5935,19 @@ msgid ""
 "notifications of Network Boundary Shield, so we decided to rephrase the "
 "messages so plurals are not needed:"
 msgstr ""
+"В английском языке существует единственная форма множественного числа для "
+"кардинальных чисел (обычно к форме единственного числа добавляется суффикс "
+"`s` или `es`) и несколько форм порядковых чисел (1st, 2nd, 3rd, 4th). "
+"[Другие языки ведут себя по-другому.](https://www.unicode.org/cldr/charts/43/"
+"supplemental/language_plural_rules.html) К сожалению, "
+"[API Webextension не очень хорошо обрабатывают множественное число](/"
+"i18n_developers/), а JShelter может использовать множественное число только "
+"в уведомлениях Network Boundary Shield, поэтому мы решили перефразировать "
+"сообщения, чтобы множественное число не требовалось:"
 
 #: ../content/posts/i18n.md:block 53 (header)
 msgid "Final remarks"
-msgstr ""
+msgstr "Заключительные замечания"
 
 #: ../content/posts/i18n.md:block 54 (paragraph)
 msgid ""
@@ -5624,6 +5959,12 @@ msgid ""
 "[issue](https://pagure.io/JShelter/webextension/issues) or send us "
 "[e-mail](mailto:jshelter@gnu.org)."
 msgstr ""
+"Если вы хотите начать перевод на новый язык, сообщите нам об этом. Например, "
+"вы можете открыть проблему в [issue tracker](https://pagure.io/JShelter/"
+"webextension/issues) или отправить нам [e-mail](mailto:jshelter@gnu.org). "
+"Если вы сомневаетесь в том, как перевести строку, или не понимаете ее "
+"смысла, сообщите нам об этом в [issue](https://pagure.io/JShelter/"
+"webextension/issues) или отправьте нам [e-mail](mailto:jshelter@gnu.org)."
 
 #: ../content/posts/jsrfinal.md:block 1 (header)
 msgid ""
@@ -5631,6 +5972,9 @@ msgid ""
 "date: 2022-05-10 18:00\n"
 "Series: JShelter background"
 msgstr ""
+"Название: Заключительные замечания по проекту JSR\n"
+"дата: 2022-05-10 18:00\n"
+"Серия: JShelter справочник"
 
 #: ../content/posts/jsrfinal.md:block 2 (paragraph)
 msgid ""
@@ -5643,10 +5987,17 @@ msgid ""
 "agreement No 825310) is heading towards its end, and we summarize what the "
 "project gave JShelter and reiterate the chosen approaches."
 msgstr ""
+"Проект [JavaScript Restrictor](https://nlnet.nl/project/JSRestrictor/) ([JSR]"
+"(/support/)) (поддерживаемый [NGI0 PET Fund](https://nlnet.nl/PET), фондом, "
+"созданным [NLnet](https://nlnet.nl/) при финансовой поддержке программы "
+"Европейской комиссии [[Интернет следующего поколения](https://ngi.eu/)], под "
+"эгидой DG коммуникационных сетей, контента и технологий в рамках грантового "
+"соглашения № 825310) подходит к концу, и мы подводим итоги того, что дал "
+"проект JShelter, и подтверждаем выбранные подходы."
 
 #: ../content/posts/jsrfinal.md:block 3 (header)
 msgid "What are the steps that JShelter takes to protect users?"
-msgstr ""
+msgstr "Какие меры предпринимает JShelter для защиты пользователей?"
 
 #: ../content/posts/jsrfinal.md:block 4 (paragraph)
 msgid ""
@@ -5657,6 +6008,12 @@ msgid ""
 "[the parallel NGI0 PET project](https://nlnet.nl/project/JShelter/)). Let us"
 " go through the list in more detail:"
 msgstr ""
+"В ходе проекта NGI0 PET Fund JSR мы исследовали скрипты отпечатков пальцев и "
+"подготовили обёртки, разработали Детектор отпечатков пальцев, портировали "
+"механизмы борьбы с отпечатками пальцев из Brave и повысили надёжность "
+"механизмов инъекции кода (заслуга релаьной инъекции принадлежит "
+"[параллельному проекту NGI0 PET](https://nlnet.nl/project/JShelter/)). "
+"Давайте пройдемся по списку более подробно:"
 
 #: ../content/posts/jsrfinal.md:block 5 (paragraph)
 msgid ""
@@ -5664,97 +6021,116 @@ msgid ""
 "APIs [declined by Apple](https://github.com/polcak/jsrestrictor/issues/66). "
 "During the project, we added or improved wrappers to JavaScript Shield for:"
 msgstr ""
+"Мы изучили литературу, посвященную скриптам для снятия отпечатков пальцев, и "
+"изучили API [от которых отказалась Apple] (https://github.com/polcak/"
+"jsrestrictor/issues/66). В ходе проекта мы добавили или улучшили обертки для "
+"JavaScript Shield для:"
 
 #: ../content/posts/jsrfinal.md:block 6 (unordered list)
 msgid "All API calls providing timestamps,"
-msgstr ""
+msgstr "Все вызовы API предоставляют временные метки,"
 
 #: ../content/posts/jsrfinal.md:block 6 (unordered list)
+#, fuzzy
 msgid "`window.name`,"
-msgstr ""
+msgstr "`window.name`,"
 
 #: ../content/posts/jsrfinal.md:block 6 (unordered list)
+#, fuzzy
 msgid "`MediaDevices.prototype.enumerateDevices`"
-msgstr ""
+msgstr "`MediaDevices.prototype.enumerateDevices`"
 
 #: ../content/posts/jsrfinal.md:block 6 (unordered list)
 msgid "Beacon API,"
-msgstr ""
+msgstr "API маячков,"
 
 #: ../content/posts/jsrfinal.md:block 6 (unordered list)
 msgid "Canvas API and Web GL API,"
-msgstr ""
+msgstr "API Canvas и API Web GL,"
 
 #: ../content/posts/jsrfinal.md:block 6 (unordered list)
 msgid "Audio API,"
-msgstr ""
+msgstr "Аудио API,"
 
 #: ../content/posts/jsrfinal.md:block 6 (unordered list)
+#, fuzzy
 msgid "`Navigator.prototype.hardwareConcurrency`"
-msgstr ""
+msgstr "`Navigator.prototype.hardwareConcurrency`"
 
 #: ../content/posts/jsrfinal.md:block 6 (unordered list)
+#, fuzzy
 msgid "`Navigator.prototype.deviceMemory`"
-msgstr ""
+msgstr "`Navigator.prototype.deviceMemory`"
 
 #: ../content/posts/jsrfinal.md:block 6 (unordered list)
+#, fuzzy
 msgid "`Navigator.prototype.getGamepads`"
-msgstr ""
+msgstr "`Navigator.prototype.getGamepads`"
 
 #: ../content/posts/jsrfinal.md:block 6 (unordered list)
+#, fuzzy
 msgid "`Navigator.prototype.activeVRDisplays`"
-msgstr ""
+msgstr "`Navigator.prototype.activeVRDisplays`"
 
 #: ../content/posts/jsrfinal.md:block 6 (unordered list)
+#, fuzzy
 msgid "`Navigator.prototype.plugins`"
-msgstr ""
+msgstr "`Navigator.prototype.plugins`"
 
 #: ../content/posts/jsrfinal.md:block 6 (unordered list)
 msgid ""
 "Sensor API: Magnetometer, Accelerometer, LinearAccelerationSensor, "
 "GravitySensor, Gyroscope,"
 msgstr ""
+"API датчиков: Магнитометр, Акселерометр, Датчик линейного ускорения, Датчик "
+"гравитации, Гироскоп,"
 
 #: ../content/posts/jsrfinal.md:block 6 (unordered list)
 msgid ""
 "AbsoluteOrientationSensor, RelativeOrientationSensor, and AmbientLightSensor"
 msgstr ""
+"AbsoluteOrientationSensor, RelativeOrientationSensor и AmbientLightSensor"
 
 #: ../content/posts/jsrfinal.md:block 6 (unordered list)
 msgid "BigInt typed arrays"
-msgstr ""
+msgstr "Типизированные массивы BigInt"
 
 #: ../content/posts/jsrfinal.md:block 6 (unordered list)
+#, fuzzy
 msgid "`Navigator.prototype.requestMediaKeySystemAccess`"
-msgstr ""
+msgstr "`Navigator.prototype.requestMediaKeySystemAccess`"
 
 #: ../content/posts/jsrfinal.md:block 6 (unordered list)
+#, fuzzy
 msgid "`MediaCapabilities.prototype.encodingInfo`"
-msgstr ""
+msgstr "`MediaCapabilities.prototype.encodingInfo`"
 
 #: ../content/posts/jsrfinal.md:block 6 (unordered list)
+#, fuzzy
 msgid "`MediaCapabilities.prototype.decodingInfo`"
-msgstr ""
+msgstr "`MediaCapabilities.prototype.decodingInfo`"
 
 #: ../content/posts/jsrfinal.md:block 6 (unordered list)
+#, fuzzy
 msgid "`HTMLMediaElement.prototype.canPlayType`"
-msgstr ""
+msgstr "`HTMLMediaElement.prototype.canPlayType`"
 
 #: ../content/posts/jsrfinal.md:block 6 (unordered list)
 msgid "Network Information API"
-msgstr ""
+msgstr "API сетевой информации"
 
 #: ../content/posts/jsrfinal.md:block 6 (unordered list)
+#, fuzzy
 msgid "Web NFC API"
-msgstr ""
+msgstr "Web NFC API"
 
 #: ../content/posts/jsrfinal.md:block 6 (unordered list)
 msgid "Cooperative Scheduling of Background Tasks API"
-msgstr ""
+msgstr "API совместного планирования фоновых задач"
 
 #: ../content/posts/jsrfinal.md:block 6 (unordered list)
 msgid "User idle detection"
-msgstr ""
+msgstr "Обнаружение бездействия пользователя"
 
 #: ../content/posts/jsrfinal.md:block 7 (paragraph)
 msgid ""
