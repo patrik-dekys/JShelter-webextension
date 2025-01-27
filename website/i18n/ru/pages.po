@@ -1,7 +1,7 @@
 #
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2025-01-26 23:45+0000\n"
+"PO-Revision-Date: 2025-01-27 14:16+0000\n"
 "Last-Translator: gfbdrgng <hnaofegnp@hldrive.com>\n"
 "Language-Team: Russian <https://hosted.weblate.org/projects/jshelter/website/"
 "ru/>\n"
@@ -6640,87 +6640,106 @@ msgstr ""
 
 #: ../content/pages/versions.md:block 39 (unordered list)
 msgid "Fix Web Audio wrappers (Pagure issue #16)"
-msgstr ""
+msgstr "Исправьте обертки для веб-аудио (проблема Pagure #16)"
 
 #: ../content/pages/versions.md:block 39 (unordered list)
 msgid "FPD Report allows exporting data as JSON"
-msgstr ""
+msgstr "FPD Report позволяет экспортировать данные в формате JSON"
 
 #: ../content/pages/versions.md:block 39 (unordered list)
 msgid "Modified FPD wrappers independent on JSS"
-msgstr ""
+msgstr "Модифицированные обертки FPD, независимые от JSS"
 
 #: ../content/pages/versions.md:block 39 (unordered list)
 msgid ""
 "FPD can be configured as strict (more aggressive fingerprinting detection)"
 msgstr ""
+"FPD может быть настроен как строгий (более агрессивное обнаружение "
+"отпечатков пальцев)"
 
 #: ../content/pages/versions.md:block 39 (unordered list)
 msgid ""
 "Better storages removal through content script in the absence of browserData "
 "permissions by FPD"
 msgstr ""
+"Улучшенное удаление хранилищ через скрипт контента при отсутствии разрешений "
+"браузераData в FPD"
 
 #: ../content/pages/versions.md:block 39 (unordered list)
 msgid ""
 "Fix early loading of module configuration (FPD used to be disabled after "
 "first installation)"
 msgstr ""
+"Исправьте раннюю загрузку конфигурации модуля (после первой установки FPD "
+"отключался)"
 
 #: ../content/pages/versions.md:block 39 (unordered list)
 msgid "FPD initialization reworked"
-msgstr ""
+msgstr "Переработана инициализация FPD"
 
 #: ../content/pages/versions.md:block 39 (unordered list)
 msgid ""
 "Add support for customizing settings for file:// scheme (Github issue #180)"
 msgstr ""
+"Добавьте поддержку настройки параметров для схемы file:// (Github issue #180)"
 
 #: ../content/pages/versions.md:block 39 (unordered list)
 msgid "Improve config checker in advanced options"
-msgstr ""
+msgstr "Улучшена проверка конфигурации в расширенных опциях"
 
 #: ../content/pages/versions.md:block 39 (unordered list)
 msgid "Improved English, naming consistency, and some descriptions"
-msgstr ""
+msgstr "Улучшен английский язык, согласованность названий и некоторые описания"
 
 #: ../content/pages/versions.md:block 39 (unordered list)
 msgid "Apply Content-Security-Policy to webextension pages"
 msgstr ""
+"Применение политики безопасности содержимого (Content-Security-Policy) к "
+"страницам веб-расширения"
 
 #: ../content/pages/versions.md:block 39 (unordered list)
 msgid ""
 "Fix some issues with invalid domains in advanced JavaScript Shield "
 "configuration (Pagure issue 45)"
 msgstr ""
+"Исправьте некоторые проблемы с недействительными доменами в расширенной "
+"конфигурации JavaScript Shield (Pagure issue 45)"
 
 #: ../content/pages/versions.md:block 40 (header)
+#, fuzzy
 msgid "0.9"
-msgstr ""
+msgstr "0.9"
 
 #: ../content/pages/versions.md:block 41 (unordered list)
 msgid ""
 "Firefox: deactivate window.name wrapper for Firefox; Firefox provides "
 "protection since 88 and JShelter wrapper brakes pages"
 msgstr ""
+"Firefox: деактивируйте обертку window.name для Firefox; Firefox обеспечивает "
+"защиту с 88 года, а обёртка JShelter тормозит страницы"
 
 #: ../content/pages/versions.md:block 41 (unordered list)
 msgid ""
 "Enable webworker wrappers by default, see the paper https://arxiv.org/"
 "abs/2204.01392, §4.3"
 msgstr ""
+"Включите обёртки для веб-рабочих по умолчанию, см. статью https://arxiv.org/"
+"abs/2204.01392, §4.3"
 
 #: ../content/pages/versions.md:block 41 (unordered list)
 msgid "Tidy up popup UI and FPD report UI"
 msgstr ""
+"Приведите в порядок пользовательский интерфейс всплывающих окон и "
+"пользовательский интерфейс отчетов FPD"
 
 #: ../content/pages/versions.md:block 41 (unordered list)
 msgid "Show wrapper groups descriptions in options.html"
-msgstr ""
+msgstr "Показывайте описания групп оберток в файле options.html"
 
 #: ../content/pages/versions.md:block 42 (header)
+#, fuzzy
 msgid "0.8.1"
-msgstr ""
+msgstr "0.8.1"
 
 #: ../content/pages/versions.md:block 43 (unordered list)
 msgid ""
@@ -6729,70 +6748,88 @@ msgid ""
 "performance gain for no protection against fingerprinting. See for example "
 "Github #179."
 msgstr ""
+"Добавьте уровень \"Отключить защиту от отпечатков пальцев\". Поскольку AFPD "
+"показывает вероятность отпечатков пальцев, у некоторых пользователей может "
+"возникнуть соблазн обменять некоторый прирост производительности на "
+"отсутствие защиты от отпечатков пальцев. Смотрите, например, Github #179."
 
 #: ../content/pages/versions.md:block 43 (unordered list)
 msgid "Fix displaying empty FPD report"
-msgstr ""
+msgstr "Исправление отображения пустого отчета FPD"
 
 #: ../content/pages/versions.md:block 44 (header)
+#, fuzzy
 msgid "0.8"
-msgstr ""
+msgstr "0.8"
 
 #: ../content/pages/versions.md:block 45 (unordered list)
 msgid "Add FPD report page"
-msgstr ""
+msgstr "Добавить страницу отчета FPD"
 
 #: ../content/pages/versions.md:block 45 (unordered list)
 msgid "Show fingerprinting likelihood in the popup and badge icon colour"
 msgstr ""
+"Отображение вероятности снятия отпечатков пальцев во всплывающем окне и "
+"цвета значка значка"
 
 #: ../content/pages/versions.md:block 45 (unordered list)
 msgid ""
 "GPS wrapper reimplemented to use farbling (simulate a stationary device for "
 "per domain and sessions), previously each page load generated a new position"
 msgstr ""
+"GPS-обертка переделана для использования farbling (имитация стационарного "
+"устройства для каждого домена и сессии), ранее при каждой загрузке страницы "
+"генерировалась новая позиция"
 
 #: ../content/pages/versions.md:block 45 (unordered list)
 msgid "Reorganize canvas reading wrappers, all are in the same group"
 msgstr ""
+"Реорганизуйте обертки для чтения холста, все они находятся в одной группе"
 
 #: ../content/pages/versions.md:block 45 (unordered list)
 msgid "Security review and hardening of the wrappers"
-msgstr ""
+msgstr "Проверка безопасности и укрепление обёрток"
 
 #: ../content/pages/versions.md:block 45 (unordered list)
 msgid "Do not change values depending on activated tweaks"
-msgstr ""
+msgstr "Не меняйте значения в зависимости от активированных твиков"
 
 #: ../content/pages/versions.md:block 45 (unordered list)
 msgid "Remove obvious reversibility of the canvas farbling"
-msgstr ""
+msgstr "Устраните явную обратимость фарбирования холста"
 
 #: ../content/pages/versions.md:block 45 (unordered list)
 msgid "Unify wrapping between H-C and WEBGL"
-msgstr ""
+msgstr "Унификация обертки между H-C и WEBGL"
 
 #: ../content/pages/versions.md:block 45 (unordered list)
 msgid ""
 "Unify the wrappers in Strict and Farbling wrapping of WebGL parameters (some "
 "were farbled but not disabled on Strict)"
 msgstr ""
+"Унификация оберток в Strict и фарблинг оберток параметров WebGL (некоторые "
+"были фарблингованы, но не отключены в Strict)"
 
 #: ../content/pages/versions.md:block 45 (unordered list)
 msgid ""
 "Farbling of WebGL parameters spread more wildly to hide the correct number "
 "(that might have been revealed after several visits)"
 msgstr ""
+"Разброс параметров WebGL более дикий, чтобы скрыть правильное число (которое "
+"можно было бы обнаружить после нескольких посещений)"
 
 #: ../content/pages/versions.md:block 45 (unordered list)
 msgid "WebGL: Farble renderer and vendor the same way as unmasked versions"
 msgstr ""
+"webGL: рендерер и производитель Farble так же, как и немаскированные версии"
 
 #: ../content/pages/versions.md:block 45 (unordered list)
 msgid ""
 "Remove possible dependencies between multiple wrapping groups using "
 "randomString()"
 msgstr ""
+"Устраните возможные зависимости между несколькими группами оберток с помощью "
+"функции randomString()"
 
 #: ../content/pages/versions.md:block 45 (unordered list)
 msgid ""
@@ -6800,66 +6837,85 @@ msgid ""
 "depended on the domainHash, that meant that the unique value could be used "
 "to uniquely fingerprint the device."
 msgstr ""
+"Строгий: Возвращать пустые UNMASKED VENDOR и RENDERER - Раньше эти значения "
+"зависели от domainHash, что означало, что уникальное значение может быть "
+"использовано для уникального отпечатка устройства."
 
 #: ../content/pages/versions.md:block 45 (unordered list)
 msgid "Harden WEBA farbling"
-msgstr ""
+msgstr "Жесткий фарбинг WEBA"
 
 #: ../content/pages/versions.md:block 45 (unordered list)
 msgid ""
 "Scramble the output of PRNG with domainHash to prevent guessing the future "
 "PRNs"
 msgstr ""
+"Скремблируйте выход ГПСЧ с domainHash, чтобы предотвратить угадывание "
+"будущих ГПСЧ"
 
 #: ../content/pages/versions.md:block 45 (unordered list)
 msgid ""
 "Try to improve speed as possible but the wrapping is likely slower than 0.7.x"
 msgstr ""
+"Постарайтесь улучшить скорость, насколько это возможно, но, скорее всего, "
+"обертка будет медленнее, чем в 0.7.x"
 
 #: ../content/pages/versions.md:block 45 (unordered list)
 msgid ""
 "Github #125: Add option to disable NBS notifications, limit the number of "
 "notifications"
 msgstr ""
+"Github #125: Добавить возможность отключения уведомлений NBS, ограничить "
+"количество уведомлений"
 
 #: ../content/pages/versions.md:block 45 (unordered list)
 msgid ""
 "Fix Pagure #18 Optional permissions for AFPD - it is not necessary to give "
 "browsingData"
 msgstr ""
+"Исправить Pagure #18 Необязательные разрешения для AFPD - не обязательно "
+"давать browsingData"
 
 #: ../content/pages/versions.md:block 45 (unordered list)
 msgid ""
 "Allowlist options in NBS and FPD changed breaking backwards compatibility"
 msgstr ""
+"Изменены опции списка разрешений в NBS и FPD, что нарушает обратную "
+"совместимость"
 
 #: ../content/pages/versions.md:block 45 (unordered list)
 msgid ""
 "When optionally activated, wrap BigInt typed arrays the same way as other "
 "typed arrays"
 msgstr ""
+"Если активировать опцию, то типизированные массивы BigInt будут обернуты так "
+"же, как и другие типизированные массивы"
 
 #: ../content/pages/versions.md:block 46 (header)
+#, fuzzy
 msgid "0.7.1"
-msgstr ""
+msgstr "0.7.1"
 
 #: ../content/pages/versions.md:block 47 (unordered list)
 msgid "Apply proper shielding for `navigator.plugins` in Firefox."
-msgstr ""
+msgstr "Примените надлежащее экранирование для `navigator.plugins` в Firefox."
 
 #: ../content/pages/versions.md:block 47 (unordered list)
 msgid ""
 "Hide FPD notification after a while to prevent windows notification spam in "
 "chromium-based browsers"
 msgstr ""
+"Скрывайте уведомления FPD через некоторое время, чтобы предотвратить спам "
+"уведомлений windows в браузерах на базе хрома"
 
 #: ../content/pages/versions.md:block 48 (header)
+#, fuzzy
 msgid "0.7"
-msgstr ""
+msgstr "0.7"
 
 #: ../content/pages/versions.md:block 49 (unordered list)
 msgid "JavaScript Restrictor rebranded to JShelter."
-msgstr ""
+msgstr "JavaScript Restrictor переименован в JShelter."
 
 #: ../content/pages/versions.md:block 49 (unordered list)
 msgid ""
@@ -6867,16 +6923,24 @@ msgid ""
 "wrappers), NBS, and FPD. Unified way to disable each component in the pop "
 "up. This should prevent users from disabling NBS thinking they disabled JSS."
 msgstr ""
+"Расширение официально состоит из JavaScript Shield (первоначально "
+"называвшихся обертками), NBS и FPD. Унифицированный способ отключения "
+"каждого компонента во всплывающем окне. Это должно предотвратить отключение "
+"NBS, думая, что пользователи отключили JSS."
 
 #: ../content/pages/versions.md:block 49 (unordered list)
 msgid "New UI to create and tweak JavaScript Shield levels."
 msgstr ""
+"Новый пользовательский интерфейс для создания и настройки уровней JavaScript "
+"Shield."
 
 #: ../content/pages/versions.md:block 49 (unordered list)
 msgid ""
 "Pop up redesigned. Try not to confuse the user about global/per-page "
 "settings."
 msgstr ""
+"Изменен дизайн всплывающих окон. Постарайтесь не запутать пользователя в "
+"глобальных/первостраничных настройках."
 
 #: ../content/pages/versions.md:block 49 (unordered list)
 msgid ""
@@ -6884,10 +6948,13 @@ msgid ""
 "disable specific group of wrappers for certain domain only without the "
 "necessity to create a new level."
 msgstr ""
+"Можно создавать твики JavaScript Shield для каждого домена, то есть включать "
+"или отключать определенную группу оберток только для определенного домена "
+"без необходимости создавать новый уровень."
 
 #: ../content/pages/versions.md:block 49 (unordered list)
 msgid "The wrapping strength is defined by the user with a range input."
-msgstr ""
+msgstr "Сила обмотки задается пользователем с помощью диапазона."
 
 #: ../content/pages/versions.md:block 49 (unordered list)
 msgid ""
@@ -6895,28 +6962,35 @@ msgid ""
 "wrapping groups accessed by the current page. Report the number of calls for "
 "wrapped APIs in the pop up."
 msgstr ""
+"Значок бейджа больше не показывает ID уровня. JShelter показывает количество "
+"групп обёрток, к которым обращается текущая страница. Сообщение о количестве "
+"вызовов обернутых API во всплывающем окне."
 
 #: ../content/pages/versions.md:block 49 (unordered list)
 msgid "Level 1 removed as it was not properly maintained."
-msgstr ""
+msgstr "Уровень 1 удален, так как он не поддерживался должным образом."
 
 #: ../content/pages/versions.md:block 49 (unordered list)
 msgid "Timestamp protection in level 2 increased to match level 3."
-msgstr ""
+msgstr "Защита временных меток на уровне 2 увеличена до уровня 3."
 
 #: ../content/pages/versions.md:block 49 (unordered list)
 msgid ""
 "XHR wrappings and (sharred) array buffers not wrapped anymore as XHR is "
 "superseded by FPD and array buffers break other APIs."
 msgstr ""
+"Обертки XHR и (sharred) буферов массивов больше не обертываются, поскольку "
+"XHR вытеснен FPD, а буферы массивов нарушают другие API."
 
 #: ../content/pages/versions.md:block 49 (unordered list)
 msgid "New experimental level added that is based on original level 3."
 msgstr ""
+"Добавлен новый экспериментальный уровень, основанный на оригинальном уровне "
+"3."
 
 #: ../content/pages/versions.md:block 49 (unordered list)
 msgid "Better and much longer description of built-in levels."
-msgstr ""
+msgstr "Улучшенное и гораздо более длинное описание встроенных уровней."
 
 #: ../content/pages/versions.md:block 49 (unordered list)
 msgid ""
@@ -6924,46 +6998,58 @@ msgid ""
 "GravitySensor, and Magnetometer now adjust the gravity vector by the "
 "rotation matrix."
 msgstr ""
+"Добавлена поддержка вращения устройства. Акселерометр, датчик линейного "
+"ускорения, датчик гравитации и магнитометр теперь корректируют вектор "
+"гравитации по матрице вращения."
 
 #: ../content/pages/versions.md:block 49 (unordered list)
 msgid ""
 "AmbientLightSensor, Gyroscope, AbsoluteOrientationSensor, and "
 "RelativeOrientationSensor wrappers added."
 msgstr ""
+"Добавлены обертки AmbientLightSensor, Гироскоп, AbsoluteOrientationSensor и "
+"RelativeOrientationSensor."
 
 #: ../content/pages/versions.md:block 49 (unordered list)
 msgid "Accessibility improvements in pop up."
-msgstr ""
+msgstr "Улучшение доступности во всплывающем окне."
 
 #: ../content/pages/versions.md:block 49 (unordered list)
 msgid ""
 "New colour scheme based on the logo and JShelter.org web site for both light "
 "and dark theme."
 msgstr ""
+"Новая цветовая схема, основанная на логотипе и сайте JShelter.org, для "
+"светлой и темной темы."
 
 #: ../content/pages/versions.md:block 49 (unordered list)
 msgid "Load FPD settings from advanced options correctly."
-msgstr ""
+msgstr "Правильная загрузка настроек FPD из дополнительных параметров."
 
 #: ../content/pages/versions.md:block 49 (unordered list)
 msgid ""
 "Some inconsistences in update mechanism of hardware and enumerateDevices "
 "found and fixed."
 msgstr ""
+"Найдены и исправлены некоторые несоответствия в механизме обновления "
+"аппаратного обеспечения и enumerateDevices."
 
 #: ../content/pages/versions.md:block 49 (unordered list)
 msgid ""
 "Level settings are not backward-comptible, backup 0.6.x configuration if you "
 "plan to downgrade."
 msgstr ""
+"Настройки уровня не поддерживают обратную совместимость, создайте резервную "
+"копию конфигурации 0.6.x, если вы планируете переходить на новый уровень."
 
 #: ../content/pages/versions.md:block 50 (header)
+#, fuzzy
 msgid "0.6.5"
-msgstr ""
+msgstr "0.6.5"
 
 #: ../content/pages/versions.md:block 51 (unordered list)
 msgid "Update NSCL to work around a change in Chrome permissions:"
-msgstr ""
+msgstr "Обновите NSCL, чтобы обойти изменения в разрешениях Chrome:"
 
 #: ../content/pages/versions.md:block 51 (unordered list)
 msgid ""
@@ -6971,78 +7057,94 @@ msgid ""
 "on packed extensions), see also https://forums.informaction.com/viewtopic."
 "php?p=104921#p104921"
 msgstr ""
+"Используйте конечную точку HTTPS для Chromium (позволяет обойти отсутствие "
+"доступа к файлам по умолчанию для упакованных расширений), см. также https://"
+"forums.informaction.com/viewtopic.php?p=104921#p104921"
 
 #: ../content/pages/versions.md:block 51 (unordered list)
 msgid ""
 "Also includes a work-around for object element initialization "
 "inconsistencies on Firefox"
 msgstr ""
+"Также включено решение проблемы несоответствия инициализации элементов "
+"объекта в Firefox"
 
 #: ../content/pages/versions.md:block 52 (header)
+#, fuzzy
 msgid "0.6.4"
-msgstr ""
+msgstr "0.6.4"
 
 #: ../content/pages/versions.md:block 53 (unordered list)
 msgid ""
 "Fix wrapping of `navigator.plugins` in Firefox. This regression appeared in "
 "0.6 in the generated code restricted by `apply_if` condition."
 msgstr ""
+"Исправление обертывания `navigator.plugins` в Firefox. Эта регрессия "
+"появилась в 0.6 в сгенерированном коде, ограниченном условием `apply_if`."
 
 #: ../content/pages/versions.md:block 54 (header)
+#, fuzzy
 msgid "0.6.3"
-msgstr ""
+msgstr "0.6.3"
 
 #: ../content/pages/versions.md:block 55 (unordered list)
 msgid ""
 "Make sure that dynamically created iframes are not vulnerable to leaking "
 "unwrapped APIs (Update NSCL)"
 msgstr ""
+"Убедитесь, что динамически создаваемые iframes не уязвимы для утечки "
+"незакрытых API (Обновление NSCL)"
 
 #: ../content/pages/versions.md:block 55 (unordered list)
 msgid "Fix FPD when run in a limited environment"
-msgstr ""
+msgstr "Исправление FPD при запуске в ограниченном окружении"
 
 #: ../content/pages/versions.md:block 55 (unordered list)
 msgid "Do not interfere with time explicitly given to Date object"
-msgstr ""
+msgstr "Не вмешивайтесь во время, явно отведенное объекту Date"
 
 #: ../content/pages/versions.md:block 55 (unordered list)
 msgid "Fix Network Boundary Shield name in the popup"
-msgstr ""
+msgstr "Исправьте название щита сетевой границы во всплывающем окне"
 
 #: ../content/pages/versions.md:block 56 (header)
+#, fuzzy
 msgid "0.6.2"
-msgstr ""
+msgstr "0.6.2"
 
 #: ../content/pages/versions.md:block 57 (unordered list)
 msgid ""
 "Fix required permissions for Chromium-based browsers - webNavigation is not "
 "needed"
 msgstr ""
+"Исправьте необходимые разрешения для браузеров на базе Chromium - "
+"webNavigation не нужна"
 
 #: ../content/pages/versions.md:block 58 (header)
+#, fuzzy
 msgid "0.6.1"
-msgstr ""
+msgstr "0.6.1"
 
 #: ../content/pages/versions.md:block 59 (unordered list)
 msgid "Disable FPD by default, you are welcome to opt-in"
-msgstr ""
+msgstr "Отключите FPD по умолчанию, вы можете отказаться от использования"
 
 #: ../content/pages/versions.md:block 59 (unordered list)
 msgid "Provide access to advanced options from the main options page"
-msgstr ""
+msgstr "Обеспечьте доступ к расширенным опциям с главной страницы опций"
 
 #: ../content/pages/versions.md:block 59 (unordered list)
 msgid "Fix update script to migrate to new configuration"
-msgstr ""
+msgstr "Исправьте скрипт обновления для перехода на новую конфигурацию"
 
 #: ../content/pages/versions.md:block 60 (header)
+#, fuzzy
 msgid "0.6"
-msgstr ""
+msgstr "0.6"
 
 #: ../content/pages/versions.md:block 61 (unordered list)
 msgid "New protection: Fingerprint detector, see the blogpost for explanation."
-msgstr ""
+msgstr "Новая защита: Детектор отпечатков пальцев, см. пояснения в блоге."
 
 #: ../content/pages/versions.md:block 61 (unordered list)
 msgid ""
@@ -7051,147 +7153,186 @@ msgid ""
 "wrappers. Some readings might be inconsistent. `Gyroscope` and `Orientation` "
 "sensors will be a part of a future release."
 msgstr ""
+"Добавлена группа оберток для физической среды. Она содержит обертки `Датчик`"
+", `Магнитометр`, `Акселерометр`, `Датчик линейного ускорения`, `Датчик "
+"гравитации`. Некоторые показания могут быть непоследовательными. Датчики "
+"`Гироскоп` и `Ориентация` будут включены в будущий релиз."
 
 #: ../content/pages/versions.md:block 61 (unordered list)
 msgid "It is possible to import/export configuration (Github issue #159)."
 msgstr ""
+"Появилась возможность импорта/экспорта конфигурации (Github issue #159)."
 
 #: ../content/pages/versions.md:block 61 (unordered list)
 msgid "Improved accessibility of the pop up and option pages."
-msgstr ""
+msgstr "Улучшена доступность всплывающих и дополнительных страниц."
 
 #: ../content/pages/versions.md:block 61 (unordered list)
 msgid ""
 "Bugfix: Fix double injection of some wrappers. For example, this solves "
 "regression in Geolocation wrapper introduced in 0.5."
 msgstr ""
+"Исправление: Исправление двойной инъекции в некоторых обертках. Например, "
+"это решает регрессию в обертке Геолокация, появившуюся в 0.5."
 
 #: ../content/pages/versions.md:block 62 (header)
+#, fuzzy
 msgid "0.5.5"
-msgstr ""
+msgstr "0.5.5"
 
 #: ../content/pages/versions.md:block 63 (unordered list)
 msgid "Tighter content script initialization"
-msgstr ""
+msgstr "Более жесткая инициализация сценариев контента"
 
 #: ../content/pages/versions.md:block 63 (unordered list)
 msgid ""
 "Bugfix: wrap `Navigator.prototype` and `Geolocation.prototype` instead of "
 "`navigator` and `navigator.geolocation`"
 msgstr ""
+"Исправление: оберните `Navigator.prototype` и `Geolocation.prototype` вместо "
+"`navigator` и `navigator.geolocation`"
 
 #: ../content/pages/versions.md:block 63 (unordered list)
 msgid ""
 "Remove additional Geolocation API objects when Geolocation is disabled "
 "completely"
 msgstr ""
+"Удалите дополнительные объекты Geolocation API, когда геолокация полностью "
+"отключена"
 
 #: ../content/pages/versions.md:block 63 (unordered list)
 msgid "Icons updated and synced with the JShelter website"
-msgstr ""
+msgstr "Иконки обновляются и синхронизируются с веб-сайтом JShelter"
 
 #: ../content/pages/versions.md:block 64 (header)
+#, fuzzy
 msgid "0.5.4"
-msgstr ""
+msgstr "0.5.4"
 
 #: ../content/pages/versions.md:block 65 (unordered list)
 msgid "Dark style support added (Github issue #134)"
-msgstr ""
+msgstr "Добавлена поддержка темного стиля (Github issue #134)"
 
 #: ../content/pages/versions.md:block 65 (unordered list)
 msgid "Bugfix: Removal of debugging noise (Github issue #139)"
-msgstr ""
+msgstr "Исправление: Удаление шума при отладке (Github issue #139)"
 
 #: ../content/pages/versions.md:block 65 (unordered list)
 msgid ""
 "Bugfix: Allow removal of user-defined levels with names of a built-in level"
 msgstr ""
+"Исправление: Разрешить удаление пользовательских уровней с именами "
+"встроенного уровня"
 
 #: ../content/pages/versions.md:block 65 (unordered list)
 msgid ""
 "Bugfix: Make sure that all user-defined levels are displayed in \"Specific "
 "domain level configuration\" settings page"
 msgstr ""
+"Исправление: Убедитесь, что все пользовательские уровни отображаются на "
+"странице настроек \"Конфигурация конкретного уровня домена\""
 
 #: ../content/pages/versions.md:block 65 (unordered list)
 msgid "Bugfix: Ignore non-existing levels for a specific domain"
 msgstr ""
+"Исправление: игнорирование несуществующих уровней для определенного домена"
 
 #: ../content/pages/versions.md:block 66 (header)
+#, fuzzy
 msgid "0.5.3"
-msgstr ""
+msgstr "0.5.3"
 
 #: ../content/pages/versions.md:block 67 (unordered list)
 msgid ""
 "Bugfix: Cascade top document's level to subframes with no explicitly "
 "assigned level. (workaround for Github issue #133)."
 msgstr ""
+"Исправление: каскадный перенос уровня верхнего документа на подкадры без "
+"явно заданного уровня. (обходное решение для проблемы #133 на Github)."
 
 #: ../content/pages/versions.md:block 67 (unordered list)
 msgid "Bugfix: Improve IPv6 handling in NBS"
-msgstr ""
+msgstr "Исправление: Улучшение работы с IPv6 в NBS"
 
 #: ../content/pages/versions.md:block 67 (unordered list)
 msgid ""
 "Bugfix (Chromium-based browsers): Fix per-domain level options/settings page "
 "(Github issue #147)"
 msgstr ""
+"Исправление (браузеры на базе Chromium): Исправление страницы опций/настроек "
+"на уровне домена (Github issue #147)"
 
 #: ../content/pages/versions.md:block 67 (unordered list)
 msgid ""
 "Do not display NBS notifications when accessing 0.0.0.0 and :: (workaround "
 "for Github issue #125)"
 msgstr ""
+"Не отображать уведомления NBS при доступе к 0.0.0.0 и :: (обходное решение "
+"для проблемы #125 на Github)"
 
 #: ../content/pages/versions.md:block 67 (unordered list)
 msgid "Improve NBS description in the option/settings page."
-msgstr ""
+msgstr "Улучшите описание NBS на странице опций/настроек."
 
 #: ../content/pages/versions.md:block 67 (unordered list)
 msgid "Display level names in the pop up to improve usability."
 msgstr ""
+"Отображение названий уровней во всплывающем окне для повышения удобства "
+"использования."
 
 #: ../content/pages/versions.md:block 68 (header)
+#, fuzzy
 msgid "0.5.2"
-msgstr ""
+msgstr "0.5.2"
 
 #: ../content/pages/versions.md:block 69 (unordered list)
 msgid ""
 "Bugfix: Do not modify JS environment on level 0. Regression appeared in 0.5."
 msgstr ""
+"Исправление: Не изменяйте окружение JS на уровне 0. Регрессия появилась в "
+"0.5."
 
 #: ../content/pages/versions.md:block 70 (header)
+#, fuzzy
 msgid "0.5.1"
-msgstr ""
+msgstr "0.5.1"
 
 #: ../content/pages/versions.md:block 71 (unordered list)
 msgid ""
 "Bugfix: Display correctly NBS status at the current page (Github issue #114)"
 msgstr ""
+"Исправление: корректное отображение статуса NBS на текущей странице (Github "
+"issue #114)"
 
 #: ../content/pages/versions.md:block 71 (unordered list)
 msgid "Rebranding step 1: change UI-facing icons"
 msgstr ""
+"Шаг 1. Ребрендинг: измените иконки, обращенные к пользовательскому интерфейсу"
 
 #: ../content/pages/versions.md:block 71 (unordered list)
 msgid ""
 "Set minimal pop up width so that the pop up is usable in Chrome (Github "
 "issue #112, Pagure issue #7)"
 msgstr ""
+"Установите минимальную ширину всплывающего окна, чтобы его можно было "
+"использовать в Chrome (Github issue #112, Pagure issue #7)"
 
 #: ../content/pages/versions.md:block 71 (unordered list)
 msgid ""
 "Chromium-based browsers: revise Battery API protection that should match the "
 "expectations of page scripts (mimic Firefox behaviour)."
 msgstr ""
+"Браузеры на базе Chromium: пересмотрите защиту батареи API, которая должна "
+"соответствовать ожиданиям скриптов страниц (подражание поведению Firefox)."
 
 #: ../content/pages/versions.md:block 71 (unordered list)
 msgid "Fixed typos in settings."
-msgstr ""
+msgstr "Исправлены опечатки в настройках."
 
 #: ../content/pages/versions.md:block 72 (header)
+#, fuzzy
 msgid "0.5"
-msgstr ""
+msgstr "0.5"
 
 #: ../content/pages/versions.md:block 73 (unordered list)
 msgid ""
@@ -7201,6 +7342,12 @@ msgid ""
 "of little lies that differ between origins and sessions (the fingeprint is "
 "different across origins and across sessions)."
 msgstr ""
+"Добавьте защиту от отпечатков пальцев на основе Farbling, разработанного "
+"браузером Brave (улучшенные или добавленные обертки для Canvas, Audio, "
+"WebGL, памяти устройств, аппаратного параллелизма, enumerateDevices). "
+"Большинство обёрток поддерживают предоставление отпечатков пальцев, которые "
+"отличаются в разных источниках и сессиях (отпечаток пальца отличается в "
+"разных источниках и сессиях)."
 
 #: ../content/pages/versions.md:block 73 (unordered list)
 msgid ""
@@ -7208,32 +7355,42 @@ msgid ""
 "fully transparent black image. We now generate the white image as it is more "
 "common in other anti-canvas fingerprinting tools (level 3)."
 msgstr ""
+"Мы заявляли, что генерируем белое изображение, подделывая значение Canvas, "
+"но вместо этого сгенерировали полностью прозрачное черное изображение. "
+"Теперь мы генерируем белое изображение, так как оно более распространено в "
+"других инструментах для борьбы с отпечатками пальцев (уровень 3)."
 
 #: ../content/pages/versions.md:block 73 (unordered list)
 msgid "toDataUrl() no longer destructs the original canvas."
-msgstr ""
+msgstr "toDataUrl() больше не уничтожает исходный холст."
 
 #: ../content/pages/versions.md:block 73 (unordered list)
 msgid ""
 "We use NoScript Commons Library to simplify some tasks like cross-browser "
 "support."
 msgstr ""
+"Мы используем библиотеку NoScript Commons библиотеку для упрощения некоторых "
+"задач, таких как поддержка кросс-браузерности."
 
 #: ../content/pages/versions.md:block 73 (unordered list)
 msgid "More reliable early content script configuration."
-msgstr ""
+msgstr "Более надежная настройка сценария раннего контента."
 
 #: ../content/pages/versions.md:block 73 (unordered list)
 msgid ""
 "CSP headers no longer prevents the extension from wrapping JS APIs in "
 "Firefox (Github issue #25)"
 msgstr ""
+"Заголовки CSP больше не мешают расширению оборачивать JS API в Firefox ("
+"Github issue #25)"
 
 #: ../content/pages/versions.md:block 73 (unordered list)
 msgid ""
 "Wrappers should be injected reliably before page scripts start to operate "
 "(Github issue #40)"
 msgstr ""
+"Обертки должны надежно внедряться до того, как начнут работать скрипты "
+"страницы (проблема #40 на Github)"
 
 #: ../content/pages/versions.md:block 73 (unordered list)
 msgid "We use NSCL to wrap APIs in iframes and workers"
