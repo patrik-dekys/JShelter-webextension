@@ -1,7 +1,7 @@
 #
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2025-01-27 14:16+0000\n"
+"PO-Revision-Date: 2025-01-28 23:45+0000\n"
 "Last-Translator: gfbdrgng <hnaofegnp@hldrive.com>\n"
 "Language-Team: Russian <https://hosted.weblate.org/projects/jshelter/website/"
 "ru/>\n"
@@ -7394,168 +7394,205 @@ msgstr ""
 
 #: ../content/pages/versions.md:block 73 (unordered list)
 msgid "We use NSCL to wrap APIs in iframes and workers"
-msgstr ""
+msgstr "Мы используем NSCL, чтобы обернуть API в фреймы и рабочие элементы"
 
 #: ../content/pages/versions.md:block 73 (unordered list)
 msgid ""
 "It is no longer possible to access unwrapped functions from iframes and "
 "workers (Pagure issue #2, Github issue #56)"
 msgstr ""
+"Больше невозможно получить доступ к развернутым функциям из ифреймов и "
+"рабочих (Pagure issue #2, Github issue #56)"
 
 #: ../content/pages/versions.md:block 73 (unordered list)
 msgid ""
 "Ignore trailing '.' in domain names when selecting appropriate custom level."
 msgstr ""
+"Игнорируйте концевые '.' в именах доменов при выборе соответствующего "
+"пользовательского уровня."
 
 #: ../content/pages/versions.md:block 73 (unordered list)
 msgid ""
 "Do not freeze wrappers to prevent fingerprintability of the users of "
 "JShelter. We wrap the correct function in the prototype chain instead."
 msgstr ""
+"Не замораживайте обертки, чтобы предотвратить отпечатки пальцев у "
+"пользователей JShelter. Вместо этого мы обертываем нужную функцию в цепочку "
+"прототипов."
 
 #: ../content/pages/versions.md:block 73 (unordered list)
 msgid "navigator.getGamepads() wrapper added"
-msgstr ""
+msgstr "Добавлена обертка navigator.getGamepads()"
 
 #: ../content/pages/versions.md:block 73 (unordered list)
 msgid "navigator.activeVRDisplays() and navigator.xr wrappers added"
-msgstr ""
+msgstr "Добавлены обертки navigator.activeVRDisplays() и navigator.xr"
 
 #: ../content/pages/versions.md:block 73 (unordered list)
 msgid ""
 "Limit precision of high resolution timestamps in the Event, VRFrameData, and "
 "Gamepad interface to be consistent with Date and Performance precision"
 msgstr ""
+"Ограничьте точность временных меток высокого разрешения в интерфейсе "
+"Событий, VRFrameData и Геймпада, чтобы она соответствовала точности Даты и "
+"Производительности"
 
 #: ../content/pages/versions.md:block 74 (header)
+#, fuzzy
 msgid "0.4.7"
-msgstr ""
+msgstr "0.4.7"
 
 #: ../content/pages/versions.md:block 75 (unordered list)
 msgid "Wrap Beacon API"
-msgstr ""
+msgstr "API для обертывания маяков"
 
 #: ../content/pages/versions.md:block 75 (unordered list)
 msgid "Bugfix: inject content scripts to all iframes"
-msgstr ""
+msgstr "Исправление: внедрение скриптов содержимого во все фреймы"
 
 #: ../content/pages/versions.md:block 75 (unordered list)
 msgid ""
 "Fix exception throwing in the code generator dealing with Firefox bug 1267027"
 msgstr ""
+"Исправьте выброс исключений в генераторе кода, связанный с ошибкой Firefox "
+"1267027"
 
 #: ../content/pages/versions.md:block 76 (header)
+#, fuzzy
 msgid "0.4.6"
-msgstr ""
+msgstr "0.4.6"
 
 #: ../content/pages/versions.md:block 77 (unordered list)
 msgid ""
 "NBS improvements for Chromium-based browsers: block a host after detecting "
 "the first suspicious HTTP request from the public to the private network."
 msgstr ""
+"Улучшения NBS для браузеров на базе Chromium: блокировка хоста после "
+"обнаружения первого подозрительного HTTP-запроса из публичной в частную сеть."
 
 #: ../content/pages/versions.md:block 78 (header)
+#, fuzzy
 msgid "0.4.5"
-msgstr ""
+msgstr "0.4.5"
 
 #: ../content/pages/versions.md:block 79 (unordered list)
 msgid "Add wrapper of MediaDevices.prototype.enumerateDevices"
-msgstr ""
+msgstr "Добавьте обертку MediaDevices.prototype.enumerateDevices"
 
 #: ../content/pages/versions.md:block 79 (unordered list)
 msgid "Fix missing Date properties"
-msgstr ""
+msgstr "Исправьте отсутствующие свойства даты"
 
 #: ../content/pages/versions.md:block 79 (unordered list)
 msgid "Fix Geolocation overflows appearing near poles"
-msgstr ""
+msgstr "Исправьте переполнения геолокации, возникающие вблизи полюсов"
 
 #: ../content/pages/versions.md:block 79 (unordered list)
 msgid "Improve handling of domain names (URLs):"
-msgstr ""
+msgstr "Улучшение работы с доменными именами (URL):"
 
 #: ../content/pages/versions.md:block 79 (unordered list)
 msgid "Handle IPv4 addresses used as hostnames correctly"
-msgstr ""
+msgstr "Правильная обработка адресов IPv4, используемых в качестве имен хостов"
 
 #: ../content/pages/versions.md:block 79 (unordered list)
 msgid ""
 "Do not treat TLD specially and allow specifying wrapping levels for TLDs"
 msgstr ""
+"Не относиться к ДВУ особым образом и разрешить указывать уровни обертки для "
+"ДВУ"
 
 #: ../content/pages/versions.md:block 79 (unordered list)
 msgid "Fix handling of two-letters 2-nd level domains"
-msgstr ""
+msgstr "Исправление обработки двухбуквенных доменов 2-го уровня"
 
 #: ../content/pages/versions.md:block 80 (header)
+#, fuzzy
 msgid "0.4.4"
-msgstr ""
+msgstr "0.4.4"
 
 #: ../content/pages/versions.md:block 81 (unordered list)
 msgid ""
 "Bugfix: Do not try to redefine undefined objects. The exceptions thrown in "
 "injected code used to prevent application of all the wrapping code."
 msgstr ""
+"Исправление: не пытайтесь переопределять неопределенные объекты. Исключения, "
+"брошенные в инжектированном коде, не позволяли применить весь обёрточный код."
 
 #: ../content/pages/versions.md:block 82 (header)
+#, fuzzy
 msgid "0.4.3"
-msgstr ""
+msgstr "0.4.3"
 
 #: ../content/pages/versions.md:block 83 (unordered list)
 msgid "Add an option to clear `window.name` with each page reload."
 msgstr ""
+"Добавьте возможность очищать `window.name` при каждой перезагрузке страницы."
 
 #: ../content/pages/versions.md:block 84 (header)
+#, fuzzy
 msgid "0.4.2"
-msgstr ""
+msgstr "0.4.2"
 
 #: ../content/pages/versions.md:block 85 (unordered list)
 msgid ""
 "Rewrite the NBS for Chromium-based browsers with custom DNS cache build with "
 "resolved data available in onResponseStartedListener()"
 msgstr ""
+"Перепишите NBS для браузеров на базе Chromium с пользовательской сборкой DNS-"
+"кэша, чтобы разрешенные данные были доступны в onResponseStartedListener()"
 
 #: ../content/pages/versions.md:block 86 (header)
+#, fuzzy
 msgid "0.4.1"
-msgstr ""
+msgstr "0.4.1"
 
 #: ../content/pages/versions.md:block 87 (unordered list)
 msgid ""
 "Fix the amount of saved data through pop-up (for a specific domain), it is "
 "much harder to reach the quoa"
 msgstr ""
+"Фиксируйте количество сохраненных данных через всплывающее окно (для "
+"конкретного домена), так гораздо сложнее достичь квоа"
 
 #: ../content/pages/versions.md:block 88 (header)
+#, fuzzy
 msgid "0.4"
-msgstr ""
+msgstr "0.4"
 
 #: ../content/pages/versions.md:block 89 (unordered list)
 msgid "Re-introduced Geolocation API wrapping (several settings available)."
 msgstr ""
+"Вновь введена обёртка Геолокационного API (доступно несколько настроек)."
 
 #: ../content/pages/versions.md:block 90 (header)
+#, fuzzy
 msgid "0.3.2"
-msgstr ""
+msgstr "0.3.2"
 
 #: ../content/pages/versions.md:block 91 (unordered list)
 msgid "Bugfix: Set up domain-specific levels from storage correctly"
-msgstr ""
+msgstr "Исправление: корректная настройка доменных уровней из хранилища"
 
 #: ../content/pages/versions.md:block 91 (unordered list)
 msgid ""
 "Wrap PerformanceEntry instead of performance.getEntries\\*() - prevents a "
 "known leak of precise time stamps in Chromium-based browsers."
 msgstr ""
+"Оберните PerformanceEntry вместо performance.getEntries\\*() - предотвращает "
+"известную утечку точных временных меток в браузерах на базе Chromium."
 
 #: ../content/pages/versions.md:block 91 (unordered list)
 msgid "Add note on the effectivity of time randomization"
-msgstr ""
+msgstr "Добавьте заметку об эффективности рандомизации времени"
 
 #: ../content/pages/versions.md:block 91 (unordered list)
 msgid ""
 "Firefox fix background and content scripts synchronization, use correct "
 "naming (improves speed)"
 msgstr ""
+"Firefox исправляет синхронизацию скриптов фона и контента, использует "
+"правильное именование (улучшает скорость)"
 
 #: ../content/pages/versions.md:block 91 (unordered list)
 msgid ""
@@ -7564,32 +7601,43 @@ msgid ""
 "However, the precise timers are not wrapped, see also <a href=\"https://"
 "github.com/polcak/jsrestrictor/issues/25\">#25</a>."
 msgstr ""
+"Временные обертки в Firefox, затронутые <a href="
+"\"https://bugzilla.mozilla.org/show_bug.cgi?id=1267027\">багом CSP в "
+"Firefox</a>, должны работать лучше. Однако точные таймеры не оборачиваются, "
+"см. также <a href=\"https://github.com/polcak/jsrestrictor/issues/25\""
+">#25</a>."
 
 #: ../content/pages/versions.md:block 91 (unordered list)
 msgid "NBS message for Chromium-based browsers reworded."
-msgstr ""
+msgstr "Переформулировано сообщение NBS для браузеров на базе Chromium."
 
 #: ../content/pages/versions.md:block 92 (header)
+#, fuzzy
 msgid "0.3.1"
-msgstr ""
+msgstr "0.3.1"
 
 #: ../content/pages/versions.md:block 93 (unordered list)
 msgid "Improve compatibility with Chromium based browsers"
-msgstr ""
+msgstr "Улучшение совместимости с браузерами на базе Chromium"
 
 #: ../content/pages/versions.md:block 94 (header)
+#, fuzzy
 msgid "0.3"
-msgstr ""
+msgstr "0.3"
 
 #: ../content/pages/versions.md:block 95 (unordered list)
 msgid "Major code rewrite - make the code more modular, remove duplications"
 msgstr ""
+"Большая переработка кода - сделать код более модульным, убрать дублирование"
 
 #: ../content/pages/versions.md:block 95 (unordered list)
 msgid ""
 "Add wrappings inspired by [JavaScript Zero: Real JavaScript and Zero S ide-"
 "Channel Attacks](https://misc0110.net/web/files/jszero.pdf)"
 msgstr ""
+"Добавьте обертки, вдохновленные "
+"[JavaScript Zero: Реальный JavaScript и атаки на нулевые каналы](https://"
+"misc0110.net/web/files/jszero.pdf)"
 
 #: ../content/pages/versions.md:block 95 (unordered list)
 msgid ""
@@ -7600,16 +7648,24 @@ msgid ""
 "protection encapsulates the WebRequest API, so it captures all outgoing "
 "requests."
 msgstr ""
+"Network Boundary Shield предотвращает использование веб-страниц браузером в "
+"качестве прокси между локальной сетью и публичным Интернетом. Пример атаки "
+"см. в [отчете Force Point](https://www.forcepoint.com/sites/default/files/"
+"resources/files/report-attacking-internal-network-en_0.pdf). Защита "
+"инкапсулирует API WebRequest, поэтому перехватывает все исходящие запросы."
 
 #: ../content/pages/versions.md:block 95 (unordered list)
 msgid "Allow multiple custom levels"
-msgstr ""
+msgstr "Разрешить несколько пользовательских уровней"
 
 #: ../content/pages/versions.md:block 95 (unordered list)
 msgid ""
 "Do not modify DOM of displayed pages (the modifications were detectable by "
 "the page scripts and may reveal that the user is running JShelter)"
 msgstr ""
+"Не модифицировать DOM отображаемых страниц (модификации могут быть "
+"обнаружены скриптами страниц и могут показать, что пользователь запускает "
+"JShelter)"
 
 #: ../content/pages/versions.md:block 95 (unordered list)
 msgid ""
@@ -7617,10 +7673,13 @@ msgid ""
 "extension now blocks `CanvasRenderingContext2D.prototype.getImageData` and "
 "`HTMLCanvasElement.prototype.toBlob`."
 msgstr ""
+"Отпечаток холста: первоначально блокировался только `toDataURL`. Теперь "
+"расширение блокирует `CanvasRenderingContext2D.prototype.getImageData` и "
+"`HTMLCanvasElement.prototype.toBlob`."
 
 #: ../content/pages/versions.md:block 95 (unordered list)
 msgid "Block additionaly methods to get performance data."
-msgstr ""
+msgstr "Блокируйте дополнительные методы получения данных о производительности."
 
 #: ../content/pages/versions.md:block 95 (unordered list)
 msgid ""
@@ -7628,36 +7687,45 @@ msgid ""
 "and several features were removed. We expect to migrate previous settings in "
 "the future."
 msgstr ""
+"К сожалению, мы не переносим старые настройки, так как уровни были "
+"переработаны и некоторые функции были удалены. Мы планируем перенести "
+"прежние настройки в будущем."
 
 #: ../content/pages/versions.md:block 95 (unordered list)
 msgid ""
 "Initial attempt to deal with a bug <https://bugzilla.mozilla.org/show_bug."
 "cgi?id=1267027> but it does not work completely as expected, yet."
 msgstr ""
+"Первая попытка справиться с ошибкой <https://bugzilla.mozilla.org/"
+"show_bug.cgi?id=1267027>, но она пока работает не совсем так, как ожидалось."
 
 #: ../content/pages/versions.md:block 95 (unordered list)
 msgid ""
 "Make sure that calling toString on the wrapped function does not leak the "
 "wrapping code."
 msgstr ""
+"Убедитесь, что вызов toString в обернутой функции не приводит к утечке кода "
+"обертки."
 
 #: ../content/pages/versions.md:block 95 (unordered list)
 msgid "Fix original canvas method leaks through iframes"
-msgstr ""
+msgstr "Исправьте утечку метода оригинального холста через фреймы"
 
 #: ../content/pages/versions.md:block 95 (unordered list)
 msgid "Do not allow page scripts to delete wrappers"
-msgstr ""
+msgstr "Не разрешайте скриптам страниц удалять обертки"
 
 #: ../content/pages/versions.md:block 95 (unordered list)
 msgid "GUI rewritten."
-msgstr ""
+msgstr "GUI переписан."
 
 #: ../content/pages/versions.md:block 95 (unordered list)
 msgid ""
 "Do not open the main page after browser or extension update as it is "
 "irritating and may send a signal that the user is tracked."
 msgstr ""
+"Не открывайте главную страницу после обновления браузера или расширения, так "
+"как это раздражает и может послужить сигналом, что за пользователем следят."
 
 #: ../content/pages/versions.md:block 95 (unordered list)
 msgid ""
@@ -7665,64 +7733,81 @@ msgid ""
 "Scanner: The privacy implications of browser fingerprint inconsistencies and "
 "pages like <https://ghacksuserjs.github.io/TorZillaPrint/TorZillaPrint.html>."
 msgstr ""
+"*Удаленная функция* Не изменяйте HTTP-заголовки запросов. См. статью FP-"
+"Scanner: Последствия несоответствия отпечатков пальцев в браузере для "
+"конфиденциальности и страницы вроде <https://ghacksuserjs.github.io/"
+"TorZillaPrint/TorZillaPrint.html>."
 
 #: ../content/pages/versions.md:block 95 (unordered list)
 msgid ""
 "*Removed feature* GPS/location is not blocked anymore, we expect to "
 "reintroduce this feature in the future."
 msgstr ""
+"*Удаленная функция* GPS/локация больше не блокируется, мы планируем "
+"восстановить эту функцию в будущем."
 
 #: ../content/pages/versions.md:block 96 (header)
+#, fuzzy
 msgid "0.2.1"
-msgstr ""
+msgstr "0.2.1"
 
 #: ../content/pages/versions.md:block 97 (unordered list)
 msgid ""
 "Fix `Date` wrapping that used to break some pages; `Date` wrapping code "
 "improved"
 msgstr ""
+"Исправление обертывания `даты`, которое приводило к поломке некоторых "
+"страниц; улучшен код обертывания `даты`"
 
 #: ../content/pages/versions.md:block 97 (unordered list)
 msgid "Improve `XMLHttpRequest` wrapping"
-msgstr ""
+msgstr "Улучшение обертки `XMLHttpRequest`"
 
 #: ../content/pages/versions.md:block 98 (header)
+#, fuzzy
 msgid "0.2"
-msgstr ""
+msgstr "0.2"
 
 #: ../content/pages/versions.md:block 99 (unordered list)
 msgid "Additional APIs that can be wrapped:"
-msgstr ""
+msgstr "Дополнительные API, которые можно обернуть:"
 
 #: ../content/pages/versions.md:block 99 (unordered list)
 msgid ""
 "`navigator` properties: `userAgent`, `vendor`, `platform`, `appVersion`, "
 "`oscpu`, `language`, `languages`"
 msgstr ""
+"Свойства `навигатора`: `userAgent`, `вендор`, `платформа`, `appVersion`, "
+"`oscpu`, `язык`, `языки`"
 
 #: ../content/pages/versions.md:block 99 (unordered list)
 msgid "`document` properties: `referrer`"
-msgstr ""
+msgstr "Свойства `документа`: `реферрер`"
 
 #: ../content/pages/versions.md:block 100 (header)
+#, fuzzy
 msgid "0.1"
-msgstr ""
+msgstr "0.1"
 
 #: ../content/pages/versions.md:block 101 (unordered list)
 msgid "Initial public version"
-msgstr ""
+msgstr "Первоначальная публичная версия"
 
 #: ../content/pages/home-tmp.md:block 2 (header)
 msgid ""
 "JShelter logo\n"
 "JShelter"
 msgstr ""
+"Логотип JShelter\n"
+"JShelter"
 
 #: ../content/pages/home-tmp.md:block 3 (paragraph)
 msgid ""
 "An anti-malware Web browser extension to mitigate potential threats from "
 "JavaScript, including fingerprinting, tracking, and data collection!"
 msgstr ""
+"Расширение для веб-браузеров, защищающее от потенциальных угроз JavaScript, "
+"включая отпечатки пальцев, отслеживание и сбор данных!"
 
 #: ../content/pages/home-tmp.md:block 4 (paragraph)
 msgid ""
@@ -7735,18 +7820,29 @@ msgid ""
 "restrictor/ \"https://addons.opera.com/extensions/details/javascript-"
 "restrictor/\")"
 msgstr ""
+"[Установить в Firefox](https://addons.mozilla.org/firefox/addon/"
+"javascript-restrictor/ "
+"\"https://addons.mozilla.org/firefox/addon/javascript-restrictor/\") "
+"[Установить в Chrome](https://chrome.google.com/webstore/detail/"
+"javascript-restrictor/ammoloihpcbognfddfjcljgembpibcmb \"https://"
+"chrome.google.com/webstore/detail/javascript-restrictor/"
+"ammoloihpcbognfddfjcljgembpibcmb\") [Установить в Opera](https://"
+"addons.opera.com/extensions/details/javascript-restrictor/ "
+"\"https://addons.opera.com/extensions/details/javascript-restrictor/\")"
 
 #: ../content/pages/home-tmp.md:block 5 (paragraph)
 msgid "Visit the [Install page](/install \"/install\") for other options"
 msgstr ""
+"Посетите страницу [Установка](/install \"/install\"), чтобы узнать другие "
+"варианты"
 
 #: ../content/pages/home-tmp.md:block 6 (header)
 msgid "About"
-msgstr ""
+msgstr "Об"
 
 #: ../content/pages/home-tmp.md:block 7 (header)
 msgid "What is JShelter?"
-msgstr ""
+msgstr "Что такое JShelter?"
 
 #: ../content/pages/home-tmp.md:block 8 (paragraph)
 msgid ""
@@ -7758,10 +7854,18 @@ msgid ""
 "security of your web browsing. For more details, see JShelter [threat model]"
 "(/threatmodel/ \"/threatmodel/\")."
 msgstr ""
+"JShelter - это расширение для браузера, позволяющее контролировать действия "
+"браузера. Веб-страница с поддержкой JavaScript может получить доступ ко "
+"многим функциям браузера, при этом пользователь практически не может "
+"контролировать этот процесс: вредоносные веб-сайты могут однозначно "
+"идентифицировать вас по отпечаткам пальцев и использовать другие тактики для "
+"отслеживания вашей активности. JShelter повышает уровень конфиденциальности "
+"и безопасности просмотра веб-страниц. Более подробную информацию можно найти "
+"в разделе JShelter [модель угрозы](/threatmodel/ \"/threatmodel/\")."
 
 #: ../content/pages/home-tmp.md:block 9 (header)
 msgid "How does it work?"
-msgstr ""
+msgstr "Как это работает?"
 
 #: ../content/pages/home-tmp.md:block 10 (paragraph)
 msgid ""
@@ -7773,16 +7877,26 @@ msgid ""
 "the city area. This layer can also aid as a countermeasure against attacks "
 "targeting the browser, operating system or hardware."
 msgstr ""
+"Подобно брандмауэру, контролирующему сетевые соединения, JShelter "
+"контролирует API, предоставляемые браузером, ограничивая данные, которые они "
+"собирают и отправляют на сайты. JShelter добавляет уровень безопасности, "
+"который позволяет пользователю выбирать, запрещать ли определенное действие "
+"на сайте или разрешать его с ограничениями, например, уменьшая точность "
+"геолокации до района города. Этот слой также может помочь в борьбе с "
+"атаками, направленными на браузер, операционную систему или аппаратное "
+"обеспечение."
 
 #: ../content/pages/home-tmp.md:block 11 (header)
 msgid "How can I get started?"
-msgstr ""
+msgstr "Как я могу начать?"
 
 #: ../content/pages/home-tmp.md:block 12 (paragraph)
 msgid ""
 "First, install the extension using the button above or checking the various "
 "[installation options](/install/ \"/install/\")."
 msgstr ""
+"Сначала установите расширение, используя кнопку выше или проверяя различные "
+"[варианты установки](/install/ \"/install/\")."
 
 #: ../content/pages/home-tmp.md:block 13 (paragraph)
 msgid ""
@@ -7790,6 +7904,9 @@ msgid ""
 "permissions/ \"/permissions/\") and the different protection [levels](/"
 "levels/ \"/levels/\")."
 msgstr ""
+"После этого прочитайте наш [FAQ](/faq/ \"/faq/\"), [необходимые разрешения](/"
+"permissions/ \"/permissions/\") и различные [уровни] защиты (/levels/ "
+"\"/levels/\")."
 
 #: ../content/pages/home-tmp.md:block 14 (paragraph)
 msgid ""
@@ -7797,22 +7914,25 @@ msgid ""
 "[JShelter blog](/blog/ \"/blog/\") and [paper](https://arxiv.org/"
 "abs/2204.01392 \"https://arxiv.org/abs/2204.01392\")."
 msgstr ""
+"Более подробную информацию о том, что происходит под капотом, можно найти в "
+"[блоге JShelter](/blog/ \"/blog/\") и [paper](https://arxiv.org/abs/"
+"2204.01392 \"https://arxiv.org/abs/2204.01392\")."
 
 #: ../content/pages/home-tmp.md:block 15 (header)
 msgid "Who's behind this project?"
-msgstr ""
+msgstr "Кто стоит за этим проектом?"
 
 #: ../content/pages/home-tmp.md:block 16 (paragraph)
 msgid "See the [credits page](/credits/ \"/credits/\")."
-msgstr ""
+msgstr "См. страницу [credits page](/credits/ \"/credits/\")."
 
 #: ../content/pages/home-tmp.md:block 17 (header)
 msgid "Contribute"
-msgstr ""
+msgstr "Вклад"
 
 #: ../content/pages/home-tmp.md:block 18 (header)
 msgid "I found a bug!"
-msgstr ""
+msgstr "Я нашел ошибку!"
 
 #: ../content/pages/home-tmp.md:block 19 (paragraph)
 msgid ""
@@ -7821,10 +7941,15 @@ msgid ""
 "webextension/issues\") is the place for posting those. We especially "
 "appreciate feedback, so feel free to use the issue tracker for chiming in."
 msgstr ""
+"Если у вас есть вопросы или вы заметили ошибку, вы можете написать об этом в "
+"[issue tracker](https://pagure.io/JShelter/webextension/issues "
+"\"https://pagure.io/JShelter/webextension/issues\"). Мы особенно ценим "
+"обратную связь, поэтому не стесняйтесь использовать issue tracker для "
+"сообщений."
 
 #: ../content/pages/home-tmp.md:block 20 (header)
 msgid "How can I help?"
-msgstr ""
+msgstr "Как я могу помочь?"
 
 #: ../content/pages/home-tmp.md:block 21 (paragraph)
 msgid ""
@@ -7834,13 +7959,20 @@ msgid ""
 "project itself, post your ideas on the issue tracker or just go ahead and "
 "make a pull request."
 msgstr ""
+"Использование JShelter и сообщения о найденных проблемах в нашем "
+"[issue tracker](https://pagure.io/JShelter/webextension/issues "
+"\"https://pagure.io/JShelter/webextension/issues\") - это огромная помощь. "
+"Если вы хотите внести свой вклад в сам проект, опубликуйте свои идеи на "
+"трекере проблем или просто сделайте pull request."
 
 #: ../content/pages/home-tmp.md:block 22 (header)
 msgid "What is the license?"
-msgstr ""
+msgstr "Что такое лицензия?"
 
 #: ../content/pages/home-tmp.md:block 23 (paragraph)
 msgid ""
 "JShelter is copylefted software, available under the [GNU General Public "
 "License](/license/ \"/license/\")."
 msgstr ""
+"JShelter - это программное обеспечение с авторским левом, доступное на "
+"условиях [GNU General Public License] (/license/ \"/license/\")."
