@@ -1,20 +1,19 @@
 #
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2024-06-14 14:09+0000\n"
-"Last-Translator: Linus Virtanen <linus.virtanen@protonmail.com>\n"
+"PO-Revision-Date: 2025-01-31 23:45+0000\n"
+"Last-Translator: Ricky Tigg <ricky.tigg@gmail.com>\n"
 "Language-Team: Finnish <https://hosted.weblate.org/projects/jshelter/"
 "website-wrappers/fi/>\n"
 "Language: fi\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.6-dev\n"
+"X-Generator: Weblate 5.10-dev\n"
 
 #: ../content/wrappers/ajax.md:block 1 (paragraph)
-#, fuzzy
 msgid "Title: Ajax Filename: ../common/wrappingS-AJAX.js"
-msgstr "Otsake: Ajax-tiedostonimi: ../common/wrappingS-AJAX.js"
+msgstr "Otsikko: Ajax-tiedoston nimi: ../common/wrappingS-AJAX.js"
 
 #: ../content/wrappers/ajax.md:block 2 (paragraph)
 msgid ""
@@ -52,6 +51,7 @@ msgstr ""
 #: ../content/wrappers/battery-cr.md:block 1 (paragraph)
 msgid "Title: Battery level Filename: ../common/wrappingS-BATTERY-CR.js"
 msgstr ""
+"Otsikko: Akun varaustaso -tiedoston nimi: ../common/wrappingS-BATTERY-CR.js"
 
 #: ../content/wrappers/battery-cr.md:block 2 (paragraph)
 msgid ""
@@ -74,7 +74,7 @@ msgstr ""
 
 #: ../content/wrappers/be.md:block 1 (paragraph)
 msgid "Title: Beacon API Filename: ../common/wrappingS-BE.js"
-msgstr ""
+msgstr "Otsikko: Beacon API -tiedoston nimi: ../common/wrappingS-BE.js"
 
 #: ../content/wrappers/be.md:block 2 (paragraph)
 msgid ""
@@ -97,6 +97,8 @@ msgid ""
 "Title: Cooperative Scheduling Filename: ../common/wrappingS-COOP-"
 "SCHEDULING.js"
 msgstr ""
+"Otsikko: Yhteistyön aikataulutus -tiedoston nimi: ../common/wrappingS-COOP-"
+"SCHEDULING.js"
 
 #: ../content/wrappers/coop-scheduling.md:block 2 (paragraph)
 msgid ""
@@ -132,7 +134,7 @@ msgstr ""
 
 #: ../content/wrappers/dm.md:block 1 (paragraph)
 msgid "Title: Device memory Filename: ../common/wrappingS-DM.js"
-msgstr ""
+msgstr "Otsikko: Laitteen muisti -tiedoston nimi: ../common/wrappingS-DM.js"
 
 #: ../content/wrappers/dm.md:block 2 (paragraph)
 msgid ""
@@ -173,7 +175,7 @@ msgstr ""
 
 #: ../content/wrappers/dom.md:block 1 (paragraph)
 msgid "Title: DOM API Filename: ../common/wrappingS-DOM.js"
-msgstr ""
+msgstr "Otsikko: DOM API -tiedoston nimi: ../common/wrappingS-DOM.js"
 
 #: ../content/wrappers/dom.md:block 2 (paragraph)
 msgid ""
@@ -185,6 +187,8 @@ msgstr ""
 #: ../content/wrappers/ecma-array.md:block 1 (paragraph)
 msgid "Title: ECMAscript arrays Filename: ../common/wrappingS-ECMA-ARRAY.js"
 msgstr ""
+"Otsikko: ECMAscript-taulukot -tiedoston nimi: ../common/wrappingS-ECMA-"
+"ARRAY.js"
 
 #: ../content/wrappers/ecma-array.md:block 2 (paragraph)
 msgid ""
@@ -223,6 +227,7 @@ msgstr ""
 #: ../content/wrappers/ecma-date.md:block 1 (paragraph)
 msgid "Title: ECMAscript date Filename: ../common/wrappingS-ECMA-DATE.js"
 msgstr ""
+"Otsikko: ECMAscript date -tiedoston nimi: ../common/wrappingS-ECMA-DATE.js"
 
 #: ../content/wrappers/ecma-date.md:block 2 (paragraph)
 msgid ""
@@ -277,6 +282,8 @@ msgstr ""
 msgid ""
 "Title: ECMA shared buffers Filename: ../common/wrappingS-ECMA-SHARED.js"
 msgstr ""
+"Otsikko: ECMA jaetut puskurit -tiedoston nimi: ../common/wrappingS-ECMA-"
+"SHARED.js"
 
 #: ../content/wrappers/ecma-shared.md:block 2 (paragraph)
 msgid ""
@@ -295,6 +302,8 @@ msgstr ""
 #: ../content/wrappers/eme.md:block 1 (paragraph)
 msgid "Title: Encrypted Media Extensions Filename: ../common/wrappingS-EME.js"
 msgstr ""
+"Otsikko: Encrypted Media Extensions -tiedoston nimi: ../common/wrappingS-"
+"EME.js"
 
 #: ../content/wrappers/eme.md:block 2 (paragraph)
 msgid ""
@@ -335,7 +344,7 @@ msgstr ""
 
 #: ../content/wrappers/geo.md:block 1 (paragraph)
 msgid "Title: Geolocation Filename: ../common/wrappingS-GEO.js"
-msgstr ""
+msgstr "Otsikko: Geolocation -tiedoston nimi: ../common/wrappingS-GEO.js"
 
 #: ../content/wrappers/geo.md:block 2 (paragraph)
 msgid ""
@@ -389,7 +398,7 @@ msgstr ""
 
 #: ../content/wrappers/gp.md:block 1 (paragraph)
 msgid "Title: Gamepad Filename: ../common/wrappingS-GP.js"
-msgstr ""
+msgstr "Otsikko: Peliohjain -tiedoston nimi: ../common/wrappingS-GP.js"
 
 #: ../content/wrappers/gp.md:block 2 (paragraph)
 msgid ""
@@ -442,7 +451,7 @@ msgstr ""
 
 #: ../content/wrappers/h-c.md:block 1 (paragraph)
 msgid "Title: HTML Canvas Filename: ../common/wrappingS-H-C.js"
-msgstr ""
+msgstr "Otsikko: HTML Canvas -tiedoston nimi: ../common/wrappingS-H-C.js"
 
 #: ../content/wrappers/h-c.md:block 2 (paragraph)
 msgid ""
@@ -506,7 +515,7 @@ msgstr ""
 
 #: ../content/wrappers/hrt.md:block 1 (paragraph)
 msgid "Title: HTML Performance Filename: ../common/wrappingS-HRT.js"
-msgstr ""
+msgstr "Otsikko: HTML Performance -tiedoston nimi: ../common/wrappingS-HRT.js"
 
 #: ../content/wrappers/hrt.md:block 2 (paragraph)
 msgid ""
@@ -532,7 +541,7 @@ msgstr ""
 
 #: ../content/wrappers/html5.md:block 1 (paragraph)
 msgid "Title: HTML multimedia Filename: ../common/wrappingS-HTML5.js"
-msgstr ""
+msgstr "Otsikko: HTML-multimedia -tiedoston nimi: ../common/wrappingS-HTML5.js"
 
 #: ../content/wrappers/html5.md:block 2 (paragraph)
 msgid ""
@@ -555,7 +564,7 @@ msgstr ""
 
 #: ../content/wrappers/html-ls.md:block 1 (paragraph)
 msgid "Title: HTML Workers Filename: ../common/wrappingS-HTML-LS.js"
-msgstr ""
+msgstr "Otsikko: HTML Workers -tiedoston nimi: ../common/wrappingS-HTML-LS.js"
 
 #: ../content/wrappers/html-ls.md:block 2 (paragraph)
 msgid ""
@@ -587,7 +596,7 @@ msgstr ""
 
 #: ../content/wrappers/html.md:block 1 (paragraph)
 msgid "Title: HTML window name Filename: ../common/wrappingS-HTML.js"
-msgstr ""
+msgstr "Otsikko: HTML-ikkunan nimi -tiedoston nimi: ../common/wrappingS-HTML.js"
 
 #: ../content/wrappers/html.md:block 2 (paragraph)
 msgid ""
@@ -615,7 +624,7 @@ msgstr ""
 
 #: ../content/wrappers/idle.md:block 1 (paragraph)
 msgid "Title: Idle detection Filename: ../common/wrappingS-IDLE.js"
-msgstr ""
+msgstr "Otsikko: Idle-tunnistus -tiedoston nimi: ../common/wrappingS-IDLE.js"
 
 #: ../content/wrappers/idle.md:block 2 (paragraph)
 msgid ""
@@ -640,7 +649,7 @@ msgstr ""
 
 #: ../content/wrappers/mcs.md:block 1 (paragraph)
 msgid "Title: Media devices Filename: ../common/wrappingS-MCS.js"
-msgstr ""
+msgstr "Otsikko: Medialaitteet -tiedoston nimi: ../common/wrappingS-MCS.js"
 
 #: ../content/wrappers/mcs.md:block 2 (paragraph)
 msgid ""
@@ -681,6 +690,8 @@ msgid ""
 "Title: Media capabilities Filename: ../common/wrappingS-MEDIA-"
 "CAPABILITIES.js"
 msgstr ""
+"Otsikko: Mediaominaisuudet -tiedoston nimi: ../common/wrappingS-MEDIA-"
+"CAPABILITIES.js"
 
 #: ../content/wrappers/media-capabilities.md:block 2 (paragraph)
 msgid ""
@@ -700,7 +711,7 @@ msgstr ""
 
 #: ../content/wrappers/net.md:block 1 (paragraph)
 msgid "Title: Network information Filename: ../common/wrappingS-NET.js"
-msgstr ""
+msgstr "Otsikko: Verkkotiedot-tiedoston nimi: ../common/wrappingS-NET.js"
 
 #: ../content/wrappers/net.md:block 2 (paragraph)
 msgid ""
@@ -725,7 +736,7 @@ msgstr ""
 
 #: ../content/wrappers/nfc.md:block 1 (paragraph)
 msgid "Title: Web NFC Filename: ../common/wrappingS-NFC.js"
-msgstr ""
+msgstr "Otsikko: Web NFC -tiedoston nimi: ../common/wrappingS-NFC.js"
 
 #: ../content/wrappers/nfc.md:block 2 (paragraph)
 msgid ""
@@ -739,7 +750,7 @@ msgstr ""
 
 #: ../content/wrappers/np.md:block 1 (paragraph)
 msgid "Title: Navigator Plugins Filename: ../common/wrappingS-NP.js"
-msgstr ""
+msgstr "Otsikko: Navigator Plugins -tiedoston nimi: ../common/wrappingS-NP.js"
 
 #: ../content/wrappers/np.md:block 2 (paragraph)
 msgid ""
@@ -821,6 +832,8 @@ msgstr ""
 #: ../content/wrappers/pt2.md:block 1 (paragraph)
 msgid "Title: Performance Timeline (L2) Filename: ../common/wrappingS-PT2.js"
 msgstr ""
+"Otsikko: Suorituskyvyn aikajana (L2) -tiedoston nimi: ../common/wrappingS-"
+"PT2.js"
 
 #: ../content/wrappers/pt2.md:block 2 (paragraph)
 msgid ""
@@ -833,6 +846,8 @@ msgstr ""
 msgid ""
 "Title: Accelerometer Filename: ../common/wrappingS-SENSOR-ACCELEROMETER.js"
 msgstr ""
+"Otsikko: Accelerometer-tiedoston nimi: ../common/wrappingS-SENSOR-"
+"ACCELEROMETER.js"
 
 #: ../content/wrappers/sensor-accelerometer.md:block 2 (paragraph)
 msgid ""
@@ -878,6 +893,7 @@ msgstr ""
 #: ../content/wrappers/sensor-accel.md:block 1 (paragraph)
 msgid "Title: Accelerometer Filename: ../common/wrappingS-SENSOR-ACCEL.js"
 msgstr ""
+"Otsikko: Accelerometer-tiedoston nimi: ../common/wrappingS-SENSOR-ACCEL.js"
 
 #: ../content/wrappers/sensor-accel.md:block 2 (paragraph)
 msgid ""
@@ -943,7 +959,7 @@ msgstr ""
 
 #: ../content/wrappers/sensor-gyro.md:block 1 (paragraph)
 msgid "Title: Gyroscope Filename: ../common/wrappingS-SENSOR-GYRO.js"
-msgstr ""
+msgstr "Otsikko: Gyroscope-tiedoston nimi: ../common/wrappingS-SENSOR-GYRO.js"
 
 #: ../content/wrappers/sensor-gyro.md:block 2 (paragraph)
 msgid ""
@@ -978,6 +994,8 @@ msgstr ""
 msgid ""
 "Title: Ambient light sensor Filename: ../common/wrappingS-SENSOR-LIGHT.js"
 msgstr ""
+"Otsikko: Ambient Light sensor -tiedoston nimi: ../common/wrappingS-SENSOR-"
+"LIGHT.js"
 
 #: ../content/wrappers/sensor-light.md:block 2 (paragraph)
 msgid ""
@@ -1003,7 +1021,7 @@ msgstr ""
 
 #: ../content/wrappers/sensor-magnet.md:block 1 (paragraph)
 msgid "Title: Magnet Filename: ../common/wrappingS-SENSOR-MAGNET.js"
-msgstr ""
+msgstr "Otsikko: Magnet-tiedoston nimi: ../common/wrappingS-SENSOR-MAGNET.js"
 
 #: ../content/wrappers/sensor-magnet.md:block 2 (paragraph)
 msgid "MOTIVATION"
@@ -1175,7 +1193,7 @@ msgstr ""
 
 #: ../content/wrappers/sensor.md:block 1 (paragraph)
 msgid "Title: Generic sensor Filename: ../common/wrappingS-SENSOR.js"
-msgstr ""
+msgstr "Otsikko: Yleinen anturi -tiedoston nimi: ../common/wrappingS-SENSOR.js"
 
 #: ../content/wrappers/sensor.md:block 2 (paragraph)
 msgid ""
@@ -1254,6 +1272,7 @@ msgstr ""
 msgid ""
 "Title: Orientation sensor Filename: ../common/wrappingS-SENSOR-ORIENT.js"
 msgstr ""
+"Otsikko: Suunta-anturi-tiedoston nimi: ../common/wrappingS-SENSOR-ORIENT.js"
 
 #: ../content/wrappers/sensor-orient.md:block 2 (paragraph)
 msgid ""
@@ -1297,7 +1316,7 @@ msgstr ""
 
 #: ../content/wrappers/vr.md:block 1 (paragraph)
 msgid "Title: Virtual Reality 1.1 Filename: ../common/wrappingS-VR.js"
-msgstr ""
+msgstr "Otsikko: Virtual Reality 1.1 -tiedoston nimi: ../common/wrappingS-VR.js"
 
 #: ../content/wrappers/vr.md:block 2 (paragraph)
 msgid ""
@@ -1344,7 +1363,7 @@ msgstr ""
 
 #: ../content/wrappers/weba.md:block 1 (paragraph)
 msgid "Title: WebAudio Filename: ../common/wrappingS-WEBA.js"
-msgstr ""
+msgstr "Otsikko: WebAudio-tiedoston nimi: ../common/wrappingS-WEBA.js"
 
 #: ../content/wrappers/weba.md:block 2 (paragraph)
 msgid ""
@@ -1400,7 +1419,7 @@ msgstr ""
 
 #: ../content/wrappers/webgl.md:block 1 (paragraph)
 msgid "Title: WebGL Filename: ../common/wrappingS-WEBGL.js"
-msgstr ""
+msgstr "Otsikko: WebGL-tiedoston nimi: ../common/wrappingS-WEBGL.js"
 
 #: ../content/wrappers/webgl.md:block 2 (paragraph)
 msgid "This file contains wrappers for WebGL related calls"
@@ -1470,7 +1489,7 @@ msgstr ""
 
 #: ../content/wrappers/xr.md:block 1 (paragraph)
 msgid "Title: Web XR Filename: ../common/wrappingS-XR.js"
-msgstr ""
+msgstr "Otsikko: Web XR -tiedoston nimi: ../common/wrappingS-XR.js"
 
 #: ../content/wrappers/xr.md:block 2 (paragraph)
 msgid ""
