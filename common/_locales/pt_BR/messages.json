@@ -166,5 +166,38 @@
     },
     "jssgroupLocallyRenderedImagesDescription3": {
         "message": "$apis$ são modificadas para mentir com probabilidade."
+    },
+    "jssgroupLocallyGeneratedAudioLittleLiesDescription": {
+        "message": "Adiciona um pequeno ruído de amplitude que altera o som mas o mantém similar ao original para o ouvido humano. Os valores precisos variam com base no domínio visitado e entre sessões. O objetivo é prevenir o rastreamento de impressão digital de Áudio, ou pelo menos dificultá-lo."
+    },
+    "jssgroupGraphicCardInformationDescription3###placeholders###apis": {
+        "message": "Funções WebGLRenderingContext .getFramebufferAttachmentParameter(), .getActiveAttrib(), .getActiveUniform(), .getAttribLocation(), .getBufferParameter(), .getProgramParameter(), .getRenderbufferParameter(), .getShaderParameter(), .getShaderPrecisionFormat(), .getTexParameter(), .getUniformLocation(), .getVertexAttribOffset(), .getSupportedExtensions() e .getExtension()"
+    },
+    "jssgroupLocallyGeneratedAudio": {
+        "message": "Áudio gerado localmente"
+    },
+    "jssgroupLocallyGeneratedAudioDescription": {
+        "message": "Protege contra o vazamento de informações sobre as capacidades de renderização da placa de áudio, que poderiam ser usadas, por exemplo, no rastreamento de impressão digital por áudio."
+    },
+    "jssgroupLocallyGeneratedAudioDescription2###placeholders###apis": {
+        "message": "AudioBuffer.getChannelData(), AudioBuffer.copyFromChannel(), AnalyserNode.getByteTimeDomainData(), AnalyserNode.getFloatTimeDomainData(), AnalyserNode.getByteFrequencyData() e AnalyserNode.getFloatFrequencyData()"
+    },
+    "jssgroupLocallyGeneratedAudioDescription2": {
+        "message": "Funções $apis$ retornam dados modificados."
+    },
+    "jssgroupLocallyGeneratedAudioStrictDescription": {
+        "message": "Dados de som são substituídos por ruído branco que varia com base no domínio visitado e entre sessões. O objetivo é limitar o vazamento de informações sobre o hardware de áudio e, ao mesmo tempo, dificultar o rastreamento de impressão digital de Áudio."
+    },
+    "jssgroupGraphicCardInformation": {
+        "message": "Informações da placa de vídeo"
+    },
+    "jssgroupGraphicCardInformationDescription2###placeholders###api": {
+        "message": "WebGLRenderingContext.getParameter()"
+    },
+    "jssgroupGraphicCardInformationDescription2": {
+        "message": "Função $api$ retorna valores modificados ou vazios para certos parâmetros."
+    },
+    "jssgroupGraphicCardInformationDescription3": {
+        "message": "$apis$ retornam valores modificados."
     }
 }
