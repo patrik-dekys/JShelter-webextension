@@ -168,7 +168,7 @@
         "message": "$apis$ são modificadas para mentir com probabilidade."
     },
     "jssgroupLocallyGeneratedAudioLittleLiesDescription": {
-        "message": "Adiciona um pequeno ruído de amplitude que altera o som mas o mantém similar ao original para o ouvido humano. Os valores precisos variam com base no domínio visitado e entre sessões. O objetivo é prevenir o rastreamento de impressão digital de Áudio, ou pelo menos dificultá-lo."
+        "message": "Adiciona um pequeno ruído de amplitude que altera o som mas o mantém similar ao original para o ouvido humano. Os valores precisos variam com base no domínio visitado e entre sessões. O objetivo é prevenir o rastreamento de impressões digitais de Áudio, ou pelo menos dificultá-lo."
     },
     "jssgroupGraphicCardInformationDescription3###placeholders###apis": {
         "message": "Funções WebGLRenderingContext .getFramebufferAttachmentParameter(), .getActiveAttrib(), .getActiveUniform(), .getAttribLocation(), .getBufferParameter(), .getProgramParameter(), .getRenderbufferParameter(), .getShaderParameter(), .getShaderPrecisionFormat(), .getTexParameter(), .getUniformLocation(), .getVertexAttribOffset(), .getSupportedExtensions() e .getExtension()"
@@ -177,7 +177,7 @@
         "message": "Áudio gerado localmente"
     },
     "jssgroupLocallyGeneratedAudioDescription": {
-        "message": "Protege contra o vazamento de informações sobre as capacidades de renderização da placa de áudio, que poderiam ser usadas, por exemplo, no rastreamento de impressão digital por áudio."
+        "message": "Protege contra o vazamento de informações sobre as capacidades de renderização da placa de áudio, que poderiam ser usadas, por exemplo, no rastreamento de impressões digitais por áudio."
     },
     "jssgroupLocallyGeneratedAudioDescription2###placeholders###apis": {
         "message": "AudioBuffer.getChannelData(), AudioBuffer.copyFromChannel(), AnalyserNode.getByteTimeDomainData(), AnalyserNode.getFloatTimeDomainData(), AnalyserNode.getByteFrequencyData() e AnalyserNode.getFloatFrequencyData()"
@@ -186,7 +186,7 @@
         "message": "Funções $apis$ retornam dados modificados."
     },
     "jssgroupLocallyGeneratedAudioStrictDescription": {
-        "message": "Dados de som são substituídos por ruído branco que varia com base no domínio visitado e entre sessões. O objetivo é limitar o vazamento de informações sobre o hardware de áudio e, ao mesmo tempo, dificultar o rastreamento de impressão digital de Áudio."
+        "message": "Dados de som são substituídos por ruído branco que varia com base no domínio visitado e entre sessões. O objetivo é limitar o vazamento de informações sobre o hardware de áudio e, ao mesmo tempo, dificultar o rastreamento de impressões digitais de Áudio."
     },
     "jssgroupGraphicCardInformation": {
         "message": "Informações da placa de vídeo"
@@ -199,5 +199,44 @@
     },
     "jssgroupGraphicCardInformationDescription3": {
         "message": "$apis$ retornam valores modificados."
+    },
+    "jssgroupConnectedCamerasAndMicrophonesAddFakeDescription": {
+        "message": "Adiciona de 0 a 4 dispositivos falsos e randomiza a ordem. Os dispositivos existentes não serão vinculáveis em diferentes domínios e entre sessões."
+    },
+    "jssgroupInstalledBrowserPlugins": {
+        "message": "Plugins de navegador instalados"
+    },
+    "jssgroupGraphicCardInformationStrictDescription": {
+        "message": "Retorna valores vazios (null, strings vazias). Note que essa opção não previne o rastreamento de impressões digitais."
+    },
+    "jssgroupInstalledBrowserPluginsDescription": {
+        "message": "Protege contra o rastreamento de impressões digitais de plugin."
+    },
+    "jssgroupInstalledBrowserPluginsLittleLiesDescription": {
+        "message": "Edita os plugins atuais e adiciona dois plugins falsos."
+    },
+    "jssgroupInstalledBrowserPluginsFakeDescription": {
+        "message": "Retorna dois plugins falsos."
+    },
+    "jssgroupInstalledBrowserPluginsStrictDescription": {
+        "message": "Esconde todos os plugins."
+    },
+    "jssgroupConnectedCamerasAndMicrophones": {
+        "message": "Câmeras e microfones conectados"
+    },
+    "jssgroupConnectedCamerasAndMicrophonesDescription": {
+        "message": "Previne o rastreamento de impressões digitais baseadas nos dispositivos multimídia conectados ao computador."
+    },
+    "jssgroupConnectedCamerasAndMicrophonesDescription2###placeholders###api": {
+        "message": "MediaDevices.enumerateDevices()"
+    },
+    "jssgroupConnectedCamerasAndMicrophonesDescription2": {
+        "message": "Função $api$ é modificada para retornar um resultado vazio ou modificado."
+    },
+    "jssgroupConnectedCamerasAndMicrophonesLittleLiesDescription": {
+        "message": "Randomiza a ordem dos dispositivos. Os dispositivos existentes não serão vinculáveis em diferentes domínios e entre sessões."
+    },
+    "jssgroupConnectedCamerasAndMicrophonesStrictDescription": {
+        "message": "Retorna uma lista de dispositivos vazia."
     }
 }
