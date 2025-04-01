@@ -238,5 +238,23 @@
     },
     "jssgroupConnectedCamerasAndMicrophonesStrictDescription": {
         "message": "Retorna uma lista de dispositivos vazia."
+    },
+    "jssgroupHardwareLowDescription": {
+        "message": "Retorna um valor válido aleatório entre o valor mínimo e o valor real. O valor retornado varia com base nos domínios visitados e entre sessões."
+    },
+    "jssgroupHardwareDescription2###placeholders###apis": {
+        "message": "navigator.deviceMemory e navigator.hardwareConcurrency"
+    },
+    "jssgroupHardware": {
+        "message": "Memória e CPU do dispositivo"
+    },
+    "jssgroupHardwareDescription2": {
+        "message": "Getters $apis$ retornam valores modificados."
+    },
+    "jssgroupHardwareMediumDescription": {
+        "message": "Retorna um valor válido aleatório entre o mínimo e 8. O valor retornado varia com base nos domínios visitados e entre sessões."
+    },
+    "jssgroupHardwareHighDescription": {
+        "message": "Retorna 4 para navigator.deviceMemory e 2 para navigator.hardwareConcurrency."
     }
 }
