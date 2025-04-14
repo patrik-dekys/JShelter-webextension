@@ -1,7 +1,7 @@
 #
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2025-01-31 23:45+0000\n"
+"PO-Revision-Date: 2025-04-14 12:33+0000\n"
 "Last-Translator: Ricky Tigg <ricky.tigg@gmail.com>\n"
 "Language-Team: Finnish <https://hosted.weblate.org/projects/jshelter/"
 "website-wrappers/fi/>\n"
@@ -9,7 +9,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.10-dev\n"
+"X-Generator: Weblate 5.11-dev\n"
 
 #: ../content/wrappers/ajax.md:block 1 (paragraph)
 msgid "Title: Ajax Filename: ../common/wrappingS-AJAX.js"
@@ -27,7 +27,7 @@ msgstr ""
 
 #: ../content/wrappers/ajax.md:block 3 (paragraph)
 msgid "**Known bug**: There are two flaws in the current implementation:"
-msgstr ""
+msgstr "**Tunnettu vika**: Nykyisessä toteutuksessa on kaksi puutetta:"
 
 #: ../content/wrappers/ajax.md:block 4 (unordered list)
 msgid ""
