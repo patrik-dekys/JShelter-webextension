@@ -1,7 +1,7 @@
 #
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2025-04-14 12:33+0000\n"
+"PO-Revision-Date: 2025-04-14 23:45+0000\n"
 "Last-Translator: Ricky Tigg <ricky.tigg@gmail.com>\n"
 "Language-Team: Finnish <https://hosted.weblate.org/projects/jshelter/"
 "website-wrappers/fi/>\n"
@@ -35,18 +35,26 @@ msgid ""
 "replace XHR and consequently evade the wrapper. This can be mitigating by "
 "monitoring the requests using Web Request API."
 msgstr ""
+"On monia tapoja (katso esim. https://github.com/cure53/HTTPLeaks) "
+"korvatakseen XHR ja siten kiertää kääre. Tätä voidaan lieventää seuraamalla "
+"pyyntöjä Web Request API:n avulla."
 
 #: ../content/wrappers/ajax.md:block 4 (unordered list)
 msgid ""
 "The confirm method puts a lot of responsibility on the user who needs to "
 "have a good knowledge about the requests on each visited page."
 msgstr ""
+"Vahvistusmenetelmä asettaa suuren vastuun käyttäjälle, jolla on oltava hyvät "
+"tiedot jokaisen vieraillun sivun pyynnöistä."
 
 #: ../content/wrappers/ajax.md:block 5 (paragraph)
 msgid ""
 "**Note**: We expect to remove the wrapper once we release JShelter with "
 "Fingerprint Detector (FPD). FPD should solve both issues above."
 msgstr ""
+"**Huomautus**: Odotamme poistavamme kääreen, kun julkaisemme JShelterin "
+"Sormenjälkitunnistimen kanssa. Sormenjälkitunnistimen pitäisi ratkaista "
+"molemmat yllä olevat viat."
 
 #: ../content/wrappers/battery-cr.md:block 1 (paragraph)
 msgid "Title: Battery level Filename: ../common/wrappingS-BATTERY-CR.js"
@@ -60,10 +68,14 @@ msgid ""
 "Firefox, but is still supported in browsers derived from Chromium. The "
 "wrapper mimics Firefox behaviour."
 msgstr ""
+"Navigator.getBattery() ilmoittaa akun tilan, ja sitä voidaan käyttää väärin "
+"lyhytaikaisesti sormenjälkien ottamiseen. API poistettiin Firefoxista, mutta "
+"sitä tuetaan edelleen Chromiumista johdetuissa selaimissa. Kääre jäljittelee "
+"Firefoxin käyttäytymistä."
 
 #: ../content/wrappers/battery-cr.md:block 3 (paragraph)
 msgid "\\see <https://lukaszolejnik.com/battery>"
-msgstr ""
+msgstr "\\katso <https://lukaszolejnik.com/battery>"
 
 #: ../content/wrappers/battery-cr.md:block 4 (paragraph)
 msgid ""
@@ -71,6 +83,10 @@ msgid ""
 "browser becomes more easily fingerprintable. This can be fixed by properly "
 "wrapping `BatteryManager.prototype` getters and setters."
 msgstr ""
+"**Tunnettu vika**: Koska jäljittelemme Firefoxin käyttäytymistä, Chromium-"
+"pohjaisesta selaimesta tulee helpommin sormenjäljen ottamisen alttiiksi. "
+"Tämä voidaan korjata käärimällä `BatteryManager.prototype` getterit ja "
+"setterit oikein."
 
 #: ../content/wrappers/be.md:block 1 (paragraph)
 msgid "Title: Beacon API Filename: ../common/wrappingS-BE.js"
