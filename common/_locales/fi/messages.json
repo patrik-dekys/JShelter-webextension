@@ -10,5 +10,65 @@
     "javascriptShield": {
         "message": "JavaScript Shield -kilpi",
         "description": "The name of the JavaScript Shield displayed at multiple places"
+    },
+    "networkBoundaryShield": {
+        "message": "Verkkorajakilpi"
+    },
+    "NBSgloballyOff": {
+        "message": "Verkkorajakilpi on laajamittaisesti poistettu käytöstä"
+    },
+    "fingerprintDetector": {
+        "message": "Sormenjälkitunnistin"
+    },
+    "FPDgloballyOff": {
+        "message": "Sormenjälkitunnistin on laajamittaisesti poistettu käytöstä"
+    },
+    "JSSLexperimentalDescription": {
+        "message": "Tiukat suojaukset lisäkääreillä (mukaan lukien API:t, joiden tiedetään rikkovan säännöllisesti verkkosivuja, ja API:t, jotka eivät toimi täydellisesti). Käytä tätä tasoa, jos haluat kokeilla JShelteriä. Käytä Suositeltu- tai Tiukka-tasoa aktiivisen Sormenjälkitunnistimen kanssa säännöllisiin toimintoihisi."
+    },
+    "NBSDescription###placeholders###paragraph1": {
+        "message": "Verkkorajakilpi estää vierailtuja verkkosivuja käyttämästä selainta välityspalvelimena julkisen Internetin ja paikallisverkon välillä. Katso <a href='https://jshelter.org/localportscanning/'>blogiviestistämme</a> ja <a href='https://www.forcepoint.com/sites/default/files/resources/files/report-attacking-internal-network-en_0.pdf'>Force Point -raportista</a> esimerkkejä Verkkorajakilven käsittelemistä hyökkäyksistä. Suojaus kapseloi WebRequest API:n, joten se kaappaa kaikki lähtevät pyynnöt."
+    },
+    "NBSBlockedTitle": {
+        "message": "Verkkorajakilpi esti epäilyttävät pyynnöt!"
+    },
+    "NBSDetectedTitle": {
+        "message": "Verkkorajakilpi havaitsi epäilyttäviä pyyntöjä!"
+    },
+    "NBSBlockedHostTitle": {
+        "message": "Verkkorajakilpi esti isännän!"
+    },
+    "NBSDetectedHostTitle": {
+        "message": "Verkkorajakilpi havaitsi epäilyttävän isännän!"
+    },
+    "FPDReportTitle": {
+        "message": "Sormenjälkitunnistimen raportti"
+    },
+    "FPDReportDescriptionPara1": {
+        "message": "Tämä raportti luettelee kaikki JavaScript API -päätepisteet, joihin verkkosivu on päässyt ja joita pidetään selaimen sormenjälkien määrittämisen kannalta olennaisina. Sormenjälkitunnistin käyttää näitä tietoja päättääkseen, kerääkö sivu selaimen sormenjälkeä."
+    },
+    "NBSHttpProxyDNSAPINote": {
+        "message": "Jos käytät HTTP-välityspalvelinta, Verkkorajakilpi suojaa välityspalvelimen paikallista verkkoa verkkosi sijaan, koska välityspalvelin suorittaa HTTP-pyynnöt kohteisiin. Estääkseen tästä tietokoneesta aloitettujen kyselyjesi DNS-vuodot Verkkorajakilpi ei ratkaise DNS-alueita havaitakseen mahdollisia verkkojen välisiä rajoja koskevia pyyntöjä. Verkkorajakilpi kuitenkin suojaa välityspalvelimen paikallista verkkoa suoraan upotetuille IP-osoitteille. Näin ollen Verkkorajakilpi suojaa välityspalvelimen paikallista verkkoa vain osittain."
+    },
+    "NBSDescription###placeholders###paragraph2": {
+        "message": "Yleensä haluat Verkkorajakilven estävän kaikki epäilyttävät pyynnöt. Jotkut sivut voivat kuitenkin rikkoutua, koska ne edellyttävät vuorovaikutusta julkisen Internetin ja paikallisverkon välillä. Esimerkiksi Verkkorajakilpi saattaa rikkoa joitain intranet-tietojärjestelmiä. JShelterin käyttäjät ilmoittivat myös lisääntyneistä vääristä positiivisista tuloksista DNS-pohjaisten suodatusohjelmien käytön yhteydessä. Jos käytät sellaista, varmista, että DNS palauttaa 0.0.0.0 estetyille toimialueille."
+    },
+    "NBSDescription###placeholders###paragraph3": {
+        "message": "Verkkorajakilven oletuskäyttäytymistä voidaan säätää maailmanlaajuisesti alla olevilla asetuksilla. Verkkorajakilpi voidaan myös poistaa kokonaan käytöstä verkkotunnuskohtaisesti poikkeusluettelon avulla. Verkkotunnuksille voidaan antaa lupa tehdä verkkojen välisiä pyyntöjä <i>Verkkorajakilpi-kytkimen</i> avulla ponnahdusikkunassa tai manuaalisesti <i>Hallinnoi poikkeusluetteloa</i> -vaihtoehdon kautta. Muista, että verkkotunnuksen lisääminen poikkeusluetteloon antaa myös sen aliverkkotunnuksille mahdollisuuden tehdä verkkojen välisiä pyyntöjä. Voit poistaa Verkkorajakilven käytöstä valikoivasti lisäämällä verkkotunnukset poikkeusluetteloon (pois lukien \"www\" mutta mukaan lukien kaikki muut verkkotunnukset, esim. \".com\")."
+    },
+    "FPDDescription###placeholders###paragraph1": {
+        "message": "Sormenjälkitunnistin tarjoaa mekanismin, joka ilmoittaa käyttäjille sormenjälkien ottotoiminnasta vierailluilla verkkosivuilla. Tunnistin voi myös estää verkkosivuja poimimasta selaimen sormenjälkiä, jos käyttäjä niin päättää. Katso <a href='https://jshelter.org/fpdetection/'>blogiviestimme</a> tai <a href='https://arxiv.org/pdf/1905.01051.pdf'>Browser Fingerprinting: A survey</a> saadaksesi tarkemman kuvauksen selaimen sormenjäljistä."
+    },
+    "jssgroupXMLHttpRequestRequestsDescription2": {
+        "message": "Huomaa, että XHR-pyyntöjä käytetään laajalti hyvänlaatuisiin tarkoituksiin ja että $apis$ ei ole estetty. Kaikki tarjoavat samanlaisia ja jotkut jopa parempia viestintätapoja palvelimien kanssa. Käytännön käyttöä varten suosittelemme aktivoimaan Sormenjälkitunnistimen XHR-kääreiden sijaan. JShelter säilyttää kääreen, koska se on hyödyllinen joillekin käyttäjille lähinnä kokeellisissa toimissa."
+    },
+    "JSSL3Description": {
+        "message": "Ota koko ei-kokeellinen suojaus käyttöön. Käärityt API:t palauttavat vääriä arvoja. Jotkut sovellusliittymät on estetty kokonaan, kun taas toiset tarjoavat merkityksellisiä mutta harvinaisia arvoja. Jotkut palauttavat merkityksettömiä arvoja. Tämä taso tekee sinusta sormenjäljen ottamisen altis koska API-kutsujen tuloksia muutetaan yleensä samalla tavalla kaikilla verkkosivustoilla ja jokaisessa istunnossa. Käytä tätä tasoa, jos haluat rajoittaa selaimesi tarjoamia tietoja. Jos olet huolissasi sormenjäljeistä, varmista, että Sormenjälkitunnistin on aktivoitu."
+    },
+    "JSSL1Description": {
+        "message": "Käytä turvatoimia, jotka eivät todennäköisesti riko verkkosivuja, mutta eivät suojaa sormenjälkiä vastaan. Poista käytöstä API:t, joita ei käytetä yleisesti. Käytä tätä tasoa, jos Sormenjälkitunnistin ilmoittaa, että sivu kutsui vähän sovellusliittymiä, joita on käytetty väärin sormenjälkien ottamiseen, luotat vierailltuun palveluun ja/tai uskot, että suojaus hidastaa tai rikkoo sivua ja kiusaus käyttää palvelua on niin suuri, että et halua tulla suojatuksi."
+    },
+    "FPDDescription###placeholders###paragraph3": {
+        "message": "Sormenjälkitunnistimen oletuskäyttäytymistä voidaan säätää mielesi mukaan. Voit valita \"estävän\" käyttäytymisen, joka on vastatoimi sormenjäljen vuotamista vastaan. Tässä tapauksessa Sormenjälkitunnistin estää kaikki HTTP-pyynnöt ja puhdistaa selaimen tallennustilat, kun se laskee, että sivu kutsuu suurta määrää sormenjälkien sovellusliittymiä. Koska <strong>tämä toiminto yleensä rikkoo verkkosivuja</strong>, suosittelemme luotetuille verkkotunnuksille poikkeusluettelon luomista. Toimialueen tunnistimen kytkeminen pois päältä ponnahdusikkunassa lisää verkkotunnuksen poikkeusluetteloon. Tätä verkkotunnusta ei arvioida tai estetä jatkossa. Voit hallita kaikkia alla olevia poikkeuksia."
     }
 }
