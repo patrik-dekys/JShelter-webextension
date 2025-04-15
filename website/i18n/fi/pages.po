@@ -1,46 +1,59 @@
 #
 msgid ""
-msgstr "Content-Type: text/plain; charset=UTF-8\n"
+msgstr ""
+"PO-Revision-Date: 2025-04-15 16:06+0000\n"
+"Last-Translator: Ricky Tigg <ricky.tigg@gmail.com>\n"
+"Language-Team: Finnish <https://hosted.weblate.org/projects/jshelter/website/"
+"fi/>\n"
+"Language: fi\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 5.11-dev\n"
+"Content-Transfer-Encoding: 8bit\n"
 
 #: ../content/pages/build.md:block 1 (paragraph)
 msgid "Title: Building from scratch"
-msgstr ""
+msgstr "Otsikko: Kokoaminen tyhjästä"
 
 #: ../content/pages/build.md:block 2 (header)
 msgid "GNU/Linux and Mac OS"
-msgstr ""
+msgstr "GNU/Linux ja Mac OS"
 
 #: ../content/pages/build.md:block 3 (ordered list)
 msgid ""
 "Go to the project repository: <https://pagure.io/JShelter/webextension>."
 msgstr ""
+"Siirry projektin tietovarastoon: <https://pagure.io/JShelter/webextension>."
 
 #: ../content/pages/build.md:block 3 (ordered list)
 msgid "Download the desired branch, e.g. as zip archive."
-msgstr ""
+msgstr "Lataa haluamasi haara, esim. zip-arkistona."
 
 #: ../content/pages/build.md:block 3 (ordered list)
 msgid "Unpack the zip archive."
-msgstr ""
+msgstr "Pura zip-arkisto."
 
 #: ../content/pages/build.md:block 3 (ordered list)
 msgid "Run `make`."
-msgstr ""
+msgstr "Suorita `make`."
 
 #: ../content/pages/build.md:block 3 (ordered list)
 msgid ""
 "You will need common software, such as `zip`, `wget`, `bash`, `awk`, `sed`."
 msgstr ""
+"Tarvitset yleisiä ohjelmistoja, kuten `zip`, `wget`, `bash`, `awk`, `sed`."
 
 #: ../content/pages/build.md:block 3 (ordered list)
 msgid ""
 "Note that running `make` removes all `console.debug` calls. If you want to "
 "keep such calls, run `make debug`."
 msgstr ""
+"Huomaa, että `make`:n suorittaminen poistaa kaikki `console.debug`-kutsut. "
+"Jos haluat säilyttää tällaiset kutsut, suorita `make debug`."
 
 #: ../content/pages/build.md:block 3 (ordered list)
 msgid "Import the extension to the browser."
-msgstr ""
+msgstr "Tuo laajennus selaimeen."
 
 #: ../content/pages/build.md:block 3 (ordered list)
 msgid ""
@@ -50,127 +63,142 @@ msgstr ""
 
 #: ../content/pages/build.md:block 3 (ordered list)
 msgid "Open `about:debugging`."
-msgstr ""
+msgstr "Avaa \"about:debugging\"."
 
 #: ../content/pages/build.md:block 3 (ordered list)
 msgid "Click the *This Firefox* option"
-msgstr ""
+msgstr "Napsauta *Tämä Firefox* -vaihtoehtoa"
 
 #: ../content/pages/build.md:block 3 (ordered list)
 msgid "Click the *Load Temporary Add-on* button"
-msgstr ""
+msgstr "Napsauta *Lataa väliaikainen lisäosa* -painiketta"
 
 #: ../content/pages/build.md:block 3 (ordered list)
 msgid "Select the file `jshelter_firefox.zip` created by `make`."
-msgstr ""
+msgstr "Valitse `make`:n luoma tiedosto `jshelter_firefox.zip`."
 
 #: ../content/pages/build.md:block 3 (ordered list)
 msgid "Chromium-based browsers:"
-msgstr ""
+msgstr "Chromiumiin perustuvat selaimet:"
 
 #: ../content/pages/build.md:block 3 (ordered list)
 msgid "Open `chrome://extensions`."
-msgstr ""
+msgstr "Avaa \"chrome://extensions\"."
 
 #: ../content/pages/build.md:block 3 (ordered list)
 msgid "Enable developper mode."
-msgstr ""
+msgstr "Ota kehittäjätila käyttöön."
 
 #: ../content/pages/build.md:block 3 (ordered list)
 msgid "Click `Load unpacked`."
-msgstr ""
+msgstr "Napsauta `Lataa pakkaamaton'."
 
 #: ../content/pages/build.md:block 3 (ordered list)
 msgid "Import the `jshelter_chrome/` directory created by `make`."
-msgstr ""
+msgstr "Tuo `make`:n luoma jshelter_chrome/-hakemisto."
 
 #: ../content/pages/build.md:block 4 (header)
 msgid "Windows"
-msgstr ""
+msgstr "Windows"
 
 #: ../content/pages/build.md:block 5 (ordered list)
 msgid ""
 "Install Windows Subsystem for Linux (WSL): <https://docs.microsoft.com/en-us/"
 "windows/wsl/install-win10>."
 msgstr ""
+"Asenna Windows-alijärjestelmä Linuxille (WSL): <https://docs.microsoft.com/"
+"en-us/windows/wsl/install-win10>."
 
 #: ../content/pages/build.md:block 5 (ordered list)
 msgid "Open the JShelter project folder in WSL, run `make`."
-msgstr ""
+msgstr "Avaa JShelter-projektikansio WSL:ssä, suorita `make`."
 
 #: ../content/pages/build.md:block 5 (ordered list)
 msgid "Make sure that `zip` and all other necessary tools are installed."
 msgstr ""
+"Varmista, että \"zip\" ja kaikki muut tarvittavat työkalut on asennettu."
 
 #: ../content/pages/build.md:block 5 (ordered list)
 msgid ""
 "Note that EOL in `fix_manifest.sh` must be set to `LF` (you can use the tool "
 "`dos2unix` in WSL to convert `CR LF` to `LF`)."
 msgstr ""
+"Huomaa, että fix_manifest.sh:ssa oleva EOL on asetettava LF:ksi (voit "
+"käyttää WSL:n dos2unix-työkalua CR LF:n muuntamiseen LF:ksi)."
 
 #: ../content/pages/build.md:block 5 (ordered list)
 msgid ""
 "On Windows, import the extension to the browser according to the "
 "instructions for Linux (above)."
-msgstr ""
+msgstr "Windowsissa tuo laajennus selaimeen Linuxin ohjeiden mukaisesti (yllä)."
 
 #: ../content/pages/coding-style.md:block 1 (paragraph)
 msgid "Title: Coding style"
-msgstr ""
+msgstr "Otsikko: Koodaustyyli"
 
 #: ../content/pages/coding-style.md:block 2 (header)
 msgid "General guidelines"
-msgstr ""
+msgstr "Yleiset ohjeet"
 
 #: ../content/pages/coding-style.md:block 3 (unordered list)
 msgid ""
 "Use **tabulators** for indentation, and avoid spaces/tabs at the end of the "
 "line."
 msgstr ""
+"Käytä **tabulaattoreita** sisennykseen ja vältä välilyöntejä/sarkakkeita "
+"rivin lopussa."
 
 #: ../content/pages/coding-style.md:block 3 (unordered list)
 msgid ""
 "Functions, methods, classes, ifs, cycles etc. have opening braces at the "
 "same line."
 msgstr ""
+"Funktioilla, menetelmillä, luokilla, if:illä, syklillä jne. on avaussulut "
+"samalla rivillä."
 
 #: ../content/pages/coding-style.md:block 3 (unordered list)
 msgid ""
 "Text width preferred less than 80 characters, maximum 100 characters. It is "
 "better having readable code than pursuing this limit."
 msgstr ""
+"Tekstin leveys mieluiten alle 80 merkkiä, enintään 100 merkkiä. On parempi "
+"omistaa luettava koodi kuin noudattaa tätä rajaa."
 
 #: ../content/pages/coding-style.md:block 3 (unordered list)
 msgid "Always enclose blocks of expressions into brackets."
-msgstr ""
+msgstr "Kirjoita lausekkeiden lohkot aina suluihin."
 
 #: ../content/pages/coding-style.md:block 3 (unordered list)
 msgid ""
 "Names are lower case and preferably explain the purpose of the variable, "
 "class, etc."
 msgstr ""
+"Nimet ovat pieniä ja mieluiten selittävät muuttujan, luokan jne. "
+"tarkoituksen."
 
 #: ../content/pages/coding-style.md:block 3 (unordered list)
 msgid ""
 "Comment classes, functions, etc. in Doxygen style. Use `make doc` to "
 "generate documentation."
 msgstr ""
+"Kommentoi luokkia, toimintoja jne. Doxygen-tyyliin. Suorita `make doc` "
+"dokumenttien luomista varteneen."
 
 #: ../content/pages/coding-style.md:block 4 (header)
 msgid "Code examples"
-msgstr ""
+msgstr "Koodiesimerkit"
 
 #: ../content/pages/coding-style.md:block 5 (paragraph)
 msgid "Correct code example:"
-msgstr ""
+msgstr "Esimerkki oikeasta koodista:"
 
 #: ../content/pages/coding-style.md:block 7 (paragraph)
 msgid "Bad code example:"
-msgstr ""
+msgstr "Esimerkki huonosta koodista:"
 
 #: ../content/pages/coding-style.md:block 9 (header)
 msgid "Version control workflow"
-msgstr ""
+msgstr "Versionhallinnan työnkulku"
 
 #: ../content/pages/coding-style.md:block 10 (unordered list)
 msgid ""
@@ -179,12 +207,18 @@ msgid ""
 "Preferably provide one commit that fixes the issues and another (others) "
 "that improve the code, add new functionality etc."
 msgstr ""
+"Älä toimita sitoumuksia, jotka koskevat huonoa koodaustyyliä. Ainoa poikkeus "
+"on, jos haluat parantaa koodia, joka ei noudata koodaustyylisääntöjä. "
+"Toimita mieluiten yksi sitoumus, joka korjaa ongelmat, ja toinen (muut), "
+"jotka parantavat koodia, lisäävät uusia toimintoja jne."
 
 #: ../content/pages/coding-style.md:block 10 (unordered list)
 msgid ""
 "Atomic commits are useful, see [this page](https://www.freshconsulting.com/"
 "atomic-commits/) for help."
 msgstr ""
+"Atomiset sitoumukset ovat hyödyllisiä, katso [tältä sivulta](https://"
+"www.freshconsulting.com/atomic-commits/) apua."
 
 #: ../content/pages/coding-style.md:block 10 (unordered list)
 msgid ""
@@ -193,12 +227,19 @@ msgid ""
 "should go to a separate commit with a message explaining why is the change "
 "necessary (if it is not obvious like in the case of missing semicolons)."
 msgstr ""
+"Stoumus ei saa sisältää puuttuvien puolipisteiden lisäämistä, muutoksia "
+"luotuun koodiin, viankorjausta tai uuden toiminnon lisäämistä. Jokainen "
+"näistä muutoksista tulee viedä erilliseen toimitukseen, jossa kerrotaan "
+"miksi muutos on tarpeen (jos se ei ole ilmeistä, kuten puuttuvien "
+"puolipisteiden tapauksessa)."
 
 #: ../content/pages/coding-style.md:block 10 (unordered list)
 msgid ""
 "Provide meaningful commit messages. For help, see points 1, 2 and 7 of [this "
 "guide](https://chris.beams.io/posts/git-commit/)"
 msgstr ""
+"Toimita merkityksellisiä sitoutumisviestejä. Katso [tämän oppaan](https://"
+"chris.beams.io/posts/git-commit/) kohdat 1, 2 ja 7."
 
 #: ../content/pages/coding-style.md:block 10 (unordered list)
 msgid ""
@@ -207,12 +248,18 @@ msgid ""
 "commit. Available Git operations for this are `rebase (-i)`, `fixup`, "
 "`squash` and `push --force`."
 msgstr ""
+"Älä pelkää muuttaa sitoumuksia, jotka eivät ole vielä julkisia. Jos luot "
+"virheen ja löydät sen ennen yhdistämistä, on parempi korjata virhe "
+"alkuperäisessä toimituksessa. Tätä varten käytettävissä olevat Git-"
+"operaatiot ovat `rebase (-i)`, `fixup`, `squash` ja `push --force`."
 
 #: ../content/pages/coding-style.md:block 10 (unordered list)
 msgid ""
 "This pull request (FIXME: need to find link) contains an example of big "
 "commits that needed to be refactored."
 msgstr ""
+"Tämä vetopyyntö (FIXME: tarve löytää linkki) sisältää esimerkin suurista "
+"sitoumuksista, jotka piti muuttaa uudelleen."
 
 #: ../content/pages/coding-style.md:block 10 (unordered list)
 msgid ""
@@ -221,18 +268,22 @@ msgid ""
 "code that is understandable and does not repeat itself. If possible, use "
 "variables instead of copying the same code."
 msgstr ""
+"Esitä yhdistämispyyntö useammin suurien muutosten tekemisen sijaan. Jos "
+"korjaat Makefile- tai muut skriptit, anna muutos äläkä odota. Luo koodi, "
+"joka on ymmärrettävää ja joka ei toista itseään. Jos mahdollista, käytä "
+"muuttujia saman koodin kopioimisen sijaan."
 
 #: ../content/pages/credits.md:block 1 (paragraph)
 msgid "Title: Credits"
-msgstr ""
+msgstr "Otsikko: Kiitos ansaitsevat"
 
 #: ../content/pages/credits.md:block 2 (paragraph)
 msgid "[TOC]"
-msgstr ""
+msgstr "[TOC]"
 
 #: ../content/pages/credits.md:block 3 (header)
 msgid "Developers"
-msgstr ""
+msgstr "Kehittäjät"
 
 #: ../content/pages/credits.md:block 4 (paragraph)
 msgid ""
@@ -246,6 +297,15 @@ msgid ""
 "and Technology under grant agreement No 825310. He supervised/supervises "
 "diploma theses that improve the web extension."
 msgstr ""
+"**[Libor Polčák](https://www.fit.vutbr.cz/~polcak)** on idean toteuttaa "
+"JavaScript-sovellusliittymien palomuurina toimiva verkkolaajennus. Hän on "
+"JShelterin nykyinen pääylläpitäjä. Hän sai tukea tähän hankkeeseen NGI0 PET "
+"Fundin <a href=\"https://nlnet.nl/project/JSRestrictor/\">JavaScript "
+"Restrictor</a> -projektin kautta. NLnet on perustanut rahaston, joka on "
+"perustanut Euroopan komission Next Generation Internet -ohjelman "
+"taloudellisella tuella viestintäverkkojen, sisällön ja teknologian "
+"pääosaston suojeluksessa avustussopimuksen nro 825310 mukaisesti. Hän ohjasi/"
+"ohjaa verkkolaajennusta parantavia diplomiopinnäytetöitä."
 
 #: ../content/pages/credits.md:block 5 (paragraph)
 msgid ""
@@ -254,6 +314,11 @@ msgid ""
 "he is working on cross-browser support, improvements on code injection and "
 "the compatibility between the global JS environment, Workers, and iframes."
 msgstr ""
+"**Giorgio Maone** työskentelee laajennuksen parissa osana "
+"[JS Shield -projektia](https://nlnet.nl/project/JavascriptShield/). Hän "
+"työskentelee muun muassa selainten välisen tuen parissa, koodin lisäyksen "
+"parannuksissa sekä laajamittaisen JS-ympäristön, Workersin ja iframe-"
+"kehysten yhteensopivuuden parissa."
 
 #: ../content/pages/credits.md:block 6 (paragraph)
 msgid ""
@@ -261,6 +326,9 @@ msgid ""
 "com/cervinka-zbynek/masters-thesis) of the extension as a part of his "
 "[master's thesis](https://www.fit.vut.cz/study/thesis/21274/) (in Czech)."
 msgstr ""
+"**Zbyněk Červinka** kehitti [konseptiversion](https://github.com/"
+"cervinka-zbynek/masters-thesis) laajennuksesta osana [pro gradu -työtä]"
+"(https://www.fit.vut.cz/study/thesis/21274/) (tšekin kielellä)."
 
 #: ../content/pages/credits.md:block 7 (paragraph)
 msgid ""
@@ -269,6 +337,10 @@ msgid ""
 "part of his [master's thesis](https://www.fit.vut.cz/study/thesis/21824/). "
 "He also ported the extension to Chrome and Opera."
 msgstr ""
+"**Martin Timko** kehitti ensimmäiset julkiset versiot [0.2.1] asti (https://"
+"pagure.io/JShelter/webextension/archive/0.2.1/webextension-0.2.1.zip) osana "
+"[pro gradu -työtä](https://www.fit.vut.cz/2/study/21/8). Hän myös toi "
+"laajennuksen Chromeen ja Operaan."
 
 #: ../content/pages/credits.md:block 8 (paragraph)
 msgid ""
@@ -277,12 +349,18 @@ msgid ""
 "project for some time afterwards. He also fixed some bugs found during the "
 "testing."
 msgstr ""
+"**Martin Bednář** kehitti testiohjelmistoja osana [pro gradu -työtään]"
+"(https://www.fit.vut.cz/study/thesis/22376/) ja jatkoi projektin parissa "
+"jonkin aikaa sen jälkeen. Hän myös korjasi joitain testin aikana löydettyjä "
+"vikoja."
 
 #: ../content/pages/credits.md:block 9 (paragraph)
 msgid ""
 "**Pavel Pohner** developed the Network Boundary Scanner as a part of his "
 "[master's thesis](https://www.fit.vut.cz/study/thesis/22377/)."
 msgstr ""
+"**Pavel Pohner** kehitti Network Boundary Scannerin (Verkkorajaskanneri) "
+"osana [pro gradu -työtään](https://www.fit.vut.cz/study/thesis/22377/)."
 
 #: ../content/pages/credits.md:block 10 (paragraph)
 msgid ""
@@ -290,6 +368,9 @@ msgid ""
 "IAIK/ChromeZero) as a part of his [bachelor thesis](https://www.fit.vut.cz/"
 "study/thesis/22374/). He also provided several small fixes to the code base."
 msgstr ""
+"**Pater Horňák** toi toiminnot [Chrome Zerosta](https://github.com/IAIK/"
+"ChromeZero) osana [kandidaatin tutkielmaansa](https://www.fit.vut.cz/study/"
+"thesis/22374/). Hän teki myös useita pieniä korjauksia koodipohjaan."
 
 #: ../content/pages/credits.md:block 11 (paragraph)
 msgid ""
@@ -297,6 +378,9 @@ msgid ""
 "Brave browser as a part of his [master's thesis](https://www.fit.vut.cz/"
 "study/thesis/23310/)."
 msgstr ""
+"**Matúš Švancár** toi Farblingin sormenjäljen ottamista estäviä "
+"toimenpiteitä Brave-selaimesta osana [pro gradu -työtään](https://"
+"www.fit.vut.cz/study/thesis/23310/)."
 
 #: ../content/pages/credits.md:block 12 (paragraph)
 msgid ""
@@ -304,26 +388,33 @@ msgid ""
 "thesis](https://www.fit.vut.cz/study/thesis/23645/) and later improved the "
 "detector."
 msgstr ""
+"**Marek Saloň** loi Fingerprint Detectorin (Sormenjälkitunnistin) osana "
+"[pro gradu -työtään](https://www.fit.vut.cz/study/thesis/23645/) ja paransi "
+"myöhemmin ilmaisinta."
 
 #: ../content/pages/credits.md:block 13 (paragraph)
 msgid "**Radek Hranický** created sensor API wrappers."
-msgstr ""
+msgstr "**Radek Hranický** loi anturin API-kääreet."
 
 #: ../content/pages/credits.md:block 14 (paragraph)
 msgid ""
 "**Martin Zmitko** improved performance of the extension as a part of his "
 "bachelor thesis. He fixed some bugs during the process."
 msgstr ""
+"**Martin Zmitko** paransi laajennuksen suorituskykyä osana "
+"kandidaatintyötään. Hän korjasi joitain vikoja prosessin aikana."
 
 #: ../content/pages/credits.md:block 15 (paragraph)
 msgid ""
 "We thank all other minor contributors of the project that are not listed in "
 "this section."
 msgstr ""
+"Kiitämme kaikkia muita projektin pieniä avustajia, joita ei ole lueteltu "
+"tässä osiossa."
 
 #: ../content/pages/credits.md:block 16 (header)
 msgid "Key ideas"
-msgstr ""
+msgstr "Keskeiset ideat"
 
 #: ../content/pages/credits.md:block 17 (paragraph)
 msgid ""
@@ -334,6 +425,12 @@ msgid ""
 "provided basically the same approach to restrict APIs as was at the time "
 "developed by Zbyněk Červinka."
 msgstr ""
+"Tämän laajennuksen kehittämiseen on vaikuttanut artikkeli "
+"[JavaScript Zero: Real JavaScript and Zero Side-Channel Attacks](https://"
+"graz.pure.elsevier.com/de/publications/javascript-zero-real-javascript-and-"
+"zero-side-channel-attacks). Se ilmestyi Zbyněk Červinkan työn aikana ja "
+"tarjosi periaatteessa saman lähestymistavan sovellusliittymien "
+"rajoittamiseen kuin Zbyněk Červinka tuolloin kehitti."
 
 #: ../content/pages/credits.md:block 18 (paragraph)
 msgid ""
@@ -341,20 +438,26 @@ msgid ""
 "resources/files/report-attacking-internal-network-en_0.pdf) was a key "
 "inspiration for the development of the Network Boundary Shield."
 msgstr ""
+"[Force Point -raportti](https://www.forcepoint.com/sites/default/files/"
+"resources/files/report-attacking-internal-network-en_0.pdf) oli keskeinen "
+"inspiraation lähde Network Boundary Shieldin (Verkkorajakilpi) "
+"kehittämisessä."
 
 #: ../content/pages/credits.md:block 19 (paragraph)
 msgid ""
 "Some of the fingerprinting counter-measures are inspired by [Farbling of the "
 "Brave browser](blogarticles/farbling.md)."
 msgstr ""
+"Jotkut sormenjälkien oton vastatoimia ovat saaneet vaikutteita "
+"[Farbling of the Brave -selaimesta] (blogarticles/farbling.md)."
 
 #: ../content/pages/credits.md:block 20 (header)
 msgid "Borrowed code"
-msgstr ""
+msgstr "Lainattu koodi"
 
 #: ../content/pages/credits.md:block 21 (paragraph)
 msgid "We borrowed code from other free software projects:"
-msgstr ""
+msgstr "Lainasimme koodia muista ilmaisista ohjelmistoprojekteista:"
 
 #: ../content/pages/credits.md:block 22 (unordered list)
 msgid "[Chrome Zero](https://github.com/IAIK/ChromeZero)"
@@ -577,6 +680,15 @@ msgid ""
 "fingerprint you in such a case. Open the popup by clicking on the JShelter "
 "logo badge icon and turn off the FPD for the visited site."
 msgstr ""
+"Tässä tapauksessa Sormenjälkitunnistin arvioi, että sivu yrittää ottaa "
+"sinusta sormenjäljen. Sormenjälkitunnistin voidaan valinnaisesti määrittää "
+"estämään sormenjäljen lataaminen ulospäin palvelimelle. Siinä tapauksessa "
+"Sormenjälkitunnistin estää kaikki vieraillun sivun lisäpyynnöt ja poistaa "
+"sivun käytettävissä olevat tallennustilat. Jotkut verkkosivut käyttävät "
+"selaimen sormenjälkiä turvallisuussyistä. Sinun kannattaa sallia sivun ottaa "
+"sinusta sormenjälki tällaisessa tapauksessa. Avaa ponnahdusikkuna "
+"napsauttamalla JShelter-logomerkkikuvaketta ja sammuta Sormenjälkitunnistin "
+"vieraillulle sivustolle."
 
 #: ../content/pages/faq.md:block 26 (paragraph)
 msgid "![Turn FPD off](/images/faq/fpd_off.png)"
@@ -606,6 +718,13 @@ msgid ""
 "false positives when using DNS-based filtering programs. If you use one, "
 "make sure that DNS returns 0.0.0.0 for the blocked domains."
 msgstr ""
+"Sitten Verkkorajakilpi esti joitain pyyntöjä. Jotkin sivut voivat harvoin "
+"rikkoutua, koska ne vaativat vuorovaikutusta julkisen Internetin ja "
+"paikallisverkon välillä. Esimerkiksi Verkkorajakilpi saattaa rikkoa joitain "
+"intranet-tietojärjestelmiä. JShelter-käyttäjät ilmoittivat myös "
+"lisääntyneestä väärien positiivisten tulosten määrästä DNS-pohjaisia "
+"suodatusohjelmia käyttäessään. Jos käytät sellaista, varmista, että DNS "
+"palauttaa 0.0.0.0 estetyille toimialueille."
 
 #: ../content/pages/faq.md:block 32 (paragraph)
 msgid "![Turn NBS off](/images/faq/nbs_off.png)"
@@ -630,6 +749,12 @@ msgid ""
 "uses-web-workers-but-it-is-broken-how-can-i-fix-the-site) for specific JSS "
 "tweaks that might solve your problem."
 msgstr ""
+"Jos et ole nähnyt ilmoituksia (etkä poistanut ilmoituksia käytöstä "
+"manuaalisesti), JavaScript Shield (JSS) on saattanut rikkoa sivun. Katso "
+"kysymykset [rikkinäisistä videoista](#how-can-i-fix-videos-if-they-fail-to-"
+"play-or-retrieve-data-in-time) ja [verkkotyöntekijöistä](#i-want-to-use-a"
+"-website-that-uses-web-workers-but-it-is-broken-how-can-i) katso tiettyjä "
+"JSS-säätöjä, jotka voivat ratkaista ongelmasi."
 
 #: ../content/pages/faq.md:block 36 (paragraph)
 msgid "In other cases, depending on your courage, try:"
@@ -637,12 +762,14 @@ msgstr ""
 
 #: ../content/pages/faq.md:block 37 (header)
 msgid "Disable JSS for this domain"
-msgstr ""
+msgstr "Poista JSS käytöstä tälle toimialueelle"
 
 #: ../content/pages/faq.md:block 38 (paragraph)
 msgid ""
 "You can disable JSS for all pages on the visited domain by turning JSS off:"
 msgstr ""
+"Voit poistaa JSS:n käytöstä kaikille vieraillun toimialueen sivuille "
+"poistamalla JSS:n käytöstä:"
 
 #: ../content/pages/faq.md:block 39 (paragraph)
 msgid "![Turn JSS off](/images/faq/jss_off.png)"
@@ -650,7 +777,7 @@ msgstr ""
 
 #: ../content/pages/faq.md:block 41 (paragraph)
 msgid "Advanced users can change JSS level:"
-msgstr ""
+msgstr "Edistyneet käyttäjät voivat vaihtaa JSS-tasoa:"
 
 #: ../content/pages/faq.md:block 42 (ordered list)
 msgid ""
@@ -658,10 +785,14 @@ msgid ""
 "does not try to fingerprint you, you might want to disable all "
 "fingerprinting protection."
 msgstr ""
+"API-kutsutulosten huijaaminen vie resursseja. Jos huomaat, että sivu ei "
+"yritä ottaa sinusta sormenjälkiä, sinun kannattaa ehkä poistaa kaikki "
+"sormenjäljen ottamissuojaus käytöstä."
 
 #: ../content/pages/faq.md:block 42 (ordered list)
 msgid "Click the `Modify` button next to the JavaScript Shield label."
 msgstr ""
+"Napsauta JavaScript Shield -tunnisteen vieressä olevaa `Muokkaa`-painiketta."
 
 #: ../content/pages/faq.md:block 42 (ordered list)
 msgid ""
@@ -669,6 +800,9 @@ msgid ""
 "related [wrappers](#what-is-a-wrapper), but all fingerprinting protection "
 "will be disabled."
 msgstr ""
+"Valitse `Ota sormenjälkitunnistus pois päältä -taso`. Tämä säilyttää "
+"turvallisuuteen liittyvät [kääreet](#what-is-a-wrapper), mutta kaikki "
+"sormenjälkien suojaus poistetaan käytöstä."
 
 #: ../content/pages/faq.md:block 43 (paragraph)
 msgid "![Turn JSS fingerprinting protection off](/images/faq/jss_low.png)"
@@ -678,10 +812,11 @@ msgstr ""
 msgid ""
 "You can create your own JSS protection levels on the `Global settings` page."
 msgstr ""
+"Voit luoda omat JSS-suojaustasosi `Yleisesti pätevät asetukset` -sivulla."
 
 #: ../content/pages/faq.md:block 45 (header)
 msgid "Tweak JSS for this domain"
-msgstr ""
+msgstr "Säädä JSS tälle toimialueelle"
 
 #: ../content/pages/faq.md:block 46 (paragraph)
 msgid ""
@@ -692,6 +827,11 @@ msgid ""
 "way that breaks a page. In that case, you might want to tweak your "
 "protection level."
 msgstr ""
+"Joskus haluat säätää JSS:ää. Et esimerkiksi yleensä tarvitse ääntä. Silti "
+"saatat haluta soittaa joillakin sivuilla. Tai et yleensä halua paljastaa "
+"sijaintiasi, vaan haluat käyttää karttasivua navigointiin. Joskus JSS voi "
+"muokata API:ta tavalla, joka rikkoo sivun. Siinä tapauksessa sinun kannattaa "
+"säätää suojaustasoasi."
 
 #: ../content/pages/faq.md:block 47 (ordered list)
 msgid "Click the `Detail tweaks of JS Shield for this site` button."
