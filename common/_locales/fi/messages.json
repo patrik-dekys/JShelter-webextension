@@ -70,5 +70,92 @@
     },
     "FPDDescription###placeholders###paragraph3": {
         "message": "Sormenjälkitunnistimen oletuskäyttäytymistä voidaan säätää mielesi mukaan. Voit valita \"estävän\" käyttäytymisen, joka on vastatoimi sormenjäljen vuotamista vastaan. Tässä tapauksessa Sormenjälkitunnistin estää kaikki HTTP-pyynnöt ja puhdistaa selaimen tallennustilat, kun se laskee, että sivu kutsuu suurta määrää sormenjälkien sovellusliittymiä. Koska <strong>tämä toiminto yleensä rikkoo verkkosivuja</strong>, suosittelemme luotetuille verkkotunnuksille poikkeusluettelon luomista. Toimialueen tunnistimen kytkeminen pois päältä ponnahdusikkunassa lisää verkkotunnuksen poikkeusluetteloon. Tätä verkkotunnusta ei arvioida tai estetä jatkossa. Voit hallita kaikkia alla olevia poikkeuksia."
+    },
+    "globalSettings": {
+        "message": "Yleisesti pätevät asetukset"
+    },
+    "settingsForDomain": {
+        "message": "Asetukset toimialueelle"
+    },
+    "refreshPage": {
+        "message": "Virkistä sivu"
+    },
+    "modifyJSSPopup": {
+        "message": "Muokkaa"
+    },
+    "descriptionMore": {
+        "message": "(enemmän…)"
+    },
+    "descriptionLess": {
+        "message": "(vähemmän…)"
+    },
+    "wrappers": {
+        "message": "API-ryhmät"
+    },
+    "levelOfDefense": {
+        "message": "Puolustustason"
+    },
+    "numberOfCalls": {
+        "message": "Kutsuiden määrä"
+    },
+    "FingerprintQualityLabel": {
+        "message": "⤷ Sivun kutsumien sormenjälkien ottamiseen väärin käytettyjen sovellusliittymien määrä: "
+    },
+    "popupDefaultLevelHelpText": {
+        "message": "Aseta yleisesti pätevä oletustaso JavaScript Shield -tasoksi tälle sivulle."
+    },
+    "defaultLevelSelection": {
+        "message": "Oletustaso ($levelName$)"
+    },
+    "ShieldOffSlider": {
+        "message": "Pois päältä"
+    },
+    "ShieldOnSlider": {
+        "message": "Päälle"
+    },
+    "jssgroupUnprotected": {
+        "message": "Suojaamaton"
+    },
+    "jssgroupPoor": {
+        "message": "Heikko"
+    },
+    "jssgroupLow": {
+        "message": "Matala"
+    },
+    "jssgroupMedium": {
+        "message": "Keskitaso"
+    },
+    "jssgroupHigh": {
+        "message": "Korkea"
+    },
+    "jssgroupLittleLies": {
+        "message": "Pieniä valheita"
+    },
+    "jssgroupStrict": {
+        "message": "Tiukka"
+    },
+    "jssgroupConfuse": {
+        "message": "Sekava"
+    },
+    "jssgroupAddFake": {
+        "message": "Lisää väärennös"
+    },
+    "jssgroupAsk": {
+        "message": "Kysy"
+    },
+    "jssgroupFake": {
+        "message": "Väärennetty"
+    },
+    "jssgroupBlock": {
+        "message": "Estä"
+    },
+    "jssgroupRemove": {
+        "message": "Poista"
+    },
+    "jssgroupTimePrecision": {
+        "message": "Ajan tarkkuus"
+    },
+    "jssgroupTimePrecisionDescription": {
+        "message": "Estä hyökkäykset ja sormenjälkien ottotekniikat tarkan ajanmittauksen avulla (tai vaikeuta niitä)."
     }
 }
