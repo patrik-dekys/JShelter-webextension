@@ -1,6 +1,15 @@
 #
 msgid ""
-msgstr "Content-Type: text/plain; charset=utf-8\n"
+msgstr ""
+"PO-Revision-Date: 2025-04-15 16:06+0000\n"
+"Last-Translator: Ricky Tigg <ricky.tigg@gmail.com>\n"
+"Language-Team: Finnish <https://hosted.weblate.org/projects/jshelter/"
+"website-posts/fi/>\n"
+"Language: fi\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 5.11-dev\n"
+"Content-Transfer-Encoding: 8bit\n"
 
 #: ../content/posts/cooperation.md:block 1 (header)
 msgid ""
@@ -2768,7 +2777,7 @@ msgstr ""
 
 #: ../content/posts/farbling.md:block 6 (paragraph)
 msgid "[TOC]"
-msgstr ""
+msgstr "[TOC]"
 
 #: ../content/posts/farbling.md:block 7 (header)
 msgid "Brave fingerprinting protection"
