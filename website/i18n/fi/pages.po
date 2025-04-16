@@ -1,15 +1,15 @@
 #
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2025-04-15 16:06+0000\n"
+"PO-Revision-Date: 2025-04-16 23:45+0000\n"
 "Last-Translator: Ricky Tigg <ricky.tigg@gmail.com>\n"
 "Language-Team: Finnish <https://hosted.weblate.org/projects/jshelter/website/"
 "fi/>\n"
 "Language: fi\n"
 "Content-Type: text/plain; charset=UTF-8\n"
-"Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.11-dev\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 5.11.1-dev\n"
 
 #: ../content/pages/build.md:block 1 (paragraph)
 msgid "Title: Building from scratch"
@@ -2097,6 +2097,8 @@ msgid ""
 "![FPD report shows the reasoning to claim that a page is fingerprinting the "
 "browser]({attach}/images/cooperation/fpd-report.png)"
 msgstr ""
+"![Sormenjälkitunnistin-raportti näyttää perustelut pyynnölle ottaa "
+"selaimesta sormenjäljen]({attach}/images/cooperation/fpd-report.png)"
 
 #: ../content/pages/home.md:block 1 (paragraph)
 msgid "Title: Home Template: home save_as: index.html URL:"
