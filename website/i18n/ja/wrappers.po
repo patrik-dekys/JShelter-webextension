@@ -1,9 +1,16 @@
 #
 msgid ""
 msgstr ""
+"PO-Revision-Date: 2025-04-21 07:45+0000\n"
+"Last-Translator: Suguru Hirahara <shirahara@users.noreply.hosted.weblate.org>"
+"\n"
+"Language-Team: Japanese <https://hosted.weblate.org/projects/jshelter/"
+"website-wrappers/ja/>\n"
 "Language: ja\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 5.11.1-dev\n"
 
 #: ../content/wrappers/ajax.md:block 1 (paragraph)
 msgid "Title: Ajax Filename: ../common/wrappingS-AJAX.js"
@@ -18,7 +25,7 @@ msgstr ""
 
 #: ../content/wrappers/ajax.md:block 3 (paragraph)
 msgid "**Known bug**: There are two flaws in the current implementation:"
-msgstr ""
+msgstr "**既知のバグ**：現在の実装には2つの欠点があります。"
 
 #: ../content/wrappers/ajax.md:block 4 (unordered list)
 msgid ""
@@ -53,7 +60,7 @@ msgstr ""
 
 #: ../content/wrappers/battery-cr.md:block 3 (paragraph)
 msgid "\\see <https://lukaszolejnik.com/battery>"
-msgstr ""
+msgstr "\\詳細は <https://lukaszolejnik.com/battery>"
 
 #: ../content/wrappers/battery-cr.md:block 4 (paragraph)
 msgid ""
@@ -189,7 +196,7 @@ msgstr ""
 
 #: ../content/wrappers/ecma-array.md:block 4 (paragraph)
 msgid "The wrappers support the following behaviour:"
-msgstr ""
+msgstr "ラッパーは以下の振る舞いをサポートしています。"
 
 #: ../content/wrappers/ecma-array.md:block 5 (unordered list)
 msgid ""
