@@ -272,13 +272,16 @@
         "description": "The protection is not applied in modern browsers"
     },
     "jssgroupInstalledBrowserPluginsLittleLiesDescription": {
-        "message": "Přidej dva falešné moduly."
+        "message": "Přidej dva falešné moduly.",
+        "description": ""
     },
     "jssgroupInstalledBrowserPluginsFakeDescription": {
-        "message": "Vrať pouze dva falešné moduly."
+        "message": "Vrať pouze dva falešné moduly.",
+        "description": ""
     },
     "jssgroupInstalledBrowserPluginsStrictDescription": {
-        "message": "Nevracej žádný modul."
+        "message": "Nevracej žádný modul.",
+        "description": ""
     },
     "jssgroupConnectedCamerasAndMicrophones": {
         "message": "Připojené kamery a mikrofóny"
@@ -297,10 +300,12 @@
         "message": "Náhodně změní pořadí zařízení. Skutečná zařízení jsou označená jinými identifikátory na různých doménách a napříč sezeními."
     },
     "jssgroupConnectedCamerasAndMicrophonesAddFakeDescription": {
-        "message": "Přidá 0-4 zařízení a změní pořadí. Skutečná zařízení jsou označená jinými identifikátory na různých doménách a napříč sezeními."
+        "message": "Přidá 0-4 zařízení a změní pořadí. Skutečná zařízení jsou označená jinými identifikátory na různých doménách a napříč sezeními.",
+        "description": ""
     },
     "jssgroupConnectedCamerasAndMicrophonesStrictDescription": {
-        "message": "Nevrací žádné informace o připojených zařízeních."
+        "message": "Nevrací žádné informace o připojených zařízeních.",
+        "description": ""
     },
     "jssgroupHardware": {
         "message": "Informace o operační paměti a procesoru",
@@ -331,7 +336,8 @@
         "description": "net group"
     },
     "jssgroupNetworkConditionsDescription": {
-        "message": "Blokování přístupu k informacím o stavu sítě, např. pro omezení získávání informací pro tvorbu otisku prohlížeče a zamezení zneužití informací pro sledování vzorů chování uživatele při přístupu k sítím, např. pro zjištění, jestli je uživatel doma, v práci, nebo cestuje."
+        "message": "Blokování přístupu k informacím o stavu sítě, např. pro omezení získávání informací pro tvorbu otisku prohlížeče a zamezení zneužití informací pro sledování vzorů chování uživatele při přístupu k sítím, např. pro zjištění, jestli je uživatel doma, v práci, nebo cestuje.",
+        "description": ""
     },
     "jssgroupNetworkConditionsRemoveDescription": {
         "message": "Odeber API NetworkInformation",
@@ -364,7 +370,8 @@
         "description": "arrays group"
     },
     "jssgroupArraysDescription": {
-        "message": "Ochrana před zneužitím API ArrayBuffer, např. pro zamezení zneužití pro tvorbu postranních kanálů k útokům na operační paměť (nebo alespoň znesnadní takové útoky)."
+        "message": "Ochrana před zneužitím API ArrayBuffer, např. pro zamezení zneužití pro tvorbu postranních kanálů k útokům na operační paměť (nebo alespoň znesnadní takové útoky).",
+        "description": ""
     },
     "jssgroupArraysShift": {
         "message": "Posun"
@@ -383,13 +390,16 @@
         "description": "shared_array group"
     },
     "jssgroupSharedArraysBufferDescription": {
-        "message": "Ochrana před zneužitím API SharedArrayBuffer, např. pro zamezení zneužití pro tvorbu postranních kanálů (nebo alespoň znesnadní takové útoky)."
+        "message": "Ochrana před zneužitím API SharedArrayBuffer, např. pro zamezení zneužití pro tvorbu postranních kanálů (nebo alespoň znesnadní takové útoky).",
+        "description": ""
     },
     "jssgroupSharedArraysBufferMediumDescription": {
-        "message": "Náhodně zpomalí zprávy jako prevence tvorby vysoce přesných časovačů"
+        "message": "Náhodně zpomalí zprávy jako prevence tvorby vysoce přesných časovačů",
+        "description": ""
     },
     "jssgroupSharedArraysBufferStrictDescription": {
-        "message": "Blokování SharedArrayBuffer"
+        "message": "Blokování SharedArrayBuffer",
+        "description": ""
     },
     "jssgroupWebWorker": {
         "message": "API WebWorker",
@@ -1389,7 +1399,8 @@
         "description": "Constructs the full message for the notification when FPD detects suspicious activity"
     },
     "fpdNotificationTitle": {
-        "message": "Stránka se může pokoušet o vytvoření otisku prohlížeče!"
+        "message": "Stránka se může pokoušet o vytvoření otisku prohlížeče!",
+        "description": ""
     },
     "FPDReportTitle": {
         "message": "Zpráva Detektoru získávání otisku prohlížeče",
