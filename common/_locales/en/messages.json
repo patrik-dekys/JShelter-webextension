@@ -72,7 +72,7 @@
         "description": "Column headding in the popup detailed JSS shield"
     },
     "FingerprintQualityLabel": {
-        "message": "⤷ The number of APIs misused for fingerprinting called by the page: ",
+        "message": "⤷ The number of APIs misusable for fingerprinting called by the page: ",
         "description": "This text is displayed in the popup as additional information from FPD"
     },
     "popupDefaultLevelHelpText": {
@@ -1213,6 +1213,23 @@
         "message": "To block HTTP requests from $HOST$ enable blocking.",
         "description": "The message shown in Chromium-based browsers when NBS detects a suspicious host."
     },
+    "MV3DevmodeRequired###placeholders###mv3url": {
+        "message": "https://jshelter.org/mv3/"
+    },
+    "MV3DevmodeRequired###placeholders###infourl": {
+        "message": "https://developer.chrome.com/docs/extensions/reference/api/userScripts#developer_mode_for_extension_users"
+    },
+    "MV3DevmodeRequired": {
+        "message": "Due to severe limitations imposed by <a href=\"$MV3URL$\" target=\"_blank\">Google's Manifest V3</a>, JShelter and other browser extensions cannot work anymore on Chromium-based browsers unless you switch on the <em>Developer mode</em> in <strong>chrome://extensions</strong> (<a href=\"$INFOURL$\" target=\"_blank\">more information on Google's developers site</a>).",
+        "description": "This message is displayed as an alert in popup and options when development mode is disabled. Make sure that you keep correct HTML markup"
+    },
+    "MV3BrokenFeatures###placeholders###mv3url": {
+        "message": "https://jshelter.org/mv3/"
+    },
+    "MV3BrokenFeatures": {
+        "message": "Due to severe limitations imposed by <a href=\"$MV3URL$\" target=\"_blank\">Google's Manifest V3</a>, some JShelter features (e.g. Network Boundary Shield and Fingerprinting Detection in Blocking Mode) won't work on recent Chrome-based browsers, and other ones might be less reliable than they were in the past and still are on Firefox.",
+        "description": "This message is displayed as an alert near features broken by Manifest V3. Make sure that you keep correct HTML markup"
+    },
     "FPDDescription###placeholders###paragraph1": {
         "message": "Fingerprint Detector provides a mechanism that informs users about fingerprinting activity on visited web pages. The detector can also prevent web pages from extracting browser fingerprints if a user chooses to do so. See <a href='https://jshelter.org/fpdetection/'>our blog post</a> or <a href='https://arxiv.org/pdf/1905.01051.pdf'>Browser Fingerprinting: A survey</a> for a closer description of browser fingerprinting.",
         "description": "This string defines a substring of FPDDescription ### Paragraph 1, please translate this text, keep the URLs or replace them to a translated version of the targets."
@@ -1338,7 +1355,7 @@
         "description": "Text shown in options during configuaration of the parameters of FPD"
     },
     "FPDSeverityNone": {
-        "message": "None",
+        "message": "None or negligible",
         "description": "The level of the number of detected APIs misusable for fingerprinting"
     },
     "FPDSeverityLow": {
