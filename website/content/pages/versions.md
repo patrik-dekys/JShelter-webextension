@@ -1,6 +1,70 @@
----
-title: Release history
----
+Title: Release history
+
+## 0.20.1
+
+* Change Worker settings for [pad.riseup.net](https://pagure.io/JShelter/webextension/issue/152) and [kiwi.com](https://pagure.io/JShelter/webextension/issue/153)
+* Fine-tune strings shown in popup for FPD
+* Limit logging to console by JShelter (do not produce output that the user is not concerned with). Developers can see such output in debug builds.
+
+## 0.20
+
+* More robust SyncMessage implementation
+* Prevent patchWindow from throwing on SOP violations.
+* Chromium-based: Fix bug that wrappers were sometimes not timely applied (MV3 bug of 0.19)
+* Firefox: Work around issue that could have prevented XML documents from being parsed/loaded by the browser (see also https://bugzilla.mozilla.org/show_bug.cgi?id=1899786)
+* Firefox: minimal requirements increased to 115
+
+## 0.19.1
+
+* Improve performance of FPD in temporary background scripts: Limit the amount of data that is stored to the permanent storage as well as the number of write operations without a real hit stemming from the need to recomupte the data.
+
+## 0.19
+
+* [First Manifest V3 release](/mv3-jshelter-debut/), using only MV3 APIs on Chromium-based browsers.
+* Updated [NoScript Commons Library](https://github.com/hackademix/nscl) dependency to the `mv3` branch.
+* _All browsers_: fixed UI popup failing to render when opened first time after long inactivity
+* _Chromium-only_: user-facing warnings about [developer mode](https://developer.chrome.com/docs/extensions/reference/api/userScripts#developer_mode_for_extension_users) being currently required on MV3.
+* _Chromium-only_: removed Network Boundary Shield (unimplementable in current MV3).
+* _Chromium-only_: removed blocking mode Fingerprinting Detection (unimplementable in current MV3).
+
+## 0.18.2
+
+* Improve performance of FPD in temporary background scripts: Limit the amount of data that is stored to the permanent storage as well as the number of write operations without a real hit stemming from the need to recomupte the data.
+
+## 0.18.1
+
+Fix the scope where updateCount used by FPD is created ([Pagure issue
+141](https://pagure.io/JShelter/webextension/issue/141). Although the function was not visible to
+page scripts, page script could have define their own function with several consequences as JShelter
+would call the page script function:
+
+* FPD would not learn about the calls and consequently would not detect fingeprinting attempts by
+  the page,
+* pop up would not show calls to the wrapped APIs,
+* the page would be able to detect that JShelter is being installed,
+* if the page would not expect that someone is calling its function it can have any undesired
+  consequences.
+
+The bug was present in JShelter since the introduction of FPD in 0.6 and all versions up to 0.18 are
+affected.
+
+## 0.18
+
+* Migrate to non-persistent background pages as a [first step towards Manifest v3](/first-mv3-step/).
+
+## 0.17
+
+* Added support for built-in tweaks for specific domains. The goal is to list several domains that
+  break unnecessarily. Typically, an addition to the list should be well explained and must not
+  lower protection. A nice candidate is WebWorker and the protection of Strict (break) and Remove.
+* Updated translations
+* Improved FPD report based on user feedback:
+ * Do not refresh report automatically when tracking callers but introduce an update button so that
+   users refresh when convenient (prevent glitches in the interfaces)
+ * Add buttons to hide/show details and fold/unfold groups
+ * Do not show traces in bold to better differentiate between API names and traces.
+ * Add possibility to forget current traces. Useful when there is a fingerprinting script that activates after some action. The button allows the user to hide the traces triggered in the past and later load only new traces.
+* Add support for [signing for Android on AMO](https://blog.mozilla.org/addons/2023/10/05/changes-to-android-extension-signing/), so we needed to increase minimal supported version
 
 ## 0.17
 
