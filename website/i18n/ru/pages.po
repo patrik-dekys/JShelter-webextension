@@ -1,8 +1,8 @@
 #
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2025-01-28 23:45+0000\n"
-"Last-Translator: gfbdrgng <hnaofegnp@hldrive.com>\n"
+"PO-Revision-Date: 2025-04-23 13:44+0000\n"
+"Last-Translator: Ricardo Lafuente <r@manufacturaindependente.org>\n"
 "Language-Team: Russian <https://hosted.weblate.org/projects/jshelter/website/"
 "ru/>\n"
 "Language: ru\n"
@@ -10,11 +10,11 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Generator: Weblate 5.10-dev\n"
+"X-Generator: Weblate 5.11.1-dev\n"
 
 #: ../content/pages/build.md:block 1 (paragraph)
 msgid "Title: Building from scratch"
-msgstr "Название: Строительство с нуля"
+msgstr "Title: Строительство с нуля"
 
 #: ../content/pages/build.md:block 2 (header)
 msgid "GNU/Linux and Mac OS"
@@ -141,7 +141,7 @@ msgstr ""
 
 #: ../content/pages/coding-style.md:block 1 (paragraph)
 msgid "Title: Coding style"
-msgstr "Название: Стиль кодирования"
+msgstr "Title: Стиль кодирования"
 
 #: ../content/pages/coding-style.md:block 2 (header)
 msgid "General guidelines"
@@ -284,7 +284,7 @@ msgstr ""
 
 #: ../content/pages/credits.md:block 1 (paragraph)
 msgid "Title: Credits"
-msgstr "Название: Кредиты"
+msgstr "Title: Кредиты"
 
 #: ../content/pages/credits.md:block 2 (paragraph)
 msgid "[TOC]"
@@ -507,7 +507,7 @@ msgstr "[JS-sha256](https://github.com/emn178/js-sha256) автор (C) Чен, 
 
 #: ../content/pages/faq.md:block 1 (paragraph)
 msgid "Title: Frequently Asked Questions"
-msgstr "Название: Часто задаваемые вопросы"
+msgstr "Title: Часто задаваемые вопросы"
 
 #: ../content/pages/faq.md:block 3 (header)
 msgid "Project information"
@@ -2671,7 +2671,7 @@ msgstr ""
 
 #: ../content/pages/fpd.md:block 1 (paragraph)
 msgid "Title: Fingerprint Detector"
-msgstr "Название: Детектор отпечатков пальцев"
+msgstr "Title: Детектор отпечатков пальцев"
 
 #: ../content/pages/fpd.md:block 2 (paragraph)
 msgid ""
@@ -2780,11 +2780,11 @@ msgstr ""
 
 #: ../content/pages/home.md:block 1 (paragraph)
 msgid "Title: Home Template: home save_as: index.html URL:"
-msgstr "Название: Дом Шаблон: дом save_as: index.html URL:"
+msgstr "Title: Дом Template: дом save_as: index.html URL:"
 
 #: ../content/pages/install.md:block 1 (paragraph)
 msgid "Title: Installing"
-msgstr "Название: Установка"
+msgstr "Title: Установка"
 
 #: ../content/pages/install.md:block 2 (paragraph)
 msgid ""
@@ -2827,7 +2827,7 @@ msgstr ""
 
 #: ../content/pages/integration_tests.md:block 1 (paragraph)
 msgid "Title: Instructions on how to run integration tests"
-msgstr "Название: Инструкции по проведению интеграционных тестов"
+msgstr "Title: Инструкции по проведению интеграционных тестов"
 
 #: ../content/pages/integration_tests.md:block 2 (paragraph)
 msgid ""
@@ -3138,7 +3138,7 @@ msgstr ""
 
 #: ../content/pages/levels.md:block 1 (paragraph)
 msgid "Title: JavaScript Shield"
-msgstr "Название: Щит JavaScript"
+msgstr "Title: Щит JavaScript"
 
 #: ../content/pages/levels.md:block 2 (paragraph)
 msgid ""
@@ -3289,7 +3289,7 @@ msgstr ""
 
 #: ../content/pages/license.md:block 1 (paragraph)
 msgid "Title: GNU General Public License"
-msgstr "Название: GNU General Public License"
+msgstr "Title: GNU General Public License"
 
 #: ../content/pages/license.md:block 2 (paragraph)
 msgid "Version 3, 29 June 2007"
@@ -4805,7 +4805,7 @@ msgstr ""
 
 #: ../content/pages/nbs.md:block 1 (paragraph)
 msgid "Title: Network Boundary Shield"
-msgstr "Название: Экранирование границы сети"
+msgstr "Title: Экранирование границы сети"
 
 #: ../content/pages/nbs.md:block 2 (paragraph)
 msgid ""
@@ -4887,7 +4887,7 @@ msgstr ""
 
 #: ../content/pages/new-wrapper.md:block 1 (paragraph)
 msgid "Title: How to write a new wrapper"
-msgstr "Название: Как написать новую обертку"
+msgstr "Title: Как написать новую обертку"
 
 #: ../content/pages/new-wrapper.md:block 2 (paragraph)
 msgid ""
@@ -5495,7 +5495,7 @@ msgstr ""
 
 #: ../content/pages/permissions.md:block 1 (paragraph)
 msgid "Title: Permissions"
-msgstr "Название: Разрешения"
+msgstr "Title: Разрешения"
 
 #: ../content/pages/permissions.md:block 2 (paragraph)
 msgid "JShelter requires these permissions:"
@@ -5562,7 +5562,7 @@ msgstr ""
 
 #: ../content/pages/threatmodel.md:block 1 (paragraph)
 msgid "Title: Threat model"
-msgstr "Название: Модель угрозы"
+msgstr "Title: Модель угрозы"
 
 #: ../content/pages/threatmodel.md:block 2 (paragraph)
 msgid ""
@@ -5777,7 +5777,7 @@ msgstr ""
 
 #: ../content/pages/unit_tests.md:block 1 (paragraph)
 msgid "Title: Instructions on how to run unit tests"
-msgstr "Название: Инструкции по выполнению модульных тестов"
+msgstr "Title: Инструкции по выполнению модульных тестов"
 
 #: ../content/pages/unit_tests.md:block 2 (header)
 msgid "on Linux"
@@ -6002,7 +6002,7 @@ msgstr ""
 
 #: ../content/pages/versions.md:block 1 (paragraph)
 msgid "Title: Release history"
-msgstr "Название: История выпуска"
+msgstr "Title: История выпуска"
 
 #: ../content/pages/versions.md:block 2 (header)
 #, fuzzy
