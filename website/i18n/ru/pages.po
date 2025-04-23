@@ -1,7 +1,7 @@
 #
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2025-04-23 13:44+0000\n"
+"PO-Revision-Date: 2025-04-23 14:31+0000\n"
 "Last-Translator: Ricardo Lafuente <r@manufacturaindependente.org>\n"
 "Language-Team: Russian <https://hosted.weblate.org/projects/jshelter/website/"
 "ru/>\n"
@@ -2780,7 +2780,7 @@ msgstr ""
 
 #: ../content/pages/home.md:block 1 (paragraph)
 msgid "Title: Home Template: home save_as: index.html URL:"
-msgstr "Title: Дом Template: дом save_as: index.html URL:"
+msgstr "Title: Дом Template: home save_as: index.html URL:"
 
 #: ../content/pages/install.md:block 1 (paragraph)
 msgid "Title: Installing"
