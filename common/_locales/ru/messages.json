@@ -64,7 +64,7 @@
         "description": "Column headding in the popup detailed JSS shield"
     },
     "levelOfDefense": {
-        "message": "Уровень защиты",
+        "message": "lVl защиты",
         "description": "Column headding in the popup detailed JSS shield"
     },
     "numberOfCalls": {
@@ -72,7 +72,7 @@
         "description": "Column headding in the popup detailed JSS shield"
     },
     "FingerprintQualityLabel": {
-        "message": "⤷ Количество API, недобросовестно используемых для фингерпринтинга на странице: ",
+        "message": "⤷ Количество API, вызываемых страницей, которые можно использовать для отпечатков пальцев: ",
         "description": "This text is displayed in the popup as additional information from FPD"
     },
     "popupDefaultLevelHelpText": {
@@ -660,7 +660,7 @@
         "message": "Выключено"
     },
     "jssgroupWASMDisabledDescription": {
-        "message": "Выключить создание малой лжи с помощью WebAssembly."
+        "message": "Не создавайте маленькую ложь в WebAssembly, используйте более медленный JavaScript."
     },
     "jssgroupWASMPassive": {
         "message": "Пассивно"
@@ -1304,7 +1304,7 @@
         "description": "Text shown in options during configuaration of the parameters of FPD"
     },
     "FPDSeverityNone": {
-        "message": "Нет",
+        "message": "Отсутствует или незначительна",
         "description": "The level of the number of detected APIs misusable for fingerprinting"
     },
     "FPDSeverityLow": {
@@ -1446,5 +1446,11 @@
     },
     "FPDReportTrackCallers": {
         "message": "Отслеживание вызываемых сценариев"
+    },
+    "FPDReportForgetTraces": {
+        "message": "Скрыть текущих абонентов"
+    },
+    "FPDReportTrackCallersFailed###placeholders###errorFromBrowser": {
+        "message": "$1"
     }
 }
