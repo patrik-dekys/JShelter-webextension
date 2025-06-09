@@ -64,7 +64,7 @@
         "description": "Column headding in the popup detailed JSS shield"
     },
     "levelOfDefense": {
-        "message": "lVl защиты",
+        "message": "Уровень защиты",
         "description": "Column headding in the popup detailed JSS shield"
     },
     "numberOfCalls": {
