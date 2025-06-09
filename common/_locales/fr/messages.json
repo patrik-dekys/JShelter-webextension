@@ -143,7 +143,7 @@
         "description": "Used for example in the popup in the description text of the currently applied level when JShelter gives user the option to get less information about the level."
     },
     "javascriptShield": {
-        "message": "\"Bouclier JavaScript\" though since \"shield\" in this case refers to a type of software, might be called something else (sorry, been out of the country for 20+ years)",
+        "message": "Bouclier JavaScript",
         "description": "The name of the JavaScript Shield displayed at multiple places"
     },
     "jssgroupLittleLies": {
