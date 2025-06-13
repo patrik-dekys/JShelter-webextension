@@ -84,7 +84,8 @@
         "message": "Defina o nível padrão global como o nível de proteção JavaScript para essa página."
     },
     "defaultLevelSelection###placeholders###levelName": {
-        "message": "$1"
+        "message": "$1",
+        "description": "If in doubt, keep as is ### "
     },
     "defaultLevelSelection": {
         "message": "Nível padrão ($levelName$)"
@@ -132,7 +133,8 @@
         "message": "(Data, desempenho, eventos, API do Gamepad e API de VR da Web)"
     },
     "jssgroupTimePrecisionDescription2###placeholders###jssgroupPhysicalLocationGeolocation": {
-        "message": "$1"
+        "message": "$1",
+        "description": "If in doubt, keep as is ### "
     },
     "jssgroupTimePrecisionDescription2": {
         "message": "Limite a precisão dos marcadores de tempo com alta resolução $apis$. Os marcadores de data e hora fornecidos pela API de geolocalização também serão agrupados se você ativar a proteção “$jssgroupPhysicalLocationGeolocation$”."
@@ -170,9 +172,6 @@
     "jssgroupLocallyGeneratedAudioLittleLiesDescription": {
         "message": "Adiciona um pequeno ruído de amplitude que altera o som mas o mantém similar ao original para o ouvido humano. Os valores precisos variam com base no domínio visitado e entre sessões. O objetivo é prevenir o rastreamento de impressões digitais de Áudio, ou pelo menos dificultá-lo."
     },
-    "jssgroupGraphicCardInformationDescription3###placeholders###apis": {
-        "message": "Funções WebGLRenderingContext .getFramebufferAttachmentParameter(), .getActiveAttrib(), .getActiveUniform(), .getAttribLocation(), .getBufferParameter(), .getProgramParameter(), .getRenderbufferParameter(), .getShaderParameter(), .getShaderPrecisionFormat(), .getTexParameter(), .getUniformLocation(), .getVertexAttribOffset(), .getSupportedExtensions() e .getExtension()"
-    },
     "jssgroupLocallyGeneratedAudio": {
         "message": "Áudio gerado localmente"
     },
@@ -196,6 +195,9 @@
     },
     "jssgroupGraphicCardInformationDescription2": {
         "message": "Função $api$ retorna valores modificados ou vazios para certos parâmetros."
+    },
+    "jssgroupGraphicCardInformationDescription3###placeholders###apis": {
+        "message": "Funções WebGLRenderingContext .getFramebufferAttachmentParameter(), .getActiveAttrib(), .getActiveUniform(), .getAttribLocation(), .getBufferParameter(), .getProgramParameter(), .getRenderbufferParameter(), .getShaderParameter(), .getShaderPrecisionFormat(), .getTexParameter(), .getUniformLocation(), .getVertexAttribOffset(), .getSupportedExtensions() e .getExtension()"
     },
     "jssgroupGraphicCardInformationDescription3": {
         "message": "$apis$ retornam valores modificados."
@@ -242,11 +244,11 @@
     "jssgroupHardwareLowDescription": {
         "message": "Retorna um valor válido aleatório entre o valor mínimo e o valor real. O valor retornado varia com base nos domínios visitados e entre sessões."
     },
-    "jssgroupHardwareDescription2###placeholders###apis": {
-        "message": "navigator.deviceMemory e navigator.hardwareConcurrency"
-    },
     "jssgroupHardware": {
         "message": "Memória e CPU do dispositivo"
+    },
+    "jssgroupHardwareDescription2###placeholders###apis": {
+        "message": "navigator.deviceMemory e navigator.hardwareConcurrency"
     },
     "jssgroupHardwareDescription2": {
         "message": "Getters $apis$ retornam valores modificados."

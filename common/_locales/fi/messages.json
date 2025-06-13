@@ -26,9 +26,6 @@
     "JSSLexperimentalDescription": {
         "message": "Tiukat suojaukset lisäkääreillä (mukaan lukien API:t, joiden tiedetään rikkovan säännöllisesti verkkosivuja, ja API:t, jotka eivät toimi täydellisesti). Käytä tätä tasoa, jos haluat kokeilla JShelteriä. Käytä Suositeltu- tai Tiukka-tasoa aktiivisen Sormenjälkitunnistimen kanssa säännöllisiin toimintoihisi."
     },
-    "NBSDescription###placeholders###paragraph1": {
-        "message": "Verkkorajakilpi estää vierailtuja verkkosivuja käyttämästä selainta välityspalvelimena julkisen Internetin ja paikallisverkon välillä. Katso <a href='https://jshelter.org/localportscanning/'>blogiviestistämme</a> ja <a href='https://www.forcepoint.com/sites/default/files/resources/files/report-attacking-internal-network-en_0.pdf'>Force Point -raportista</a> esimerkkejä Verkkorajakilven käsittelemistä hyökkäyksistä. Suojaus kapseloi WebRequest API:n, joten se kaappaa kaikki lähtevät pyynnöt."
-    },
     "NBSBlockedTitle": {
         "message": "Verkkorajakilpi esti epäilyttävät pyynnöt!"
     },
@@ -50,14 +47,8 @@
     "NBSHttpProxyDNSAPINote": {
         "message": "Jos käytät HTTP-välityspalvelinta, Verkkorajakilpi suojaa välityspalvelimen paikallista verkkoa verkkosi sijaan, koska välityspalvelin suorittaa HTTP-pyynnöt kohteisiin. Estääkseen tästä tietokoneesta aloitettujen kyselyjesi DNS-vuodot Verkkorajakilpi ei ratkaise DNS-alueita havaitakseen mahdollisia verkkojen välisiä rajoja koskevia pyyntöjä. Verkkorajakilpi kuitenkin suojaa välityspalvelimen paikallista verkkoa suoraan upotetuille IP-osoitteille. Näin ollen Verkkorajakilpi suojaa välityspalvelimen paikallista verkkoa vain osittain."
     },
-    "NBSDescription###placeholders###paragraph2": {
-        "message": "Yleensä haluat Verkkorajakilven estävän kaikki epäilyttävät pyynnöt. Jotkut sivut voivat kuitenkin rikkoutua, koska ne edellyttävät vuorovaikutusta julkisen Internetin ja paikallisverkon välillä. Esimerkiksi Verkkorajakilpi saattaa rikkoa joitain intranet-tietojärjestelmiä. JShelterin käyttäjät ilmoittivat myös lisääntyneistä vääristä positiivisista tuloksista DNS-pohjaisten suodatusohjelmien käytön yhteydessä. Jos käytät sellaista, varmista, että DNS palauttaa 0.0.0.0 estetyille toimialueille."
-    },
-    "NBSDescription###placeholders###paragraph3": {
-        "message": "Verkkorajakilven oletuskäyttäytymistä voidaan säätää maailmanlaajuisesti alla olevilla asetuksilla. Verkkorajakilpi voidaan myös poistaa kokonaan käytöstä verkkotunnuskohtaisesti poikkeusluettelon avulla. Verkkotunnuksille voidaan antaa lupa tehdä verkkojen välisiä pyyntöjä <i>Verkkorajakilpi-kytkimen</i> avulla ponnahdusikkunassa tai manuaalisesti <i>Hallinnoi poikkeusluetteloa</i> -vaihtoehdon kautta. Muista, että verkkotunnuksen lisääminen poikkeusluetteloon antaa myös sen aliverkkotunnuksille mahdollisuuden tehdä verkkojen välisiä pyyntöjä. Voit poistaa Verkkorajakilven käytöstä valikoivasti lisäämällä verkkotunnukset poikkeusluetteloon (pois lukien \"www\" mutta mukaan lukien kaikki muut verkkotunnukset, esim. \".com\")."
-    },
-    "FPDDescription###placeholders###paragraph1": {
-        "message": "Sormenjälkitunnistin tarjoaa mekanismin, joka ilmoittaa käyttäjille sormenjälkien ottotoiminnasta vierailluilla verkkosivuilla. Tunnistin voi myös estää verkkosivuja poimimasta selaimen sormenjälkiä, jos käyttäjä niin päättää. Katso <a href='https://jshelter.org/fpdetection/'>blogiviestimme</a> tai <a href='https://arxiv.org/pdf/1905.01051.pdf'>Browser Fingerprinting: A survey</a> saadaksesi tarkemman kuvauksen selaimen sormenjäljistä."
+    "jssgroupXMLHttpRequestRequestsDescription2###placeholders###apis": {
+        "message": "Fetch-, SSE-, WebRTC- ja WebSockets-sovellusliittymät"
     },
     "jssgroupXMLHttpRequestRequestsDescription2": {
         "message": "Huomaa, että XHR-pyyntöjä käytetään laajalti hyvänlaatuisiin tarkoituksiin ja että $apis$ ei ole estetty. Kaikki tarjoavat samanlaisia ja jotkut jopa parempia viestintätapoja palvelimien kanssa. Käytännön käyttöä varten suosittelemme aktivoimaan Sormenjälkitunnistimen XHR-kääreiden sijaan. JShelter säilyttää kääreen, koska se on hyödyllinen joillekin käyttäjille lähinnä kokeellisissa toimissa."
@@ -67,9 +58,6 @@
     },
     "JSSL1Description": {
         "message": "Käytä turvatoimia, jotka eivät todennäköisesti riko verkkosivuja, mutta eivät suojaa sormenjälkiä vastaan. Poista käytöstä API:t, joita ei käytetä yleisesti. Käytä tätä tasoa, jos Sormenjälkitunnistin ilmoittaa, että sivu kutsui vähän sovellusliittymiä, joita on käytetty väärin sormenjälkien ottamiseen, luotat vierailltuun palveluun ja/tai uskot, että suojaus hidastaa tai rikkoo sivua ja kiusaus käyttää palvelua on niin suuri, että et halua tulla suojatuksi."
-    },
-    "FPDDescription###placeholders###paragraph3": {
-        "message": "Sormenjälkitunnistimen oletuskäyttäytymistä voidaan säätää mielesi mukaan. Voit valita \"estävän\" käyttäytymisen, joka on vastatoimi sormenjäljen vuotamista vastaan. Tässä tapauksessa Sormenjälkitunnistin estää kaikki HTTP-pyynnöt ja puhdistaa selaimen tallennustilat, kun se laskee, että sivu kutsuu suurta määrää sormenjälkien sovellusliittymiä. Koska <strong>tämä toiminto yleensä rikkoo verkkosivuja</strong>, suosittelemme luotetuille verkkotunnuksille poikkeusluettelon luomista. Toimialueen tunnistimen kytkeminen pois päältä ponnahdusikkunassa lisää verkkotunnuksen poikkeusluetteloon. Tätä verkkotunnusta ei arvioida tai estetä jatkossa. Voit hallita kaikkia alla olevia poikkeuksia."
     },
     "globalSettings": {
         "message": "Yleisesti pätevät asetukset"
@@ -104,8 +92,13 @@
     "popupDefaultLevelHelpText": {
         "message": "Aseta yleisesti pätevä oletustaso JavaScript Shield -tasoksi tälle sivulle."
     },
+    "defaultLevelSelection###placeholders###levelName": {
+        "message": "$1",
+        "description": "If in doubt, keep as is ### "
+    },
     "defaultLevelSelection": {
-        "message": "Oletustaso ($levelName$)"
+        "message": "Oletustaso ($levelName$)",
+        "description": "This text is displayed as the default level in the popup"
     },
     "ShieldOffSlider": {
         "message": "Pois päältä"
@@ -170,6 +163,10 @@
     "jssgroupTimePrecisionDescription2###placeholders###apis": {
         "message": "(Päivämäärä, suorituskyky, tapahtumat, Gamepad API ja Web VR API)"
     },
+    "jssgroupTimePrecisionDescription2###placeholders###jssgroupPhysicalLocationGeolocation": {
+        "message": "$1",
+        "description": "If in doubt, keep as is ### Translated version of the jssgroupPhysicalLocationGeolocation string"
+    },
     "jssgroupTimePrecisionDescription2": {
         "message": "Rajoita korkearesoluutioisten aikaleimojen tarkkuutta $apis$. Geolocation API:n tarjoamat aikaleimat myös kääritään, jos otat \"$jssgroupPhysicalLocationGeolocation$\" -suojauksen käyttöön."
     },
@@ -209,6 +206,9 @@
     "jssgroupLocallyGeneratedAudioDescription": {
         "message": "Suojaa tietovuodosta vastaan äänikortin hahmonnointikyvyksistä, joita voidaan käyttää, esimerkiksi äänen sormenjälkien ottamiseen."
     },
+    "jssgroupLocallyGeneratedAudioDescription2###placeholders###apis": {
+        "message": "AudioBuffer.getChannelData(), AudioBuffer.copyFromChannel(), AnalyserNode.getByteTimeDomainData(), AnalyserNode.getFloatTimeDomainData(), AnalyserNode.getByteFrequencyData() ja AnalyserNode.getFloat()FrequencyData"
+    },
     "jssgroupLocallyGeneratedAudioDescription2": {
         "message": "Funktiot $apis$ palauttavat muokattuja tietoja."
     },
@@ -224,8 +224,14 @@
     "jssgroupGraphicCardInformationDescription": {
         "message": "Huijaa näytönohjaimesi yksityistiedot, joita voidaan käyttää, esimerkiksi sormenjälkien ottamisen vaikeuttamiseksi."
     },
+    "jssgroupGraphicCardInformationDescription2###placeholders###api": {
+        "message": "WebGLRenderingContext.getParameter()"
+    },
     "jssgroupGraphicCardInformationDescription2": {
         "message": "Funktio $api$ palauttaa tietyille parametreille muokattuja tai alimpia arvoja."
+    },
+    "jssgroupGraphicCardInformationDescription3###placeholders###apis": {
+        "message": "WebGLRenderingContext-funktiot .getFramebufferAttachmentParameter(), .getActiveAttrib(), .getActiveUniform(), .getAttribLocation(), .getBufferParameter(), .getProgramParameter(), .getRenderbufferParameter(), .getRenderbufferParameter(), .getActiveAttrib(),PrecisionPargetShader. .getTexParameter(), .getUniformLocation(), .getVertexAttribOffset(), .getSupportedExtensions() ja .getExtension()"
     },
     "jssgroupGraphicCardInformationDescription3": {
         "message": "$apis$ palauttaa muokattuja arvoja."
@@ -260,6 +266,10 @@
     "jssgroupConnectedCamerasAndMicrophonesDescription": {
         "message": "Estä sormenjälkien otto tietokoneeseen kytkettyjen multimedialaitteiden perusteella."
     },
+    "jssgroupConnectedCamerasAndMicrophonesDescription2###placeholders###api": {
+        "message": "MediaDevices.enumerateDevices()",
+        "description": "This string defines a substring of jssgroupConnectedCamerasAndMicrophonesDescription2 ### Keep the names of the API"
+    },
     "jssgroupConnectedCamerasAndMicrophonesDescription2": {
         "message": "Funktiota $api$ on muokattu palauttamaan tyhjä tai muokattu tulos."
     },
@@ -277,6 +287,10 @@
     },
     "jssgroupHardwareDescription": {
         "message": "Huijaa laitteistotiedot RAM-muistin määrästä ja suorittimen lukumäärästä."
+    },
+    "jssgroupHardwareDescription2###placeholders###apis": {
+        "message": "navigator.deviceMemory and navigator.hardwareConcurrency",
+        "description": "This string defines a substring of jssgroupHardwareDescription2 ### Keep the names of the APIs but translate the punctuation and conjunctions"
     },
     "jssgroupHardwareDescription2": {
         "message": "Getterit $apis$ palauttavat muokattuja arvoja."
@@ -305,9 +319,6 @@
     "jssgroupXMLHttpRequestRequestsDescription": {
         "message": "Suodata luotettavat XHR-pyynnöt palvelimelle."
     },
-    "jssgroupXMLHttpRequestRequestsDescription2###placeholders###apis": {
-        "message": "Fetch-, SSE-, WebRTC- ja WebSockets-sovellusliittymät"
-    },
     "jssgroupXMLHttpRequestRequestsBlockDescription": {
         "message": "Estä kaikki XHR-pyynnöt"
     },
@@ -322,11 +333,5 @@
     },
     "jssgroupWebWorkerDescription": {
         "message": "Suojaa WebWorkerin hyödyntämistä vastaan"
-    },
-    "jssgroupLocallyGeneratedAudioDescription2###placeholders###apis": {
-        "message": "AudioBuffer.getChannelData(), AudioBuffer.copyFromChannel(), AnalyserNode.getByteTimeDomainData(), AnalyserNode.getFloatTimeDomainData(), AnalyserNode.getByteFrequencyData() ja AnalyserNode.getFloat()FrequencyData"
-    },
-    "jssgroupGraphicCardInformationDescription3###placeholders###apis": {
-        "message": "WebGLRenderingContext-funktiot .getFramebufferAttachmentParameter(), .getActiveAttrib(), .getActiveUniform(), .getAttribLocation(), .getBufferParameter(), .getProgramParameter(), .getRenderbufferParameter(), .getRenderbufferParameter(), .getActiveAttrib(),PrecisionPargetShader. .getTexParameter(), .getUniformLocation(), .getVertexAttribOffset(), .getSupportedExtensions() ja .getExtension()"
     }
 }

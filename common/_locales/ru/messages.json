@@ -1402,8 +1402,15 @@
     "JSSBuiltinExceptions": {
         "message": "Предустановленные твики дляJavaScript Shield"
     },
+    "FPDReportTrackCallersFailed###placeholders###errorFromBrowser": {
+        "message": "$1",
+        "description": "If in doubt, keep as is ### "
+    },
     "FPDReportTrackCallersFailed": {
         "message": "Невозможно отслеживать вызывающие сценарии из-за ошибки. $errorFromBrowser$"
+    },
+    "MV3BrokenFeatures###placeholders###mv3url": {
+        "message": "https://jshelter.org/mv3/"
     },
     "MV3BrokenFeatures": {
         "message": "Из-за строгих ограничений, налагаемых <a href=\"$MV3URL$\" target=\"_blank\">Google's Manifest V3</a>, некоторые функции JShelter (например, сетевая защита и обнаружение отпечатков пальцев в режиме блокировки) не будут работать на последних браузерах основанных на Chromium (включая ваш), а другие могут быть менее надежными, чем были в прошлом и по-прежнему находятся на Firefox."
@@ -1433,13 +1440,10 @@
         "message": "https://jshelter.org/mv3/"
     },
     "MV3DevmodeRequired###placeholders###infourl": {
-        "message": "https://developer.chrome.com/docs/extensions/reference/api/userScripts#developer_mode_for_extension_users"
+        "message": "https://developer.chrome.com/docs/extensions/reference/api/userScripts#chrome_versions_prior_to_138_developer_mode_toggle"
     },
     "MV3DevmodeRequired": {
         "message": "Из-за жестких ограничений, введенных <a href=\"$MV3URL$\" target=\"_blank\">Google's Manifest V3</a>, JShelter и другие расширения браузера не могут больше работать на Chromium-основанные браузеры (включая ваш) если вы не включите <em>Developer mode</em> в <strong>chrome://extensions</strong> (<a href=\"$INFOURL$\" target=\"_blank\">больше информации на сайте разработчиков Google</a>)."
-    },
-    "MV3BrokenFeatures###placeholders###mv3url": {
-        "message": "https://jshelter.org/mv3/"
     },
     "FPDReportRefresh": {
         "message": "Обновить отчет"
@@ -1449,8 +1453,5 @@
     },
     "FPDReportForgetTraces": {
         "message": "Скрыть текущих абонентов"
-    },
-    "FPDReportTrackCallersFailed###placeholders###errorFromBrowser": {
-        "message": "$1"
     }
 }

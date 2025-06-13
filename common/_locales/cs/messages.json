@@ -1217,10 +1217,20 @@
         "message": "https://jshelter.org/mv3/"
     },
     "MV3DevmodeRequired###placeholders###infourl": {
-        "message": "https://developer.chrome.com/docs/extensions/reference/api/userScripts#developer_mode_for_extension_users"
+        "message": "https://developer.chrome.com/docs/extensions/reference/api/userScripts#chrome_versions_prior_to_138_developer_mode_toggle"
     },
     "MV3DevmodeRequired": {
-        "message": "Kvůli omezením způsobených <a href=\"$MV3URL$\" target=\"_blank\">Googlím Manifestem V3</a> namůže JShelter a další rozšíření prohlížeče pracovat správně v prohlížečích založených na Chromiu (včetně vašeho prohlížeče) než zapnete <em>režim pro vývojáře</em> na stránce <strong>chrome://extensions</strong> (<a href=\"$INFOURL$\" target=\"_blank\">více informací o tomto režimu na stránkách Google pro vývojáře</a>).",
+        "message": "Kvůli omezením způsobených <a href=\"$MV3URL$\" target=\"_blank\">Googlím Manifestem V3</a> nemůže JShelter a další rozšíření prohlížeče pracovat správně v prohlížečích založených na Chromiu (včetně vašeho prohlížeče) než zapnete <em>režim pro vývojáře</em> na stránce <strong>chrome://extensions</strong> (<a href=\"$INFOURL$\" target=\"_blank\">více informací o tomto režimu na stránkách Google pro vývojáře</a>).",
+        "description": "This message is displayed as an alert in popup and options when development mode is disabled. Make sure that you keep correct HTML markup"
+    },
+    "MV3AllowUserScriptsRequired###placeholders###mv3url": {
+        "message": "https://jshelter.org/mv3/"
+    },
+    "MV3AllowUserScriptsRequired###placeholders###infourl": {
+        "message": "https://developer.chrome.com/docs/extensions/reference/api/userScripts#chrome_versions_138_and_newer_allow_user_scripts_toggle"
+    },
+    "MV3AllowUserScriptsRequired": {
+        "message": "Kvůli omezením způsobených <a href=\"$MV3URL$\" target=\"_blank\">Googlím Manifestem V3</a> nemůže JShelter a další rozšíření prohlížeče pracovat správně v prohlížečích založených na Chromiu (včetně vašeho prohlížeče) než zapnete <em>uživatelské skripty</em> na stránce JShelteru dostupné z <strong>chrome://extensions</strong> (<a href=\"$INFOURL$\" target=\"_blank\">více informací o tomto režimu na stránkách Google pro vývojáře</a>).",
         "description": "This message is displayed as an alert in popup and options when development mode is disabled. Make sure that you keep correct HTML markup"
     },
     "MV3BrokenFeatures###placeholders###mv3url": {
