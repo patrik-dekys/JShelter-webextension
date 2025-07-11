@@ -1,12 +1,15 @@
 #
 msgid ""
 msgstr ""
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2025-07-11 23:45+0000\n"
+"Last-Translator: Bruno Cáceres <rigbo@disroot.org>\n"
+"Language-Team: Spanish <https://hosted.weblate.org/projects/jshelter/"
+"website-wrappers/es/>\n"
 "Language: es\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 5.13-dev\n"
 
 #: ../content/wrappers/ajax.md:block 1 (paragraph)
 msgid "Title: Ajax Filename: ../common/wrappingS-AJAX.js"
@@ -22,6 +25,7 @@ msgstr ""
 #: ../content/wrappers/ajax.md:block 3 (paragraph)
 msgid "**Known bug**: There are two flaws in the current implementation:"
 msgstr ""
+"**Bug conocido**: Ahora mismo hay dos fallas en la implementación actual:"
 
 #: ../content/wrappers/ajax.md:block 4 (unordered list)
 msgid ""
