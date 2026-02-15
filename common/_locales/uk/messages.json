@@ -1,1 +1,44 @@
-{}
+{
+    "extensionName": {
+        "message": "JShelter"
+    },
+    "extensionDescription": {
+        "message": "Розширення для підвищення рівня безпеки та приватності користувача."
+    },
+    "javascriptShield": {
+        "message": "Щит JavaScript"
+    },
+    "networkBoundaryShield": {
+        "message": "Щит мережевих меж"
+    },
+    "NBSgloballyOff": {
+        "message": "Щит мережевих меж повністю вимкнено"
+    },
+    "fingerprintDetector": {
+        "message": "Детектор ідентифікатору веб-браузера"
+    },
+    "FPDgloballyOff": {
+        "message": "Детектор ідентифікатору веб-браузера повністю вимкнено"
+    },
+    "globalSettings": {
+        "message": "Загальні налаштування"
+    },
+    "settingsForDomain": {
+        "message": "Налаштування для домену"
+    },
+    "refreshPage": {
+        "message": "Перезавантажити сторінку"
+    },
+    "modifyJSSPopup": {
+        "message": "Змінити"
+    },
+    "descriptionMore": {
+        "message": "(далі…)"
+    },
+    "descriptionLess": {
+        "message": "(згорнути…)"
+    },
+    "nameDescriptionSeparator": {
+        "message": " — "
+    }
+}
