@@ -29,7 +29,7 @@
     --button-hover-color-foreground: black;
     --button-level-color-background: lightgray;
     --button-level-color-foreground: black;
-    --tlev-color: #0060df; /* Blue color as default color in Firefox*/
+    --tlev-color: var(--dark-logo);
 	--menu-color: blue;
 	--menu-background: white;
 	--attention-color: var(--dark-logo-contrast);
