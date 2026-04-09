@@ -1213,16 +1213,6 @@
         "message": "Zapněte blokování požadavků pro blokování všech požadavků od $HOST$ do místní sítě.",
         "description": "The message shown in Chromium-based browsers when NBS detects a suspicious host."
     },
-    "MV3DevmodeRequired###placeholders###mv3url": {
-        "message": "https://jshelter.org/mv3/"
-    },
-    "MV3DevmodeRequired###placeholders###infourl": {
-        "message": "https://developer.chrome.com/docs/extensions/reference/api/userScripts#chrome_versions_prior_to_138_developer_mode_toggle"
-    },
-    "MV3DevmodeRequired": {
-        "message": "Kvůli omezením způsobených <a href=\"$MV3URL$\" target=\"_blank\">Googlím Manifestem V3</a> nemůže JShelter a další rozšíření prohlížeče pracovat správně v prohlížečích založených na Chromiu (včetně vašeho prohlížeče) než zapnete <em>režim pro vývojáře</em> na stránce <strong>chrome://extensions</strong> (<a href=\"$INFOURL$\" target=\"_blank\">více informací o tomto režimu na stránkách Google pro vývojáře</a>).",
-        "description": "This message is displayed as an alert in popup and options when development mode is disabled. Make sure that you keep correct HTML markup"
-    },
     "MV3AllowUserScriptsRequired###placeholders###mv3url": {
         "message": "https://jshelter.org/mv3/"
     },
